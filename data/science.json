@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-11-28T21:04:25.640955+00:00",
+  "updated": "2026-11-28T21:33:34.713481+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o#0",
+      "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+      "published": "2026-11-28T21:24:22+00:00",
+      "author": null,
+      "description": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9e0/live/63520890-eb69-11f1-b72d-1b436cf7f1f0.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "news714999657",
       "title": "Lab experiment shows how electrons gain energy during magnetic reconnection",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/11/261118065524.htm",
-      "title": "Is free will an illusion? New brain research reveals a surprising twist",
-      "published": "2026-11-19T01:21:35+00:00",
-      "author": null,
-      "description": "New research reveals that the brain makes free choices and forced decisions using surprisingly similar neural processes, with activity building toward a decision before we act. The discovery challenges assumptions about free will while suggesting that our personal preferences and experiences still shape what we choose.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261118065524.htm",
-      "image": "https://www.sciencedaily.com/images/1920/brain-decisions-mind-control.webp",
-      "feed_name": "Latest Science News -- ScienceDaily",
-      "feed_title": "Latest Science News -- ScienceDaily",
-      "category": "science",
-      "feed_url": "https://www.sciencedaily.com/rss/all.xml",
-      "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
     }
   ]
 }

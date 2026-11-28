@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-11-28T21:04:25.640955+00:00",
+  "updated": "2026-11-28T21:33:34.713481+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/5-little-known-pixel-features-i-use-every-day/",
+      "title": "5 little-known Pixel features I use every day",
+      "published": "2026-11-28T21:30:15+00:00",
+      "author": "Sanya Shah",
+      "description": "My Pixel is smarter than I am",
+      "link": "https://www.howtogeek.com/5-little-known-pixel-features-i-use-every-day/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/pixel-11-pro-fold-being-used-with-sensors-off-7.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1430887",
+      "title": "FARTing Packets Over the Mountains with LinHT SDR",
+      "published": "2026-11-28T21:00:51+00:00",
+      "author": "Tyler August",
+      "description": "Sometimes, you just have to play Quake over a handheld Linux software-defined radio — the LinHT, in the case of [Vlastimil Slinták]. That SDR isn’t set up for WiFi, so …read more",
+      "link": "https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/11/fart-mokra-yagi-1536x864-1.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/why-google-maps-and-waze-give-different-routes/",
       "title": "Google owns Maps and Waze, but there’s a reason they give you different routes",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/why-mesh-wifi-upgrade-isnt-what-you-need/",
-      "title": "Mesh Wi-Fi isn't always the upgrade you think it is. Here's when it actually helps",
-      "published": "2026-11-15T15:00:16+00:00",
-      "author": "Robin John",
-      "description": "Mesh Wi-Fi can fix your coverage problems, but it isn't always worth the upgrade.",
-      "link": "https://www.makeuseof.com/why-mesh-wifi-upgrade-isnt-what-you-need/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/10/deco-x50-router.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://abeautifulmess.com/?p=144529",
-      "title": "Greek Meatballs with Feta Dip",
-      "published": "2026-11-15T14:34:00+00:00",
-      "author": "Emma Chapman",
-      "description": "This greek meatballs recipe is an easy weekday dinner that I make almost every week at our house. I’ve made it when we had friends over too and since they texted me about getting the recipe a few times it made me feel like it’s a winner. I usually make the meatballs in the air…",
-      "link": "https://abeautifulmess.com/greek-meatballs-with-feta-dip/",
-      "image": "https://abeautifulmess.com/wp-content/uploads/2026/11/greek-meatballs.jpg",
-      "feed_name": "A Beautiful Mess",
-      "feed_title": "A Beautiful Mess",
-      "category": "DIY",
-      "feed_url": "https://abeautifulmess.com/feed",
-      "feed_icon": "https://abeautifulmess.com/wp-content/uploads/2016/12/cropped-ABM-Favicon-60x60.jpg"
     }
   ]
 }
