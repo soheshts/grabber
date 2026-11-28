@@ -1,9 +1,37 @@
 {
   "category": "science",
-  "updated": "2026-11-28T19:33:32.447788+00:00",
+  "updated": "2026-11-28T20:03:18.584107+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "news714999657",
+      "title": "Lab experiment shows how electrons gain energy during magnetic reconnection",
+      "published": "2026-11-28T20:00:01+00:00",
+      "author": null,
+      "description": "Within a plasma, magnetic field lines can break apart and join up again in a new arrangement, releasing huge amounts of stored magnetic energy in the process. Named magnetic reconnection, this phenomenon is known to power dramatic solar flares and has also been recreated in lab experiments on Earth.",
+      "link": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/lab-experiment-shows-h.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po#0",
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "published": "2026-11-28T19:54:16+00:00",
+      "author": null,
+      "description": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+      "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "news714836196",
       "title": "Symmetry shortcut narrows the search for hidden magnetic patterns",
@@ -13975,34 +14003,6 @@
       "category": "science",
       "feed_url": "https://www.sciencedaily.com/rss/all.xml",
       "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
-    },
-    {
-      "id": "news714233642",
-      "title": "Researchers trace how gut microbes transform dietary plant sterols into circulating sulfated metabolites",
-      "published": "2026-11-19T01:20:01+00:00",
-      "author": null,
-      "description": "Phytosterols are plant-derived compounds found in vegetable oils, nuts and seeds. They are studied for their ability to reduce cholesterol absorption, yet only about 5% enter the circulation and most are excreted. How gut bacteria influence their metabolism and tissue distribution has remained unclear.",
-      "link": "https://phys.org/news/2026-11-gut-microbes-dietary-sterols-circulating.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/microbial-processing-h-1.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "news714220687",
-      "title": "Should we save every old building?",
-      "published": "2026-11-19T01:00:01+00:00",
-      "author": null,
-      "description": "When you visit one of Norway's open-air museums, you can experience a piece of old Norway: log-built timber houses, farmsteads and farm complexes, often situated in a historic cultural landscape.",
-      "link": "https://phys.org/news/2026-11-should-we-save-every-old.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/should-we-save-every-o.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
     }
   ]
 }
