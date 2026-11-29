@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-11-29T15:33:22.612027+00:00",
+  "updated": "2026-11-29T16:03:45.624051+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o#0",
+      "title": "Flood risk and travel warning as heavy rain to hit Scotland",
+      "published": "2026-11-29T15:53:06+00:00",
+      "author": null,
+      "description": "The Met Office has issued a warning stretching from the southern coast to the Highlands which comes into force overnight.",
+      "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5202/live/a975bae0-ec06-11f1-869f-09f725991889.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "news713701415",
       "title": "Tiny black holes could have heated the early universe more quietly than expected",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/11/261118073749.htm",
-      "title": "Scientists tested 212 plant-based foods. Every single one contained fungal toxins",
-      "published": "2026-11-19T11:13:29+00:00",
-      "author": null,
-      "description": "A new study has uncovered a surprising concern hiding in popular plant-based foods and drinks. Researchers tested 212 vegan and vegetarian products sold in the UK, including meat alternatives, oat milk, almond milk, and soy milk, and found that every single one contained at least one potentially harmful fungal toxin. Known as mycotoxins, these naturally occurring compounds can contaminate grains, legumes, and seeds during farming and storage.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261118073749.htm",
-      "image": "https://www.sciencedaily.com/images/1920/vegan-plant-based-meat-factory.webp",
-      "feed_name": "Latest Science News -- ScienceDaily",
-      "feed_title": "Latest Science News -- ScienceDaily",
-      "category": "science",
-      "feed_url": "https://www.sciencedaily.com/rss/all.xml",
-      "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
     }
   ]
 }
