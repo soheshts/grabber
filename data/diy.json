@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-11-29T22:03:38.823291+00:00",
+  "updated": "2026-11-29T22:33:29.666184+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/i-put-my-isps-router-in-bridge-mode-and-it-was-the-best-free-network-upgrade-ive-made/",
+      "title": "I put my ISP's router in bridge mode, and it was the best free network upgrade I've made",
+      "published": "2026-11-29T22:30:15+00:00",
+      "author": "Patrick Campanale",
+      "description": "No new hardware, no fiber hacks, just a setting AT&T already includes.",
+      "link": "https://www.howtogeek.com/i-put-my-isps-router-in-bridge-mode-and-it-was-the-best-free-network-upgrade-ive-made/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/att-bgw320-unifi-dream-router-7.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/lessons-we-learned-from-the-godfather-trilogy/",
       "title": "5 lessons we learned from The Godfather trilogy",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1428227",
-      "title": "New Super Magnets Turbocharge the Large Hadron Collider",
-      "published": "2026-11-16T16:30:32+00:00",
-      "author": "Maya Posch",
-      "description": "Although the Large Hadron Collider (LHC) has been making many amazing discoveries since its 2008 inauguration, it’s necessary to regularly upgrade its components to push the LHC’s performance to unlock …read more",
-      "link": "https://hackaday.com/2026/11/16/new-super-magnets-turbocharge-the-large-hadron-collider/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/nb2sn_superconducting_magnets_LHC_bermudez_et_al_2026.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
