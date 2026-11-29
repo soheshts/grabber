@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-11-29T09:03:45.356837+00:00",
+  "updated": "2026-11-29T09:33:35.185417+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1429468",
+      "title": "Building an Interferometer with a Single Laser Diode",
+      "published": "2026-11-29T09:00:02+00:00",
+      "author": "Aaron Beckendorf",
+      "description": "For measuring extremely small displacements, there’s no substitute for an interferometer: these instruments use interference between two beams of light to track shifts in optical path length, reaching resolutions measured …read more",
+      "link": "https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/11/single_diode_interferometer.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1431024",
       "title": "ESP32 DevKit Becomes Retro-Style Desk Gadget",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/refind-gui-grub-dual-boot-alternative/",
-      "title": "GRUB was the worst part of dual-booting, so I replaced it with something better",
-      "published": "2026-11-15T18:00:17+00:00",
-      "author": "Tashreef Shareef",
-      "description": "rEFInd GUI made dual-booting painless after years of GRUB headaches.",
-      "link": "https://www.makeuseof.com/refind-gui-grub-dual-boot-alternative/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2025/11/dual-boot-menu-on-a-windows-and-ubuntu-laptop.JPG",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
