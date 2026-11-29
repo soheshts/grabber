@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-11-29T10:03:45.923054+00:00",
+  "updated": "2026-11-29T10:34:17.607088+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2026/11/29/science/toxic-black-mold-syndrome-rage.html",
+      "title": "Can Exposure to Black Mold Really Induce Murderous Rage?",
+      "published": "2026-11-29T10:01:03+00:00",
+      "author": "Alexander Nazaryan",
+      "description": "Social media is filled with people claiming exposure to mold caused psychological symptoms, but doctors say there’s no scientific evidence to support that.",
+      "link": "https://www.nytimes.com/2026/11/29/science/toxic-black-mold-syndrome-rage.html",
+      "image": "https://static01.nyt.com/images/2026/11/28/science/28sci-mold-rage/28sci-mold-rage-mediumSquareAt3X.jpg",
+      "feed_name": "NYT > Science",
+      "feed_title": "NYT > Science",
+      "category": "science",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "6b07193cc144bb032ec2f837",
       "title": "Sunday Pick: Does your job title even matter? with Gokul Rajaram | from WorkLife with Molly Graham",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm9q8j2z3gg8o#2",
-      "title": "Elon Musk says record $446m spending on US midterms was 'pretty foolish'",
-      "published": "2026-11-19T02:59:06+00:00",
-      "author": null,
-      "description": "The multi-billionaire also said he was \"not Maga\", distancing himself from the political movement linked to Trump.",
-      "link": "https://www.bbc.co.uk/news/articles/cm9q8j2z3gg8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3333/live/c9ef87a0-e3b5-11f1-ac8e-bf9cbaf16b78.jpg",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
-      "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     }
   ]
 }
