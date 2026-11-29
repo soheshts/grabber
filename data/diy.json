@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-11-29T18:03:44.106895+00:00",
+  "updated": "2026-11-29T18:33:33.235181+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/eufy-robot-vacuum-settings/",
+      "title": "I changed 6 settings on my eufy S2 Pro the first day, and it stopped these annoyances",
+      "published": "2026-11-29T18:30:16+00:00",
+      "author": "Jonathon Jachura",
+      "description": "By my fourth robot vacuum, I knew exactly which defaults would start bugging me before the week was out.",
+      "link": "https://www.makeuseof.com/eufy-robot-vacuum-settings/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/s2-pro-and-x10-pro-omni-wide.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/4-self-hosted-docker-apps-that-made-my-cloud-subscriptions-unnecessary/",
+      "title": "4 self-hosted Docker apps that made my cloud subscriptions unnecessary",
+      "published": "2026-11-29T18:30:15+00:00",
+      "author": "Nimrah Chaudhry",
+      "description": "I'd rather spend an afternoon configuring a container than another year paying for software I barely use.",
+      "link": "https://www.howtogeek.com/4-self-hosted-docker-apps-that-made-my-cloud-subscriptions-unnecessary/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/05/laptop-showing-jellyfin-movies-library-grid-with-alphabetical-sidebar-1.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1431003",
+      "title": "Z2RAM: a Layered, Twin Take on Single-Transistor DRAM",
+      "published": "2026-11-29T18:00:29+00:00",
+      "author": "Maya Posch",
+      "description": "One of the annoyances in dynamic random access memory (DRAM) is the need to manufacture ever smaller capacitors for the typical one-transistor, one-capacitor (1T-1C) DRAM configuration. Over the past decades, …read more",
+      "link": "https://hackaday.com/2026/11/29/z2ram-a-layered-twin-take-on-single-transistor-dram/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/11/z2ram_cell_nagare_labs.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/unigetui-linux-package-manager/",
       "title": "I didn’t know this Windows app now runs on Linux, and I’m glad I checked",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/i-turned-my-home-into-a-3d-model-for-free-and-now-i-cant-stop-redesigning-it/",
-      "title": "I turned my home into a 3D model for free, and now I can't stop redesigning it",
-      "published": "2026-11-16T13:30:16+00:00",
-      "author": "Rob LeFebvre",
-      "description": "Floorplanner gives you three free versions of every floor, which is two more than my back can handle moving furniture for real.",
-      "link": "https://www.makeuseof.com/i-turned-my-home-into-a-3d-model-for-free-and-now-i-cant-stop-redesigning-it/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/floor-planner-on-monitor.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/tv-stock-remote-as-universal-remote/",
-      "title": "I turned my TV's stock remote into a universal remote that knows what I'm watching",
-      "published": "2026-11-16T13:30:15+00:00",
-      "author": "Adam Davidson",
-      "description": "A remote possibility.",
-      "link": "https://www.howtogeek.com/tv-stock-remote-as-universal-remote/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/black-lg-tv-remote-with-netflix-and-prime-video-buttons-on-a-wooden-surface.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/your-ethernet-ports-light-color-is-a-speed-test-you-never-have-to-run/",
-      "title": "Your Ethernet port’s light color is a speed test you never have to run",
-      "published": "2026-11-16T13:21:38+00:00",
-      "author": "Gavin Phillips",
-      "description": "Those lights aren't just there to look pretty.",
-      "link": "https://www.makeuseof.com/your-ethernet-ports-light-color-is-a-speed-test-you-never-have-to-run/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/01/wifi-router-usb-port.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
