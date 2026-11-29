@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-11-29T12:04:38.131302+00:00",
+  "updated": "2026-11-29T12:33:38.378630+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/opencodes-new-mode-app-build-free-model-pulled-it/",
+      "title": "I gave OpenCode's new mode an app to build, and the free model actually pulled it off",
+      "published": "2026-11-29T12:30:16+00:00",
+      "author": "Yadullah Abidi",
+      "description": "I gave a free AI model a one-page spec and 27 minutes. It shipped an app.",
+      "link": "https://www.makeuseof.com/opencodes-new-mode-app-build-free-model-pulled-it/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/opencode-running-on-a-linux-terminal.JPG",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/old-sata-ssds-become-fast-portable-drives-with-a-cheap-usb-c-enclosure/",
+      "title": "Stop letting old SATA SSDs gather dust: a cheap USB-C enclosure turns them into fast portable storage",
+      "published": "2026-11-29T12:30:15+00:00",
+      "author": "Monica J. White",
+      "description": "Your old SATA SSD is one cheap accessory away from becoming useful again",
+      "link": "https://www.howtogeek.com/old-sata-ssds-become-fast-portable-drives-with-a-cheap-usb-c-enclosure/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/07/portablessd2.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1431028",
+      "title": "3D Printed Pocket Watch For People With Big Pockets",
+      "published": "2026-11-29T12:00:51+00:00",
+      "author": "Tyler August",
+      "description": "In this case, we mean “big pockets” quite literally — it wouldn’t cost much to print all the parts for [Nerd3D]’s 3D-printed pocket watch, but at the size of an …read more",
+      "link": "https://hackaday.com/2026/11/29/3d-printed-pocket-watch-for-people-with-big-pockets/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/11/Nerd3D-printed-pocketwatch2.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/the-future-of-hackintosh-is-in-a-virtual-machine/",
       "title": "The future of Hackintosh is in a virtual machine",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/every-google-photos-user-should-change-these-settings-now/",
-      "title": "Every Google Photos user should change these 5 settings now",
-      "published": "2026-11-15T20:00:15+00:00",
-      "author": "Vishwamoorthy Ramakrishnan",
-      "description": "Five simple tweaks to make Google Photos work smarter for you.",
-      "link": "https://www.howtogeek.com/every-google-photos-user-should-change-these-settings-now/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/google-photos.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/7-sci-fi-worlds-make-dune-look-small-foundation-warhammer-star-wars/",
-      "title": "These 7 sci-fi worlds make Dune look small",
-      "published": "2026-11-15T19:30:16+00:00",
-      "author": "Dan Selcke",
-      "description": "If you love Dune but somehow find yourself wishing it were even more complex, try these series on for size.",
-      "link": "https://www.makeuseof.com/7-sci-fi-worlds-make-dune-look-small-foundation-warhammer-star-wars/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2026/11/dune-part-three-1.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/i-tested-just-how-shockproof-the-sandisk-extreme-portable-ssd-really-is/",
-      "title": "I tested just how shockproof the SanDisk Extreme Portable SSD really is",
-      "published": "2026-11-15T19:30:15+00:00",
-      "author": "Namerah Saud Fatmi",
-      "description": "SanDisk claims its Extreme Portable SSD is shockproof, so I decided to test how it really holds up.",
-      "link": "https://www.howtogeek.com/i-tested-just-how-shockproof-the-sandisk-extreme-portable-ssd-really-is/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/sandisk-extreme-portable-ssd-4.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
