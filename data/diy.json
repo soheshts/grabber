@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-11-29T11:34:15.401191+00:00",
+  "updated": "2026-11-29T12:04:38.131302+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/the-future-of-hackintosh-is-in-a-virtual-machine/",
+      "title": "The future of Hackintosh is in a virtual machine",
+      "published": "2026-11-29T12:00:17+00:00",
+      "author": "Dipan Saha",
+      "description": "Strange times call for stranger solutions.",
+      "link": "https://www.makeuseof.com/the-future-of-hackintosh-is-in-a-virtual-machine/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/october-month-on-the-calendar-app-on-macos.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/i-let-claude-debug-my-homelab-and-it-found-issues-id-missed-for-months/",
+      "title": "I let Claude debug my homelab and it found issues I'd missed for months",
+      "published": "2026-11-29T12:00:16+00:00",
+      "author": "Patrick Campanale",
+      "description": "Dozens of containers is too many to watch by hand.",
+      "link": "https://www.howtogeek.com/i-let-claude-debug-my-homelab-and-it-found-issues-id-missed-for-months/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/claude-duplicati-retry-fix-request.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/ecoflow-delta-3800-gen4-power-station-review/",
       "title": "EcoFlow DELTA 3800 Gen4 review: It won't back up my house, but it'll save my fridge when the power's out",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/forgotten-google-app-that-was-way-ahead-of-its-time/",
-      "title": "The forgotten Google app that was way ahead of its time",
-      "published": "2026-11-15T19:15:15+00:00",
-      "author": "Sydney Butler",
-      "description": "I was sad to wave goodbye.",
-      "link": "https://www.howtogeek.com/forgotten-google-app-that-was-way-ahead-of-its-time/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/01/google-graveyard.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/google-maps-new-gemini-button-carplay-dashboard-upgrade/",
-      "title": "Google Maps' new Gemini button on CarPlay is the dashboard upgrade I didn't know I needed",
-      "published": "2026-11-15T19:00:16+00:00",
-      "author": "Shimul Sood",
-      "description": "Siri, there's someone else riding shotgun.",
-      "link": "https://www.makeuseof.com/google-maps-new-gemini-button-carplay-dashboard-upgrade/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/ask-gemini-button-on-apple-carplay-dashboard-2.png",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
