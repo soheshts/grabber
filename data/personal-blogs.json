@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-11-29T15:03:45.387092+00:00",
-  "count": 445,
+  "updated": "2026-11-29T15:33:22.612027+00:00",
+  "count": 446,
   "summary": null,
   "items": [
     {
@@ -73,6 +73,20 @@
       "category": "personal blogs",
       "feed_url": "https://elizabethtai.com/feed/",
       "feed_icon": "https://elizabethtai.com/wp-content/uploads/2023/02/cropped-site-flavicon.png?w=32"
+    },
+    {
+      "id": "https://ronaldsvilcins.com/2026/11/29/overflow-hidden-sticky-position/",
+      "title": "Why overflow: hidden Can Break Sticky Positioning",
+      "published": "2026-11-29T06:00:00+00:00",
+      "author": "Ronalds Vilciņš",
+      "description": "Find the ancestor that changes a sticky element's scrolling context, and choose clipping without creating the wrong scroll container.",
+      "link": "https://ronaldsvilcins.com/2026/11/29/overflow-hidden-sticky-position/",
+      "image": "https://ronaldsvilcins.com/og/54db5a6e7ded695638941eb7312a66f9b34e2da6c6b74ef392a6f69516b98588.jpg",
+      "feed_name": "Ronalds Vilciņš",
+      "feed_title": "Ronalds Vilciņš",
+      "category": "personal blogs",
+      "feed_url": "https://ronaldsvilcins.com/atom.xml",
+      "feed_icon": "https://ronaldsvilcins.com/favicon.png"
     },
     {
       "id": "6b0b2cfebfe0f805d55ae68a",
@@ -240,7 +254,7 @@
       "feed_title": "Jeffrey Zeldman Presents",
       "category": "personal blogs",
       "feed_url": "http://www.zeldman.com/feed/",
-      "feed_icon": "https://i0.wp.com/zeldman.com/wp-content/uploads/2014/12/cropped-default-54a3966bv1_site_icon.png?fit=32%2C32&ssl=1"
+      "feed_icon": "https://i0.wp.com/zeldman.com/wp-content/uploads/2014/12/cropped-default-54a3966bv1_site_icon.png?fit=32%2C32&quality=57&ssl=1"
     },
     {
       "id": "https://shkspr.mobi/blog/?p=76195",
@@ -1318,7 +1332,7 @@
       "feed_title": "Jeffrey Zeldman Presents",
       "category": "personal blogs",
       "feed_url": "http://www.zeldman.com/feed/",
-      "feed_icon": "https://i0.wp.com/zeldman.com/wp-content/uploads/2014/12/cropped-default-54a3966bv1_site_icon.png?fit=32%2C32&ssl=1"
+      "feed_icon": "https://i0.wp.com/zeldman.com/wp-content/uploads/2014/12/cropped-default-54a3966bv1_site_icon.png?fit=32%2C32&quality=57&ssl=1"
     },
     {
       "id": "https://www.fortomorrow.eu/en/donate-for-climate-protection/ai-emissions-take-responsibility/",
@@ -2186,7 +2200,7 @@
       "feed_title": "Jeffrey Zeldman Presents",
       "category": "personal blogs",
       "feed_url": "http://www.zeldman.com/feed/",
-      "feed_icon": "https://i0.wp.com/zeldman.com/wp-content/uploads/2014/12/cropped-default-54a3966bv1_site_icon.png?fit=32%2C32&ssl=1"
+      "feed_icon": "https://i0.wp.com/zeldman.com/wp-content/uploads/2014/12/cropped-default-54a3966bv1_site_icon.png?fit=32%2C32&quality=57&ssl=1"
     },
     {
       "id": "https://shkspr.mobi/blog/?p=77605",
@@ -2447,12 +2461,12 @@
       "author": "L. Jeffrey Zeldman",
       "description": "Apple Logic Pro breaks the customer mental model and its own brain with ill-considered “Unified Browser” reminiscent of everything terrible. Prepare for a deluge of ugly metaphors. The post Thanks for nothing, Apple Logic Pro appeared first on Jeffrey Zeldman Presents .",
       "link": "https://zeldman.com/2026/11/15/thanks-for-nothing-apple-logic-pro/",
-      "image": "https://i0.wp.com/zeldman.com/wp-content/uploads/capture-tru-normand.png?resize=632%2C645&ssl=1",
+      "image": "https://i0.wp.com/zeldman.com/wp-content/uploads/capture-tru-normand.png?resize=632%2C645&quality=57&ssl=1",
       "feed_name": "Zeldman on Web and Interaction Design",
       "feed_title": "Jeffrey Zeldman Presents",
       "category": "personal blogs",
       "feed_url": "http://www.zeldman.com/feed/",
-      "feed_icon": "https://i0.wp.com/zeldman.com/wp-content/uploads/2014/12/cropped-default-54a3966bv1_site_icon.png?fit=32%2C32&ssl=1"
+      "feed_icon": "https://i0.wp.com/zeldman.com/wp-content/uploads/2014/12/cropped-default-54a3966bv1_site_icon.png?fit=32%2C32&quality=57&ssl=1"
     },
     {
       "id": "https://shkspr.mobi/blog/?p=75793",
@@ -2830,7 +2844,7 @@
       "feed_title": "Jeffrey Zeldman Presents",
       "category": "personal blogs",
       "feed_url": "http://www.zeldman.com/feed/",
-      "feed_icon": "https://i0.wp.com/zeldman.com/wp-content/uploads/2014/12/cropped-default-54a3966bv1_site_icon.png?fit=32%2C32&ssl=1"
+      "feed_icon": "https://i0.wp.com/zeldman.com/wp-content/uploads/2014/12/cropped-default-54a3966bv1_site_icon.png?fit=32%2C32&quality=57&ssl=1"
     },
     {
       "id": "https://rachsmith.com/2026-11-13-10-02/",
@@ -3161,12 +3175,12 @@
       "author": "L. Jeffrey Zeldman",
       "description": "I haven’t driven a car in decades (New Yorker). But from my pre-New York life, I remember how sun glare could turn a pleasant road trip into a blinding gauntlet. Enter “Sunward,” a uniquely specific demo app my Automattic colleague Peter Westwood just whipped up in Spacefast. Spacefast – for your next idea Sunward – […] The post Better Day, Sunshine appeared first on Jeffrey Zeldman Presents .",
       "link": "https://zeldman.com/2026/11/11/better-day-sunshine/",
-      "image": "https://i0.wp.com/zeldman.com/wp-content/uploads/zeld-2026-11-11-at-6.01.01-AM.png?resize=3994%2C2364&ssl=1",
+      "image": "https://i0.wp.com/zeldman.com/wp-content/uploads/zeld-2026-11-11-at-6.01.01-AM.png?resize=3994%2C2364&quality=57&ssl=1",
       "feed_name": "Zeldman on Web and Interaction Design",
       "feed_title": "Jeffrey Zeldman Presents",
       "category": "personal blogs",
       "feed_url": "http://www.zeldman.com/feed/",
-      "feed_icon": "https://i0.wp.com/zeldman.com/wp-content/uploads/2014/12/cropped-default-54a3966bv1_site_icon.png?fit=32%2C32&ssl=1"
+      "feed_icon": "https://i0.wp.com/zeldman.com/wp-content/uploads/2014/12/cropped-default-54a3966bv1_site_icon.png?fit=32%2C32&quality=57&ssl=1"
     },
     {
       "id": "https://rachsmith.com/return-and-redesign/",
