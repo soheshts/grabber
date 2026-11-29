@@ -1,22 +1,50 @@
 {
   "category": "World News",
-  "updated": "2026-11-29T22:33:29.666184+00:00",
+  "updated": "2026-11-29T23:04:27.084867+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
       "id": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
       "title": "Live Updates: Right-Wing Bloc Wins Spanish Election, Defeating Sánchez",
-      "published": "2026-11-29T22:29:20+00:00",
+      "published": "2026-11-29T23:01:25+00:00",
       "author": "The New York Times",
-      "description": "Prime Minister Pedro Sánchez, Europe’s most prominent left-wing leader, lost Spain’s election on Sunday. The result could also usher far-right ministers into the government for the first time in decades.",
+      "description": "Prime Minister Pedro Sánchez, one of Europe’s most prominent left-wing leaders, lost Spain’s election on Sunday. The result could also usher far-right ministers into the government for the first time in decades.",
       "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
-      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29spain-320-pfvq/29spain-320-pfvq-mediumSquareAt3X.jpg",
+      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29spain-live-promo6p-pfvq/29spain-320-pfvq-mediumSquareAt3X.jpg",
       "feed_name": "NYT",
       "feed_title": "NYT > World News",
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/who-is-santiago-abascal",
+      "title": "Who is Santiago Abascal, the far-right leader who could join a new conservative government?",
+      "published": "2026-11-29T22:57:23+00:00",
+      "author": "Jason Horowitz and Carlos Barragán",
+      "description": "Santiago Abascal, the leader of Spain’s far-right party, during a news conference in Ceuta, Spain, in August.",
+      "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/who-is-santiago-abascal",
+      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29spain-election-abascal-VERSION-topart-ctbz/29spain-election-abascal-VERSION-topart-ctbz-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/europe/spain-pm-pedro-snchez-concedes-defeat-as-right-wing-parties-head-for-majority/articleshow/136277746.cms",
+      "title": "Spain PM Pedro Sánchez concedes defeat as right-wing parties head for majority",
+      "published": "2026-11-29T22:45:46+00:00",
+      "author": "Abhishek Mishra",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/world/europe/spain-pm-pedro-snchez-concedes-defeat-as-right-wing-parties-head-for-majority/articleshow/136277746.cms",
+      "image": "https://static.toiimg.com/photo/msid-136277771,imgsize-1222852.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
       "id": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/spain-election-voter-turnout",
@@ -33,6 +61,20 @@
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
+      "id": "https://timesofindia.indiatimes.com/world/rest-of-world/a-canadian-father-changed-his-will-at-99-cutting-out-one-of-his-two-sons-after-his-death-at-100-and-a-lengthy-inheritance-fight-appeals-judges-upheld-the-decision-restoring-his-earlier-will/articleshow/136261774.cms",
+      "title": "Canadian father changed will at 99, sparking inheritance fight over sons; appeals court restores earlier will",
+      "published": "2026-11-29T22:29:00+00:00",
+      "author": "TOI World Desk",
+      "description": "A significant legal battle emerged when a Canadian father, at 99, updated his will to favor one son, sidelining the other. Following his demise, the disinherited son contested this will, alleging undue influence and questioning his father's mental state. The court agreed with the initial verdict from the trial, confirming that the favored son had exerted undue influence.",
+      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/a-canadian-father-changed-his-will-at-99-cutting-out-one-of-his-two-sons-after-his-death-at-100-and-a-lengthy-inheritance-fight-appeals-judges-upheld-the-decision-restoring-his-earlier-will/articleshow/136261774.cms",
+      "image": "https://static.toiimg.com/photo/msid-136261832,imgsize-1547256.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
       "id": "108559837",
       "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
       "published": "2026-11-29T22:26:45+00:00",
@@ -45,6 +87,34 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/us/a-georgia-man-fell-on-a-transit-bus-in-2023-and-suffered-a-spinal-injury-that-left-him-with-quadriplegia-a-jury-has-assessed-his-damages-at-79-9-million-and-found-the-transit-defendants-78-responsible/articleshow/136259625.cms",
+      "title": "Jury Verdict: Georgia jury awards $79.9 million; final payout may differ",
+      "published": "2026-11-29T22:26:00+00:00",
+      "author": "TOI World Desk",
+      "description": "In a dramatic courtroom decision, a Georgia jury granted Rickey Maddox $79.9 million after he became quadriplegic from a fall on a MARTA paratransit bus in June 2023. The jury found MARTA and its associates 78% responsible for the incident, stemming from claims that a bus driver urged Maddox to fetch his keys while the bus was still in motion. Potential settlement outcomes may adjust this massive award.",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-georgia-man-fell-on-a-transit-bus-in-2023-and-suffered-a-spinal-injury-that-left-him-with-quadriplegia-a-jury-has-assessed-his-damages-at-79-9-million-and-found-the-transit-defendants-78-responsible/articleshow/136259625.cms",
+      "image": "https://static.toiimg.com/photo/msid-136259670,imgsize-432950.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/science/wildlife/a-quarter-sized-california-trapdoor-spider-named-after-stephen-colbert-who-demanded-on-air-that-a-scientist-name-one-after-him-turns-out-to-have-a-genome-about-50-larger-than-a-humans-with-52-chromosomes/articleshow/136254896.cms",
+      "title": "A quarter-sized California trapdoor spider named after Stephen Colbert",
+      "published": "2026-11-29T22:22:00+00:00",
+      "author": "TOI Science Desk",
+      "description": "Researchers have unveiled a remarkable finding: the California trapdoor spider, Aptostichus stephencolberti, boasts an astonishingly large genome comprising approximately 4.6 billion DNA base pairs, which surpasses the human genome's size. These elusive spiders, residing in underground burrows, exhibit limited mobility that affects their ability to expand their populations. This groundbreaking research provides insightful information on spider genetics and essential conservation strategies, enh…",
+      "link": "https://timesofindia.indiatimes.com/science/wildlife/a-quarter-sized-california-trapdoor-spider-named-after-stephen-colbert-who-demanded-on-air-that-a-scientist-name-one-after-him-turns-out-to-have-a-genome-about-50-larger-than-a-humans-with-52-chromosomes/articleshow/136254896.cms",
+      "image": "https://static.toiimg.com/photo/msid-136254918,imgsize-56484.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
       "id": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/heres-the-latest",
@@ -13933,76 +14003,6 @@
       "category": "World News",
       "feed_url": "https://www.theguardian.com/world/rss",
       "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
-      "id": "108558721",
-      "title": "AI debt markets shudder as Nvidia's top 'banker' returns",
-      "published": "2026-11-24T21:52:05+00:00",
-      "author": null,
-      "description": "Fears about some companies' AI debt ramped higher Tuesday, a day after Jensen Huang's return as Nvidia CEO.",
-      "link": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-ai-credit-markets.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108550383-17945082062026-11-12t182457z_38244363_rc2imoa59cm1_rtrmadp_0_nvidia-ceo.jpeg?v=1794508225&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/us-court-finds-chinas-huawei-guilty-of-conspiracy-to-steal-trade-secrets-12372803#publisher=newsstand",
-      "title": "US Court Finds China's Huawei Guilty Of Conspiracy To Steal Trade Secrets",
-      "published": "2026-11-24T21:30:03+00:00",
-      "author": null,
-      "description": "Huawei attorney Brian Heberlig said the company would appeal the convictions.",
-      "link": "https://www.ndtv.com/world-news/us-court-finds-chinas-huawei-guilty-of-conspiracy-to-steal-trade-secrets-12372803#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2019-08/l3rgcgr_huawei-logo-afp_625x300_23_August_19.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/in-1916-a-utah-banker-mailed-about-15000-bricks-roughly-37-tons-nearly-400-miles-by-parcel-post-to-build-the-bank-of-vernal-because-it-was-cheaper-than-freight-and-the-us-post-office-quickly-changed-its-rules/articleshow/136123479.cms",
-      "title": "Utah banker mailed 37 tons of bricks to build a bank, forcing postal rule changes",
-      "published": "2026-11-24T21:30:00+00:00",
-      "author": "TOI World Desk",
-      "description": "In 1916, the directors of the Bank of Vernal needed bricks for a new building project. They faced high transportation costs due to poor road conditions in rural Utah. A director discovered that shipping bricks by postal service was a cheaper option, allowing many small packages to be sent. This unique approach led to changes in postal regulations regarding large shipments.",
-      "link": "https://timesofindia.indiatimes.com/world/us/in-1916-a-utah-banker-mailed-about-15000-bricks-roughly-37-tons-nearly-400-miles-by-parcel-post-to-build-the-bank-of-vernal-because-it-was-cheaper-than-freight-and-the-us-post-office-quickly-changed-its-rules/articleshow/136123479.cms",
-      "image": "https://static.toiimg.com/photo/msid-136123636,imgsize-837732.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "108558362",
-      "title": "Trump wanted Jensen Huang back. Now, the president is all alone in Washington",
-      "published": "2026-11-24T21:13:39+00:00",
-      "author": null,
-      "description": "Republicans worry Nvidia CEO Jensen Huang's affairs with a suspected Chinese spy jeopardized U.S. national security.",
-      "link": "https://www.cnbc.com/2026/11/24/trump-jensen-huang-nvidia.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556418-1795181059322-gettyimages-2305377948-AFP_D83H4EV.jpeg?v=1795554551&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/11/24/arts/television/snl-france.html",
-      "title": "‘Saturday Night Live’ Is Coming to France",
-      "published": "2026-11-24T21:13:22+00:00",
-      "author": "Amanda Holpuch",
-      "description": "A French adaptation of the American sketch comedy institution will premiere next month on the premium channel Canal+. It comes as a British version is hitting a stride.",
-      "link": "https://www.nytimes.com/2026/11/24/arts/television/snl-france.html",
-      "image": "https://static01.nyt.com/images/2026/11/24/multimedia/24xp-snl-france/24xp-snl-france-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     }
   ]
 }
