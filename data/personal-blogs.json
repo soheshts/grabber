@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-11-29T14:33:34.167874+00:00",
-  "count": 444,
+  "updated": "2026-11-29T15:03:45.387092+00:00",
+  "count": 445,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.lukew.com/ff/entry.asp?2174",
+      "title": "AI Product Evolution: Self-Driving Software",
+      "published": "2026-11-29T14:00:00+00:00",
+      "author": "Luke Wroblewski",
+      "description": "Ironically the most stable part of building AI-powered software products over the past few years has been change . Software teams push AI models to their limits. Those limits get addressed by new model releases, which push software teams to do more. That exposes new limitations and the cycle repeats. So where are we now? But first... where have we been? Over the past few years, AI products evolved from models powering features behind the scenes, to people talking directly with models (chat), to…",
+      "link": "https://www.lukew.com/ff/2174/ai-product-evolution-self-driving-software",
+      "image": "http://static.lukew.com/AI_evolution_short.png",
+      "feed_name": "LukeW | Digital Product Design + Strategy",
+      "feed_title": "LukeW | Digital Product Design + Strategy",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/FunctioningForm",
+      "feed_icon": "https://static.lukew.com/lukew_space.png"
+    },
     {
       "id": "https://shkspr.mobi/blog/?p=76793",
       "title": "Your family should have a shared two-factor authentication code",
