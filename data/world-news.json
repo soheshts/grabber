@@ -1,13 +1,27 @@
 {
   "category": "World News",
-  "updated": "2026-11-29T19:33:11.626925+00:00",
+  "updated": "2026-11-29T20:04:11.628532+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "108560392",
+      "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
+      "published": "2026-11-29T19:55:37+00:00",
+      "author": null,
+      "description": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
+      "link": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560396-1795975674353-SOTR_Cropped.png?v=1795975807&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
       "id": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
       "title": "Live Updates: Polls Close After High Turnout in Spanish Elections",
-      "published": "2026-11-29T19:24:23+00:00",
+      "published": "2026-11-29T19:41:56+00:00",
       "author": "The New York Times",
       "description": "The Sunday elections could unseat Prime Minister Pedro Sánchez and bring far-right ministers into government for the first time since Spain’s dictatorship ended in the 1970s.",
       "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results",
@@ -17,6 +31,34 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/us/a-texas-father-was-ordered-to-raise-child-support-for-two-children-from-550-to-945-13-a-month-and-cover-10505-in-legal-fees-on-november-25-appeals-judges-overturned-the-increase-and-reopened-the-fee-question/articleshow/136244228.cms",
+      "title": "Texas Appeals Court overturns child support hike, reopens $10,505 fee dispute",
+      "published": "2026-11-29T19:28:00+00:00",
+      "author": "TOI World Desk",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-texas-father-was-ordered-to-raise-child-support-for-two-children-from-550-to-945-13-a-month-and-cover-10505-in-legal-fees-on-november-25-appeals-judges-overturned-the-increase-and-reopened-the-fee-question/articleshow/136244228.cms",
+      "image": "https://static.toiimg.com/photo/msid-136244304,imgsize-887262.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/us/a-new-york-hospital-valet-helped-kate-fink-through-breast-cancer-treatment-by-offering-encouragement-at-her-care-centre-the-survivor-has-now-surprised-the-buffalo-bills-fan-with-game-tickets-and-field-passes/articleshow/136247383.cms",
+      "title": "Breast cancer survivor surprises hospital valet with Buffalo Bills tickets",
+      "published": "2026-11-29T19:25:00+00:00",
+      "author": "TOI World Desk",
+      "description": "A Buffalo hospital valet who encouraged breast cancer patients during their treatment received a surprise from survivor Kate Fink. After remembering his wish to watch the Buffalo Bills play, she and her colleagues arranged game tickets and field passes for him.",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-new-york-hospital-valet-helped-kate-fink-through-breast-cancer-treatment-by-offering-encouragement-at-her-care-centre-the-survivor-has-now-surprised-the-buffalo-bills-fan-with-game-tickets-and-field-passes/articleshow/136247383.cms",
+      "image": "https://static.toiimg.com/photo/msid-136247617,imgsize-80592.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
       "id": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
@@ -13961,48 +14003,6 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "108558585",
-      "title": "Anthropic shares fall below IPO price. Traders see even more pain",
-      "published": "2026-11-24T19:47:42+00:00",
-      "author": null,
-      "description": "Anthropic shares fell below the $83 IPO price as options activity surged, with large put buys, call buys and put sales pointing to a divided market.",
-      "link": "https://www.cnbc.com/2026/11/24/anthropic-options-trading-ipo-price.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556475-1795186492969-gettyimages-2305372283-AFP_D8394NG.jpeg?v=1795186549&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/high-profile-colorado-attorney-who-set-own-house-on-fire-and-apologized-to-wife-and-children-for-domestic-violence-dies-of-accidental-drug-overdose/articleshow/136141519.cms",
-      "title": "High-profile Colorado attorney who set own house on fire and apologized to wife and children for domestic violence dies of accidental drug overdose",
-      "published": "2026-11-24T19:43:17+00:00",
-      "author": "Poulomi Ghosh",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/us/high-profile-colorado-attorney-who-set-own-house-on-fire-and-apologized-to-wife-and-children-for-domestic-violence-dies-of-accidental-drug-overdose/articleshow/136141519.cms",
-      "image": "https://static.toiimg.com/photo/msid-136141544,imgsize-57734.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/rest-of-world/a-queensland-family-received-a-1-45-am-ring-doorbell-alert-expecting-a-visitor-but-found-a-carpet-python-hanging-its-head-over-the-camera-the-device-had-mistaken-the-snake-for-a-person/articleshow/136121194.cms",
-      "title": "Queensland family finds carpet python hanging over Ring camera",
-      "published": "2026-11-24T19:30:00+00:00",
-      "author": "TOI World Desk",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/a-queensland-family-received-a-1-45-am-ring-doorbell-alert-expecting-a-visitor-but-found-a-carpet-python-hanging-its-head-over-the-camera-the-device-had-mistaken-the-snake-for-a-person/articleshow/136121194.cms",
-      "image": "https://static.toiimg.com/photo/msid-136121464,imgsize-187859.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }

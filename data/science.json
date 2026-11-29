@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-11-29T19:33:11.626925+00:00",
+  "updated": "2026-11-29T20:04:11.628532+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "news715003860",
+      "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
+      "published": "2026-11-29T20:00:01+00:00",
+      "author": null,
+      "description": "Quantum technologies, systems that process, store or collect data leveraging quantum mechanical effects, may outperform their classical counterparts in some tasks. However, the delicate quantum states they use to encode and process information can be easily disrupted by disturbances or changes in their surroundings, which can lead to errors.",
+      "link": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/two-distinct-studies-e.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
     {
       "id": "news714660740",
       "title": "A distant galaxy may host two supermassive black holes merging into one",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://www.wired.com/feed/category/science/latest/rss",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64"
-    },
-    {
-      "id": "news714291220",
-      "title": "Thai floods expose waste pollution in 'garbage dump' region",
-      "published": "2026-11-19T11:40:13+00:00",
-      "author": null,
-      "description": "Father of four Adisorn Lakonburee used to catch fish for his family's dinner, but stopped after floodwaters brought oil slicks and foul chemical smells into his village in eastern Thailand.",
-      "link": "https://phys.org/news/2026-11-thai-expose-pollution-garbage-dump.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/located-between-the-ca.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
     }
   ]
 }
