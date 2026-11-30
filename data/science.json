@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-11-29T23:33:55.531632+00:00",
+  "updated": "2026-11-30T00:04:11.459802+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po#0",
+      "title": "Flights delayed across US on one of busiest travel days of the year",
+      "published": "2026-11-29T23:33:59+00:00",
+      "author": null,
+      "description": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
+      "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87d1/live/e35a95b0-ec41-11f1-adcd-6304d2de02a9.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "news715003860",
       "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "6afcb2d163dc7c72e3dbf7a4",
-      "title": "Voyager Is a Light-Day Away. Here’s How Far That Really Is",
-      "published": "2026-11-19T12:00:00+00:00",
-      "author": "Rhett Allain",
-      "description": "The distance and forces shaping the venerable craft’s trajectory are mind-boggling reminders of the vastness of space.",
-      "link": "https://www.wired.com/story/voyager-light-day-away-how-far-that-really-is/",
-      "image": "https://media.wired.com/photos/6afd6967d7198704b1746983/master/pass/1LD%20Social%20Graphics_Shine%20Bright%20-%20Web%20Hero%20copy%202.jpg",
-      "feed_name": "Science Latest",
-      "feed_title": "Science Latest",
-      "category": "science",
-      "feed_url": "https://www.wired.com/feed/category/science/latest/rss",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64"
     }
   ]
 }
