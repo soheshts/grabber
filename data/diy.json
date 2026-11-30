@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-11-30T09:03:47.528067+00:00",
+  "updated": "2026-11-30T09:33:39.365099+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1431000",
+      "title": "Improving Non-Invasive EEGs by Turning Hair into Electrodes",
+      "published": "2026-11-30T09:00:27+00:00",
+      "author": "Maya Posch",
+      "description": "Measuring brain activity via electroencephalography (EEG) is very useful in medical and research settings, but in non-invasive EEG, the average human skull has an unfortunate insulator that prevents good electrical …read more",
+      "link": "https://hackaday.com/2026/11/30/improving-non-invasive-eegs-by-turning-hair-into-electrodes/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/11/eeg_hair_shweta_et_al_science_advances_2026.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1430839",
       "title": "Pneumatically-Morphing Display Makes Waves",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/the-man-who-built-windows-task-manager-says-most-people-never-learned-its-best-trick/",
-      "title": "The man who built Windows Task Manager says most people never learned its best trick",
-      "published": "2026-11-16T18:30:16+00:00",
-      "author": "Rob LeFebvre",
-      "description": "One key stops Task Manager's process list from jumping, according to the man who built it",
-      "link": "https://www.makeuseof.com/the-man-who-built-windows-task-manager-says-most-people-never-learned-its-best-trick/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/windows-11-task-manager-showing-high-memory-usage.png",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
