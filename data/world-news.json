@@ -1,15 +1,29 @@
 {
   "category": "World News",
-  "updated": "2026-11-30T05:03:43.522264+00:00",
+  "updated": "2026-11-30T05:33:09.957497+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "108560436",
+      "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
+      "published": "2026-11-30T05:28:42+00:00",
+      "author": null,
+      "description": "North Korean leader Kim Jong Un will pay a state visit to China at the invitation of Chinese President Xi Jinping, according to state media reports.",
+      "link": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108194191-17569864792025-09-04t112203z_343674774_rc2ykga59jty_rtrmadp_0_china-northkorea.jpeg?v=1756986551&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
       "id": "108560501",
       "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year",
-      "published": "2026-11-30T04:57:33+00:00",
+      "published": "2026-11-30T05:11:28+00:00",
       "author": null,
-      "description": "Trump makes a U-turn, praising India's Modi on the country's economic growth after calling it 'dead' last year.",
+      "description": "In July last year, Trump had called the Indian economy 'dead' in a post on Truth Social and lifted tariffs on Indian goods to 50%.",
       "link": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
       "image": "https://image.cnbcfm.com/api/v1/image/108560502-1796012511677-gettyimages-2305027755-AFP_D7PZ3TA.jpeg?v=1796012534&w=1920&h=1080",
       "feed_name": "CNBC",
@@ -21,7 +35,7 @@
     {
       "id": "https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html",
       "title": "Modi’s Plan to Supersize India’s Parliament Heads to a Vote",
-      "published": "2026-11-30T04:49:37+00:00",
+      "published": "2026-11-30T05:07:24+00:00",
       "author": "Jeremy W. Peters and Hari Kumar",
       "description": "India’s Parliament will consider expanding the lower house from 543 to 850 seats and guarantee one-third of them to women. Old rivalries and resentments are flaring.",
       "link": "https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html",
@@ -31,6 +45,76 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
+      "title": "Vox Party Gains as Spain Swings Right, Testing European Politics",
+      "published": "2026-11-30T05:01:07+00:00",
+      "author": "Mark Landler",
+      "description": "The far right’s strong performance on Sunday could be a prelude to bigger nationalist wins in Europe over the coming year. But the picture is still complex.",
+      "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-spain-assess-cmlq/30int-spain-assess-cmlq-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html",
+      "title": "A Real-Life Riff on ‘The Truman Show’ Shocks Denmark",
+      "published": "2026-11-30T05:01:06+00:00",
+      "author": "Amelia Nierenberg",
+      "description": "A comedian thought his moviemaking dreams had come true. He had been tricked, for months, by a cast of nearly 150 people.",
+      "link": "https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html",
+      "image": "https://static01.nyt.com/images/2026/11/24/multimedia/00denmark-show-01-htzf/00denmark-show-01-htzf-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+      "published": "2026-11-30T05:00:30+00:00",
+      "author": "Mohamed Gabobe and Mark Townsend",
+      "description": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US and the United Arab Emirates (UAE) appear to be coordinating an intensive campaign of drone “ ghost strikes ” in Africa that is killing civilians with impunity. US Africa command (Africom) is working alongside its Gulf ally to conduct an expansive deadly airstrikes campaign so covert that neither side is willing to sha…",
+      "link": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/us/matt-damons-mission-beyond-hollywood-aims-to-bring-safe-water-to-200-million-people-by-2030-and-a-25-contribution-can-help-a-family-gain-lasting-access/articleshow/136282350.cms",
+      "title": "Matt Damon’s global water mission targets 200 million people by 2030",
+      "published": "2026-11-30T04:57:51+00:00",
+      "author": "TOI World Desk",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/world/us/matt-damons-mission-beyond-hollywood-aims-to-bring-safe-water-to-200-million-people-by-2030-and-a-25-contribution-can-help-a-family-gain-lasting-access/articleshow/136282350.cms",
+      "image": "https://static.toiimg.com/photo/msid-136282407,imgsize-982826.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
+      "id": "https://www.theguardian.com/australia-news/2026/nov/30/beau-lamarre-condon-mother-coleen-lamarre-spoke-code-court-hears-ntwnfb",
+      "title": "Beau Lamarre-Condon’s mother visited son in jail more than 80 times and spoke with him ‘in code’, court hears",
+      "published": "2026-11-30T04:51:01+00:00",
+      "author": "Kat Wong",
+      "description": "Coleen Lamarre allegedly told witness in son’s murder trial ‘let’s get my son a shorter sentence’, court hears Get our breaking news email , free app or daily news podcast Beau Lamarre-Condon’s mother visited him in jail more than 80 times, speaking with him “in code” as they allegedly planned to get a witness in his double murder trial to change their evidence. Former police officer Coleen Lamarre, 63, is accused of attempting to persuade a witness in Lamarre-Condon’s double murder trial to re…",
+      "link": "https://www.theguardian.com/australia-news/2026/nov/30/beau-lamarre-condon-mother-coleen-lamarre-spoke-code-court-hears-ntwnfb",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     },
     {
       "id": "https://www.ndtv.com/world-news/fan-falls-from-balcony-after-harry-styles-concert-in-melbourne-witnesses-describe-horror-12394842#publisher=newsstand",
@@ -227,20 +311,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "108560436",
-      "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
-      "published": "2026-11-30T03:30:44+00:00",
-      "author": null,
-      "description": "North Korean leader Kim Jong Un will pay a state visit to China at the invitation of Chinese President Xi Jinping, according to state media reports.",
-      "link": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108194191-17569864792025-09-04t112203z_343674774_rc2ykga59jty_rtrmadp_0_china-northkorea.jpeg?v=1756986551&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "https://www.ndtv.com/world-news/blackwell-will-be-obsolete-trump-teases-2-new-nvidia-chips-backs-jensen-huang-12394516#publisher=newsstand",
@@ -507,20 +577,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.theguardian.com/australia-news/2026/nov/30/beau-lamarre-condon-mother-coleen-lamarre-spoke-code-court-hears-ntwnfb",
-      "title": "Beau Lamarre-Condon’s mother visited son in jail more than 80 times and spoke with him ‘in code’, court hears",
-      "published": "2026-11-30T00:27:21+00:00",
-      "author": "Kat Wong",
-      "description": "Coleen Lamarre appears in Sydney court accused of perverting the course of justice days after son convicted of murdering Jesse Baird and Luke Davies Get our breaking news email , free app or daily news podcast Beau Lamarre-Condon’s mother visited him in jail more than 80 times, speaking with him “in code” as they allegedly planned to get a witness in his double murder trial to change their evidence. Former police officer Coleen Lamarre, 63, is accused of attempting to persuade a witness in Lama…",
-      "link": "https://www.theguardian.com/australia-news/2026/nov/30/beau-lamarre-condon-mother-coleen-lamarre-spoke-code-court-hears-ntwnfb",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/a-california-student-raised-2500-to-bring-his-waste-plastic-recycling-device-to-a-local-high-school-and-helped-develop-a-fire-risk-screening-model-that-ranked-in-the-top-2-of-1750-innovation-projects/articleshow/136261325.cms",
@@ -13947,62 +14003,6 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/nov/24/cartagena-colombia-hostages-supermarket",
-      "title": "Colombia’s president arrives at scene of supermarket hostage siege in tourist city",
-      "published": "2026-11-25T03:57:11+00:00",
-      "author": "Tiago Rogero, South America correspondent, and agencies",
-      "description": "Abelardo de la Espriella to take control of operation trying to free at least 20 hostages Colombia’s president has arrived at the scene of an hours-long standoff between security services and gunmen holding at least 20 people hostage inside a supermarket in Cartagena, a popular tourist city. Abelardo de la Espriella’s motorcade arrived in Cartagena on Tuesday night, Agence France-Presse reported, where he will ostensibly take control of an operation involving scores of officers, the navy and sp…",
-      "link": "https://www.theguardian.com/world/2026/nov/24/cartagena-colombia-hostages-supermarket",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
-      "id": "https://www.theguardian.com/business/2026/nov/25/inflation-rate-australia-october-figures",
-      "title": "Australia’s inflation rate jumping to 4.9% a ‘very serious moment’ for economy, Chalmers declares",
-      "published": "2026-11-25T03:55:50+00:00",
-      "author": "Patrick Commins Economics editor",
-      "description": "Figure up from 4.3% annual rate in September and nearly double Reserve Bank’s official target of 2.5% as Australia’s cost-of-living crisis intensifies Follow our Australia politics live blog for latest updates Get our daily political email , free app or daily news podcast Jim Chalmers has declared “a very serious moment for our economy”, after inflation surged to 4.9% in the year to October, from 4.3%, amid fears Australia could tip into recession next year. As cost-of-living pressures peak in…",
-      "link": "https://www.theguardian.com/business/2026/nov/25/inflation-rate-australia-october-figures",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/rest-of-world/watch-armed-men-take-30-hostage-at-colombia-supermarket-after-failed-attempt-to-rob-cash-van-10-rescued/articleshow/136147326.cms",
-      "title": "Watch: Armed men hold 30 hostage in Colombia supermarket; 10 rescued",
-      "published": "2026-11-25T03:51:21+00:00",
-      "author": "Pranjal Pandey",
-      "description": "In Cartagena, Colombia, a distressing situation unfolded as armed assailants took at least 20 hostages in a supermarket following a botched armored cash van heist. The police swiftly secured the vicinity, facilitating the release of some hostages. Authorities reassured citizens of their commitment to ensure the safe return of all captives. Meanwhile, flight operations at Rafael Núñez Airport resumed soon after the crisis began.",
-      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/watch-armed-men-take-30-hostage-at-colombia-supermarket-after-failed-attempt-to-rob-cash-van-10-rescued/articleshow/136147326.cms",
-      "image": "https://static.toiimg.com/photo/msid-136147326,imgsize-174018.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo#0",
-      "title": "US attorney general dodges questions about Nvidia investigation",
-      "published": "2026-11-25T03:44:07+00:00",
-      "author": null,
-      "description": "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement.",
-      "link": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/067a/live/dc6baca0-e839-11f1-a094-5fdc692f3e33.png",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     }
   ]
 }
