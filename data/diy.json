@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-11-30T21:34:17.445461+00:00",
+  "updated": "2026-11-30T22:04:29.863735+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/apple-tv-lossless-audio/",
+      "title": "My Apple TV just joined a very short list of streaming boxes with lossless audio",
+      "published": "2026-11-30T22:00:16+00:00",
+      "author": "Brady Snyder",
+      "description": "Make the most of your home audio setup.",
+      "link": "https://www.makeuseof.com/apple-tv-lossless-audio/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/02/apple-tv-gigabit-ethernet-9.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/saved-144year-using-claude-vibe-code-transcription-app-in-an-afternoon/",
+      "title": "I saved $144/year by using Claude to vibe code my own transcription app in an afternoon",
+      "published": "2026-11-30T22:00:15+00:00",
+      "author": "Dibakar Ghosh",
+      "description": "Wispr Flow was costing me $144/year, so I vibe coded my own transcription tool that runs entirely on my PC and costs nothing.",
+      "link": "https://www.howtogeek.com/saved-144year-using-claude-vibe-code-transcription-app-in-an-afternoon/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/voicepaste-pill-on-the-windows-taskbar-showing-a-waveform-while-transcribing.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/save-68-on-amazons-echo-spot-newest-model-pack-of-2-for-your-bedroom-and-office/",
       "title": "Save 68% on Amazon Echo Spot Pack of 2",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/alexa-plus-and-home-assistant-same-voice-commands/",
-      "title": "I gave Alexa+ and Home Assistant the same voice commands and there was a clear winner",
-      "published": "2026-11-17T17:01:17+00:00",
-      "author": "Adam Davidson",
-      "description": "Alexa, set a timer for a showdown.",
-      "link": "https://www.howtogeek.com/alexa-plus-and-home-assistant-same-voice-commands/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/an-echo-dot-next-to-a-phone-running-assist-in-the-home-assistant-app.png",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/popular-websites-served-malicious-code-after-an-optimizely-hack/",
-      "title": "Popular websites served malicious code after an Optimizely hack",
-      "published": "2026-11-17T17:00:37+00:00",
-      "author": "Tyler Cross",
-      "description": "170+ organizations affected, including the BBC, CNN, and Zoom",
-      "link": "https://www.howtogeek.com/popular-websites-served-malicious-code-after-an-optimizely-hack/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/07/gitlab-hero.jpeg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
