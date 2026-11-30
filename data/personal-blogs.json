@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-11-30T18:03:28.851444+00:00",
-  "count": 445,
+  "updated": "2026-11-30T18:33:19.541635+00:00",
+  "count": 443,
   "summary": null,
   "items": [
     {
@@ -5491,34 +5491,6 @@
       "category": "personal blogs",
       "feed_url": "https://thomasrigby.com/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=thomasrigby.com&sz=64"
-    },
-    {
-      "id": "https://dariuszwinkler.com/2026-10-31-rss-notice/",
-      "title": "This RSS feed has moved to a new domain",
-      "published": "2026-10-31T18:30:00+00:00",
-      "author": "Dariusz Winkler",
-      "description": "I've moved my website to a new domain. Please update the URL in your feed reader.",
-      "link": "https://dariuszwinkler.com/",
-      "image": "https://dariuszwinkler.com/assets/images/og.webp",
-      "feed_name": "Darek Kay",
-      "feed_title": "Dariusz Winkler",
-      "category": "personal blogs",
-      "feed_url": "https://darekkay.com/atom.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=dariuszwinkler.com&sz=64"
-    },
-    {
-      "id": "https://chriskirknielsen.com/blog/interop-2027-rankings/",
-      "title": "My Interop 2027 Shortlist",
-      "published": "2026-10-31T18:25:00+00:00",
-      "author": "Christopher Kirk-Nielsen (chriskirknielsen+dot-com@gmail.com)",
-      "description": "Alright, I am a little late to the party but here is my Interop 2027 ranking shortlist. Yes, CSS is… a little over-represented in my list. Share yours , too! My shortlist CSS flex-wrap: balance . I re-implement this with block layout and inline-flex elements too often. Just gimme it. CSS if() function . This would be so good to have for my theming shenanigans. And a thousand other things. CSS filter(image, ...filters) . How many times have set up pseudo-elements just to lower the opacity of a b…",
-      "link": "https://chriskirknielsen.com/blog/interop-2027-rankings/",
-      "image": null,
-      "feed_name": "chriskirknielsen",
-      "feed_title": "chriskirknielsen",
-      "category": "personal blogs",
-      "feed_url": "https://chriskirknielsen.com/rss.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=chriskirknielsen.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
