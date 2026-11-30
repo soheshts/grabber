@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-11-30T23:03:44.069571+00:00",
+  "updated": "2026-11-30T23:33:28.092130+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/smart-home-doorbell-announcement-doesnt-interrupt-every-room/",
+      "title": "I gave my smart home a doorbell announcement that doesn't interrupt every room",
+      "published": "2026-11-30T23:30:15+00:00",
+      "author": "Adam Davidson",
+      "description": "For whom the doorbell tolls.",
+      "link": "https://www.howtogeek.com/smart-home-doorbell-announcement-doesnt-interrupt-every-room/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/a-reolink-doorbell-chime-next-on-an-amazon-echo-dot.png",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/windows-keeps-local-records-of-data-that-can-hold-passwords/",
       "title": "Windows 11 keeps 6 local records of your data, and some of them may even hold passwords",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/iphone-significant-locations-routes-tracks-where-you-go-how-often-you-visit/",
-      "title": "My iPhone logged 66 location records, but was only showing me one",
-      "published": "2026-11-17T18:00:16+00:00",
-      "author": "Tony Phillips",
-      "description": "Your iPhone is quietly tracking your routes in Significant Locations.",
-      "link": "https://www.howtogeek.com/iphone-significant-locations-routes-tracks-where-you-go-how-often-you-visit/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/iphone-significant-locations-hero.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
