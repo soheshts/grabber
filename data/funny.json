@@ -1,7 +1,7 @@
 {
   "category": "funny",
-  "updated": "2026-11-30T12:03:48.035492+00:00",
-  "count": 789,
+  "updated": "2026-11-30T12:34:18.921768+00:00",
+  "count": 790,
   "summary": null,
   "items": [
     {
@@ -59,6 +59,20 @@
       "category": "funny",
       "feed_url": "https://www.penny-arcade.com/feed",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.penny-arcade.com&sz=64"
+    },
+    {
+      "id": "https://thedailywtf.com/articles/switched-on-readability",
+      "title": "CodeSOD: Switched On Readability",
+      "published": "2026-11-30T06:30:00+00:00",
+      "author": "Remy Porter",
+      "description": "Jon has a team mate that has a coding quirk. They tend to write this pattern a lot. switch (someEnum) { case EnumType::TargetValue: doStuff (); break ; default : doOtherStuff (); } Specifically, they have these single branch switches. Usually when using enums, but they've even done it for booleans a few times, like: switch (someBool) { case true : doStuff (); break ; default : doOtherStuff (); } It's not 100% true that they eschew if statements, but they rarely use them. They write basically an…",
+      "link": "https://thedailywtf.com/articles/switched-on-readability",
+      "image": "https://s3.amazonaws.com/remy.jetpackshark.com/remy-thumb.jpg",
+      "feed_name": "The Daily WTF",
+      "feed_title": "The Daily WTF",
+      "category": "funny",
+      "feed_url": "http://syndication.thedailywtf.com/TheDailyWtf",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thedailywtf.com&sz=64"
     },
     {
       "id": "https://cheezburger.com/47525893/couple-leaves-family-on-thanksgiving-after-discovering-they-had-dinner-without-them-and-only-left",
