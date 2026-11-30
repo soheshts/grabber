@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-11-30T16:33:42.791911+00:00",
-  "count": 446,
+  "updated": "2026-11-30T17:03:57.201570+00:00",
+  "count": 445,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.raymondcamden.com/2026/11/30/using-searchapi-to-feed-my-need-for-mashups",
+      "title": "Using SearchApi to Feed my Need for Mashups",
+      "published": "2026-11-30T18:00:00+00:00",
+      "author": "Raymond Camden",
+      "description": "Probably around twenty years ago, I was walking around the house when a commercial on TV stopped me in my tracks. It was some dumb commercial for Coors and very much a typical beer commercial, but halfway through the ad the song morphed into another, and both songs played together. I didn't know it at the time, but it was an example of the mashup genre. As a genre, mashups have been around since the late 60s so it definitely wasn't even new back then, but I've been fascinated by them for quite…",
+      "link": "https://www.raymondcamden.com/2026/11/30/using-searchapi-to-feed-my-need-for-mashups",
+      "image": "https://static.raymondcamden.com/images/banners/records.jpg",
+      "feed_name": "Raymond Camden",
+      "feed_title": "Raymond Camden",
+      "category": "personal blogs",
+      "feed_url": "https://www.raymondcamden.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.raymondcamden.com&sz=64"
+    },
     {
       "id": "https://chriscoyier.net/?p=29997",
       "title": "Quick Holiday Project: DragonWood Rules",
@@ -5505,34 +5519,6 @@
       "category": "personal blogs",
       "feed_url": "https://chriskirknielsen.com/rss.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=chriskirknielsen.com&sz=64"
-    },
-    {
-      "id": "https://www.baldurbjarnason.com/2026/machine-writing-is-ash/",
-      "title": "Writing is Magic; Machine Writing is Ash",
-      "published": "2026-10-31T16:40:00+00:00",
-      "author": "Baldur Bjarnason",
-      "description": "A year’s membership in the Premium Newsletter for €50 €25 EUR (price includes VAT, where applicable) A couple of years ago I found some of the old journals I’d kept when I was a teenager. Some of the thoughts in it were innocuous and silly. Some of them were heavier – had a weight I still carry with me today – especially the passages I wrote when I was hospitalised for a summer. None of it’s great writing . But all of it helped at the time. Taking thoughts and putting them down into writing hel…",
-      "link": "https://www.baldurbjarnason.com/2026/machine-writing-is-ash/",
-      "image": "https://www.baldurbjarnason.com/img/eAXHKdUQqC-1456.png",
-      "feed_name": "Baldur Bjarnason's Notes on the Web",
-      "feed_title": "Baldur Bjarnason's Notes on the Web",
-      "category": "personal blogs",
-      "feed_url": "https://feedpress.me/baldurbjarnason",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.baldurbjarnason.com&sz=64"
-    },
-    {
-      "id": "https://www.bennadel.com/blog/4922-monitoring-my-coldfusion-scheduled-tasks-with-grafana-cloud.htm",
-      "title": "Monitoring My ColdFusion Scheduled Tasks With Grafana Cloud",
-      "published": "2026-10-31T16:35:06+00:00",
-      "author": null,
-      "description": "Ben Nadel adds Grafana Cloud to his ColdFusion blog so that he can monitor scheduled task health (via StatsD metrics)....",
-      "link": "https://www.bennadel.com/blog/4922-monitoring-my-coldfusion-scheduled-tasks-with-grafana-cloud.htm",
-      "image": "https://bennadel-cdn.com/resources/uploads/2026/grafana-cloud-scheduled-tasks-alert-rule@2x.png",
-      "feed_name": "Ben Nadel",
-      "feed_title": "Ben Nadel's Web Development and User Experience Feed @ BenNadel.com",
-      "category": "personal blogs",
-      "feed_url": "http://www.bennadel.com/index.cfm?dax=blog.rss&lst_tag_id=14,16,3,5,9,6,7,13,18,20,10,15",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.bennadel.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
