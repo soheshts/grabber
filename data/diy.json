@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-01T14:03:55.245776+00:00",
+  "updated": "2026-12-01T14:34:38.377877+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/these-docker-containers-do-nothing-on-their-own-why-every-home-lab-needs-them/",
+      "title": "These Docker containers do nothing on their own, and that’s exactly why every home lab needs them",
+      "published": "2026-12-01T14:30:17+00:00",
+      "author": "Afam Onyimadu",
+      "description": "By app five, you’ve forgotten which folder holds which setup file.",
+      "link": "https://www.makeuseof.com/these-docker-containers-do-nothing-on-their-own-why-every-home-lab-needs-them/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/building-a-server-with-docker-compose-appa.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/i-made-my-pixel-watch-act-like-an-nfc-tag/",
       "title": "I made my Pixel Watch act like an NFC tag",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/windows-11-copilot-pc-troubleshooting-feature/",
-      "title": "Copilot is learning to troubleshoot Windows 11 problems for you",
-      "published": "2026-11-17T20:53:39+00:00",
-      "author": "Jefferson Mangubat",
-      "description": "Say goodbye to settings spelunking.",
-      "link": "https://www.howtogeek.com/windows-11-copilot-pc-troubleshooting-feature/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/03/copilot-key-on-a-laptop-keyboard.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
