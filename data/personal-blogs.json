@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-01T20:03:53.457100+00:00",
+  "updated": "2026-12-01T20:34:17.757225+00:00",
   "count": 439,
   "summary": null,
   "items": [
@@ -87,6 +87,20 @@
       "category": "personal blogs",
       "feed_url": "https://shkspr.mobi/blog/feed/atom/",
       "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
+    },
+    {
+      "id": "https://www.joshwcomeau.com/css/bevel-corners/",
+      "title": "Creating Beveled Corners with “corner-shape”",
+      "published": "2026-12-01T11:00:00+00:00",
+      "author": "Josh W. Comeau",
+      "description": "The new “corner-shape” CSS property is incredibly useful, but if we really want to get the most out of it, we need to use some surprisingly-sophisticated tricks. In this post, I’ll share how I’ve used this new property to create a retro-sci-fi aesthetic with diagonal corners everywhere. 📐",
+      "link": "https://www.joshwcomeau.com/css/bevel-corners/",
+      "image": "https://www.joshwcomeau.com/images/og-bevel-corners.png",
+      "feed_name": "Josh Comeau's blog",
+      "feed_title": "Josh Comeau's blog",
+      "category": "personal blogs",
+      "feed_url": "https://www.joshwcomeau.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.joshwcomeau.com&sz=64"
     },
     {
       "id": "https://kilianvalkhof.com/?p=3550",
@@ -5416,20 +5430,6 @@
       "description": "Random photographs from my phone's camera roll.",
       "link": "https://thomasrigby.com/posts/camera-dump-2026-10/",
       "image": "https://thomasrigby.com/images/XpCAKtIFgV-600.jpeg",
-      "feed_name": "Thomas Rigby",
-      "feed_title": "Thomas Rigby",
-      "category": "personal blogs",
-      "feed_url": "https://thomasrigby.com/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thomasrigby.com&sz=64"
-    },
-    {
-      "id": "https://thomasrigby.com/posts/2026-w44/",
-      "title": "Weeknotes: 2026-W44",
-      "published": "2026-11-01T20:10:20+00:00",
-      "author": "Thomas Rigby (rss@thomasrigby.com)",
-      "description": "In which I get needled, channel my inner Motorhead, and get a taste of Norn Irn",
-      "link": "https://thomasrigby.com/posts/2026-w44/",
-      "image": "https://thomasrigby.com/images/jPuT7U-rnM-600.jpeg",
       "feed_name": "Thomas Rigby",
       "feed_title": "Thomas Rigby",
       "category": "personal blogs",
