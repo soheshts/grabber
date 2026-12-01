@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-01T14:34:38.377877+00:00",
+  "updated": "2026-12-01T15:03:51.377978+00:00",
   "count": 437,
   "summary": null,
   "items": [
@@ -17,6 +17,20 @@
       "category": "personal blogs",
       "feed_url": "https://www.citationneeded.news/rss/",
       "feed_icon": "https://www.citationneeded.news/favicon.png"
+    },
+    {
+      "id": "https://www.lukew.com/ff/entry.asp?2175",
+      "title": "Real Time First Person User Interfaces",
+      "published": "2026-12-01T14:00:00+00:00",
+      "author": "Luke Wroblewski",
+      "description": "More than 17 years ago, I started writing about first person user interfaces : software designed from people's actual position in the world. Now Tesla's upcoming Full Self-Driving release has me excitedly revisiting the idea. Most software interfaces have little to do with how we experience the real world. Not being bound to physical limits allows people to manage huge amounts of information and essentially do things we can't in real life. But when we're actually moving through physical space,…",
+      "link": "https://www.lukew.com/ff/2175/real-time-first-person-user-interfaces",
+      "image": "http://static.lukew.com/firstperson_nav1.png",
+      "feed_name": "LukeW | Digital Product Design + Strategy",
+      "feed_title": "LukeW | Digital Product Design + Strategy",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/FunctioningForm",
+      "feed_icon": "https://static.lukew.com/lukew_space.png"
     },
     {
       "id": "https://adrianroselli.com/?p=54524",
@@ -5393,20 +5407,6 @@
       "category": "personal blogs",
       "feed_url": "https://darekkay.com/atom.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=dariuszwinkler.com&sz=64"
-    },
-    {
-      "id": "https://www.alpower.com/my-take-on-ai-in-november-2026",
-      "title": "My take on AI in November 2026",
-      "published": "2026-11-01T14:56:00+00:00",
-      "author": null,
-      "description": "As someone creative who is also a SaaS product designer, I have an interesting and conflicted relationship with AI. (Not least because my name is Al (AL), and surname Power, and I have had several customers ask me if I'm a robot in chats due to my name!) While I fundamentally dislike what it's done to creative disciplines (illustration/art/music and a few more), hoovering up the world's knowledge and artwork, and stealing artists' styles, it's gotten to the point where it's so good it's impossi…",
-      "link": "https://www.alpower.com/my-take-on-ai-in-november-2026",
-      "image": "https://og.pagecord.com/og?accentColor=%233f7a62&avatar=https%3A%2F%2Fpagecord.com%2Frails%2Factive_storage%2Frepresentations%2Fredirect%2FeyJfcmFpbHMiOnsiZGF0YSI6Mzg1NDQsInB1ciI6ImJsb2JfaWQifX0%3D--4545532bdedccd119107f49d7e5db8f8784aa014%2FeyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fbGltaXQiOls5Niw5Nl0sInNhdmVyIjp7InN0cmlwIjp0cnVlfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ%3D%3D--9c874a7debc456f77104ad83e6871574a296adc9%2Fal-profile.png&bgColor=%23faf9f4&blogTitle=Alistair+Power&signature=f249ba1910aab2ca67c25752fc81b34d6fd280a005bb50bebf623fcb412b18ba&textColor=%231d2a24&title=My+take+on+AI+in+November+2026",
-      "feed_name": "Latest writing from www.alpower.com",
-      "feed_title": "Alistair Power",
-      "category": "personal blogs",
-      "feed_url": "https://www.alpower.com/feed",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.alpower.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
