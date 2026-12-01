@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-01T16:03:56.371792+00:00",
+  "updated": "2026-12-01T16:33:40.119019+00:00",
   "count": 438,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bennadel.com/blog/4937-reshaping-a-struct-in-coldfusion.htm",
+      "title": "Reshaping A Struct In ColdFusion",
+      "published": "2026-12-01T21:14:58+00:00",
+      "author": null,
+      "description": "Ben Nadel shares a user defined function (UDF) for transforming one ColdFusion struct into another. The transform creates an ordered struct that uses key prioritization for an opinionated output....",
+      "link": "https://www.bennadel.com/blog/4937-reshaping-a-struct-in-coldfusion.htm",
+      "image": "https://bennadel-cdn.com/resources/uploads/2026/reshaped-struct-udf-coldfusion@2x.png",
+      "feed_name": "Ben Nadel",
+      "feed_title": "Ben Nadel's Web Development and User Experience Feed @ BenNadel.com",
+      "category": "personal blogs",
+      "feed_url": "http://www.bennadel.com/index.cfm?dax=blog.rss&lst_tag_id=14,16,3,5,9,6,7,13,18,20,10,15",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.bennadel.com&sz=64"
+    },
     {
       "id": "6b0e351dbfe0f805d55b5664",
       "title": "Another Trump-linked crypto company is struggling after deals with World Liberty Financial insiders",
@@ -5407,20 +5421,6 @@
       "category": "personal blogs",
       "feed_url": "https://www.raymondcamden.com/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.raymondcamden.com&sz=64"
-    },
-    {
-      "id": "https://dariuszwinkler.com/blog/digital-home/",
-      "title": "My new digital home",
-      "published": "2026-11-01T16:10:01+00:00",
-      "author": "Dariusz Winkler",
-      "description": "Technical details about my new website.",
-      "link": "https://dariuszwinkler.com/blog/digital-home/",
-      "image": "https://dariuszwinkler.com/blog/digital-home/assets/design.avif",
-      "feed_name": "Darek Kay",
-      "feed_title": "Dariusz Winkler",
-      "category": "personal blogs",
-      "feed_url": "https://darekkay.com/atom.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=dariuszwinkler.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
