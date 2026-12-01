@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-01T18:33:24.796288+00:00",
-  "count": 438,
+  "updated": "2026-12-01T19:03:47.945529+00:00",
+  "count": 439,
   "summary": null,
   "items": [
     {
@@ -115,6 +115,20 @@
       "category": "personal blogs",
       "feed_url": "https://thomasrigby.com/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=thomasrigby.com&sz=64"
+    },
+    {
+      "id": "https://ronaldsvilcins.com/2026/12/01/container-queries-reusable-card/",
+      "title": "Container Queries for a Card Used in Two Different Layouts",
+      "published": "2026-12-01T06:00:00+00:00",
+      "author": "Ronalds Vilciņš",
+      "description": "Let a reusable card respond to its available space with a named size container and a simple stacked fallback.",
+      "link": "https://ronaldsvilcins.com/2026/12/01/container-queries-reusable-card/",
+      "image": "https://ronaldsvilcins.com/og/83ce7637cc2a66788d0f9a396e8a37eb62e5fcdef25af4680c7736e1255bdd35.jpg",
+      "feed_name": "Ronalds Vilciņš",
+      "feed_title": "Ronalds Vilciņš",
+      "category": "personal blogs",
+      "feed_url": "https://ronaldsvilcins.com/atom.xml",
+      "feed_icon": "https://ronaldsvilcins.com/favicon.png"
     },
     {
       "id": "opencode-codemode",
