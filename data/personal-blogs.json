@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-01T08:04:34.240662+00:00",
-  "count": 435,
+  "updated": "2026-12-01T08:34:00.900563+00:00",
+  "count": 437,
   "summary": null,
   "items": [
+    {
+      "id": "https://thomasrigby.com/posts/camera-dump-2026-11/",
+      "title": "Camera Dump: November 2026",
+      "published": "2026-12-01T08:16:30+00:00",
+      "author": "Thomas Rigby (rss@thomasrigby.com)",
+      "description": "Random photographs from my phone's camera roll.",
+      "link": "https://thomasrigby.com/posts/camera-dump-2026-11/",
+      "image": "https://thomasrigby.com/images/i1JiiTFuN_-600.jpeg",
+      "feed_name": "Thomas Rigby",
+      "feed_title": "Thomas Rigby",
+      "category": "personal blogs",
+      "feed_url": "https://thomasrigby.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thomasrigby.com&sz=64"
+    },
     {
       "id": "opencode-codemode",
       "title": "How OpenCode Runs Code Mode",
@@ -73,6 +87,20 @@
       "category": "personal blogs",
       "feed_url": "https://www.amitmerchant.com/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.amitmerchant.com&sz=64"
+    },
+    {
+      "id": "https://meiert.com/blog/december/",
+      "title": "Limited Maintenance in December, in Support of Open Source Maintainers",
+      "published": "2026-11-30T23:00:00+00:00",
+      "author": null,
+      "description": "Limiting releases to my projects for a few weeks, to note insufficient funding and to generally advocate for more support for open-source projects.",
+      "link": "https://meiert.com/blog/december/",
+      "image": "https://d3rdtowr0c5lpf.cloudfront.net/media/social.png",
+      "feed_name": "Blog (Web Development, Mostly) · Jens Oliver Meiert",
+      "feed_title": "Jens Oliver Meiert · Code Optimization, Digital Defense, Models of Reality",
+      "category": "personal blogs",
+      "feed_url": "https://meiert.com/en/feed/",
+      "feed_icon": "https://meiert.com/media/social.png"
     },
     {
       "id": "https://blakewatson.com/journal/writing-in-november-to-detox-from-ai/",
