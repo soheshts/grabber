@@ -1,9 +1,65 @@
 {
   "category": "World News",
-  "updated": "2026-12-01T02:33:34.308087+00:00",
+  "updated": "2026-12-01T03:04:30.865828+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "108561146",
+      "title": "China restricts exports of humanoid robots — and underlying tech",
+      "published": "2026-12-01T02:56:04+00:00",
+      "author": null,
+      "description": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108561170-1796089847099-gettyimages-2294914356-AFP_C8D49U8.jpeg?v=1796089895&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+      "title": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
+      "published": "2026-12-01T02:55:10+00:00",
+      "author": "Carlos Barragán",
+      "description": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
+      "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-spain-feijoo-bvwp/30int-spain-feijoo-bvwp-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "108561125",
+      "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+      "published": "2026-12-01T02:39:40+00:00",
+      "author": null,
+      "description": "Nvidia said its new chief compliance officer will report directly to CEO Jensen Huang as the chipmaker strengthens oversight of export control.",
+      "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108559274-1795616819098-gettyimages-2306584360-vcg111684383907.jpeg?v=1795616838&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/us/hundreds-of-oklahoma-homeowners-challenged-state-farm-over-allegedly-denied-or-underpaid-property-damage-claims-the-insurer-has-now-reached-a-confidential-settlement-with-their-law-firm-ahead-of-a-december-trial/articleshow/136299013.cms",
+      "title": "State Farm settles hundreds of Oklahoma homeowners' property damage claims",
+      "published": "2026-12-01T02:31:00+00:00",
+      "author": "TOI World Desk",
+      "description": "State Farm has settled hundreds of property damage disputes with Oklahoma homeowners represented by Whitten Burrage. The confidential agreement came ahead of a December trial and follows a separate $47.86 million regulatory settlement that provides eligible homeowners with an independent review of wind and hail damage claims.",
+      "link": "https://timesofindia.indiatimes.com/world/us/hundreds-of-oklahoma-homeowners-challenged-state-farm-over-allegedly-denied-or-underpaid-property-damage-claims-the-insurer-has-now-reached-a-confidential-settlement-with-their-law-firm-ahead-of-a-december-trial/articleshow/136299013.cms",
+      "image": "https://static.toiimg.com/photo/msid-136299485,imgsize-184934.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
     {
       "id": "https://www.ndtv.com/world-news/indigo-ceo-faces-probe-over-workplace-affair-bought-private-island-with-junior-12399359#publisher=newsstand",
       "title": "IndiGo CEO Faces Probe Over Alleged Workplace Affair, Bought Private Island With Junior",
@@ -17,6 +73,20 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cvze760e47ddo#1",
+      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "published": "2026-12-01T02:05:08+00:00",
+      "author": null,
+      "description": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+      "link": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4493/live/d4b509d0-ed10-11f1-a32f-214c4e6a6a34.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://www.theguardian.com/australia-news/2026/dec/01/albanese-distances-himself-from-labor-loss-and-says-victorian-defeat-a-referendum-on-state-government",
@@ -437,20 +507,6 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
-      "title": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
-      "published": "2026-11-30T22:51:09+00:00",
-      "author": "Carlos Barragán",
-      "description": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
-      "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
-      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-spain-feijoo-bvwp/30int-spain-feijoo-bvwp-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
@@ -13947,62 +14003,6 @@
       "category": "World News",
       "feed_url": "https://www.theguardian.com/world/rss",
       "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o#0",
-      "title": "US announces new tariffs on host of countries including China",
-      "published": "2026-11-26T04:10:58+00:00",
-      "author": null,
-      "description": "The new levies would hit many of America's biggest trading partners, including China and the EU.",
-      "link": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdd4/live/6fdb6db0-e946-11f1-8b2f-671485cea0be.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o#1",
-      "title": "US announces new tariffs on host of countries including China",
-      "published": "2026-11-26T04:10:58+00:00",
-      "author": null,
-      "description": "The new levies would hit many of America's biggest trading partners, including China and the EU.",
-      "link": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdd4/live/6fdb6db0-e946-11f1-8b2f-671485cea0be.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/video-fedex-plane-overshoots-airport-runway-in-miami-12378570#publisher=newsstand",
-      "title": "Video: FedEx Plane Overshoots Airport Runway In Miami",
-      "published": "2026-11-26T04:05:37+00:00",
-      "author": null,
-      "description": "The incident, which took place amid heavy rains in Miami, comes after the US aviation sector has been battered by a series of headaches in recent weeks.",
-      "link": "https://www.ndtv.com/world-news/video-fedex-plane-overshoots-airport-runway-in-miami-12378570#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-11/67gicn74_fedex-plane-skid_625x300_26_November_26.jpeg",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cwkgr38l2g9yo#1",
-      "title": "Macy's postpones Thanksgiving parade due to severe weather",
-      "published": "2026-11-26T04:04:14+00:00",
-      "author": null,
-      "description": "The move represents the first postponement of the iconic event, and comes after a forecast of strong winds and heavy rain.",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgr38l2g9yo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d43/live/3a3ebde0-e94d-11f1-bfb6-fd0f1685abfb.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     }
   ]
 }
