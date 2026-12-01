@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-01T17:33:57.585074+00:00",
+  "updated": "2026-12-01T18:03:55.027090+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/amazon-sidewalk-echo-ring/",
+      "title": "Amazon turned your Echo and Ring devices into a neighborhood network",
+      "published": "2026-12-01T18:01:17+00:00",
+      "author": "Jonathon Jachura",
+      "description": "More than a dozen of my Echo and Ring devices were ready to relay my neighbors' data, and nobody asked me first.",
+      "link": "https://www.makeuseof.com/amazon-sidewalk-echo-ring/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2025/12/echo-hub-showing-ring-security-cameras.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/dont-mess-with-these-hidden-android-developer-menu-options/",
+      "title": "Don’t mess with these 5 hidden Android developer menu options",
+      "published": "2026-12-01T18:01:16+00:00",
+      "author": "Ismar Hrnjicevic",
+      "description": "Just because your phone lets you change something doesn't mean you should.",
+      "link": "https://www.howtogeek.com/dont-mess-with-these-hidden-android-developer-menu-options/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/developer_options.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/ipad-multitasking-without-dragging-windows/",
       "title": "iPad multitasking finally clicked for me when I stopped dragging windows around",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/activitytrace-android-recall-app-without-cloud/",
-      "title": "This app gives my Android phone its own version of Windows Recall, and nothing leaves the device",
-      "published": "2026-11-18T11:30:16+00:00",
-      "author": "Oluwademilade Afolabi",
-      "description": "I finally have a search bar for my own terrible memory.",
-      "link": "https://www.makeuseof.com/activitytrace-android-recall-app-without-cloud/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/samsung-galaxy-s24-ultra-displaying-activitytrace-s-search-interface-and-activity-statistics.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/what-that-mysterious-triangle-icon-on-your-samsung-galaxy-status-bar-means/",
-      "title": "What that mysterious triangle icon on your Samsung Galaxy status bar means",
-      "published": "2026-11-18T11:30:15+00:00",
-      "author": "Cory Gunther",
-      "description": "That weird icon is trying to tell you something.",
-      "link": "https://www.howtogeek.com/what-that-mysterious-triangle-icon-on-your-samsung-galaxy-status-bar-means/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/samsung-galaxy-status-bar-of-icons-and-buttons.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
