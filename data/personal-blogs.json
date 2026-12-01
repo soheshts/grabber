@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-01T22:33:59.407726+00:00",
-  "count": 438,
+  "updated": "2026-12-01T23:03:50.984720+00:00",
+  "count": 440,
   "summary": null,
   "items": [
+    {
+      "id": "http://elizabethtai.com/?p=22126",
+      "title": "Dec 2026: Seriously, this is not an “AI blog”",
+      "published": "2026-12-01T23:01:00+00:00",
+      "author": "Elizabeth Tai",
+      "description": "What I've been up to so far.",
+      "link": "https://elizabethtai.com/2026/12/02/dec-2026-seriously-this-is-not-an-ai-blog/",
+      "image": "https://elizabethtai.com/wp-content/uploads/2026/11/purple-flowers.jpg",
+      "feed_name": "Elizabeth Tai",
+      "feed_title": "Elizabeth Tai",
+      "category": "personal blogs",
+      "feed_url": "https://elizabethtai.com/feed/",
+      "feed_icon": "https://elizabethtai.com/wp-content/uploads/2023/02/cropped-site-flavicon.png?w=32"
+    },
     {
       "id": "https://www.bennadel.com/blog/4937-reshaping-a-struct-in-coldfusion.htm",
       "title": "Reshaping A Struct In ColdFusion",
@@ -241,6 +255,20 @@
       "category": "personal blogs",
       "feed_url": "https://andrewmiracle.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=andrewmiracle.com&sz=64"
+    },
+    {
+      "id": "https://macwright.com/2026/12/01/recently.html",
+      "title": "Recently",
+      "published": "2026-12-01T00:00:00+00:00",
+      "author": "Tom MacWright",
+      "description": "The company that I cofounded with Steve Krouse , Val Town , wound down in November. I’ve got a new job that I’m starting on December 8th, and I’m really excited about it but I won’t name it till then, for reasons of superstition. I chatted about the shutdown with Toph for an Observable podcast that’ll go live soon, and Steve’s note covered the most important fact: we couldn’t find product-market fit. The market shifted, yes, partly because of AI, and some of our theories no longer held. Persona…",
+      "link": "https://macwright.com/2026/12/01/recently.html",
+      "image": "https://macwright.com/images/2026-12-01-skateboard_2880.jpg",
+      "feed_name": "macwright.org",
+      "feed_title": "macwright.com",
+      "category": "personal blogs",
+      "feed_url": "https://macwright.org/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=macwright.com&sz=64"
     },
     {
       "id": "https://meiert.com/blog/december/",
