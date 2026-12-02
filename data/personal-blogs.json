@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-02T12:33:33.924632+00:00",
+  "updated": "2026-12-02T13:03:50.096149+00:00",
   "count": 443,
   "summary": null,
   "items": [
@@ -17,6 +17,20 @@
       "category": "personal blogs",
       "feed_url": "http://www.bennadel.com/index.cfm?dax=blog.rss&lst_tag_id=14,16,3,5,9,6,7,13,18,20,10,15",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.bennadel.com&sz=64"
+    },
+    {
+      "id": "https://shkspr.mobi/blog/?p=77031",
+      "title": "",
+      "published": "2026-12-02T12:34:40+00:00",
+      "author": "Terence Eden",
+      "description": "…",
+      "link": "https://shkspr.mobi/blog/2026/12/invisible-blog-posts/",
+      "image": "https://shkspr.mobi/blog/wp-content/themes/edent-wordpress-theme/info/okgo.php?ID=77031&HTTP_REFERER=Atom",
+      "feed_name": "Terence Eden’s Blog",
+      "feed_title": "Terence Eden’s Blog",
+      "category": "personal blogs",
+      "feed_url": "https://shkspr.mobi/blog/feed/atom/",
+      "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
     },
     {
       "id": "https://rknight.me/blog/pendium/",
@@ -5477,20 +5491,6 @@
       "category": "personal blogs",
       "feed_url": "https://finley.im/rss.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=finley.im&sz=64"
-    },
-    {
-      "id": "https://shkspr.mobi/blog/?p=75939",
-      "title": "Lorem Ipsum Dot Gov Dot UK",
-      "published": "2026-11-02T12:34:00+00:00",
-      "author": "Terence Eden",
-      "description": "I love testing in production. The thrill of accidentally publishing some dummy data - or taking down an entire website - is similar to skydiving without a parachute. Exquisite excitement followed by heart-stopping terror. Before going live with a new website or service, it's sensible to test how text looks on it. Most people don't test with readable text - it's too easy for management to start…",
-      "link": "https://shkspr.mobi/blog/2026/11/lorem-ipsum-dot-gov-dot-uk/",
-      "image": "https://shkspr.mobi/blog/wp-content/uploads/2026/11/lorem-ipsum-dolor-sit-amet-5-–-Foreign-Commonwealth-Development-Office-Blogs.webp",
-      "feed_name": "Terence Eden’s Blog",
-      "feed_title": "Terence Eden’s Blog",
-      "category": "personal blogs",
-      "feed_url": "https://shkspr.mobi/blog/feed/atom/",
-      "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
