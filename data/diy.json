@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-02T18:33:10.403304+00:00",
+  "updated": "2026-12-02T19:03:53.384625+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/issues-limiting-ethernet-speed-before-router/",
+      "title": "I found 5 issues capping my Ethernet speed before traffic even reached my router",
+      "published": "2026-12-02T19:01:19+00:00",
+      "author": "Afam Onyimadu",
+      "description": "We blame our ISP a bit more than we should.",
+      "link": "https://www.makeuseof.com/issues-limiting-ethernet-speed-before-router/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/a-yellow-ethernet-cable-with-windows-laptop-in-background.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/plain-paste-in-excel-versus-paste-as-values/",
       "title": "Plain paste in Excel copies more than I thought, and one key combo fixes it",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/swiping-changed-how-i-type-on-android-but-now-its-a-chaotic-hybrid/",
-      "title": "Swiping changed how I type on Android, but now it’s a chaotic hybrid",
-      "published": "2026-11-19T14:00:15+00:00",
-      "author": "Cory Gunther",
-      "description": "Who else does a little bit of both?",
-      "link": "https://www.howtogeek.com/swiping-changed-how-i-type-on-android-but-now-its-a-chaotic-hybrid/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/gboard-swipe-glide-typing.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
