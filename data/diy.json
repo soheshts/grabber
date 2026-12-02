@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-02T06:03:26.698978+00:00",
+  "updated": "2026-12-02T06:33:26.802786+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1431758",
+      "title": "A Frequency Generator for Not a Lot",
+      "published": "2026-12-02T06:00:59+00:00",
+      "author": "Jenny List",
+      "description": "There are many ways to generate a square wave, and given the availability of phase-locked-loop-based clock generator chips, it’s easy enough to do so from a microcontroller. But the microcontroller …read more",
+      "link": "https://hackaday.com/2026/12/01/a-frequency-generator-for-not-a-lot/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/mega-hurts-featured.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/if-i-could-only-have-one-gaming-handheld-forever-id-choose-the-xbox-ally-x20/",
       "title": "If I could only have one gaming handheld forever, I'd choose the Xbox Ally X20",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/devario-os-hits-stable-release-is-this-linux-distro-ready-for-daily-use/",
-      "title": "Devario OS hits stable release: is this Linux distro ready for daily use?",
-      "published": "2026-11-18T18:02:15+00:00",
-      "author": "Tyler Cross",
-      "description": "Let's see how it stacks up against its competition.",
-      "link": "https://www.howtogeek.com/devario-os-hits-stable-release-is-this-linux-distro-ready-for-daily-use/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/fedora-linux-45-terminal-showing-hostnamectl-output-including-kernel-version-hardware-model-and-firmware-information.png",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
