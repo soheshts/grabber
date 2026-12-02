@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-02T12:04:33.133487+00:00",
+  "updated": "2026-12-02T12:33:33.924632+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "news715412251",
+      "title": "Routines, habits and play: The invisible building blocks of children's self-regulation",
+      "published": "2026-12-02T12:30:01+00:00",
+      "author": null,
+      "description": "Much of children's ability to manage their emotions, wait patiently, cope with frustration and adapt to new situations is acquired not simply through explicit instruction but gradually and unconsciously through everyday experiences. This is one of the main findings of a study published in the open-access journal Revista Catalana de Pedagogia by Laia Lluch Molins, a member of the GREDU research group and a lecturer in the Faculty of Education at the Universitat Oberta de Catalunya (UOC).",
+      "link": "https://phys.org/news/2026-12-routines-habits-play-invisible-blocks.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2018/elementarysc.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
     {
       "id": "news715411640",
       "title": "More than food: Culinary heritage fosters social recognition and perceived emotional benefits in coastal Ecuador",
@@ -2629,6 +2643,20 @@
       "author": "Fengzhe Wang, Yueying Li, Heng Wang, Lizhi Xu, Xianfeng Wu, Lixiang Xu, Guangdi Zhou, Jin-Feng Jia, Peng Li, Haoliang Huang, Qi-Kun Xue, Zhuoyu Chen",
       "description": "Nature, Published online: 01 December 2026; doi:10.1038/s41586-026-11486-4 Hole- and electron-doped infinite-layer cuprate superconductors",
       "link": "https://www.nature.com/articles/s41586-026-11486-4",
+      "image": null,
+      "feed_name": "Nature",
+      "feed_title": "Nature",
+      "category": "science",
+      "feed_url": "https://www.nature.com/nature.rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=feeds.nature.com&sz=64"
+    },
+    {
+      "id": "https://www.nature.com/articles/d41586-026-03927-x",
+      "title": "Daily briefing: All about Anthropic’s code-breaking algorithm",
+      "published": "2026-12-01T00:00:00+00:00",
+      "author": "Flora Graham",
+      "description": "Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03927-x An Anthropic algorithm could, in principle, break advanced encryption systems — but the Internet is safe for now. Plus, a beautiful deep-sea worm and how to choose the right mentor.",
+      "link": "https://www.nature.com/articles/d41586-026-03927-x",
       "image": null,
       "feed_name": "Nature",
       "feed_title": "Nature",
@@ -13975,34 +14003,6 @@
       "category": "science",
       "feed_url": "http://rss.sciam.com/ScientificAmerican-Global",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.scientificamerican.com&sz=64"
-    },
-    {
-      "id": "news714316300",
-      "title": "Silver briefly forms a rare crystal structure seen in radioactive polonium",
-      "published": "2026-11-22T20:00:01+00:00",
-      "author": null,
-      "description": "How atoms are arranged in a material shapes many of its properties. The same carbon atoms, for example, can form diamond and graphite depending on how they are arranged, giving rise to materials with vastly different chemical and physical properties. Now, researchers at Hokkaido University have discovered a new crystal structure of silver with unusually high chemical reactivity. The findings, published in Nano Letters, could open new avenues for exploring materials with desirable properties.",
-      "link": "https://phys.org/news/2026-11-silver-briefly-rare-crystal-radioactive.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/discovery-of-a-new-sil.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/11/22/us/donald-hooton-sr-dead.html",
-      "title": "A Father Who Crusaded Against Steroids in Sports Has Died",
-      "published": "2026-11-22T19:10:04+00:00",
-      "author": "Richard Sandomir",
-      "description": "After the suicide of his son, a high school pitcher who used steroids, Donald Hooton Sr. delivered blistering testimony before Congress. He was 76.",
-      "link": "https://www.nytimes.com/2026/11/22/us/donald-hooton-sr-dead.html",
-      "image": "https://static01.nyt.com/images/2026/11/26/multimedia/18obit-hooton-03-gpht-print1/18obit-hooton-03-gpht-mediumSquareAt3X.jpg",
-      "feed_name": "NYT > Science",
-      "feed_title": "NYT > Science",
-      "category": "science",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     }
   ]
 }
