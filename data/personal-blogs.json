@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-02T01:33:25.666101+00:00",
-  "count": 438,
+  "updated": "2026-12-02T02:03:45.792969+00:00",
+  "count": 439,
   "summary": null,
   "items": [
     {
@@ -269,6 +269,20 @@
       "category": "personal blogs",
       "feed_url": "https://macwright.org/rss.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=macwright.com&sz=64"
+    },
+    {
+      "id": "https://reverentgeek.com/what-i-learned-building-a-static-site-generator-in-rust/",
+      "title": "What I Learned Building a Static Site Generator in Rust",
+      "published": "2026-12-01T00:00:00+00:00",
+      "author": "David Neal",
+      "description": "There seems to be a trend of apps moving to Rust for speed and reliability. Build tools, linters, bundlers, even parts of Node.js tooling have been getting rewritten in Rust, and the speed numbers people post are hard to ignore. So I got curious. How fast would a static site generator written in Rust be? And how far could I get with the idea? I'd already built a couple of personal desktop apps with Tauri and Rust (like MeterMaid ), and I liked the experience. I've also had a long-time passion f…",
+      "link": "https://reverentgeek.com/what-i-learned-building-a-static-site-generator-in-rust/",
+      "image": "https://reverentgeek.com/img/Fce0M4JbhF-584.svg",
+      "feed_name": "ReverentGeek",
+      "feed_title": "ReverentGeek",
+      "category": "personal blogs",
+      "feed_url": "https://reverentgeek.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=reverentgeek.com&sz=64"
     },
     {
       "id": "https://meiert.com/blog/december/",
