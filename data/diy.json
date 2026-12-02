@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-02T03:03:21.714760+00:00",
+  "updated": "2026-12-02T03:33:29.208662+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1431534",
+      "title": "Weather Dashboard Shows Off Satellite Data",
+      "published": "2026-12-02T03:00:33+00:00",
+      "author": "Zoe Skyforest",
+      "description": "Once upon a time, if you wanted to check out some satellite maps and learn about the weather, you’d switch on cable TV. These days, though, you can get the …read more",
+      "link": "https://hackaday.com/2026/12/01/weather-dashboard-shows-off-satellite-data/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/11/ESP32-Weather-Dashboard-with-Satellite-Maps-and-16-day-Weather-Forecast-0-11-screenshot.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/save-23-on-the-electric-hand-warmer-with-portable-pouch-and-beat-the-chill/",
       "title": "Save 23% on the Electric Hand Warmer with Portable Pouch and beat the chill",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1428799",
-      "title": "Serial: The Port That Won’t Die",
-      "published": "2026-11-18T18:00:31+00:00",
-      "author": "Al Williams",
-      "description": "Computers have changed quite a bit over the last 60 years. Good luck plugging in an old MFM disk into your modern computer. Plugging in a parallel printer is difficult, …read more",
-      "link": "https://hackaday.com/2026/11/18/serial-the-port-that-wont-die/",
-      "image": "https://hackaday.com/wp-content/uploads/2024/10/Teletype.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
