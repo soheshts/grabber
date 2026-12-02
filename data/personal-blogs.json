@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-02T09:04:17.886879+00:00",
-  "count": 440,
+  "updated": "2026-12-02T09:33:36.246713+00:00",
+  "count": 442,
   "summary": null,
   "items": [
+    {
+      "id": "https://csswizardry.com/2026/12/web-perf-wednesday-020-prebid-cuts-repeated-auction-work/",
+      "title": "Web-Perf Wednesday 020 – Prebid Cuts Repeated Auction Work",
+      "published": "2026-12-02T12:00:00+00:00",
+      "author": null,
+      "description": "Prebid 11.55 cuts repeated auction and configuration work, while Firefox prepares to stream request bodies without buffering them in full.",
+      "link": "https://csswizardry.com/2026/12/web-perf-wednesday-020-prebid-cuts-repeated-auction-work/",
+      "image": null,
+      "feed_name": "CSS Wizardry",
+      "feed_title": "CSS Wizardry",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/csswizardry",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=csswizardry.com&sz=64"
+    },
     {
       "id": "https://thomasrigby.com/posts/phone-scanning-and-huw-edwards/",
       "title": "Phone scanning and Huw Edwards",
@@ -59,6 +73,20 @@
       "category": "personal blogs",
       "feed_url": "https://www.amitmerchant.com/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.amitmerchant.com&sz=64"
+    },
+    {
+      "id": "https://hamatti.org/posts/im-not-your-sales-guy/",
+      "title": "I’m not your sales guy",
+      "published": "2026-12-02T00:00:00+00:00",
+      "author": "Juha-Matti Santala (juhis@hamatti.org)",
+      "description": "I love my hobbies and interests. I love talking about them with people who share those interests. There’s been a big shift in a lot of the communication that I’ve seen lately. LLM agents have increased the amount of pure spam in a way that seemingly takes time from spam filters to adapt so more of those than traditional spam gets through. Part of the shift is probably my grown audience and reach and part of it is likely the way social media has turned everything into a sales interaction. This p…",
+      "link": "https://hamatti.org/posts/im-not-your-sales-guy/",
+      "image": "https://hamatti.org/assets/img/posts/im-not-your-sales-guy/im-not-your-sales-guy-cover.png.webp",
+      "feed_name": "Juha-Matti Santala - Community Builder. Dreamer. Adventurer.",
+      "feed_title": "Juha-Matti Santala - Community Builder. Dreamer. Adventurer.",
+      "category": "personal blogs",
+      "feed_url": "https://hamatti.org/feed/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hamatti.org&sz=64"
     },
     {
       "id": "http://elizabethtai.com/?p=22126",
