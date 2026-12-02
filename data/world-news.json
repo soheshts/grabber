@@ -1,9 +1,79 @@
 {
   "category": "World News",
-  "updated": "2026-12-02T15:04:44.133681+00:00",
+  "updated": "2026-12-02T15:33:31.976133+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "108562327",
+      "title": "Private companies added 76,000 jobs in November, close to expectations",
+      "published": "2026-12-02T15:25:52+00:00",
+      "author": null,
+      "description": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
+      "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108368240-1790358261404-gettyimages-2297113215-jr_18872_a3mltyi2.jpeg?v=1790358312&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o#0",
+      "title": "Paraguay's ex-first lady arrested in wake of bank collapse",
+      "published": "2026-12-02T15:24:09+00:00",
+      "author": null,
+      "description": "Leticia Ocampos, wife of jailed former President Santiago Peña, is suspected of money laundering, which she denies.",
+      "link": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b31e/live/c76c66b0-ee5f-11f1-b48a-a788ca38e8ae.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+      "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+      "published": "2026-12-02T15:16:50+00:00",
+      "author": "Christina Goldbaum",
+      "description": "Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.",
+      "link": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-lebanon-hezbollah-01-tcgz/02int-lebanon-hezbollah-01-tcgz-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "108562051",
+      "title": "BlackRock unveils hybrid ETFs to expand access to private markets",
+      "published": "2026-12-02T15:07:06+00:00",
+      "author": null,
+      "description": "The firm is gearing up to launch three investing strategies on a new fund chassis, known as an exchange-traded interval fund.",
+      "link": "https://www.cnbc.com/2026/12/02/blackrock-exchange-traded-interval-fund.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108288267-1775594681733-gettyimages-2256485828-_75a7880_weihwrlu.jpeg?v=1796176048&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/australia/an-australian-entrepreneur-who-spent-a-period-homeless-after-being-kicked-out-at-17-built-an-seo-company-generating-around-20-million-a-year-he-now-helps-young-people-facing-homelessness/articleshow/136370305.cms",
+      "title": "Australian entrepreneur turns homelessness into a $20 million SEO company",
+      "published": "2026-12-02T15:00:00+00:00",
+      "author": "TOI World Desk",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-entrepreneur-who-spent-a-period-homeless-after-being-kicked-out-at-17-built-an-seo-company-generating-around-20-million-a-year-he-now-helps-young-people-facing-homelessness/articleshow/136370305.cms",
+      "image": "https://static.toiimg.com/photo/msid-136370464,imgsize-85311.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo#0",
       "title": "South Africa police investigate after 122 bodies found in Cape Town",
@@ -31,6 +101,20 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/us/iranian-shahed-drone-breached-defences-at-kuwait-outpost-killing-6-us-soldiers-army-inquiry/articleshow/136379463.cms",
+      "title": "Shahed drone breached defences at Kuwait outpost, killing 6 US soldiers: Army inquiry",
+      "published": "2026-12-02T14:53:06+00:00",
+      "author": "Karan Manral",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/world/us/iranian-shahed-drone-breached-defences-at-kuwait-outpost-killing-6-us-soldiers-army-inquiry/articleshow/136379463.cms",
+      "image": "https://static.toiimg.com/photo/msid-136380628,imgsize-139396.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
       "id": "108561508",
@@ -96,20 +180,6 @@
       "description": "Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.",
       "link": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
       "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-philippines-duterte-scene-01-czlw/02int-philippines-duterte-scene-01-czlw-mediumSquareAt3X-v2.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-      "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
-      "published": "2026-12-02T14:32:46+00:00",
-      "author": "Christina Goldbaum",
-      "description": "Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.",
-      "link": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-lebanon-hezbollah-01-tcgz/02int-lebanon-hezbollah-01-tcgz-mediumSquareAt3X.jpg",
       "feed_name": "NYT",
       "feed_title": "NYT > World News",
       "category": "World News",
@@ -241,20 +311,6 @@
       "category": "World News",
       "feed_url": "https://www.theguardian.com/world/rss",
       "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
-      "id": "108562327",
-      "title": "Private companies added 76,000 jobs in November, close to expectations",
-      "published": "2026-12-02T13:53:43+00:00",
-      "author": null,
-      "description": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
-      "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108368240-1790358261404-gettyimages-2297113215-jr_18872_a3mltyi2.jpeg?v=1790358312&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/a-montana-divorce-court-valued-a-family-home-at-440000-despite-a-later-broker-estimate-of-500000-the-states-supreme-court-has-reversed-the-property-division-and-ordered-the-financial-credits-reviewed/articleshow/136377080.cms",
@@ -594,6 +650,20 @@
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do#0",
+      "title": "China tested a new space-based weapon, Pentagon says",
+      "published": "2026-12-02T11:10:28+00:00",
+      "author": null,
+      "description": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+      "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do#1",
       "title": "China tested a new space-based weapon, Pentagon says",
       "published": "2026-12-02T11:10:28+00:00",
       "author": null,
@@ -1435,7 +1505,7 @@
     {
       "id": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
       "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
-      "published": "2026-12-02T05:11:23+00:00",
+      "published": "2026-12-02T05:11:24+00:00",
       "author": "David M. Halbfinger",
       "description": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.",
       "link": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
@@ -1683,20 +1753,6 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do#1",
-      "title": "China tested a new space-based weapon, Pentagon says",
-      "published": "2026-12-02T04:17:13+00:00",
-      "author": null,
-      "description": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
-      "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "108561455",
@@ -13947,62 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/israel-says-killed-2-terrorists-working-at-doctors-without-borders-clinic-in-gaza-12387281#publisher=newsstand",
-      "title": "Israel Says Killed 2 'Terrorists' Working At Doctors Without Borders Clinic In Gaza",
-      "published": "2026-11-28T02:57:11+00:00",
-      "author": null,
-      "description": "The men worked as security guards at the clinic in Gaza City, with the Israel Defense Forces (IDF) identifying one of them as a Hamas artillery cell commander.",
-      "link": "https://www.ndtv.com/world-news/israel-says-killed-2-terrorists-working-at-doctors-without-borders-clinic-in-gaza-12387281#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-11/eas5h7nfk_doctors-without-borders-gaza_625x300_28_November_26.jpeg",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/openai-vs-apple-chatgpt-maker-countersues-iphone-maker-for-stealing-trade-secrets/articleshow/136236893.cms",
-      "title": "OpenAI vs Apple: ChatGPT maker countersues iPhone maker for stealing trade secrets",
-      "published": "2026-11-28T02:44:15+00:00",
-      "author": "Pranjal Pandey",
-      "description": "OpenAI has countersued Apple, alleging that the tech giant stole trade secrets and restricted supplier access. This legal conflict stems from claims of employee poaching by Apple, which OpenAI vehemently denies. Apple initially filed a lawsuit against OpenAI and former employees regarding misappropriation of trade secrets. The legal battle coincides with growing competition over artificial intelligence products and proprietary technology.",
-      "link": "https://timesofindia.indiatimes.com/world/us/openai-vs-apple-chatgpt-maker-countersues-iphone-maker-for-stealing-trade-secrets/articleshow/136236893.cms",
-      "image": "https://static.toiimg.com/photo/msid-136236935,imgsize-37986.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.theguardian.com/australia-news/2026/nov/28/australias-east-coast-deluged-by-storms-as-roads-flood-and-damaging-winds-forecast-for-nsw-and-victoria",
-      "title": "Australia’s east coast deluged by storms as roads flood and damaging winds forecast for NSW and Victoria",
-      "published": "2026-11-28T02:39:28+00:00",
-      "author": "Australian Associated Press",
-      "description": "Severe weather and flood watch warnings are in place as a storm band moves from central Queensland through NSW to Victoria and Tasmania Get our breaking news email , free app or daily news podcast The final weekend of Australia’s wettest spring on record for an El Niño year is delivering a deluge of storms and heavy rain. Severe weather and flood watch warnings were in place across the eastern states as a weather band moves from central Queensland through New South Wales to Victoria and Tasmani…",
-      "link": "https://www.theguardian.com/australia-news/2026/nov/28/australias-east-coast-deluged-by-storms-as-roads-flood-and-damaging-winds-forecast-for-nsw-and-victoria",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/a-grandmother-in-arizona-sent-a-thanksgiving-invitation-to-the-wrong-number-in-2016-ten-years-later-she-and-the-stranger-who-joined-her-family-dinner-are-working-with-writers-on-a-movie-about-their-friendship/articleshow/136211872.cms",
-      "title": "She invited a stranger to Thanksgiving in 2016; now their friendship is becoming a movie",
-      "published": "2026-11-28T02:31:00+00:00",
-      "author": "TOI World Desk",
-      "description": "Arizona grandmother Wanda Dench and Jamal Hinton, whose friendship began after she accidentally sent him a Thanksgiving invitation in 2016, are celebrating 10 years of their unusual bond. The duo, who have continued their Thanksgiving tradition through personal losses and major life changes, are now working with Lifetime on a movie based on their story.",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-grandmother-in-arizona-sent-a-thanksgiving-invitation-to-the-wrong-number-in-2016-ten-years-later-she-and-the-stranger-who-joined-her-family-dinner-are-working-with-writers-on-a-movie-about-their-friendship/articleshow/136211872.cms",
-      "image": "https://static.toiimg.com/photo/msid-136212326,imgsize-121092.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }
