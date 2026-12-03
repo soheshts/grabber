@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-03T10:04:00.909975+00:00",
+  "updated": "2026-12-03T10:34:02.734398+00:00",
   "count": 436,
   "summary": null,
   "items": [
@@ -121,9 +121,23 @@
       "title": "Interesting links December 02 - Pull request denied",
       "published": "2026-12-02T10:30:00+00:00",
       "author": "Chris Heilmann",
-      "description": "Some interesting links for today - slopaganda, rotating sandwiches and CSS mixins",
+      "description": "Some interesting links for today - Ferry, Good Dog Contest and satellites above you",
       "link": "https://christianheilmann.com/2026/12/02/interesting-links-december-2/",
       "image": "https://christianheilmann.com/media/pull.jpg",
+      "feed_name": "Christian Heilmann",
+      "feed_title": "Christian Heilmann",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/chrisheilmann",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://christianheilmann.com/2026/12/03/interesting-links-december-3/",
+      "title": "Interesting links December 03 - Paddington Marginton",
+      "published": "2026-12-02T10:30:00+00:00",
+      "author": "Chris Heilmann",
+      "description": "Some interesting links for today - Skydream making of and a file viewer in the browser.",
+      "link": "https://christianheilmann.com/2026/12/03/interesting-links-december-3/",
+      "image": "https://christianheilmann.com/media/marginton.jpg",
       "feed_name": "Christian Heilmann",
       "feed_title": "Christian Heilmann",
       "category": "personal blogs",
@@ -325,6 +339,20 @@
       "category": "personal blogs",
       "feed_url": "https://www.joshwcomeau.com/rss.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.joshwcomeau.com&sz=64"
+    },
+    {
+      "id": "https://christianheilmann.com/2026/12/01/interesting-links-december-1/",
+      "title": "Interesting links December 01 - Cat Butts",
+      "published": "2026-12-01T10:30:00+00:00",
+      "author": "Chris Heilmann",
+      "description": "Some interesting links for today - slopaganda, rotating sandwiches and CSS mixins",
+      "link": "https://christianheilmann.com/2026/12/01/interesting-links-december-1/",
+      "image": "https://christianheilmann.com/media/catbutts.webp",
+      "feed_name": "Christian Heilmann",
+      "feed_title": "Christian Heilmann",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/chrisheilmann",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
     },
     {
       "id": "https://kilianvalkhof.com/?p=3550",
@@ -768,20 +796,6 @@
       "description": "The job of a developer relations person is not to sing the praise of your products, but to collect outside feedback and improve internal communication to make them better. Much like a journalist has to report the facts instead of advertisements.",
       "link": "https://christianheilmann.com/2026/11/29/devrel-is-more-journalism-than-marketing/",
       "image": "https://christianheilmann.com/media/typewriter.webp",
-      "feed_name": "Christian Heilmann",
-      "feed_title": "Christian Heilmann",
-      "category": "personal blogs",
-      "feed_url": "http://feeds.feedburner.com/chrisheilmann",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
-    },
-    {
-      "id": "https://christianheilmann.com/2026/12/01/interesting-links-december-1/",
-      "title": "Interesting links December 01 - Cat Butts",
-      "published": "2026-11-29T10:30:00+00:00",
-      "author": "Chris Heilmann",
-      "description": "Some interesting links for today - slopaganda, rotating sandwiches and CSS mixins",
-      "link": "https://christianheilmann.com/2026/12/01/interesting-links-december-1/",
-      "image": "https://christianheilmann.com/media/catbutts.webp",
       "feed_name": "Christian Heilmann",
       "feed_title": "Christian Heilmann",
       "category": "personal blogs",
@@ -5379,20 +5393,6 @@
       "category": "personal blogs",
       "feed_url": "http://www.effortmark.co.uk/feed/",
       "feed_icon": "https://www.effortmark.co.uk/wp-content/uploads/2019/04/cropped-Effortmark-Logo-Favicon-32x32.jpg"
-    },
-    {
-      "id": "https://www.trovster.com/475",
-      "title": "A Trip to London",
-      "published": "2026-11-03T10:30:00+00:00",
-      "author": "Trevor Morris",
-      "description": "This is a review of the places I visited in London during the Autumn half-term, featuring plenty of photos and a lovely map.",
-      "link": "https://www.trovster.com/blog/2026/11/a-trip-to-london",
-      "image": "https://www.trovster.com/images/photos/general/52YJ1SO5PSYWRdCtMUhTNPlqfbAvefqfNv4ZR56w.jpg",
-      "feed_name": "code.blog",
-      "feed_title": "Trevor Morris’ latest blog posts",
-      "category": "personal blogs",
-      "feed_url": "https://codeblog.trovster.com/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.trovster.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
