@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-03T13:33:36.186231+00:00",
-  "count": 437,
+  "updated": "2026-12-03T14:03:52.874447+00:00",
+  "count": 435,
   "summary": null,
   "items": [
     {
@@ -17,6 +17,20 @@
       "category": "personal blogs",
       "feed_url": "http://www.bennadel.com/index.cfm?dax=blog.rss&lst_tag_id=14,16,3,5,9,6,7,13,18,20,10,15",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.bennadel.com&sz=64"
+    },
+    {
+      "id": "https://rachelandrew.co.uk/?p=3971",
+      "title": "Leaving Google",
+      "published": "2026-12-03T13:57:21+00:00",
+      "author": "rachelandrew",
+      "description": "As of today, I’m no longer part of the Chrome team. Yesterday I handed in my badge and laptop and left Google. I’ve had an amazing five years as a Googler. When I agreed to interview for a role in Chrome DevRel, I was enticed by the possibility of working on the project that became ... Leaving Google",
+      "link": "https://rachelandrew.co.uk/archives/2026/12/03/leaving-google/",
+      "image": "https://rachelandrew.co.uk/wp-content/uploads/2026/12/lastday-1024x769.jpg",
+      "feed_name": "Rachel Andrew",
+      "feed_title": "Rachel Andrew",
+      "category": "personal blogs",
+      "feed_url": "http://www.rachelandrew.co.uk/feed/",
+      "feed_icon": "https://rachelandrew.co.uk/wp-content/uploads/2022/07/favicon1.png"
     },
     {
       "id": "https://shkspr.mobi/blog/?p=78012",
@@ -5365,48 +5379,6 @@
       "category": "personal blogs",
       "feed_url": "https://www.citationneeded.news/rss/",
       "feed_icon": "https://www.citationneeded.news/favicon.png"
-    },
-    {
-      "id": "https://www.lukew.com/ff/entry.asp?2170",
-      "title": "Design Feedback for AI Agents",
-      "published": "2026-11-03T14:00:00+00:00",
-      "author": "Luke Wroblewski",
-      "description": "No plan survives contact with the battlefield and no design system survives contact with the product. Products are full of variants and combinations most design systems don't account for. So when AI agents are the ones applying design systems to production code, how does this real world battle hardening happen? In Design systems for AI agents , I outlined the techniques we use to ensure coding agents make use of design specifications and components each time they make changes or create new feat…",
-      "link": "https://www.lukew.com/ff/2170/design-feedback-for-ai-agents",
-      "image": "http://static.lukew.com/intent_designsystem_agents.png",
-      "feed_name": "LukeW | Digital Product Design + Strategy",
-      "feed_title": "LukeW | Digital Product Design + Strategy",
-      "category": "personal blogs",
-      "feed_url": "http://feeds.feedburner.com/FunctioningForm",
-      "feed_icon": "https://static.lukew.com/lukew_space.png"
-    },
-    {
-      "id": "http://finley.im/2026/11/03/by-it-i-see-everything-else/",
-      "title": "By It I See Everything Else",
-      "published": "2026-11-03T14:00:00+00:00",
-      "author": null,
-      "description": "I believe in Christianity as I believe that the Sun has risen, not only because I see it but because by it I see everything else. C.S. Lewis, \"Is Theology Poetry?\" (Oxford Socratic Club, 1944; in The Weight of Glory) The lens by which we see everything. All of Christ in all of life. Our faith is not just a part of our life, but the whole. For with you is the fountain of life; in your light do we see light. Psalm 36:9 ESV",
-      "link": "http://finley.im/2026/11/03/by-it-i-see-everything-else/",
-      "image": "https://finley.im/open-graph/2026/11/03/by-it-i-see-everything-else.png",
-      "feed_name": "Finley, I am.",
-      "feed_title": "Finley, I am.",
-      "category": "personal blogs",
-      "feed_url": "https://finley.im/rss.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=finley.im&sz=64"
-    },
-    {
-      "id": "https://daverupert.com/2026/11/write-mo/",
-      "title": "Write mo'",
-      "published": "2026-11-03T13:34:00+00:00",
-      "author": null,
-      "description": "I decided not to do #NaNoWriMo this year. Part of that is because I’ve never done it. Never even attempted it. Don’t even want to. Writing a novel is a life goal of mine, but cramming it all into one month isn’t for me. November is impossibly busy. But I do think it would be cool to have a big excuse for avoiding all those obligations. “Dave, come to this holiday party!” “Sorry, I’m writing a novel.” “Dave, come work at the school’s fall carnival!” “Sorry, I’m writing a novel.” “Dave, pay atten…",
-      "link": "https://daverupert.com/2026/11/write-mo/",
-      "image": "https://cdn.daverupert.com/posts/2026/nine-billion-names-of-god.webp",
-      "feed_name": "Dave Rupert",
-      "feed_title": "daverupert.com",
-      "category": "personal blogs",
-      "feed_url": "https://daverupert.com/atom.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=daverupert.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
