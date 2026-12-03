@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-03T12:33:34.460222+00:00",
-  "count": 436,
+  "updated": "2026-12-03T13:33:36.186231+00:00",
+  "count": 437,
   "summary": null,
   "items": [
     {
@@ -17,6 +17,34 @@
       "category": "personal blogs",
       "feed_url": "http://www.bennadel.com/index.cfm?dax=blog.rss&lst_tag_id=14,16,3,5,9,6,7,13,18,20,10,15",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.bennadel.com&sz=64"
+    },
+    {
+      "id": "https://shkspr.mobi/blog/?p=78012",
+      "title": "The Internet of Letterboxes - ZG-102ZM review ★★★☆☆",
+      "published": "2026-12-03T12:34:08+00:00",
+      "author": "Terence Eden",
+      "description": "My quest to review every ultra-cheap Zigbee device continues! Wouldn't you like to know when a courier puts a letter or package through your letterbox? Of course you would! This is the Hobeian ZG-102ZM - a vibration sensor which works with HomeAssistant. It costs around £3. It's small and unobtrusively designed. Barely bigger than the two AAA batteries which slip into it. It comes with a …",
+      "link": "https://shkspr.mobi/blog/2026/12/the-internet-of-letterboxes-zg-102zm-review/",
+      "image": "https://shkspr.mobi/blog/wp-content/uploads/2026/11/ZG-102ZM.avif",
+      "feed_name": "Terence Eden’s Blog",
+      "feed_title": "Terence Eden’s Blog",
+      "category": "personal blogs",
+      "feed_url": "https://shkspr.mobi/blog/feed/atom/",
+      "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
+    },
+    {
+      "id": "https://alvaromontoro.com/blog/68118/system-colors-in-css",
+      "title": "System Colors in CSS",
+      "published": "2026-12-03T06:22:47+00:00",
+      "author": "Alvaro Montoro",
+      "description": "Almost seven years ago, I wrote a series of articles about the different ways of writing colors in CSS. One of them covered named colors and, among other things, took a close look at system colors. A lot has evolved since then. So, it felt like a good time to revisit these keywords and see what values modern browsers actually return, and how their implementations compare.",
+      "link": "https://alvaromontoro.com/blog/68118/system-colors-in-css",
+      "image": "https://alvaromontoro.com/images/blog/system2026-0.webp",
+      "feed_name": "Alvaro Montoro's website",
+      "feed_title": "Alvaro Montoro's website",
+      "category": "personal blogs",
+      "feed_url": "https://alvaromontoro.com/feed.rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=alvaromontoro.com&sz=64"
     },
     {
       "id": "https://jeffbridgforth.com/?p=12760",
@@ -5379,20 +5407,6 @@
       "category": "personal blogs",
       "feed_url": "https://daverupert.com/atom.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=daverupert.com&sz=64"
-    },
-    {
-      "id": "https://shkspr.mobi/blog/?p=73536",
-      "title": "Just a little AI resistance, as a treat",
-      "published": "2026-11-03T12:34:31+00:00",
-      "author": "Terence Eden",
-      "description": "At the recent EMFCamp, I bumped in to Professor Kate Devlin who was talking a little about the AI Resist List. I think one of the useful things we can do is loudly complain about shitty uses of AI. Here's an example. As mentioned in a previous post, I'm contacting companies which send malformed calendar invites. One of the organisation I contacted was the British online supermarket Ocado. They…",
-      "link": "https://shkspr.mobi/blog/2026/11/just-a-little-ai-resistance-as-a-treat/",
-      "image": "https://shkspr.mobi/blog/wp-content/themes/edent-wordpress-theme/info/okgo.php?ID=73536&HTTP_REFERER=Atom",
-      "feed_name": "Terence Eden’s Blog",
-      "feed_title": "Terence Eden’s Blog",
-      "category": "personal blogs",
-      "feed_url": "https://shkspr.mobi/blog/feed/atom/",
-      "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
