@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-03T16:03:58.292810+00:00",
-  "count": 435,
+  "updated": "2026-12-03T16:33:34.525205+00:00",
+  "count": 436,
   "summary": null,
   "items": [
     {
@@ -87,6 +87,20 @@
       "category": "personal blogs",
       "feed_url": "http://jeffbridgforth.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=jeffbridgforth.com&sz=64"
+    },
+    {
+      "id": "https://meiert.com/blog/optimization-measures-40/",
+      "title": "Website Optimization Measures, Part XL",
+      "published": "2026-12-02T23:00:00+00:00",
+      "author": null,
+      "description": "From website versioning to viewport metadata to indexing matters to dark mode to testing to GitHub workflows to CDN settings to WOFF to redirects.",
+      "link": "https://meiert.com/blog/optimization-measures-40/",
+      "image": "https://d3rdtowr0c5lpf.cloudfront.net/media/social.png",
+      "feed_name": "Blog (Web Development, Mostly) · Jens Oliver Meiert",
+      "feed_title": "Jens Oliver Meiert · Code Optimization, Digital Defense, Models of Reality",
+      "category": "personal blogs",
+      "feed_url": "https://meiert.com/en/feed/",
+      "feed_icon": "https://meiert.com/media/social.png"
     },
     {
       "id": "https://chriscoyier.net/?p=30012",
