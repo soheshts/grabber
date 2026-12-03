@@ -1,7 +1,7 @@
 {
   "category": "funny",
-  "updated": "2026-12-03T04:04:26.643246+00:00",
-  "count": 817,
+  "updated": "2026-12-03T04:33:11.023475+00:00",
+  "count": 818,
   "summary": null,
   "items": [
     {
@@ -451,6 +451,20 @@
       "category": "funny",
       "feed_url": "http://syndication.thedailywtf.com/TheDailyWtf",
       "feed_icon": "https://www.google.com/s2/favicons?domain=thedailywtf.com&sz=64"
+    },
+    {
+      "id": "https://xkcd.com/3332/",
+      "title": "Dark Water",
+      "published": "2026-12-02T05:00:00+00:00",
+      "author": null,
+      "description": "",
+      "link": "https://xkcd.com/3332/",
+      "image": "https://imgs.xkcd.com/comics/dark_water.png",
+      "feed_name": "xkcd.com",
+      "feed_title": "xkcd.com",
+      "category": "funny",
+      "feed_url": "https://xkcd.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=xkcd.com&sz=64"
     },
     {
       "id": "https://cheezburger.com/47554053/customer-wants-to-know-if-he-was-wrong-for-cutting-a-massive-line-of-people-waiting-to-buy-a",
