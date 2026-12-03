@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-03T12:04:37.850330+00:00",
-  "count": 435,
+  "updated": "2026-12-03T12:33:34.460222+00:00",
+  "count": 436,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bennadel.com/blog/4939-dump4csp-a-coldfusion-dump-compatible-with-my-content-security-policy.htm",
+      "title": "Dump4CSP: A ColdFusion Dump Compatible With My Content Security Policy",
+      "published": "2026-12-03T17:21:48+00:00",
+      "author": null,
+      "description": "Ben Nadel shares Dump4CSP - a version of the CFDump implementation that's compatible with his Content Security Policy (CSP); and is easier to customize....",
+      "link": "https://www.bennadel.com/blog/4939-dump4csp-a-coldfusion-dump-compatible-with-my-content-security-policy.htm",
+      "image": "https://bennadel-cdn.com/resources/uploads/2026/dump4csp-coldfusion-demo@2x.png",
+      "feed_name": "Ben Nadel",
+      "feed_title": "Ben Nadel's Web Development and User Experience Feed @ BenNadel.com",
+      "category": "personal blogs",
+      "feed_url": "http://www.bennadel.com/index.cfm?dax=blog.rss&lst_tag_id=14,16,3,5,9,6,7,13,18,20,10,15",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.bennadel.com&sz=64"
+    },
     {
       "id": "https://jeffbridgforth.com/?p=12760",
       "title": "Weeknotes 26:48",
