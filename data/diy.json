@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-03T10:34:02.734398+00:00",
+  "updated": "2026-12-03T11:03:56.283673+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/i-coded-a-shoot-em-up-game-from-code-the-classics/",
+      "title": "I coded my own Centipede on a Raspberry Pi with a book, and it reignited my love of coding",
+      "published": "2026-12-03T11:00:16+00:00",
+      "author": "David J. Buck",
+      "description": "A few hours of coding added a rapid-fire boost, a custom tank sprite, and a renewed itch to keep learning Python.",
+      "link": "https://www.howtogeek.com/i-coded-a-shoot-em-up-game-from-code-the-classics/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/code-the-classics-fi.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/microsoft-new-update-could-make-pc-games-smaller-to-download-and-install/",
+      "title": "Microsoft new update could make PC games smaller to download and install",
+      "published": "2026-12-03T10:58:09+00:00",
+      "author": "Hamed Paydarfar",
+      "description": "Developers can rework texture packs with Zstd and conditioning tools to shave huge chunks off modern game installs.",
+      "link": "https://www.makeuseof.com/microsoft-new-update-could-make-pc-games-smaller-to-download-and-install/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/07/home-office-desk-setup-with-three-monitors-glowing-in-a-dark-room.jpeg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
     {
       "id": "https://ikeahackers.net/?p=108714",
       "title": "IKEA’s New ALPTALL Collection Raises Awareness of Endangered Species",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/hbo-max-shows-to-watch-this-weekend-november-20/",
-      "title": "3 critically-acclaimed HBO Max shows to binge this weekend (November 20-22)",
-      "published": "2026-11-19T19:00:16+00:00",
-      "author": "Dan Girolamo",
-      "description": "A political thriller, a period piece, and a legal drama are the ideal shows to stream over the weekend.",
-      "link": "https://www.howtogeek.com/hbo-max-shows-to-watch-this-weekend-november-20/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/hbo-max-logo-over-abstract-purple-and-orange-curved-shapes-on-a-dark-background.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/openai-phone-foxconn-fih-assembly/",
-      "title": "OpenAI's first phone may be built by Foxconn, the company behind iPhones",
-      "published": "2026-11-19T18:47:03+00:00",
-      "author": "Anvinraj Valiyathara",
-      "description": "OpenAI's phone plans just got more real",
-      "link": "https://www.makeuseof.com/openai-phone-foxconn-fih-assembly/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/02/chatgpt-android-1.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
