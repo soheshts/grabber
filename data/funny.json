@@ -1,7 +1,7 @@
 {
   "category": "funny",
-  "updated": "2026-12-03T06:03:48.063467+00:00",
-  "count": 818,
+  "updated": "2026-12-03T06:33:26.753345+00:00",
+  "count": 817,
   "summary": null,
   "items": [
     {
@@ -11441,20 +11441,6 @@
       "category": "funny",
       "feed_url": "http://feeds.feedburner.com/icanhascheezburger",
       "feed_icon": "https://i.chzbgr.com/s/unversioned/images/logos/IcanHas_logo_ol.png"
-    },
-    {
-      "id": "https://thedailywtf.com/articles/death-of-the-auth-er",
-      "title": "CodeSOD: Death of the Auth-Er",
-      "published": "2026-11-03T06:30:00+00:00",
-      "author": "Remy Porter",
-      "description": "When writing Perl, it's not unusual to want to die . The die function ends your Perl program with an error string, and you'll often see code like: die \"My error\" unless $i > 5 or die \"Other error\" if check() , because Perl just loves the backwards conditionals. What's even more fun with die is how it behaves with eval blocks , so it doesn't always kill your program, sometimes it is how you pass error strings back out of sections of your program. And poor Bobby has inherited some Perl that just…",
-      "link": "https://thedailywtf.com/articles/death-of-the-auth-er",
-      "image": "https://thedailywtf.com/images/inedo/buildmaster-icon.png",
-      "feed_name": "The Daily WTF",
-      "feed_title": "The Daily WTF",
-      "category": "funny",
-      "feed_url": "http://syndication.thedailywtf.com/TheDailyWtf",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thedailywtf.com&sz=64"
     }
   ]
 }
