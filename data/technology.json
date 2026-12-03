@@ -1,9 +1,23 @@
 {
   "category": "technology",
-  "updated": "2026-12-03T07:04:38.422190+00:00",
+  "updated": "2026-12-03T07:34:25.359968+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://news.slashdot.org/story/26/12/03/059258/worlds-largest-wildlife-crossing-opens-in-california?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "title": "World's Largest Wildlife Crossing Opens In California",
+      "published": "2026-12-03T07:00:00+00:00",
+      "author": "BeauHD",
+      "description": "The world's largest wildlife crossing officially opened Wednesday in Agoura Hills, California, providing animals with safe passage over a stretch of U.S. Highway 101 traveled by roughly 300,000 vehicles daily. The $114 million Wallis Annenberg Wildlife Crossing spans 380 meters (1,247 feet) across two roads and aims to protect threatened mountain lions from vehicle collisions and genetic isolation that could lead to local extinction. Motion-sensitive cameras had already captured coyotes using t…",
+      "link": "https://news.slashdot.org/story/26/12/03/059258/worlds-largest-wildlife-crossing-opens-in-california?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+      "feed_name": "Slashdot",
+      "feed_title": "Slashdot",
+      "category": "technology",
+      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
+    },
     {
       "id": "03plV5V5GKtgBZSq3Jjarcg",
       "title": "Hurdle hints and answers for December 3, 2026",
@@ -2652,7 +2666,7 @@
     },
     {
       "id": "https://stratechery.com/?p=21489",
-      "title": "AWS re:Invent, Structural Security, Containing Agents",
+      "title": "AWS re:Invent, Structural Security, Ergo",
       "published": "2026-12-02T11:00:00+00:00",
       "author": "Ben Thompson",
       "description": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
@@ -13989,20 +14003,6 @@
       "category": "technology",
       "feed_url": "https://www.engadget.com/rss.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
-    },
-    {
-      "id": "https://www.theverge.com/?p=1045337",
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "published": "2026-11-28T18:54:58+00:00",
-      "author": "Terrence O’Brien",
-      "description": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
-      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "feed_name": "The Verge -  All Posts",
-      "feed_title": "The Verge",
-      "category": "technology",
-      "feed_url": "https://www.theverge.com/rss/index.xml",
-      "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
     }
   ]
 }
