@@ -1,9 +1,23 @@
 {
   "category": "travel",
-  "updated": "2026-12-03T03:03:52.026212+00:00",
+  "updated": "2026-12-03T03:34:17.760403+00:00",
   "count": 188,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2026/11/27/t-magazine/medellin-colombia-hotels-restaurants.html",
+      "title": "A Local’s Guide to Medellín, Colombia: Where to Eat, Sleep and Tango in the City",
+      "published": "2026-12-03T03:24:07+00:00",
+      "author": "Kate Maxwell",
+      "description": "A guide to Medellín, Colombia, where nature and design take center stage.",
+      "link": "https://www.nytimes.com/2026/11/27/t-magazine/medellin-colombia-hotels-restaurants.html",
+      "image": null,
+      "feed_name": "NYT > Travel",
+      "feed_title": "NYT > Travel",
+      "category": "travel",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Travel.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "https://www.atlasobscura.com/places/yates-mill",
       "title": "Yates Mill in Raleigh, North Carolina",
@@ -451,20 +465,6 @@
       "category": "travel",
       "feed_url": "https://www.theguardian.com/uk/travel/rss",
       "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/11/27/t-magazine/medellin-colombia-hotels-restaurants.html",
-      "title": "A Local’s Guide to Medellín, Colombia: Where to Eat, Sleep and Tango in the City",
-      "published": "2026-11-27T15:45:17+00:00",
-      "author": "Kate Maxwell",
-      "description": "A guide to Medellín, Colombia, where nature and design take center stage.",
-      "link": "https://www.nytimes.com/2026/11/27/t-magazine/medellin-colombia-hotels-restaurants.html",
-      "image": null,
-      "feed_name": "NYT > Travel",
-      "feed_title": "NYT > Travel",
-      "category": "travel",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Travel.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.nytimes.com/2026/11/27/travel/48-hours-tokyo-layover.html",
