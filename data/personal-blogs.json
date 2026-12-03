@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-03T18:03:53.757237+00:00",
-  "count": 437,
+  "updated": "2026-12-03T18:34:09.849173+00:00",
+  "count": 438,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bennadel.com/blog/4941-an-iscomponent-decision-function-in-coldfusion.htm",
+      "title": "An isComponent() Decision Function In ColdFusion",
+      "published": "2026-12-03T23:09:54+00:00",
+      "author": null,
+      "description": "Ben Nadel shares his polyfill for the isComponent() decision function which can determine if a value is a ColdFusion component....",
+      "link": "https://www.bennadel.com/blog/4941-an-iscomponent-decision-function-in-coldfusion.htm",
+      "image": "https://bennadel-cdn.com/resources/uploads/2026/is-component-decision-function-coldfusion@2x.png",
+      "feed_name": "Ben Nadel",
+      "feed_title": "Ben Nadel's Web Development and User Experience Feed @ BenNadel.com",
+      "category": "personal blogs",
+      "feed_url": "http://www.bennadel.com/index.cfm?dax=blog.rss&lst_tag_id=14,16,3,5,9,6,7,13,18,20,10,15",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.bennadel.com&sz=64"
+    },
     {
       "id": "https://www.bennadel.com/blog/4940-caution-cfdump-doesnt-encode-cdata-output-in-xml-cfdump-in-adobe-coldfusion-2025.htm",
       "title": "Caution: CFDump Doesn't Encode CDATA Output In XML CFDump In Adobe ColdFusion 2025",
