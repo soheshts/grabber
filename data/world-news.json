@@ -1,9 +1,65 @@
 {
   "category": "World News",
-  "updated": "2026-12-04T10:03:50.303681+00:00",
+  "updated": "2026-12-04T10:33:34.826853+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "108564329",
+      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "published": "2026-12-04T10:30:12+00:00",
+      "author": null,
+      "description": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
+      "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108260298-1777376883274-108260298-1770055713191-gettyimages-2255992809-boivin-notitle260116_npFWg.jpg?v=1779296408&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/uk/two-buyers-purchased-former-fishermens-cottages-in-a-norfolk-seaside-village-for-60000-and-145000-months-apart-both-were-later-warned-their-homes-could-fall-into-the-sea-due-to-coastal-erosion/articleshow/136448529.cms",
+      "title": "Norfolk cottage buyers face losing £60,000 and £145,000 homes to coastal erosion",
+      "published": "2026-12-04T10:20:00+00:00",
+      "author": "TOI World Desk",
+      "description": "Nathan Weissbraun and Lynn Sweet recently purchased charming cottages in Newport, Norfolk, only to face alarming erosion warnings. The Great Yarmouth Borough Council has urged them to evacuate their homes forthwith due to imminent collapse risks into the sea. Weissbraun's three-bedroom residence cost £60,000, while Sweet's was priced at £145,000. This unfortunate situation underscores the pressing issue of coastal erosion threatening homeowners in the area.",
+      "link": "https://timesofindia.indiatimes.com/world/uk/two-buyers-purchased-former-fishermens-cottages-in-a-norfolk-seaside-village-for-60000-and-145000-months-apart-both-were-later-warned-their-homes-could-fall-into-the-sea-due-to-coastal-erosion/articleshow/136448529.cms",
+      "image": "https://static.toiimg.com/photo/msid-136448596,imgsize-1754763.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/china/tibetan-school-founded-by-detained-buddhist-monk-permanently-closed-in-china/articleshow/136448754.cms",
+      "title": "School Closure: Chinese authorities repurpose Tibetan school; founder's whereabouts remain unknown",
+      "published": "2026-12-04T10:05:57+00:00",
+      "author": "Mahima Sharma",
+      "description": "In a significant shift, Chinese authorities have closed the Dorje Ten ethnic vocational school founded by Choktrul Dorje Ten Rinpoche, transitioning it to the Unity Township and Village Development Comprehensive Practical Cooperation Service Centre. After the founder's detention in December 2025, classes were halted, sending students home. Established in 2007, this school was crucial for imparting Tibetan language and culture, marking a loss for the local community.",
+      "link": "https://timesofindia.indiatimes.com/world/china/tibetan-school-founded-by-detained-buddhist-monk-permanently-closed-in-china/articleshow/136448754.cms",
+      "image": "https://static.toiimg.com/photo/msid-136448876,imgsize-29928.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
+      "title": "El Niño Drives Peru’s Anchovies Out of Reach",
+      "published": "2026-12-04T10:02:55+00:00",
+      "author": "David Gelles",
+      "description": "El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.",
+      "link": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
+      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/00CLI-ANCHOVIES-GONE-01-hckf/00CLI-ANCHOVIES-GONE-01-hckf-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/chinese-immigrant-left-brain-dead-after-teenagers-attack-him-at-brooklyn-subway-station-both-charged-video/articleshow/136448511.cms",
       "title": "Chinese immigrant left brain dead after teenagers attack him At Brooklyn subway station; both charged - video",
@@ -73,20 +129,6 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "108564329",
-      "title": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-      "published": "2026-12-04T09:32:06+00:00",
-      "author": null,
-      "description": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
-      "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108260298-1777376883274-108260298-1770055713191-gettyimages-2255992809-boivin-notitle260116_npFWg.jpg?v=1779296408&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
@@ -1551,7 +1593,7 @@
       "author": null,
       "description": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
       "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13f2/live/8c8ff0b0-ef7d-11f1-9a02-21b7fa3f7630.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f82/live/18b24860-efcc-11f1-99b6-a35a62fa4264.jpg",
       "feed_name": "BBC News - World",
       "feed_title": "BBC News",
       "category": "World News",
@@ -13961,48 +14003,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo#0",
-      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-      "published": "2026-11-30T15:46:43+00:00",
-      "author": null,
-      "description": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
-      "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/rest-of-world/sydney-mother-blames-liquid-chlorophyll-drink-for-her-high-blood-alcohol-reading-after-car-crash-a-bottle-of-vodka-was-found-in-her-handbag/articleshow/136301074.cms",
-      "title": "Sydney mother blames liquid chlorophyll drink for her high blood alcohol reading after car crash, a bottle of vodka was found in her handbag",
-      "published": "2026-11-30T15:45:17+00:00",
-      "author": "Poulomi Ghosh",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/sydney-mother-blames-liquid-chlorophyll-drink-for-her-high-blood-alcohol-reading-after-car-crash-a-bottle-of-vodka-was-found-in-her-handbag/articleshow/136301074.cms",
-      "image": "https://static.toiimg.com/photo/msid-136301245,imgsize-30320.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o#0",
-      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-      "published": "2026-11-30T15:42:06+00:00",
-      "author": null,
-      "description": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e02e/live/cfe9fdc0-eccf-11f1-9bde-a990e3a760d4.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     }
   ]
 }
