@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-04T06:34:20.352844+00:00",
+  "updated": "2026-12-04T07:04:15.190921+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o#1",
+      "title": "Dolphin sightings off west coast of Scotland reach record levels",
+      "published": "2026-12-04T06:37:32+00:00",
+      "author": null,
+      "description": "Sightings of common dolphins in Scotland are 80 times higher than when monitoring began in 2003.",
+      "link": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4985/live/4cab60f0-ef2e-11f1-be88-69bb4f9f977b.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro#0",
       "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://www.nature.com/nature.rss",
       "feed_icon": "https://www.google.com/s2/favicons?domain=feeds.nature.com&sz=64"
-    },
-    {
-      "id": "news714753002",
-      "title": "Local protein supply chain keeps nerve cells' mitochondria in check",
-      "published": "2026-11-24T23:40:04+00:00",
-      "author": null,
-      "description": "Some tracers used in hospital scans to check what is happening inside a patient's body are so short-lived they must be made on demand on site or rushed in by courier. A new study led by Angelika Harbauer's group at the Max Planck Institute for Biological Intelligence shows that nerve cells use similar strategies to deliver a protein that checks for damage in their mitochondria, the tiny structures that supply energy, balance calcium levels and perform other vital tasks.",
-      "link": "https://phys.org/news/2026-11-local-protein-chain-nerve-cells.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/express-delivery-local.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
     }
   ]
 }
