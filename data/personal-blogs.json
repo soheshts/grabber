@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-04T11:33:35.216555+00:00",
+  "updated": "2026-12-04T12:03:53.445871+00:00",
   "count": 438,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.trovster.com/482",
+      "title": "Spotify Wrapped: My Own Stories",
+      "published": "2026-12-04T10:30:00+00:00",
+      "author": "Trevor Morris",
+      "description": "I love the statistics and presentation of Spotify Wrapped, so for 2026, I've created my own stories for music, movies and activities, using the data I've collected over the past 20 years.",
+      "link": "https://www.trovster.com/blog/2026/12/spotify-wrapped-my-own-stories",
+      "image": "https://www.trovster.com/images/photos/notes/3d1c5221-45d2-42a3-9e51-6ace7df27622.jpg",
+      "feed_name": "code.blog",
+      "feed_title": "Trevor Morris’ latest blog posts",
+      "category": "personal blogs",
+      "feed_url": "https://codeblog.trovster.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.trovster.com&sz=64"
+    },
     {
       "id": "https://rknight.me/blog/weeknote-2029/",
       "title": "Weeknote #2029",
@@ -5407,20 +5421,6 @@
       "category": "personal blogs",
       "feed_url": "https://shkspr.mobi/blog/feed/atom/",
       "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
-    },
-    {
-      "id": "https://csswizardry.com/2026/11/web-perf-wednesday-016-lighthouse-13-6-can-lift-scores-without-a-faster-site/",
-      "title": "Web-Perf Wednesday 016 – Lighthouse 13.6 Can Lift Scores Without a Faster Site",
-      "published": "2026-11-04T12:00:00+00:00",
-      "author": null,
-      "description": "Lighthouse 13.6 changes simulated FCP and LCP, so PageSpeed Insights scores can improve even when the page itself has not changed.",
-      "link": "https://csswizardry.com/2026/11/web-perf-wednesday-016-lighthouse-13-6-can-lift-scores-without-a-faster-site/",
-      "image": null,
-      "feed_name": "CSS Wizardry",
-      "feed_title": "CSS Wizardry",
-      "category": "personal blogs",
-      "feed_url": "http://feeds.feedburner.com/csswizardry",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=csswizardry.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
