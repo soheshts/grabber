@@ -1,9 +1,37 @@
 {
   "category": "science",
-  "updated": "2026-12-04T15:04:13.895398+00:00",
+  "updated": "2026-12-04T15:33:33.501188+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "news715591882",
+      "title": "Q&A: Researchers propose two-tier system for AI-era peer review",
+      "published": "2026-12-04T15:20:12+00:00",
+      "author": null,
+      "description": "Research studies are published in scholarly journals only after they are deemed original, legitimate and trustworthy by external experts—also known as peer reviewers. The peer review process provides quality control that ensures the reliability of published findings.",
+      "link": "https://phys.org/news/2026-12-qa-tier-ai-era-peer.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ai-era-peer-review.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
+    {
+      "id": "news715597563",
+      "title": "How do mathematicians verify a proof? Developments in AI are disrupting a centuries‑old process",
+      "published": "2026-12-04T15:20:08+00:00",
+      "author": null,
+      "description": "For over a decade, mathematician Alessandro Masullo had been consumed with proving a generalization of the Riemann hypothesis, a famous math problem. For months, he and his former doctoral adviser, Brian Conrad, had been scrutinizing Masullo's proposed proof. For such a high-profile problem, they wanted to make sure they had done all the double-checking they could. They anticipated another year of work before making it public.",
+      "link": "https://phys.org/news/2026-12-mathematicians-proof-ai-disrupting-centuriesold.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/mathematicians.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
     {
       "id": "news715590748",
       "title": "How working toward climate goals might affect housing affordability",
@@ -13975,34 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/11/261125045256.htm",
-      "title": "A tiny injectable sensor could change how millions of people monitor blood sugar",
-      "published": "2026-11-25T09:52:56+00:00",
-      "author": null,
-      "description": "Texas A&M researchers have discovered a way to dramatically reduce the cost of a key component in an experimental injectable glucose sensor without sacrificing performance. The technology uses fluorescent light to measure glucose levels from beneath the skin.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261125045256.htm",
-      "image": "https://www.sciencedaily.com/images/1920/injectable-glucose-sensor.webp",
-      "feed_name": "Latest Science News -- ScienceDaily",
-      "feed_title": "Latest Science News -- ScienceDaily",
-      "category": "science",
-      "feed_url": "https://www.sciencedaily.com/rss/all.xml",
-      "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/c3702x9ejk5ro#2",
-      "title": "Why China has sent Pakistan's first astronaut into space",
-      "published": "2026-11-25T09:37:29+00:00",
-      "author": null,
-      "description": "China launched its Shenzhou-24 space mission on Wednesday carrying three astronauts to its Tiangong space station, including Pakistan's Muhammad Zeeshan Ali, the first foreigner to join a Chinese crewed space mission.",
-      "link": "https://www.bbc.co.uk/news/videos/c3702x9ejk5ro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/755a/live/53dbc310-e8b2-11f1-99a1-253766e7ad8b.jpg",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
-      "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     }
   ]
 }

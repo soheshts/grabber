@@ -1,9 +1,65 @@
 {
   "category": "World News",
-  "updated": "2026-12-04T15:04:13.895398+00:00",
+  "updated": "2026-12-04T15:33:33.501188+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "108564487",
+      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "published": "2026-12-04T15:26:47+00:00",
+      "author": null,
+      "description": "The new payroll numbers countes earlier signs of labor-market stability, though the unemployment rate edged lower.",
+      "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108149299-1747916799052-gettyimages-2212776125-jr_18412_7rmp1ycq.jpeg?v=1796327689&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+      "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
+      "published": "2026-12-04T15:14:39+00:00",
+      "author": "Paul Sonne and Stephen Castle",
+      "description": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming.",
+      "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04-int-UK-RUSSIA-DIPLO-1-cvfk/04-int-UK-RUSSIA-DIPLO-1-cvfk-mediumSquareAt3X-v2.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "108564388",
+      "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+      "published": "2026-12-04T15:10:47+00:00",
+      "author": null,
+      "description": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do#0",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "published": "2026-12-04T15:08:12+00:00",
+      "author": null,
+      "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "108564377",
       "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
@@ -17,6 +73,20 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo#1",
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "published": "2026-12-04T14:59:42+00:00",
+      "author": null,
+      "description": "Economists had expected the economy to add 90,000 in the month.",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo#1",
@@ -73,34 +143,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "108564487",
-      "title": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
-      "published": "2026-12-04T14:39:57+00:00",
-      "author": null,
-      "description": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
-      "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108149299-1747916799052-gettyimages-2212776125-jr_18412_7rmp1ycq.jpeg?v=1796327689&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do#0",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "published": "2026-12-04T14:36:12+00:00",
-      "author": null,
-      "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/rest-of-world/investigators-raid-a-67-year-old-mans-house-in-argentina-and-uncover-around-600-fossils-of-giant-armoured-mammals-ground-sloths-and-other-prehistoric-creatures/articleshow/136453570.cms",
@@ -205,7 +247,7 @@
       "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
       "published": "2026-12-04T13:55:17+00:00",
       "author": "Ashifa Kassam European community affairs correspondent",
-      "description": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an ‘act of truth’ France has returned the remains of six Indigenous people who died while on exhibit at a “human zoo” in 19th century Paris, in a move that Emmanuel Macron described as confronting “a dark chapter in France’s history”. On Thursday, after 134 years in France, the remains of the four men and two women were handed over at a ceremony at Paris’ Musée de l’Homme. The president d…",
+      "description": "President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an ‘act of truth’ France has returned the remains of six Indigenous people who died while on exhibit at a “human zoo” in 19th-century Paris, in a move that Emmanuel Macron described as confronting “a dark chapter in France’s history”. After 134 years in France, the remains of the four men and two women were handed over at a ceremony at Paris’s Musée de l’Homme. The president described the…",
       "link": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
       "image": null,
       "feed_name": "The Guardian",
@@ -241,20 +283,6 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "108564388",
-      "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
-      "published": "2026-12-04T13:45:39+00:00",
-      "author": null,
-      "description": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
-      "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/in-1961-an-omaha-advertising-executive-invested-with-warren-buffett-against-the-advice-of-his-family-44-years-later-he-and-his-wife-helped-open-a-92-million-performing-arts-centre-in-their-hometown/articleshow/136455715.cms",
@@ -703,20 +731,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
-      "title": "‘The Question Is Why’: Europe Ponders Motive as Russia Amplifies Derided Transcript",
-      "published": "2026-12-04T11:50:04+00:00",
-      "author": "Stephen Castle",
-      "description": "A purported conversation between the French and British leaders is widely considered bogus. So why is Moscow so eager to spread it?",
-      "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04-int-UK-RUSSIA-DIPLO-1-cvfk/04-int-UK-RUSSIA-DIPLO-1-cvfk-mediumSquareAt3X-v2.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/he-killed-the-investigations-ro-khanna-calls-for-howard-lutnicks-impeachment-over-nvidia-probe/articleshow/136452281.cms",
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/riskier-place-to-do-business-us-warns-firms-over-new-china-rules-12398965#publisher=newsstand",
-      "title": "\"Riskier Place To Do Business\": US Warns Firms Over New China Rules",
-      "published": "2026-11-30T21:11:11+00:00",
-      "author": null,
-      "description": "\"All US companies with business-related interests in China should be concerned,\" the advisory said.",
-      "link": "https://www.ndtv.com/world-news/riskier-place-to-do-business-us-warns-firms-over-new-china-rules-12398965#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2022-06/ukj2qo44_us-china-flag-reuters_625x300_10_June_22.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     }
   ]
 }
