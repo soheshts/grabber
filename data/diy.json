@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-04T00:04:39.910670+00:00",
+  "updated": "2026-12-04T00:35:31.379770+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1432170",
+      "title": "Vintage VFDs Meet Vintage ICs in Modern Clock Build",
+      "published": "2026-12-04T00:00:36+00:00",
+      "author": "Ryan Flowers",
+      "description": "Clocks: The Ultimate Hack? That might be debatable, especially depending on who you ask. But when you add VFDs and vintage silicon to the mix? Then it’s time to check …read more",
+      "link": "https://hackaday.com/2026/12/03/vintage-vfds-meet-vintage-ics-in-modern-clock-build/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/iv6-fit-prototype_featured.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/i-stopped-buying-expensive-motion-sensors-once-i-realized-a-6-esp32-could-do-a-better-job-for-less/",
       "title": "I stopped buying expensive motion sensors once I realized a $6 ESP32 could do a better job for less",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/microsoft-to-do-shut-down-how-to-keep-your-lists/",
-      "title": "Microsoft is killing To Do by June 2027, here's how to save your lists",
-      "published": "2026-11-20T17:05:43+00:00",
-      "author": "Anvinraj Valiyathara",
-      "description": "Nothing migrates, and Microsoft's export tool isn't ready yet.",
-      "link": "https://www.makeuseof.com/microsoft-to-do-shut-down-how-to-keep-your-lists/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2025/10/microsoft-to-do-desktop-app-homepage-on-a-mattress-1.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
