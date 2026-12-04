@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-04T16:03:47.033547+00:00",
-  "count": 436,
+  "updated": "2026-12-04T16:33:35.421824+00:00",
+  "count": 437,
   "summary": null,
   "items": [
     {
@@ -45,6 +45,20 @@
       "category": "personal blogs",
       "feed_url": "https://rknight.me/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=rknight.me&sz=64"
+    },
+    {
+      "id": "https://bradfrost.com/blog/post/fm-1st-groove/",
+      "title": "FM-1st Groove",
+      "published": "2026-12-04T00:00:00+00:00",
+      "author": "Brad Frost",
+      "description": "So about 5 people talked me into buying an FM-1 synthesizer , in part because it’s reasonably priced ($60!), but more importantly because the world has been creating (vibe coding?) firmware for it. This website rounds everyone’s firmware up and makes it super easy to load onto the machine. Here’s my first jam with it:",
+      "link": "https://bradfrost.com/blog/post/fm-1st-groove/",
+      "image": "https://bradfrost.com/wp-content/uploads/2017/08/card-image.png",
+      "feed_name": "Brad Frost",
+      "feed_title": "Brad Frost",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/brad-frosts-blog",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=bradfrost.com&sz=64"
     },
     {
       "id": "https://www.bennadel.com/blog/4941-an-iscomponent-decision-function-in-coldfusion.htm",
