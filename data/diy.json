@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-04T23:03:51.005709+00:00",
+  "updated": "2026-12-04T23:33:32.436115+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/my-external-ssd-was-running-at-half-speed-and-this-free-tool-showed-me-why/",
+      "title": "A free Windows tool showed why my SSD was running at half speed",
+      "published": "2026-12-04T23:31:15+00:00",
+      "author": "Robin John",
+      "description": "Not all USB-C ports are created equal, and your external SSD might be paying the price.",
+      "link": "https://www.makeuseof.com/my-external-ssd-was-running-at-half-speed-and-this-free-tool-showed-me-why/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/samsung-t7-shield-ssd-held-in-palm.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/home-assistant-projects-to-try-this-weekend-dec-4-6/",
+      "title": "3 festive Home Assistant projects to try this weekend (Dec 4-6)",
+      "published": "2026-12-04T23:30:15+00:00",
+      "author": "Adam Davidson",
+      "description": "Ho Ho Home Assistant.",
+      "link": "https://www.howtogeek.com/home-assistant-projects-to-try-this-weekend-dec-4-6/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/a-photo-frame-display-with-an-ipad-screen-showing-a-poster-that-reads-21-days-until-christmas.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/nintendos-switch-2-and-mario-kart-world-bundle-is-499-at-amazon/",
+      "title": "Nintendo's Switch 2 and Mario Kart World bundle is $499 at Amazon",
+      "published": "2026-12-04T23:29:15+00:00",
+      "author": "HTG Deals Desk",
+      "description": "It even comes with three months of Nintendo Switch Online",
+      "link": "https://www.howtogeek.com/nintendos-switch-2-and-mario-kart-world-bundle-is-499-at-amazon/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/mario-kart-world.avif",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/dell-xps-googlebook-review/",
       "title": "Dell XPS Googlebook review: An incredible compact laptop running the worst desktop OS",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/the-easiest-way-into-bsd-does-not-start-with-freebsd-itself/",
-      "title": "The easiest way into BSD does not start with FreeBSD itself",
-      "published": "2026-11-21T15:00:16+00:00",
-      "author": "Dipan Saha",
-      "description": "BSD doesn't need to be difficult to understand.",
-      "link": "https://www.makeuseof.com/the-easiest-way-into-bsd-does-not-start-with-freebsd-itself/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/ghostbsd-dell.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/ryobi-quietly-released-another-limited-edition-black-power-tool-deal/",
-      "title": "Ryobi quietly released another limited-edition Black power tool, and I want one",
-      "published": "2026-11-21T15:00:15+00:00",
-      "author": "Cory Gunther",
-      "description": "It's more than just a different color.",
-      "link": "https://www.howtogeek.com/ryobi-quietly-released-another-limited-edition-black-power-tool-deal/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/06/ryobi-brushless-tool-in-front-of-more-tools.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/my-dns-provider-sees-every-site-i-visit-so-i-built-a-setup-where-nobody-does/",
-      "title": "My DNS provider sees every site I visit, so I built a setup where nobody does",
-      "published": "2026-11-21T14:30:16+00:00",
-      "author": "Afam Onyimadu",
-      "description": "One AdGuard Home setting decides whether Unbound is actually in charge.",
-      "link": "https://www.makeuseof.com/my-dns-provider-sees-every-site-i-visit-so-i-built-a-setup-where-nobody-does/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/07/adguard-home-blocking-dns-queries-across-network.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
