@@ -1,13 +1,41 @@
 {
   "category": "World News",
-  "updated": "2026-12-04T01:33:32.456287+00:00",
+  "updated": "2026-12-04T02:03:40.419054+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "108564235",
+      "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+      "published": "2026-12-04T01:57:58+00:00",
+      "author": null,
+      "description": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
+      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564203-1796337621931-gettyimages-2308121151-090a2106_cd3kimrt.jpeg?v=1796337701&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "108564259",
+      "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+      "published": "2026-12-04T01:49:17+00:00",
+      "author": null,
+      "description": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
+      "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1795129353&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
       "id": "108564251",
-      "title": "South Korea's Kospi set to enter bull market — gains over 20% from November low",
-      "published": "2026-12-04T01:05:31+00:00",
+      "title": "South Korea's Kospi set for a third bull market this year as AI trade sees extreme volatility",
+      "published": "2026-12-04T01:46:07+00:00",
       "author": null,
       "description": "South Korea's Kospi jumped 2.6% Friday, and if intra-day gains hold, it will enter a bull market having gained over 20% from its November low.",
       "link": "https://www.cnbc.com/2026/12/04/south-korea-kospi-bull-market-.html",
@@ -17,6 +45,20 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo#0",
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "published": "2026-12-04T01:41:18+00:00",
+      "author": null,
+      "description": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "108563105",
@@ -479,20 +521,6 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo#0",
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "published": "2026-12-03T22:01:10+00:00",
-      "author": null,
-      "description": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-      "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://timesofindia.indiatimes.com/science/nature/uk-startup-real-ice-aims-to-refreeze-arctic-sea-ice-in-groundbreaking-experiment/articleshow/136056683.cms",
@@ -13975,34 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/uk/a-105-year-old-british-woman-danced-through-her-birthday-celebrations-and-received-a-card-from-the-king-she-says-a-little-sherry-helps-keep-her-young-at-heart/articleshow/136286882.cms",
-      "title": "105-year-old woman dances at birthday party after royal card arrives",
-      "published": "2026-11-30T07:59:18+00:00",
-      "author": "TOI World Desk",
-      "description": "Yvonne Baxendale marked a remarkable milestone, celebrating her 105th birthday at Byrnhill Grove Care Home in Ventnor. Surrounded by beloved friends and dedicated staff, the event featured lively dancing, heartwarming singing, and a delectable homemade cake. A special card from the King added to the joy. Her dear friend Toni-Sue provided the music, while Yvonne shared that her secret to feeling youthful is savoring a drop of sherry.",
-      "link": "https://timesofindia.indiatimes.com/world/uk/a-105-year-old-british-woman-danced-through-her-birthday-celebrations-and-received-a-card-from-the-king-she-says-a-little-sherry-helps-keep-her-young-at-heart/articleshow/136286882.cms",
-      "image": "https://static.toiimg.com/photo/msid-136287080,imgsize-211580.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.theguardian.com/australia-news/2026/nov/30/alleged-schoolies-group-attack-teenage-boy-critical-ntwnfb",
-      "title": "How an alleged Gold Coast Schoolies attack by 13 teens on one boy became a political flashpoint",
-      "published": "2026-11-30T07:58:14+00:00",
-      "author": "Andrew Messenger",
-      "description": "Queensland boy suffered broken jaw, fractured skull and bleeding on the brain in alleged attack, police say The plight of a 15-year-old boy lying in critical condition in a Gold Coast hospital after he was allegedly attacked by more than a dozen teenagers during Schoolies has become a political flashpoint. The 13 young people – aged 17 to 19 – accused of carrying out the attack represent a challenge to the state government’s tough on crime agenda. Continue reading...",
-      "link": "https://www.theguardian.com/australia-news/2026/nov/30/alleged-schoolies-group-attack-teenage-boy-critical-ntwnfb",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     }
   ]
 }
