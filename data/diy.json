@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-04T20:33:34.339358+00:00",
+  "updated": "2026-12-04T21:03:50.120870+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/running-ai-locally-on-phone/",
+      "title": "Running AI locally on your phone sounds better than it actually is",
+      "published": "2026-12-04T21:00:17+00:00",
+      "author": "Yadullah Abidi",
+      "description": "My phone's AI put the Great Pyramid in Chicago. At 2 tokens a second.",
+      "link": "https://www.makeuseof.com/running-ai-locally-on-phone/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/runanywhere-on-pixel-9a-with-claude-code-mascot.JPG",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/i-disabled-windows-11s-memory-integrity-to-boost-fps-but-i-barely-noticed-a-difference/",
+      "title": "I disabled Windows 11's Memory Integrity to boost FPS, but I barely noticed a difference",
+      "published": "2026-12-04T21:00:16+00:00",
+      "author": "Ismar Hrnjicevic",
+      "description": "As it turns out, not every Windows performance optimization is worth doing.",
+      "link": "https://www.howtogeek.com/i-disabled-windows-11s-memory-integrity-to-boost-fps-but-i-barely-noticed-a-difference/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/integrity.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/jbls-tune-530bt-2026-headphones-in-black-drop-to-2995/",
+      "title": "JBL's Tune 530BT Headphones drop to $29.95",
+      "published": "2026-12-04T20:34:35+00:00",
+      "author": "HTG Deals Desk",
+      "description": "Up to 76 hours of battery and multipoint Bluetooth 6.0",
+      "link": "https://www.howtogeek.com/jbls-tune-530bt-2026-headphones-in-black-drop-to-2995/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/jbl-tune-530bt-2026.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/microsoft-is-finally-fixing-windows-app-updates/",
       "title": "Microsoft is finally fixing Windows app updates",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/customize-windows-sandbox-with-wsb-file/",
-      "title": "Windows has a throwaway desktop, and one configuration file makes it far more useful",
-      "published": "2026-11-21T12:30:16+00:00",
-      "author": "Oluwademilade Afolabi",
-      "description": "My PC now has an expendable stunt double for bad decisions.",
-      "link": "https://www.makeuseof.com/customize-windows-sandbox-with-wsb-file/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/windows-sandbox-alongside-an-xml-configuration-file.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/tried-3-nas-operating-systems-to-see-if-could-find-truenas-alternative/",
-      "title": "I tried 3 NAS operating systems to see if I could find a TrueNAS alternative",
-      "published": "2026-11-21T12:30:15+00:00",
-      "author": "Umair Khurshid",
-      "description": "Turns out, choosing NAS software is harder than building the NAS itself!",
-      "link": "https://www.howtogeek.com/tried-3-nas-operating-systems-to-see-if-could-find-truenas-alternative/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/10/drives-jonsbo.png",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/tested-nectarlink-against-phone-link-kde-connect-localsend-one-stayed/",
-      "title": "I tested NectarLink against Phone Link, KDE Connect, and LocalSend. Only one stayed.",
-      "published": "2026-11-21T12:01:16+00:00",
-      "author": "Nimrah Chaudhry",
-      "description": "I've used these apps before, but revisiting them made me question my setup.",
-      "link": "https://www.howtogeek.com/tested-nectarlink-against-phone-link-kde-connect-localsend-one-stayed/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/nectarlink-feature-image_2754x1836.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
