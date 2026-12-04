@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-03T23:33:57.263340+00:00",
+  "updated": "2026-12-04T00:04:39.910670+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/i-stopped-buying-expensive-motion-sensors-once-i-realized-a-6-esp32-could-do-a-better-job-for-less/",
+      "title": "I stopped buying expensive motion sensors once I realized a $6 ESP32 could do a better job for less",
+      "published": "2026-12-04T00:00:15+00:00",
+      "author": "Patrick Campanale",
+      "description": "ESP32 boards, a web flasher, and MQTT turned Home Assistant into a room-by-room tracker.",
+      "link": "https://www.howtogeek.com/i-stopped-buying-expensive-motion-sensors-once-i-realized-a-6-esp32-could-do-a-better-job-for-less/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/espresense-home-assistant-kitchen.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/ryobi-1000w-inverter-turns-lawn-mower-battery-into-a-winter-backup-generator/",
       "title": "This Ryobi gadget turns your lawn mower battery into a 1000W winter backup generator",
@@ -31,6 +45,20 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.apartmenttherapy.com/temporary-red-marble-kitchen-makeover-37702742",
+      "title": "She Gave Her White “Hospital” Kitchen Red Marble Countertops for $36",
+      "published": "2026-12-03T23:00:00+00:00",
+      "author": "Cullen Ormond",
+      "description": "Most of the materials came from Amazon! READ MORE...",
+      "link": "https://www.apartmenttherapy.com/temporary-red-marble-kitchen-makeover-37702742?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+projects",
+      "image": "https://cdn.apartmenttherapy.info/image/upload//at/house%20tours/2026/november/alea-l/before-after/alea-l-kitchen-before-lead",
+      "feed_name": "Apartment Therapy| Saving the world, one room at a time",
+      "feed_title": "Apartment Therapy| Saving the world, one room at a time",
+      "category": "DIY",
+      "feed_url": "https://www.apartmenttherapy.com/projects.rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.apartmenttherapy.com&sz=64"
     },
     {
       "id": "https://www.howtogeek.com/save-35-on-hisenses-weboom-bluetooth-speaker-and-bring-the-party-outside/",
@@ -13970,34 +13998,6 @@
       "description": "Nothing migrates, and Microsoft's export tool isn't ready yet.",
       "link": "https://www.makeuseof.com/microsoft-to-do-shut-down-how-to-keep-your-lists/",
       "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2025/10/microsoft-to-do-desktop-app-homepage-on-a-mattress-1.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/windows-11-fluid-dictation/",
-      "title": "Windows 11's built-in dictation is so fast I stopped typing emails",
-      "published": "2026-11-20T17:00:17+00:00",
-      "author": "Brandon Miniman",
-      "description": "Windows 11's voice typing is fantastic.",
-      "link": "https://www.makeuseof.com/windows-11-fluid-dictation/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/feat-7.jpeg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/asyar-open-source-raycast-alternative-launcher/",
-      "title": "I tried an open-source Raycast alternative, and it opens before I finish pressing the keys",
-      "published": "2026-11-20T16:46:17+00:00",
-      "author": "Tashreef Shareef",
-      "description": "A Raycast alternative for macOS, Windows and Linux.",
-      "link": "https://www.makeuseof.com/asyar-open-source-raycast-alternative-launcher/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2026/11/logitech-mx-keys-mini-keyboard-arabic-layout.jpg",
       "feed_name": "MUO - Feed",
       "feed_title": "MakeUseOf",
       "category": "DIY",
