@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-04T19:04:31.229308+00:00",
-  "count": 437,
+  "updated": "2026-12-04T19:33:29.043799+00:00",
+  "count": 436,
   "summary": null,
   "items": [
     {
@@ -5393,20 +5393,6 @@
       "category": "personal blogs",
       "feed_url": "https://thomasrigby.com/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=thomasrigby.com&sz=64"
-    },
-    {
-      "id": "https://www.bennadel.com/blog/4923-why-cfml-cant-just-compile-variable-scoping-into-the-byte-code.htm",
-      "title": "Why CFML Can't \"Just\" Compile Variable Scoping Into The Byte Code",
-      "published": "2026-11-04T19:10:28+00:00",
-      "author": null,
-      "description": "Ben Nadel demonstrates that automatic variable scoping can't \"just\" be compiled into the CFML byte code. ColdFusion is far too dynamic for that; at least in some contexts....",
-      "link": "https://www.bennadel.com/blog/4923-why-cfml-cant-just-compile-variable-scoping-into-the-byte-code.htm",
-      "image": "https://bennadel-cdn.com/resources/uploads/2026/dynamic-variable-scope-lookup-coldfusion@2x.png",
-      "feed_name": "Ben Nadel",
-      "feed_title": "Ben Nadel's Web Development and User Experience Feed @ BenNadel.com",
-      "category": "personal blogs",
-      "feed_url": "http://www.bennadel.com/index.cfm?dax=blog.rss&lst_tag_id=14,16,3,5,9,6,7,13,18,20,10,15",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.bennadel.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
