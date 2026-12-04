@@ -1,13 +1,83 @@
 {
   "category": "World News",
-  "updated": "2026-12-04T06:04:05.597870+00:00",
+  "updated": "2026-12-04T06:34:20.352844+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+      "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+      "published": "2026-12-04T06:28:41+00:00",
+      "author": "Raja Abdulrahim",
+      "description": "The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.",
+      "link": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+      "image": null,
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/new-york-subway-horror-boy-12-stomps-chefs-head-leaves-him-brain-dead-12415683#publisher=newsstand",
+      "title": "New York Subway Horror: Boy, 12, Stomps On Chef's Head, Leaves Him Paralysed",
+      "published": "2026-12-04T06:22:26+00:00",
+      "author": null,
+      "description": "Liang's family has setup a GoFundMe page to help him.",
+      "link": "https://www.ndtv.com/world-news/new-york-subway-horror-boy-12-stomps-chefs-head-leaves-him-brain-dead-12415683#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/9rr22cxyp_chinese-immigrant-thrashed-in-us_625x300_04_December_26.jpeg",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
+      "id": "108564296",
+      "title": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
+      "published": "2026-12-04T06:19:31+00:00",
+      "author": null,
+      "description": "The leader of a Vietnamese streaming piracy ring was sentenced to 10 years in prison after taking in nearly $13 million in USDT, or Tether, for seven years.",
+      "link": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/101194995-173240121.jpg?v=1532564604&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/babe-ruth-of-chip-industry-trump-backs-jensen-huang-amid-senate-scrutiny-12415864#publisher=newsstand",
+      "title": "'Babe Ruth Of Chip Industry': Trump Backs Jensen Huang Amid Senate Scrutiny",
+      "published": "2026-12-04T06:16:35+00:00",
+      "author": null,
+      "description": "Trump suggested he's open to the idea of investigating Huang",
+      "link": "https://www.ndtv.com/world-news/babe-ruth-of-chip-industry-trump-backs-jensen-huang-amid-senate-scrutiny-12415864#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-11/86jpj9vk_trump-huang-reuters_625x300_14_November_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/bombardier-jet-breaks-speed-record-fastest-since-concorde-guinness-12415902#publisher=newsstand",
+      "title": "Bombardier Jet Breaks Speed Record, Fastest Since Concorde Era",
+      "published": "2026-12-04T06:11:39+00:00",
+      "author": null,
+      "description": "The Global 8000's first speed record was set on a trip between Montreal and Nice, France.",
+      "link": "https://www.ndtv.com/world-news/bombardier-jet-breaks-speed-record-fastest-since-concorde-guinness-12415902#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/j5jyharpq_jet_625x300_04_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
       "id": "108564262",
       "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-      "published": "2026-12-04T06:02:31+00:00",
+      "published": "2026-12-04T06:03:37+00:00",
       "author": null,
       "description": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
       "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
@@ -17,6 +87,20 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/who-was-barbeiro-mirim-14-year-old-influencer-murdered-by-hitmen-hired-for-just-rs-16-000-12415832#publisher=newsstand",
+      "title": "Who Was Barbeiro Mirim? 14-Year-Old Influencer Murdered By Hitmen Hired For Just Rs 16,000",
+      "published": "2026-12-04T05:54:38+00:00",
+      "author": null,
+      "description": "Police solve the killing of influencer Barbeiro Mirim, uncovering a drug-related revenge execution.",
+      "link": "https://www.ndtv.com/world-news/who-was-barbeiro-mirim-14-year-old-influencer-murdered-by-hitmen-hired-for-just-rs-16-000-12415832#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/mpgon2tcj_as_625x300_04_December_26.jpeg",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "108564237",
@@ -157,20 +241,6 @@
       "category": "World News",
       "feed_url": "https://www.theguardian.com/world/rss",
       "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/new-york-subway-horror-boy-12-stomps-chefs-head-leaves-him-brain-dead-12415683#publisher=newsstand",
-      "title": "New York Subway Horror: Boy, 12, Stomps Chef's Head, Leaves Him Brain Dead",
-      "published": "2026-12-04T05:20:41+00:00",
-      "author": null,
-      "description": "Liang's family has setup a GoFundMe page to help him.",
-      "link": "https://www.ndtv.com/world-news/new-york-subway-horror-boy-12-stomps-chefs-head-leaves-him-brain-dead-12415683#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/9rr22cxyp_chinese-immigrant-thrashed-in-us_625x300_04_December_26.jpeg",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "https://www.ndtv.com/world-news/woman-detained-with-father-by-ice-agents-recounts-us-seattle-airport-chaos-2-men-tailed-us-12415101#publisher=newsstand",
@@ -2075,20 +2145,6 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
-      "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
-      "published": "2026-12-03T17:09:12+00:00",
-      "author": "Raja Abdulrahim",
-      "description": "The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.",
-      "link": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
-      "image": null,
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.ndtv.com/world-news/donald-trump-calls-nobel-committee-politically-controlled-after-chief-ousted-12413760#publisher=newsstand",
@@ -13947,62 +14003,6 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo#0",
-      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
-      "published": "2026-11-30T12:15:33+00:00",
-      "author": null,
-      "description": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a82/live/12edd180-ecb4-11f1-a094-5fdc692f3e33.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo#1",
-      "title": "Russian tourist killed in South Africa hippo attack",
-      "published": "2026-11-30T12:09:09+00:00",
-      "author": null,
-      "description": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
-      "link": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e16b/live/98721330-ecb3-11f1-8c26-c73f200610dd.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/us-visa-bulletin-december-2026-six-month-jump-for-indians-in-sibling-green-card-queue-but-no-good-news-for-employment-based-applicants-as-eb-1-eb-2-eb-3-dates-remain-unchanged/articleshow/136294784.cms",
-      "title": "US Visa news: Six-month jump for Indians in sibling Green Card queue but no good news for employment-based applicants",
-      "published": "2026-11-30T12:04:27+00:00",
-      "author": "Poulomi Ghosh",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/us/us-visa-bulletin-december-2026-six-month-jump-for-indians-in-sibling-green-card-queue-but-no-good-news-for-employment-based-applicants-as-eb-1-eb-2-eb-3-dates-remain-unchanged/articleshow/136294784.cms",
-      "image": "https://static.toiimg.com/photo/msid-136294983,imgsize-40908.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
-      "title": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
-      "published": "2026-11-30T12:03:53+00:00",
-      "author": "Oliver Holmes",
-      "description": "Former president, 81, faces charges of crimes against humanity at international criminal court in The Hague Rodrigo Duterte has become the first Asian leader to go on trial at the international criminal court, where the former president of the Philippines has pleaded not guilty to charges of crimes against humanity for his deadly “war on drugs”. The 81-year-old, who oversaw a campaign of police and vigilante violence that killed thousands, had been awaiting trial in a detention cell in the Neth…",
-      "link": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     }
   ]
 }

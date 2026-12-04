@@ -1,7 +1,7 @@
 {
   "category": "funny",
-  "updated": "2026-12-04T06:04:05.597870+00:00",
-  "count": 826,
+  "updated": "2026-12-04T06:34:20.352844+00:00",
+  "count": 825,
   "summary": null,
   "items": [
     {
@@ -11553,20 +11553,6 @@
       "category": "funny",
       "feed_url": "https://www.penny-arcade.com/feed",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.penny-arcade.com&sz=64"
-    },
-    {
-      "id": "https://thedailywtf.com/articles/what-it-doesn-t-do",
-      "title": "Representative Line: What it Doesn't Do",
-      "published": "2026-11-04T06:30:00+00:00",
-      "author": "Remy Porter",
-      "description": "Alastair found this comment in his codebase, and wondered, \"who wrote this comment?\" A quick blame answered the question: he did. He did not, however, write the code. public function getAllMailers ( ) { // This function neither returns Mailers, nor all of them. ... } I suppose the comment was easier to add that doing a global find/replace to update the function name everywhere. But I do wonder, what does this function return? In any case, sing along: \"I wrote the comment, but I did not pick thi…",
-      "link": "https://thedailywtf.com/articles/what-it-doesn-t-do",
-      "image": "https://thedailywtf.com/images/inedo/proget-icon.png",
-      "feed_name": "The Daily WTF",
-      "feed_title": "The Daily WTF",
-      "category": "funny",
-      "feed_url": "http://syndication.thedailywtf.com/TheDailyWtf",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thedailywtf.com&sz=64"
     }
   ]
 }
