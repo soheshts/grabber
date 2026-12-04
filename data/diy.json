@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-04T19:33:29.043799+00:00",
+  "updated": "2026-12-04T20:03:48.070477+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/i-turned-my-old-android-phone-into-a-wireless-pc-speaker-with-one-free-app/",
+      "title": "I turned my old Android phone into a wireless PC speaker with one free app",
+      "published": "2026-12-04T20:00:16+00:00",
+      "author": "Tyler Dupont",
+      "description": "Streaming my audio to my Android over Wi-Fi worked a lot better than I expected.",
+      "link": "https://www.howtogeek.com/i-turned-my-old-android-phone-into-a-wireless-pc-speaker-with-one-free-app/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/20261204_150102.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/usb-flash-drive-as-nas-with-router/",
       "title": "My router's USB port turned a forgotten flash drive into a mini NAS",
@@ -17,6 +31,20 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1432302",
+      "title": "Optimizing an ePaper-based Device’s Software",
+      "published": "2026-12-04T19:30:48+00:00",
+      "author": "Maya Posch",
+      "description": "In his quest to make an efficient, 30 FPS-capable ePaper handheld console, [Bo Made It] found that although power usage dropped after having replaced a power-hungry backlit TFT screen with …read more",
+      "link": "https://hackaday.com/2026/12/04/optimizing-an-epaper-based-devices-software/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/inkboy_power_optimisation_bo_made_it_youtube.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     },
     {
       "id": "https://www.howtogeek.com/android-auto-finally-gets-youtube-but-dont-try-watching-while-driving/",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/amazon-kindle-upgrade-worth-the-wait/",
-      "title": "I waited months for this Kindle upgrade, and it was absolutely worth it",
-      "published": "2026-11-21T11:30:16+00:00",
-      "author": "Amir Bohlooli",
-      "description": "This Amazon Kindle Paperwhite doesn't have ads and comes with a world of customization that Amazon never intended for it.",
-      "link": "https://www.makeuseof.com/amazon-kindle-upgrade-worth-the-wait/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/spidercat-file-marked-as-new-in-the-kindle-library-next-to-atlas-shrugged.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/swype-invented-how-we-type-on-phones-then-it-disappeared/",
-      "title": "Swype invented how we type on phones (then it disappeared)",
-      "published": "2026-11-21T11:30:15+00:00",
-      "author": "Sydney Butler",
-      "description": "Engineers taught a keyboard to infer words from a single finger path, turning phone typing into near‑magical swipes.",
-      "link": "https://www.howtogeek.com/swype-invented-how-we-type-on-phones-then-it-disappeared/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/swype-keyboard-on-android-phone.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
