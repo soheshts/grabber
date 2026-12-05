@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-05T03:33:22.908724+00:00",
+  "updated": "2026-12-05T04:03:43.115964+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/android-18-beta-1-pixel-features-not-live-developers-first/",
+      "title": "Android 18 Beta 1 lands early with memory upgrades, but the lock screen shortcuts are missing",
+      "published": "2026-12-05T03:43:15+00:00",
+      "author": "Anvinraj Valiyathara",
+      "description": "Google's first beta is aimed squarely at app developers",
+      "link": "https://www.makeuseof.com/android-18-beta-1-pixel-features-not-live-developers-first/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/android-phone-showing-google-app-alternatives-on-home-screen.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1432403",
       "title": "Matrix LiDAR Sensor and 6 DoF IMU, on a Single PCB",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/home-assistant-integrations-track-printer-filaments-vacuum/",
-      "title": "These Home Assistant integrations track printer ink, filaments, vacuum brushes, and filters for me",
-      "published": "2026-11-21T16:45:17+00:00",
-      "author": "Yadullah Abidi",
-      "description": "Home Assistant can’t replace your filter. It can nag you until you do.",
-      "link": "https://www.makeuseof.com/home-assistant-integrations-track-printer-filaments-vacuum/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/home-assistant-maintainence-dashboard.JPG",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
