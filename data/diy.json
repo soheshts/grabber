@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-05T14:03:41.114047+00:00",
+  "updated": "2026-12-05T14:33:34.554964+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/tailscale-funnel-makes-app-sharing-easy/",
+      "title": "Tailscale Funnel is the app sharing tool I wish I'd had 20 years ago",
+      "published": "2026-12-05T14:30:16+00:00",
+      "author": "Afam Onyimadu",
+      "description": "The person opening a Funnel link doesn't need to install anything",
+      "link": "https://www.makeuseof.com/tailscale-funnel-makes-app-sharing-easy/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/08/tailscale-console-magicdns.png",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/smallest-desktop-os-youve-never-heard-of/",
+      "title": "The smallest desktop OS you’ve never heard of",
+      "published": "2026-12-05T14:30:15+00:00",
+      "author": "Faisal Rasool",
+      "description": "Check out this tiny OS that packs a full desktop experience into just 1.4MB.",
+      "link": "https://www.howtogeek.com/smallest-desktop-os-youve-never-heard-of/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/windows-11-vm-running-in-virt-manager-on-an-ultrawide-monitor-with-a-linux-desktop-host.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/google-keep-family-alternative/",
       "title": "I replaced Google Keep for my whole family with a free and open-source alternative",
@@ -76,7 +104,7 @@
     },
     {
       "id": "https://www.howtogeek.com/windows-11-26h2-windows-11-update-recommend-to-windows-10-holdouts/",
-      "title": "Windows 11 26H2 is the first Windows 11 update I'd recommend to Windows 10 holdouts",
+      "title": "Windows 11 26H2 is the first Windows 11 version I'd recommend to Windows 10 holdouts",
       "published": "2026-12-05T13:00:16+00:00",
       "author": "Nimrah Chaudhry",
       "description": "Windows 11 is finally learning to take a hint.",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.apartmenttherapy.com/projects.rss",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.apartmenttherapy.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/these-hit-shows-are-secretly-sherlock-holmes-and-house-is-the-most-obvious-once-you-see-it/",
-      "title": "These hit shows are secretly Sherlock Holmes, and House is the most obvious once you see it",
-      "published": "2026-11-21T20:30:16+00:00",
-      "author": "Charlene Badasie",
-      "description": "Some TV shows have more in common with Sherlock Holmes than you might think",
-      "link": "https://www.makeuseof.com/these-hit-shows-are-secretly-sherlock-holmes-and-house-is-the-most-obvious-once-you-see-it/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2026/11/sherlock-holmes-2010-benedict-cumberbatch-martin-freeman.png",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/tested-motion-sensors-and-presence-sensors-in-the-same-room/",
-      "title": "I tested motion sensors and presence sensors in the same room—here’s where each one won",
-      "published": "2026-11-21T20:30:15+00:00",
-      "author": "Adam Davidson",
-      "description": "An assault on the sensors.",
-      "link": "https://www.howtogeek.com/tested-motion-sensors-and-presence-sensors-in-the-same-room/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/ikea-vallhorn-motion-sensor-beside-an-everything-presence-lite-sensor-on-a-wooden-surface.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
