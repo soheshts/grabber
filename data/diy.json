@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-05T00:33:11.279389+00:00",
+  "updated": "2026-12-05T01:03:43.708319+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/the-roku-streaming-stick-hd-with-voice-remote-is-over-half-off-and-less-than-20/",
+      "title": "The Roku Streaming Stick HD with Voice Remote is over half off and less than $20",
+      "published": "2026-12-05T00:35:37+00:00",
+      "author": "HTG Deals Desk",
+      "description": "Dual-band Wi-Fi and a voice remote with TV power and volume buttons",
+      "link": "https://www.howtogeek.com/the-roku-streaming-stick-hd-with-voice-remote-is-over-half-off-and-less-than-20/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2025/04/14.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/how-to-play-gta-6-on-ps5-at-60fps/",
       "title": "How to play GTA 6 on PS5 at 60FPS",
@@ -247,7 +261,7 @@
       "title": "Meshtastic Pager Rebuild Gets Phone Pairing, Product Launch",
       "published": "2026-12-04T21:00:03+00:00",
       "author": "Tyler August",
-      "description": "A while back we featured a project by a pseudonymous redditor who had rebuilt a Motorolla T900 pager into a Meshtastic node. Said redditor turns out to be [Ed Zarick], …read more",
+      "description": "A while back we featured a project that converted a Motorola T900 pager into an ESP32 Meshtastic node, and it’s since turned into a product for people who miss their …read more",
       "link": "https://hackaday.com/2026/12/04/meshtastic-pager-rebuild-gets-phone-paring-product-launch/",
       "image": "https://hackaday.com/wp-content/uploads/2026/12/est900-firmware-web.jpg",
       "feed_name": "Blog – Hackaday",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/nowplaying-widget-windows-taskbar-music-controls/",
-      "title": "My Windows taskbar now shows whatever I'm listening to, no Spotify plugin required",
-      "published": "2026-11-21T16:01:16+00:00",
-      "author": "Oluwademilade Afolabi",
-      "description": "Even my music player might be jealous of this little Windows trick.",
-      "link": "https://www.makeuseof.com/nowplaying-widget-windows-taskbar-music-controls/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/nowplaying-widget-displaying-stevie-wonder-s-superstition-and-playback-controls-on-the-windows-11-taskbar.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
