@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-05T16:04:33.043146+00:00",
+  "updated": "2026-12-05T16:33:32.440850+00:00",
   "count": 427,
   "summary": null,
   "items": [
@@ -20,7 +20,7 @@
     },
     {
       "id": "https://christianheilmann.com/2026/12/04/interesting-links-december-4/",
-      "title": "Interesting links December 04 -",
+      "title": "Interesting links December 04 - Ich bin sauce",
       "published": "2026-12-09T10:30:00+00:00",
       "author": "Chris Heilmann",
       "description": "Automated translation going wrong, the web without JavaScript, the world before AI got awkward.",
@@ -45,6 +45,20 @@
       "category": "personal blogs",
       "feed_url": "https://shkspr.mobi/blog/feed/atom/",
       "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
+    },
+    {
+      "id": "https://christianheilmann.com/2026/12/05/interesting-links-december-5/",
+      "title": "Interesting links December 05 - Reading vs. Understanding",
+      "published": "2026-12-05T10:30:00+00:00",
+      "author": "Chris Heilmann",
+      "description": "Reading dystopian books and not implementing the findings, how to write for screenreaders, Wordpress down by 9%",
+      "link": "https://christianheilmann.com/2026/12/05/interesting-links-december-5/",
+      "image": "https://christianheilmann.com/media/reading.webp",
+      "feed_name": "Christian Heilmann",
+      "feed_title": "Christian Heilmann",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/chrisheilmann",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
     },
     {
       "id": "https://www.benjystanton.co.uk/blog/working-on-appointments-and-our-sign-up-flow/",
@@ -5253,20 +5267,6 @@
       "category": "personal blogs",
       "feed_url": "https://paulrobertlloyd.com/feed.xml",
       "feed_icon": "/assets/icons/icon-192-any.png"
-    },
-    {
-      "id": "https://nerdy.dev/bye-deno-hello-cloudflare?utm_source=rss",
-      "title": "Bye Deno, Hello Cloudflare",
-      "published": "2026-11-05T16:30:00+00:00",
-      "author": "webmaster@admin",
-      "description": "and wassup Astro",
-      "link": "https://nerdy.dev/bye-deno-hello-cloudflare?utm_source=rss",
-      "image": "https://nerdy.dev/media/skull-card.png",
-      "feed_name": "Adam Argyle",
-      "feed_title": "Adam Argyle",
-      "category": "personal blogs",
-      "feed_url": "https://nerdy.dev/rss.xml",
-      "feed_icon": "https://nerdy.dev/rss-icon.png"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
