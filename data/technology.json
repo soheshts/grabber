@@ -1,9 +1,37 @@
 {
   "category": "technology",
-  "updated": "2026-12-05T22:34:06.522237+00:00",
+  "updated": "2026-12-05T23:04:17.505799+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.engadget.com/2332453/gpu-overclocking-pros-cons-explained/",
+      "title": "The pros and cons of overclocking your PC's GPU",
+      "published": "2026-12-05T23:00:00+00:00",
+      "author": "Luke James",
+      "description": "One-click tools make GPU overclocking easy, letting more users enjoy the benefits of overclocking. But they haven't eliminated all of the downsides.",
+      "link": "https://www.engadget.com/2332453/gpu-overclocking-pros-cons-explained/",
+      "image": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-overclocking-your-pcs-gpu/l-intro-1796104033.jpg",
+      "feed_name": "Engadget",
+      "feed_title": "Engadget - Technology News & Expert Reviews",
+      "category": "technology",
+      "feed_url": "https://www.engadget.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
+    },
+    {
+      "id": "https://www.engadget.com/2332452/samsung-one-ui-still-room-to-improve/",
+      "title": "Here's where Samsung's One UI still has room to improve",
+      "published": "2026-12-05T22:30:00+00:00",
+      "author": "Max Miller",
+      "description": "There's a lot to like about One UI, including its sleek interface and exclusive features, but there are still some pain points Samsung should address.",
+      "link": "https://www.engadget.com/2332452/samsung-one-ui-still-room-to-improve/",
+      "image": "https://www.engadget.com/img/gallery/heres-where-samsungs-one-ui-still-has-room-to-improve/l-intro-1796099386.jpg",
+      "feed_name": "Engadget",
+      "feed_title": "Engadget - Technology News & Expert Reviews",
+      "category": "technology",
+      "feed_url": "https://www.engadget.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
+    },
     {
       "id": "https://www.engadget.com/2332448/imessage-iphone-settings-might-want-to-disable/",
       "title": "15 iMessage settings you might want to disable",
@@ -13975,34 +14003,6 @@
       "category": "technology",
       "feed_url": "https://thenextweb.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "https://tech.slashdot.org/story/26/11/30/2028244/wine-1123-introduces-arm64-macos-support-improves-x86-emulation?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "title": "Wine 11.23 Introduces ARM64 macOS Support, Improves x86 Emulation",
-      "published": "2026-11-30T21:00:00+00:00",
-      "author": "BeauHD",
-      "description": "The Wine development team has released Wine 11.23, introducing native ARM64 macOS support and expanding AVX instruction support to 32-bit x86 emulation on ARM64 processors. The update also includes version 2.2 of the vkd3d library, which translates Direct3D 12 calls into Vulkan. VideoCardz.com reports: The development team has resolved several gaming-related issues. These include startup crashes, rendering problems and compatibility issues affecting both older and newer Windows games, [includin…",
-      "link": "https://tech.slashdot.org/story/26/11/30/2028244/wine-1123-introduces-arm64-macos-support-improves-x86-emulation?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-      "feed_name": "Slashdot",
-      "feed_title": "Slashdot",
-      "category": "technology",
-      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
-    },
-    {
-      "id": "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/",
-      "title": "Apple Calendar users are getting two new features with iOS 27.3",
-      "published": "2026-11-30T21:00:00+00:00",
-      "author": "Luke James",
-      "description": "The update moves Calendar's main buttons and expands what Siri AI can do with it.",
-      "link": "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/",
-      "image": "https://www.engadget.com/img/gallery/apple-calendar-users-are-getting-two-new-features-with-ios-27-3/l-intro-1795622010.jpg",
-      "feed_name": "Engadget",
-      "feed_title": "Engadget - Technology News & Expert Reviews",
-      "category": "technology",
-      "feed_url": "https://www.engadget.com/rss.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
     }
   ]
 }
