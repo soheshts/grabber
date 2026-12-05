@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-05T21:03:39.505738+00:00",
+  "updated": "2026-12-05T21:33:27.537575+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/how-to-install-windows-without-ever-seeing-its-setup-screens/",
+      "title": "How to install Windows without ever seeing its setup screens",
+      "published": "2026-12-05T21:30:16+00:00",
+      "author": "Gregory Gibson",
+      "description": "Your setup choices and desktop tweaks in one file",
+      "link": "https://www.makeuseof.com/how-to-install-windows-without-ever-seeing-its-setup-screens/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/windows-11-unattended-install-answer-file-hero.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/moodyroutine-brings-samsungs-modes-and-routines-to-pixel-and-its-free/",
+      "title": "MoodyRoutine brings Samsung's Modes and Routines to Pixel, and it's free",
+      "published": "2026-12-05T21:30:15+00:00",
+      "author": "Joe Fedewa",
+      "description": "A simple, powerful, and free automation app for the rest of us.",
+      "link": "https://www.howtogeek.com/moodyroutine-brings-samsungs-modes-and-routines-to-pixel-and-its-free/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/moodyroutine-on-pixel-11-1.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/gaming-on-my-phone-made-me-appreciate-my-handheld-pc-a-lot-more/",
       "title": "Gaming on my phone made me appreciate my handheld PC a lot more",
@@ -31,6 +59,20 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1431067",
+      "title": "Homemade Turbopump Keeps Itself from Melting",
+      "published": "2026-12-05T21:00:00+00:00",
+      "author": "Aaron Beckendorf",
+      "description": "Although they get less attention than such components as engines, heat shields, and valves, turbopumps are one of the hardest parts of a rocket to design. A turbopump burns a …read more",
+      "link": "https://hackaday.com/2026/12/05/homemade-turbopump-keeps-itself-from-melting/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/turbopump.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     },
     {
       "id": "https://www.makeuseof.com/i-underestimated-the-free-roku-app-until-i-put-my-remote-away/",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/i-gave-qwen-38-the-weakest-gpu-i-own-and-it-wasnt-what-i-expected/",
-      "title": "I gave Qwen 3.8 the weakest GPU I own, and it wasn't what I expected",
-      "published": "2026-11-22T13:00:16+00:00",
-      "author": "Dipan Saha",
-      "description": "Surprisingly capable for a weaker card.",
-      "link": "https://www.makeuseof.com/i-gave-qwen-38-the-weakest-gpu-i-own-and-it-wasnt-what-i-expected/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/open-webui-z13.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/switching-to-a-mac-mini-showed-me-4-windows-features-i-miss-most/",
-      "title": "Switching to a Mac mini showed me 4 Windows features I miss most",
-      "published": "2026-11-22T13:00:15+00:00",
-      "author": "Vishwamoorthy Ramakrishnan",
-      "description": "Windows features Mac users wish they had.",
-      "link": "https://www.howtogeek.com/switching-to-a-mac-mini-showed-me-4-windows-features-i-miss-most/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/10/asus-vivobook-laptop-windows-11-desktop-on-box.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.apartmenttherapy.com/light-pink-condo-kitchen-redo-ba-37701091",
-      "title": "Pink Paint Refreshed a Kitchen’s “Generic” Veneered Cabinets",
-      "published": "2026-11-22T13:00:00+00:00",
-      "author": "Sarah Everett",
-      "description": "The new backsplash is so clever. READ MORE...",
-      "link": "https://www.apartmenttherapy.com/light-pink-condo-kitchen-redo-ba-37701091?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+projects",
-      "image": "https://cdn.apartmenttherapy.info/image/upload//at/home-projects/2025/2025-05/mars-s-kitchen/mars-s-kitchen-before-tag",
-      "feed_name": "Apartment Therapy| Saving the world, one room at a time",
-      "feed_title": "Apartment Therapy| Saving the world, one room at a time",
-      "category": "DIY",
-      "feed_url": "https://www.apartmenttherapy.com/projects.rss",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.apartmenttherapy.com&sz=64"
     }
   ]
 }

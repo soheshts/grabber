@@ -1,9 +1,23 @@
 {
   "category": "technology",
-  "updated": "2026-12-05T21:03:39.505738+00:00",
+  "updated": "2026-12-05T21:33:27.537575+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.engadget.com/2332119/iphones-hold-value-better-than-most-android-phones-why/",
+      "title": "Why iPhones hold their value better than most Android phones",
+      "published": "2026-12-05T21:15:00+00:00",
+      "author": "Jack Peachey",
+      "description": "Thanks to a combination of tech and branding, iPhones usually beat Android phones when it comes to resale value. And it's not particularly close.",
+      "link": "https://www.engadget.com/2332119/iphones-hold-value-better-than-most-android-phones-why/",
+      "image": "https://www.engadget.com/img/gallery/why-iphones-hold-their-value-better-than-most-android-phones/l-intro-1796078832.jpg",
+      "feed_name": "Engadget",
+      "feed_title": "Engadget - Technology News & Expert Reviews",
+      "category": "technology",
+      "feed_url": "https://www.engadget.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
+    },
     {
       "id": "https://www.engadget.com/2332136/reduce-siri-accidental-triggers-accessibility-settings/",
       "title": "Stop accidentally triggering Siri by changing these accessibility settings",
@@ -17,6 +31,20 @@
       "category": "technology",
       "feed_url": "https://www.engadget.com/rss.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
+    },
+    {
+      "id": "https://news.slashdot.org/story/26/12/05/1012252/jensen-huangs-affair-with-alice-continued-after-nvidia-blacklisted-megaspeed?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "title": "Jensen Huang's Affair With Alice Continued After Nvidia Blacklisted Megaspeed",
+      "published": "2026-12-05T21:00:00+00:00",
+      "author": "EditorDavid",
+      "description": "The blog Political Wire spotted what may be the key moment in Jensen Huang's testimony Thursday: Stephen Witt, author of one of the best books on Nvidia, writes in the New York Times: \"I learned that Mr. Huang is not easy to rattle. But there was a moment in the hearing when I saw his facade break — a moment when his face had a look I've never seen before. That was when Senator Chris Van Hollen of Maryland asked Mr. Huang about the specific timing of his affair with Alice Huang, the former exec…",
+      "link": "https://news.slashdot.org/story/26/12/05/1012252/jensen-huangs-affair-with-alice-continued-after-nvidia-blacklisted-megaspeed?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+      "feed_name": "Slashdot",
+      "feed_title": "Slashdot",
+      "category": "technology",
+      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
     },
     {
       "id": "https://www.theverge.com/?p=1050940",
@@ -13975,34 +14003,6 @@
       "category": "technology",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
-    },
-    {
-      "id": "https://www.theverge.com/?p=1047164",
-      "title": "The College Board says SAT test taker data was breached with help from AI",
-      "published": "2026-11-30T20:32:52+00:00",
-      "author": "Emma Roth",
-      "description": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "feed_name": "The Verge -  All Posts",
-      "feed_title": "The Verge",
-      "category": "technology",
-      "feed_url": "https://www.theverge.com/rss/index.xml",
-      "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
-    },
-    {
-      "id": "03SzLW3DQFFUt0UFe8gTACl",
-      "title": "On ChatGPTs 4th bday, OpenAI calls for AI limits",
-      "published": "2026-11-30T20:30:24+00:00",
-      "author": null,
-      "description": "OpenAI proposed two principles to limit superintelligence, hours after Anthropic's CEO called for AI speed limits. Here's what they are.",
-      "link": "https://mashable.com/tech/openai-joins-antrhopic-in-calling-for-ai-limits",
-      "image": "https://helios-i.mashable.com/imagery/articles/03SzLW3DQFFUt0UFe8gTACl/hero-image.jpg",
-      "feed_name": "Mashable",
-      "feed_title": "Mashable",
-      "category": "technology",
-      "feed_url": "http://feeds.mashable.com/Mashable",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
     }
   ]
 }
