@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-05T16:33:32.440850+00:00",
+  "updated": "2026-12-05T17:03:44.743124+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/excel-three-new-functions-make-if-formulas-much-easier-to-use/",
+      "title": "These 3 Excel functions make IF formulas much easier to use",
+      "published": "2026-12-05T17:01:18+00:00",
+      "author": "Yasir Mahmood",
+      "description": "IFS, SWITCH, and LET each fix a different nested IF headache.",
+      "link": "https://www.makeuseof.com/excel-three-new-functions-make-if-formulas-much-easier-to-use/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/07/excel-on-ipad-pro.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/best-home-assistant-blueprints-according-to-the-community/",
+      "title": "The 7 best Home Assistant blueprints according to the community",
+      "published": "2026-12-05T17:00:16+00:00",
+      "author": "Adam Davidson",
+      "description": "The best things in life are preconfigured.",
+      "link": "https://www.howtogeek.com/best-home-assistant-blueprints-according-to-the-community/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/the-home-assistant-blueprints-exchange-on-an-iphone-1.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/tried-fastest-public-dns-more-powerful-than-cloudflare/",
       "title": "I tried the fastest public DNS you’ve never heard of — and it’s more powerful than Cloudflare",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/streaming-services-kept-taking-my-shows-away-so-i-built-my-own-netflix/",
-      "title": "Streaming services kept taking my shows away, so I built my own Netflix",
-      "published": "2026-11-21T23:00:15+00:00",
-      "author": "Ismar Hrnjicevic",
-      "description": "The easiest way to escape streaming services is to start your own.",
-      "link": "https://www.howtogeek.com/streaming-services-kept-taking-my-shows-away-so-i-built-my-own-netflix/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/pc_phone_result.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/i-built-a-local-network-map-and-discovered-wi-fi-problems-i-didnt-know-i-had/",
-      "title": "I built a local network map and discovered 4 Wi-Fi problems I didn't know I had",
-      "published": "2026-11-21T22:31:15+00:00",
-      "author": "Monica J. White",
-      "description": "My Wi-Fi seemed fine until I mapped my entire home network",
-      "link": "https://www.howtogeek.com/i-built-a-local-network-map-and-discovered-wi-fi-problems-i-didnt-know-i-had/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/router-with-box.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
