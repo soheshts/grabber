@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-05T14:33:34.554964+00:00",
+  "updated": "2026-12-05T15:03:42.581041+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/dlss-5-already-works-on-gta-6/",
+      "title": "DLSS 5 already works on GTA 6",
+      "published": "2026-12-05T15:00:16+00:00",
+      "author": "Suman Biswas",
+      "description": "We got DLSS 5 in GTA 6 before an official PC port.",
+      "link": "https://www.makeuseof.com/dlss-5-already-works-on-gta-6/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/gta-6-dlss-5.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/esp32-presence-detection-vs-mmwave-sensor/",
+      "title": "I put an ESP32 up against an mmWave sensor to see if you can detect presence using Wi-Fi alone",
+      "published": "2026-12-05T15:00:15+00:00",
+      "author": "Adam Davidson",
+      "description": "CSI: Living Room",
+      "link": "https://www.howtogeek.com/esp32-presence-detection-vs-mmwave-sensor/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/an-esp32-leaning-against-an-mmwave-presence-sensor.jpeg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/tailscale-funnel-makes-app-sharing-easy/",
       "title": "Tailscale Funnel is the app sharing tool I wish I'd had 20 years ago",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/fixed-everything-hated-about-youtube-android-app-with-customization-tool/",
-      "title": "I fixed everything I hated about the YouTube Android app with this free customization tool",
-      "published": "2026-11-21T21:00:15+00:00",
-      "author": "Goran Damnjanovic",
-      "description": "Forget about blocking ads; I can finally purge Shorts!",
-      "link": "https://www.howtogeek.com/fixed-everything-hated-about-youtube-android-app-with-customization-tool/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/dsc_0300-bigger-labels.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.apartmenttherapy.com/whimsical-edwardian-girls-bedroom-37694409",
-      "title": "A Room with Chocolate Brown Walls and Minimal Warmth Is Now a Storybook-Inspired Retreat",
-      "published": "2026-11-21T20:45:00+00:00",
-      "author": "Cullen Ormond",
-      "description": "The built-in storage is so ingenious. READ MORE...",
-      "link": "https://www.apartmenttherapy.com/whimsical-edwardian-girls-bedroom-37694409?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+projects",
-      "image": "https://cdn.apartmenttherapy.info/image/upload//at/home-projects/2026/2026-11/gina-g-girls-bedroom/gina-g-bedroom-before-tag",
-      "feed_name": "Apartment Therapy| Saving the world, one room at a time",
-      "feed_title": "Apartment Therapy| Saving the world, one room at a time",
-      "category": "DIY",
-      "feed_url": "https://www.apartmenttherapy.com/projects.rss",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.apartmenttherapy.com&sz=64"
     }
   ]
 }
