@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-06T03:03:42.362188+00:00",
+  "updated": "2026-12-06T03:33:28.954407+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1432585",
+      "title": "Flying an RC Plane Controlled by an Old Smartphone Mainboard",
+      "published": "2026-12-06T03:00:00+00:00",
+      "author": "Maya Posch",
+      "description": "Recently [Mountain DS Lab] finally got a chance to fly an RC plane controlled by the old smartphone mainboard that he had previously cobbled together with a regular flight controller …read more",
+      "link": "https://hackaday.com/2026/12/05/flying-an-rc-plane-controlled-by-an-old-smartphone-mainboard/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/rc_plane_smartphone_mainboard_mountain_ds_lab_youtube.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/things-id-never-have-learned-without-a-raspberry-pi/",
       "title": "4 things I'd never have learned without a Raspberry Pi",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/watching-movies-at-home-wrong-way-simple-changes/",
-      "title": "You're watching movies at home the wrong way. These 4 simple changes can help",
-      "published": "2026-11-22T16:00:15+00:00",
-      "author": "Dan Girolamo",
-      "description": "Sometimes, the most obvious fix is the necessary one.",
-      "link": "https://www.howtogeek.com/watching-movies-at-home-wrong-way-simple-changes/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/the-odyssey-benny-safdie.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
