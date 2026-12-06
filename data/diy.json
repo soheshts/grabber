@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-06T12:04:24.278687+00:00",
+  "updated": "2026-12-06T12:33:56.600266+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/microsoft-to-do-shutdown-local-task-management-alternatives/",
+      "title": "Microsoft To Do is shutting down, and I’m done trusting cloud apps with my tasks",
+      "published": "2026-12-06T12:30:17+00:00",
+      "author": "Oluwademilade Afolabi",
+      "description": "I wasn't expecting to add finding a new to-do list to my to-do list.",
+      "link": "https://www.makeuseof.com/microsoft-to-do-shutdown-local-task-management-alternatives/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/microsoft-to-do-running-on-windows-11.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/undervolting-your-gpu-is-free-performance-but-most-pc-gamers-skip-it/",
+      "title": "Undervolting your GPU boosts frames and cuts noise, and it costs exactly $0",
+      "published": "2026-12-06T12:30:16+00:00",
+      "author": "Monica J. White",
+      "description": "The free GPU tweak that could get you better performance without overclocking",
+      "link": "https://www.howtogeek.com/undervolting-your-gpu-is-free-performance-but-most-pc-gamers-skip-it/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/rtx-geforce-gpu-htg.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/windows-11-deprecated-features-i-still-use/",
       "title": "Microsoft's deprecated features list has 5 things I still use every week",
@@ -31,6 +59,20 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1432630",
+      "title": "Stop Motion and Modern 3D Printing",
+      "published": "2026-12-06T12:00:00+00:00",
+      "author": "Ian Bos",
+      "description": "Modern CGI and green screens have led most movie studios to abandon traditional filmmaking methods. However, certain mediums persist during the takeover of 3D animation, with some modern touches. Stop …read more",
+      "link": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/Inside-LAIKA-Studios-3D-Printing-Factory-4-16-screenshot.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     },
     {
       "id": "https://www.makeuseof.com/linux-has-no-drive-letters-and-windows-starts-to-look-strange/",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/furnace-error-codes-explained/",
-      "title": "Your furnace has its own error codes, and most people ignore them",
-      "published": "2026-11-22T18:30:16+00:00",
-      "author": "Jonathon Jachura",
-      "description": "My furnace spent four cold hours on Christmas Eve telling us exactly what was wrong, and nobody was watching.",
-      "link": "https://www.makeuseof.com/furnace-error-codes-explained/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2025/11/gas-furnace-in-basement.jpeg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1429322",
-      "title": "Building a Single-Chip USB GPU",
-      "published": "2026-11-22T18:00:49+00:00",
-      "author": "Aaron Beckendorf",
-      "description": "Considering how powerful they’ve become and how many other tasks they’ve been repurposed for, it’s easy to forget that a GPU’s primary purpose is to generate graphics. With this definition …read more",
-      "link": "https://hackaday.com/2026/11/22/building-a-single-chip-usb-gpu/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/usb_gpu.png",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/linux-app-stores-no-terminal/",
-      "title": "The terminal kept me off Linux for years, until I found these app stores",
-      "published": "2026-11-22T18:00:16+00:00",
-      "author": "Tashreef Shareef",
-      "description": "Skip the command line and install Linux apps the easy way.",
-      "link": "https://www.makeuseof.com/linux-app-stores-no-terminal/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/unigetui-discover-packages-search-for-firefox-on-ubuntu-monitor.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
