@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-06T18:33:36.870462+00:00",
+  "updated": "2026-12-06T19:03:21.449995+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/macos-desktop-customization-beats-windows/",
+      "title": "macOS beats Windows 11 at the one thing I always thought Windows owned",
+      "published": "2026-12-06T19:00:16+00:00",
+      "author": "Tashreef Shareef",
+      "description": "Tinted icons, desktop widgets, and folder colors give macOS the edge out of the box.",
+      "link": "https://www.makeuseof.com/macos-desktop-customization-beats-windows/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/dual-monitor-setup-macos-windows-desk.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/3-dumb-ways-im-making-christmas-tree-decorations-with-my-3d-printer/",
+      "title": "3 dumb ways I'm making Christmas tree decorations with my 3D printer",
+      "published": "2026-12-06T19:00:15+00:00",
+      "author": "Sydney Butler",
+      "description": "Nautical earring designs scaled up to oversized baubles give my tree a seaside vibe with minimal fuss.",
+      "link": "https://www.howtogeek.com/3-dumb-ways-im-making-christmas-tree-decorations-with-my-3d-printer/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/20261203_000514.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/morning-routine-now-runs-on-one-gemini-prompt-instead-of-five-apps/",
       "title": "My morning routine now runs on one Gemini prompt instead of five apps",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/esp32-into-passkey-security-key/",
-      "title": "How to turn an ESP32 into a passkey security key",
-      "published": "2026-11-23T13:30:16+00:00",
-      "author": "Yadullah Abidi",
-      "description": "Your spare ESP32 can be a passkey. Just pick the right one.",
-      "link": "https://www.makeuseof.com/esp32-into-passkey-security-key/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/05/two-esp32-boards-on-a-table.JPG",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/overhauled-my-streaming-services-to-save-money/",
-      "title": "I overhauled my streaming services to save money, and you should too",
-      "published": "2026-11-23T13:30:15+00:00",
-      "author": "Dan Girolamo",
-      "description": "It's time to make smarter streaming decisions to put money back into your pocket.",
-      "link": "https://www.howtogeek.com/overhauled-my-streaming-services-to-save-money/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/roku-tv-screen.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
