@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-06T21:03:46.794943+00:00",
+  "updated": "2026-12-06T21:34:08.342369+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/administrator-protection-windows-security/",
+      "title": "Being an administrator on Windows is about to mean something different",
+      "published": "2026-12-06T21:30:16+00:00",
+      "author": "Pankil Shah",
+      "description": "It's all for your security.",
+      "link": "https://www.makeuseof.com/administrator-protection-windows-security/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/windows-laptop-showing-uac-prompt.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/5-android-exclusive-apps-that-i-wish-existed-on-ios/",
+      "title": "5 Android exclusive apps that I wish existed on iOS",
+      "published": "2026-12-06T21:30:15+00:00",
+      "author": "Namerah Saud Fatmi",
+      "description": "Android has five fantastic apps that you won't find on the Apple App Store.",
+      "link": "https://www.howtogeek.com/5-android-exclusive-apps-that-i-wish-existed-on-ios/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/komikku-stremio-gmail-whatsapp-camscanner-google-sheets-docs-android-apps.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/i-stopped-using-gnome-after-trying-kde-plasma-and-im-not-going-back/",
       "title": "I stopped using GNOME after trying KDE Plasma, and I'm not going back",
@@ -17,6 +45,20 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1432653",
+      "title": "Running a Clock Alphabetically",
+      "published": "2026-12-06T21:00:00+00:00",
+      "author": "Fenix Guthrie",
+      "description": "The internet’s great collection of memes can be a great place for finding inspiration. When [Torsten Martinsen] came across an edited image of an analog clock with the numbers ordered …read more",
+      "link": "https://hackaday.com/2026/12/06/running-a-clock-alphabetically/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/alphaclock-featured.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     },
     {
       "id": "https://www.howtogeek.com/i-turned-my-3d-printer-into-a-pen-plotter-with-a-rubber-band-and-two-spare-bolts/",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/fix-wi-fi-dropping-windows-with-report/",
-      "title": "My Wi-Fi kept dropping until I checked this 3-day log Windows was already keeping",
-      "published": "2026-11-23T15:30:17+00:00",
-      "author": "Pankil Shah",
-      "description": "I didn't expect it to be this useful.",
-      "link": "https://www.makeuseof.com/fix-wi-fi-dropping-windows-with-report/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/05/wlan-command-report-on-a-benq-monitor.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/automatically-organize-downloads-folder-with-mouzi/",
-      "title": "My Downloads folder used to be a disaster, but this free app cleans it up automatically",
-      "published": "2026-11-23T15:00:16+00:00",
-      "author": "Oluwademilade Afolabi",
-      "description": "I've outsourced one of my least favorite PC chores to this beautiful app.",
-      "link": "https://www.makeuseof.com/automatically-organize-downloads-folder-with-mouzi/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/mouzi-automatically-organizing-downloaded-files-into-folders-on-windows-11.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1429127",
-      "title": "How Modern Smartphones Talk To Satellites",
-      "published": "2026-11-23T15:00:16+00:00",
-      "author": "Zoe Skyforest",
-      "description": "The common cellular phone has always been a terrestrial communications device, speaking to towers dotted about the landscape. Meanwhile, satellite phones have long existed as specialized equipment, for staying in …read more",
-      "link": "https://hackaday.com/2026/11/23/how-modern-smartphones-talk-to-satellites/",
-      "image": "https://hackaday.com/wp-content/uploads/2019/08/SatellitePhone.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
