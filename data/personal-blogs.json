@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-06T05:33:34.515689+00:00",
+  "updated": "2026-12-06T06:03:50.880515+00:00",
   "count": 417,
   "summary": null,
   "items": [
@@ -31,6 +31,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://ollicle.com/2026/dec/06/vars/",
+      "title": "Vars – NetNewsWire theme",
+      "published": "2026-12-06T03:40:34+00:00",
+      "author": "Oliver Boermans",
+      "description": "Investigating the components of a NetNewsWire theme, I recorded the list of available template variables in a theme that demonstrates how each post populates them. Since then NetNewsWire has gained new features that include new template variables. Time for a an update. Up until now the theme was named Template Variables . Today, for the sake of shortness and because I like making work for myself (apparently), I’m renaming it Vars . More than a rename: Included the new template7.3.html template.…",
+      "link": "https://ollicle.com/2026/dec/06/vars/",
+      "image": null,
+      "feed_name": "ollicle.com",
+      "feed_title": "ollicle.com",
+      "category": "personal blogs",
+      "feed_url": "https://ollicle.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=ollicle.com&sz=64"
     },
     {
       "id": "http://elizabethtai.com/?p=22187",
@@ -5113,20 +5127,6 @@
       "category": "personal blogs",
       "feed_url": "https://hey.georgie.nu/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hey.georgie.nu&sz=64"
-    },
-    {
-      "id": "https://ronaldsvilcins.com/2026/11/06/set-anchor-and-snap-insets-with-css-scroll-padding/",
-      "title": "Keep scroll targets clear with CSS scroll-padding",
-      "published": "2026-11-06T06:00:00+00:00",
-      "author": "Ronalds Vilciņš",
-      "description": "scroll-padding sets a viewing inset for anchor targets and snap positions. See page, gallery, and panel examples, plus how it differs from normal padding.",
-      "link": "https://ronaldsvilcins.com/2026/11/06/set-anchor-and-snap-insets-with-css-scroll-padding/",
-      "image": "https://ronaldsvilcins.com/og/1cb6a96c72fbdf93e79466cd6211ddba23358ecf698a25606abda7218631be4f.jpg",
-      "feed_name": "Ronalds Vilciņš",
-      "feed_title": "Ronalds Vilciņš",
-      "category": "personal blogs",
-      "feed_url": "https://ronaldsvilcins.com/atom.xml",
-      "feed_icon": "https://ronaldsvilcins.com/favicon.png"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",

@@ -1,9 +1,23 @@
 {
   "category": "technology",
-  "updated": "2026-12-06T05:33:34.515689+00:00",
+  "updated": "2026-12-06T06:03:50.880515+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://linux.slashdot.org/story/26/12/06/0158217/the-last-supported-kernels-of-the-linux-5x-series-have-reached-end-of-life?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "title": "The Last Supported Kernels of the Linux 5.x Series Have Reached End of Life",
+      "published": "2026-12-06T05:34:00+00:00",
+      "author": "EditorDavid",
+      "description": "\"It was a good run for these,\" Greg Kroah-Hartman wrote this week on the Linux kernel mailing list, \"but people should now move on to a 'modern' release.\" Slashdot reader prisoninmate shares this article about the last Linux 5.x kernels reaching EOL — Linux kernel 5.10 and 5.15 — and looks back on their original release: The Linux 5.10 LTS kernel branch was released six years ago with support for the ARMv8.5 memory tagging extension, the SM2 digital-signature algorithm, the ISO 15765-2:2016 CAN…",
+      "link": "https://linux.slashdot.org/story/26/12/06/0158217/the-last-supported-kernels-of-the-linux-5x-series-have-reached-end-of-life?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+      "feed_name": "Slashdot",
+      "feed_title": "Slashdot",
+      "category": "technology",
+      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
+    },
     {
       "id": "https://slashdot.org/story/26/12/05/2227234/blacklisted-chinese-ai-firm-trained-models-using-company-reliant-on-nvidia-chips-researchers-say?utm_source=rss1.0mainlinkanon&utm_medium=feed",
       "title": "Blacklisted Chinese AI Firm Trained Models Using Company Reliant On Nvidia Chips, Researchers Say",
@@ -13989,20 +14003,6 @@
       "category": "technology",
       "feed_url": "https://www.youtube.com/feeds/videos.xml?user=CNETTV",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=64"
-    },
-    {
-      "id": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "published": "2026-11-30T22:07:30+00:00",
-      "author": "Jeremy Hsu",
-      "description": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-      "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-500x500.jpg",
-      "feed_name": "Ars Technica",
-      "feed_title": "Ars Technica",
-      "category": "technology",
-      "feed_url": "http://feeds.arstechnica.com/arstechnica/index",
-      "feed_icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png"
     }
   ]
 }
