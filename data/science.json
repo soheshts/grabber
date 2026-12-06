@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-06T16:03:43.079051+00:00",
+  "updated": "2026-12-06T16:33:30.892077+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2026/12/06/science/james-russell-dead.html",
+      "title": "James Russell Has Died. He Created the Technology Behind Compact Discs.",
+      "published": "2026-12-06T16:24:50+00:00",
+      "author": "Clay Risen",
+      "description": "He conceived the idea of optical digital encoding and built the first device, but he never received credit — or much in the way of profit. He was 95.",
+      "link": "https://www.nytimes.com/2026/12/06/science/james-russell-dead.html",
+      "image": null,
+      "feed_name": "NYT > Science",
+      "feed_title": "NYT > Science",
+      "category": "science",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "news715610833",
       "title": "Giraffe skulls reveal a surprising number of clues about their health and social life",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/11/26/climate/seabirds-tracking-hidden-fishing-boats.html",
-      "title": "How Birds With GPS and Audio Sensors Track Hidden Fishing Boats",
-      "published": "2026-11-26T10:04:05+00:00",
-      "author": "Ryan Green",
-      "description": "Researchers are using seabirds equipped with GPS and audio gear to detect vessels that operate with no tracking signals and to assess the environmental hazards they pose.",
-      "link": "https://www.nytimes.com/2026/11/26/climate/seabirds-tracking-hidden-fishing-boats.html",
-      "image": "https://static01.nyt.com/images/2026/11/26/science/26CLI-SPYING-SEABIRDS-02/26CLI-SPYING-SEABIRDS-02-mediumSquareAt3X-v2.jpg",
-      "feed_name": "NYT > Science",
-      "feed_title": "NYT > Science",
-      "category": "science",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     }
   ]
 }
