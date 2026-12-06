@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-06T01:04:33.162802+00:00",
+  "updated": "2026-12-06T01:33:48.623871+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "news715357020",
+      "title": "Simulations reveal what governs particle motion as a liquid approaches the glass transition",
+      "published": "2026-12-06T01:30:01+00:00",
+      "author": null,
+      "description": "Computer simulations by Dr. Shubham Kumar and professor Shinji Saito at the Institute for Molecular Science show that the local structure that controls when particles escape their \"cage\" of neighbors changes as a model supercooled liquid is tuned by density from \"strong\" to \"fragile\" behavior. In the strong regime, fluctuations in the jump rate were controlled by distance changes among a small group of nearby neighbors. In the fragile regime, they depended on rearrangements reaching farther int…",
+      "link": "https://phys.org/news/2026-12-simulations-reveal-particle-motion-liquid.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/glass-former.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
     {
       "id": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o#0",
       "title": "Five celestial events to look out for this winter",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://www.sciencedaily.com/rss/all.xml",
       "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
-    },
-    {
-      "id": "https://www.bbc.co.uk/weather/videos/c804wd3wwqpyo#0",
-      "title": "What UK season changes mean for you",
-      "published": "2026-11-26T00:14:16+00:00",
-      "author": null,
-      "description": "Frosts will become less common and hot summer days more frequent in the UK, the Met Office says.",
-      "link": "https://www.bbc.co.uk/weather/videos/c804wd3wwqpyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9001/live/d4588420-e8ed-11f1-a094-5fdc692f3e33.png",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
-      "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     }
   ]
 }
