@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-06T00:33:51.747124+00:00",
+  "updated": "2026-12-06T01:04:33.162802+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o#0",
+      "title": "Five celestial events to look out for this winter",
+      "published": "2026-12-06T00:49:54+00:00",
+      "author": null,
+      "description": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
+      "link": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/870c/live/c42ddfc0-eb39-11f1-b514-bbaea63b50f5.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o#0",
       "title": "Meet the goats soft-launching Scottish-grown cashmere",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "news714759181",
-      "title": "Dinosaurs likely tore meat like birds of prey",
-      "published": "2026-11-26T00:10:04+00:00",
-      "author": null,
-      "description": "Meat-eating dinosaurs probably fed by dragging their teeth backward through flesh like a saw rather than biting straight down like a dagger, new experiments suggest.",
-      "link": "https://phys.org/news/2026-11-dinosaurs-tore-meat-birds-prey.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/dinosaur-teeth.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
     }
   ]
 }
