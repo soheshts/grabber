@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-06T08:34:03.052150+00:00",
-  "count": 415,
+  "updated": "2026-12-06T09:03:49.308367+00:00",
+  "count": 417,
   "summary": null,
   "items": [
     {
@@ -31,6 +31,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://ronaldsvilcins.com/2026/12/06/container-query-units-text-size/",
+      "title": "Size text with container query units",
+      "published": "2026-12-06T06:00:00+00:00",
+      "author": "Ronalds Vilciņš",
+      "description": "Use cqi for component typography with a known query container, rem limits, and checks for zoom and narrow layouts.",
+      "link": "https://ronaldsvilcins.com/2026/12/06/container-query-units-text-size/",
+      "image": "https://ronaldsvilcins.com/og/0413bfdb6c60d2cd51facc6bc53b30e8530d1dd340e686080acd5ef97ccf1feb.jpg",
+      "feed_name": "Ronalds Vilciņš",
+      "feed_title": "Ronalds Vilciņš",
+      "category": "personal blogs",
+      "feed_url": "https://ronaldsvilcins.com/atom.xml",
+      "feed_icon": "https://ronaldsvilcins.com/favicon.png"
     },
     {
       "id": "https://ollicle.com/2026/dec/06/vars/",
@@ -87,6 +101,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://ronaldsvilcins.com/2026/12/05/how-i-built-a-niche-website-that-ranks-at-the-top-of-google/",
+      "title": "How I built a niche website that ranks at the top of Google",
+      "published": "2026-12-05T06:00:00+00:00",
+      "author": "Ronalds Vilciņš",
+      "description": "How I built a niche website around a shutter count checker, with 14,700 Google clicks in three months, browser-side processing and no hosting bill.",
+      "link": "https://ronaldsvilcins.com/2026/12/05/how-i-built-a-niche-website-that-ranks-at-the-top-of-google/",
+      "image": "https://ronaldsvilcins.com/2026/12/05/how-i-built-a-niche-website-that-ranks-at-the-top-of-google/shuttercount-homepage.png",
+      "feed_name": "Ronalds Vilciņš",
+      "feed_title": "Ronalds Vilciņš",
+      "category": "personal blogs",
+      "feed_url": "https://ronaldsvilcins.com/atom.xml",
+      "feed_icon": "https://ronaldsvilcins.com/favicon.png"
     },
     {
       "id": "https://www.benjystanton.co.uk/blog/working-on-appointments-and-our-sign-up-flow/",
