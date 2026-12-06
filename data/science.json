@@ -1,9 +1,37 @@
 {
   "category": "science",
-  "updated": "2026-12-06T16:33:30.892077+00:00",
+  "updated": "2026-12-06T17:04:07.520915+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
+      "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
+      "published": "2026-12-06T16:46:39+00:00",
+      "author": "Raymond Zhong",
+      "description": "Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.",
+      "link": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06cli-elnino-carbon-hvlc/06cli-elnino-carbon-hvlc-mediumSquareAt3X.jpg",
+      "feed_name": "NYT > Science",
+      "feed_title": "NYT > Science",
+      "category": "science",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "news715524626",
+      "title": "Peripheral vision allows people to coordinate with bird flocks in VR",
+      "published": "2026-12-06T16:40:02+00:00",
+      "author": null,
+      "description": "When moving as a group, humans and other animals need to continuously adjust their movements to coordinate with those of others around them. The extent to which central and peripheral vision contribute to this process has so far proved difficult to explore experimentally.",
+      "link": "https://phys.org/news/2026-12-peripheral-vision-people-bird-flocks.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/peripheral-vision-allo.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
     {
       "id": "https://www.nytimes.com/2026/12/06/science/james-russell-dead.html",
       "title": "James Russell Has Died. He Created the Technology Behind Compact Discs.",
@@ -87,20 +115,6 @@
       "category": "science",
       "feed_url": "https://www.wired.com/feed/category/science/latest/rss",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
-      "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
-      "published": "2026-12-06T10:02:14+00:00",
-      "author": "Raymond Zhong",
-      "description": "Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.",
-      "link": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06cli-elnino-carbon-hvlc/06cli-elnino-carbon-hvlc-mediumSquareAt3X.jpg",
-      "feed_name": "NYT > Science",
-      "feed_title": "NYT > Science",
-      "category": "science",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.nytimes.com/2026/12/06/science/paper-wasps-facial-recognition.html",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "news714890386",
-      "title": "Wildfires raze homes, displace wildlife on Australian island",
-      "published": "2026-11-26T10:20:01+00:00",
-      "author": null,
-      "description": "Wildfires have forced road closures, displaced animals and razed homes while engulfing over 10% of Australia's southeastern Flinders Island, emergency services said Thursday.",
-      "link": "https://phys.org/news/2026-11-wildfires-raze-homes-displace-wildlife.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/this-aerial-photo-take.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
     }
   ]
 }

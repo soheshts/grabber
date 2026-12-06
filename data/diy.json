@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-06T16:33:30.892077+00:00",
+  "updated": "2026-12-06T17:04:07.520915+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/stop-clearing-this-windows-folder-to-speed-up-your-pc/",
+      "title": "Stop clearing this Windows folder to speed up your PC",
+      "published": "2026-12-06T17:00:16+00:00",
+      "author": "Oluwaseun Bamisile",
+      "description": "Safe to delete, pointless to try.",
+      "link": "https://www.makeuseof.com/stop-clearing-this-windows-folder-to-speed-up-your-pc/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/01/file-explorer-home-page.JPG",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/do-new-ryobi-batteries-actually-work-on-20-year-old-blue-ryobi-tools-i-found-out/",
+      "title": "Do new Ryobi batteries actually work on 20-year-old blue Ryobi tools? I found out",
+      "published": "2026-12-06T17:00:15+00:00",
+      "author": "Cory Gunther",
+      "description": "Yes—and they make those old tools feel new.",
+      "link": "https://www.howtogeek.com/do-new-ryobi-batteries-actually-work-on-20-year-old-blue-ryobi-tools-i-found-out/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/old-blue-ryobi-drill-new-battery-main.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/your-favorite-old-pc-games-can-now-get-a-ray-tracing-upgrade/",
+      "title": "Your favorite old PC games can now get a ray tracing upgrade",
+      "published": "2026-12-06T16:45:16+00:00",
+      "author": "Suman Biswas",
+      "description": "Forget screen space reflections, this mod adds ray tracing to every game.",
+      "link": "https://www.makeuseof.com/your-favorite-old-pc-games-can-now-get-a-ray-tracing-upgrade/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/04/pc-benchmarking-1.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/why-your-new-pc-takes-forever-to-boot-the-first-time/",
       "title": "The hidden reason why your new PC takes forever to boot the first time",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1429580",
-      "title": "Repairing a Cheap Rotary Evaporator for the Home Lab",
-      "published": "2026-11-23T09:00:28+00:00",
-      "author": "Maya Posch",
-      "description": "After running through the chemical reactions required to get whatever substance you were targeting, it’ll often still be mixed in with a lot of solvent. Getting rid of this solvent …read more",
-      "link": "https://hackaday.com/2026/11/23/repairing-a-cheap-rotary-evaporator-for-the-home-lab/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/used_rotovap_repaired_projectsinflight_youtube.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1429694",
-      "title": "When Drawers Get Their Own Status Lights",
-      "published": "2026-11-23T06:00:20+00:00",
-      "author": "Matt Varian",
-      "description": "Ever just want a bit more light in a drawer? It’s a common enough problem with a lot of potential solutions. This beautifully done project from [Marcus Lab] handles it …read more",
-      "link": "https://hackaday.com/2026/11/22/when-drawers-get-their-own-status-lights/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/videoframe_10929-banner.png",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1429533",
-      "title": "I Heard There Was a Secret Port…",
-      "published": "2026-11-23T03:00:47+00:00",
-      "author": "Fenix Guthrie",
-      "description": "TCP specifies 2^16 ports, 65536, much more than are typically used. In fact, the port zero is almost never used, or, as [Acid Vegas] found out, about 0.25% of hosts …read more",
-      "link": "https://hackaday.com/2026/11/22/i-heard-there-was-a-secret-port/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/06/UDP.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
