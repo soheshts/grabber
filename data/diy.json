@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-05T23:33:07.920349+00:00",
+  "updated": "2026-12-06T00:03:58.227512+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/things-id-never-have-learned-without-a-raspberry-pi/",
+      "title": "4 things I'd never have learned without a Raspberry Pi",
+      "published": "2026-12-06T00:00:16+00:00",
+      "author": "Adam Davidson",
+      "description": "I owe a lot to the humble Pi.",
+      "link": "https://www.howtogeek.com/things-id-never-have-learned-without-a-raspberry-pi/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/04/a-raspberry-pi-3b-with-an-oled-display-attached.png",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/can-ryobis-18v-brad-nailer-actually-replace-an-air-tool/",
       "title": "Can Ryobi’s 18V Brad Nailer actually replace an air tool? I built a nursery with one",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/i-replaced-vs-code-with-this-lighweight-editor-and-im-not-going-back/",
-      "title": "I replaced VS Code with this lightweight editor, and I'm not going back",
-      "published": "2026-11-22T15:30:15+00:00",
-      "author": "Zunaid Ali",
-      "description": "No more waiting for me to open a large coding project.",
-      "link": "https://www.howtogeek.com/i-replaced-vs-code-with-this-lighweight-editor-and-im-not-going-back/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/vs-code-and-zed-editor.png",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
