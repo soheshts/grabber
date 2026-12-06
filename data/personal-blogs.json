@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-06T17:04:07.520915+00:00",
+  "updated": "2026-12-06T17:33:30.674683+00:00",
   "count": 418,
   "summary": null,
   "items": [
@@ -31,6 +31,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "6b1595512689e302b95a4da7",
+      "title": "Design systems as infrastructure",
+      "published": "2026-12-06T17:30:04+00:00",
+      "author": "Mariusz Cieśla",
+      "description": "As output increases, design systems become the infrastructure that controls the quality and flow.",
+      "link": "https://writing.mariusz.cc/design-systems-as-infrastructure/",
+      "image": "https://images.unsplash.com/photo-1606340670695-ec5b4f47f521?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDM3fHxwbHVtYmluZ3xlbnwwfHx8fDE3OTY1NzczOTN8MA&ixlib=rb-4.1.0&q=80&w=2000",
+      "feed_name": "Mariusz Ciesla",
+      "feed_title": "Mariusz Cieśla • Product Designer • Berlin, Germany",
+      "category": "personal blogs",
+      "feed_url": "https://writing.mariusz.cc/rss/",
+      "feed_icon": "https://writing.mariusz.cc/favicon.png"
     },
     {
       "id": "https://thomasrigby.com/posts/review-when-marnie-was-there-hiromasa-yonebayashi-2015/",
@@ -5127,20 +5141,6 @@
       "category": "personal blogs",
       "feed_url": "https://rknight.me/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=rknight.me&sz=64"
-    },
-    {
-      "id": "https://christianheilmann.com/2026/11/06/pardon-my-dust-2-redesigning-christianheilmann-com/",
-      "title": "Pardon my dust 2 – redesigning christianheilmann.com",
-      "published": "2026-11-06T17:32:00+00:00",
-      "author": "Chris Heilmann",
-      "description": "Shifting my blog away from Godaddy and Wordpress has become a full-on redesign of the site. You can check it out now and I explain some of the CSS magic I added.",
-      "link": "https://christianheilmann.com/2026/11/06/pardon-my-dust-2-redesigning-christianheilmann-com/",
-      "image": null,
-      "feed_name": "Christian Heilmann",
-      "feed_title": "Christian Heilmann",
-      "category": "personal blogs",
-      "feed_url": "http://feeds.feedburner.com/chrisheilmann",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
