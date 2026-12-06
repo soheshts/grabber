@@ -1,6 +1,6 @@
 {
   "category": "science",
-  "updated": "2026-12-06T12:33:56.600266+00:00",
+  "updated": "2026-12-06T13:04:32.966468+00:00",
   "count": 1000,
   "summary": null,
   "items": [
@@ -17,6 +17,20 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
+    {
+      "id": "https://www.scientificamerican.com/article/neil-the-seal-is-so-chaotic-that-australia-has-a-27-page-contingency-plan/",
+      "title": "Neil the Seal is so chaotic that Australia has a 27-page contingency plan",
+      "published": "2026-12-06T12:00:00+00:00",
+      "author": null,
+      "description": "An elephant seal the size of a Volkswagen Beetle loves to destroy traffic bollards and fences—charming the public with his mayhem",
+      "link": "https://www.scientificamerican.com/article/neil-the-seal-is-so-chaotic-that-australia-has-a-27-page-contingency-plan/",
+      "image": "https://static.scientificamerican.com/dam/asset/f3bd2d3b-cc26-4687-aefd-6475c05a2324/neil-the-seal-shutterstock_3815229225_fallback.jpg?m=1796415482.648&w=1200",
+      "feed_name": "Scientific American Content: Global",
+      "feed_title": "Scientific American Content: Global",
+      "category": "science",
+      "feed_url": "http://rss.sciam.com/ScientificAmerican-Global",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.scientificamerican.com&sz=64"
     },
     {
       "id": "6b0f1c5c060e28b5dbda75bb",
@@ -103,6 +117,20 @@
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
+      "id": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+      "title": "The same physics that holds matter together could be driving the universe apart",
+      "published": "2026-12-06T07:34:35+00:00",
+      "author": null,
+      "description": "One of the greatest mysteries in modern physics may have an unexpectedly familiar explanation. Researchers at the University of British Columbia and the University of Sheffield propose that dark energy, the mysterious force driving the accelerating expansion of the universe, could arise from the same fundamental physics that holds atomic nuclei together.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+      "image": "https://www.sciencedaily.com/images/1920/astrophysics-atomic-physics.webp",
+      "feed_name": "Latest Science News -- ScienceDaily",
+      "feed_title": "Latest Science News -- ScienceDaily",
+      "category": "science",
+      "feed_url": "https://www.sciencedaily.com/rss/all.xml",
+      "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
+    },
+    {
       "id": "6b12e2b6aaf674b16b9e61cf",
       "title": "Sunday Pick: Laverne Cox | from Design Matters",
       "published": "2026-12-06T07:00:00+00:00",
@@ -173,6 +201,48 @@
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
     },
     {
+      "id": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
+      "title": "A hidden and potentially curable cause of high blood pressure may affect millions",
+      "published": "2026-12-05T23:50:41+00:00",
+      "author": null,
+      "description": "Scientists have uncovered hidden nighttime hormone surges that could explain why a common and potentially curable cause of high blood pressure often goes undiagnosed. An innovative wearable device could help doctors detect these abnormalities earlier, potentially preventing heart attacks, strokes, and other serious health problems.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
+      "image": "https://www.sciencedaily.com/images/1920/blood-pressure-gauge-heart.webp",
+      "feed_name": "Latest Science News -- ScienceDaily",
+      "feed_title": "Latest Science News -- ScienceDaily",
+      "category": "science",
+      "feed_url": "https://www.sciencedaily.com/rss/all.xml",
+      "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
+    },
+    {
+      "id": "https://www.sciencedaily.com/releases/2026/12/261201005914.htm",
+      "title": "Scientists discover a hidden world of microbial activity on your skin",
+      "published": "2026-12-05T23:42:20+00:00",
+      "author": null,
+      "description": "Scientists have developed a powerful new technique that reveals the hidden activities of skin microbes, uncovering surprising patterns of microbial behavior and previously uncharacterized antimicrobial compounds. The breakthrough could reshape our understanding of skin health and lead to more targeted treatments for acne, eczema, and psoriasis.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201005914.htm",
+      "image": "https://www.sciencedaily.com/images/1920/skin-microbiome-with-bacteria-and-fungi.webp",
+      "feed_name": "Latest Science News -- ScienceDaily",
+      "feed_title": "Latest Science News -- ScienceDaily",
+      "category": "science",
+      "feed_url": "https://www.sciencedaily.com/rss/all.xml",
+      "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
+    },
+    {
+      "id": "https://www.sciencedaily.com/releases/2026/12/261201200723.htm",
+      "title": "Popular dairy alternatives could leave you short on four essential nutrients",
+      "published": "2026-12-05T22:58:13+00:00",
+      "author": null,
+      "description": "Swapping dairy products for plant-based alternatives may come with an overlooked nutritional cost. Researchers from the University of Surrey and Queen’s University Belfast found that even partially replacing milk, yogurt, and cheese with plant-based alternatives could significantly reduce intake of four essential nutrients: iodine, calcium, riboflavin, and vitamin B12.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261201200723.htm",
+      "image": "https://www.sciencedaily.com/images/1920/alternative-milk-dairy-free-plant-based.webp",
+      "feed_name": "Latest Science News -- ScienceDaily",
+      "feed_title": "Latest Science News -- ScienceDaily",
+      "category": "science",
+      "feed_url": "https://www.sciencedaily.com/rss/all.xml",
+      "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
+    },
+    {
       "id": "news715610471",
       "title": "Ancient brain region reveals an evolutionary home for diverse neural stem cells",
       "published": "2026-12-05T22:00:06+00:00",
@@ -201,6 +271,20 @@
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
     },
     {
+      "id": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+      "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+      "published": "2026-12-05T21:29:51+00:00",
+      "author": null,
+      "description": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades, researchers have known that heating plasma beyond a critical threshold dramatically reduces turbulence and prevents heat from escaping, but predicting that threshold has remained difficult. The new theory explains how plasma flows, magnetic fields, and particle interactions wor…",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+      "image": "https://www.sciencedaily.com/images/1920/nuclear-fusion-reactor-tokamak-heated-plasma.webp",
+      "feed_name": "Latest Science News -- ScienceDaily",
+      "feed_title": "Latest Science News -- ScienceDaily",
+      "category": "science",
+      "feed_url": "https://www.sciencedaily.com/rss/all.xml",
+      "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
+    },
+    {
       "id": "news715444261",
       "title": "How blood stem cells multiply while preserving their ability to transform into other cell types",
       "published": "2026-12-05T21:00:01+00:00",
@@ -213,6 +297,20 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
+    {
+      "id": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
+      "title": "People who live to 100 share a surprising gut bacteria trait",
+      "published": "2026-12-05T20:51:29+00:00",
+      "author": null,
+      "description": "Scientists have uncovered a potentially protective function of gut bacteria associated with exceptional human longevity. Enhancing this activity with engineered bacteria improved metabolic health in aged mice, pointing toward a promising new strategy for healthier aging.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
+      "image": "https://www.sciencedaily.com/images/1920/woman-holding-birthday-cake-for-100-year-old.webp",
+      "feed_name": "Latest Science News -- ScienceDaily",
+      "feed_title": "Latest Science News -- ScienceDaily",
+      "category": "science",
+      "feed_url": "https://www.sciencedaily.com/rss/all.xml",
+      "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
     },
     {
       "id": "b70a32ff-1313-4057-bdab-0ec50c53692d",
@@ -13905,104 +14003,6 @@
       "category": "science",
       "feed_url": "https://www.wired.com/feed/category/science/latest/rss",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64"
-    },
-    {
-      "id": "news714889956",
-      "title": "FCC says SpaceX can deploy 1 million satellites for data centers in space. Scientists are skeptical",
-      "published": "2026-11-26T09:33:26+00:00",
-      "author": null,
-      "description": "The Trump administration on Wednesday gave SpaceX the green light to deploy 1 million satellites that it said would create data centers in space, a long-held, lofty goal of Elon Musk's rocket company, in a move that has raised both skepticism and alarm among some scientists.",
-      "link": "https://phys.org/news/2026-11-fcc-spacex-deploy-million-satellites.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/election-2026-musk.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo#0",
-      "title": "Musk's plan to send a million SpaceX data satellites into space approved",
-      "published": "2026-11-26T09:27:44+00:00",
-      "author": null,
-      "description": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
-      "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5383/live/4c315c90-e968-11f1-a094-5fdc692f3e33.jpg",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
-      "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo#2",
-      "title": "Musk's plan to send a million SpaceX data satellites into space approved",
-      "published": "2026-11-26T09:27:44+00:00",
-      "author": null,
-      "description": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
-      "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5383/live/4c315c90-e968-11f1-a094-5fdc692f3e33.jpg",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
-      "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "6b05afcc7eeadadee4f9e424",
-      "title": "Why you should share a recipe with a stranger | Anuj Gupta",
-      "published": "2026-11-26T09:00:00+00:00",
-      "author": "TED",
-      "description": "Can we eat our way to a stronger democracy? Civic leader Anuj Gupta believes that food is one of our last common denominators. Drawing on a decade spent bringing together strangers for shared meals, he explains how the stories and memories behind our recipes can bridge divides that seem insurmountable. Hosted on Acast. See acast.com/privacy for more information.",
-      "link": "http://go.ted.com/AnujGupta",
-      "image": null,
-      "feed_name": "TED Talks Daily (SD video)",
-      "feed_title": "TED Talks Daily",
-      "category": "science",
-      "feed_url": "https://pa.tedcdn.com/feeds/talks.rss",
-      "feed_icon": "https://assets.pippa.io/shows/67587e77c705e441797aff96/show-cover.png"
-    },
-    {
-      "id": "news714818341",
-      "title": "Dragonflies feast on other insects during autumn migrations",
-      "published": "2026-11-26T07:30:01+00:00",
-      "author": null,
-      "description": "Dragonflies feast on a host of insects—and each other—during their autumn migrations, new research shows. Scientists studied dragonflies at the Pass of Bujaruelo—a 30-meter (98-foot) gap between two high peaks in the Pyrenees, through which millions of insects migrate every year.",
-      "link": "https://phys.org/news/2026-11-dragonflies-feast-insects-autumn-migrations.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/dragonfly-1.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "urn:bbc:podcast:m0034mgk",
-      "title": "Could Humans Hibernate? - Pierre Novellie, Shona Wood and Matteo Cerri",
-      "published": "2026-11-26T07:00:00+00:00",
-      "author": "BBC Radio 4",
-      "description": "What if you could hit pause on life for months at a time? Adam Rutherford and Jessica Fostekew are joined by hibernation researchers Matteo Cerri and Shona Wood and comedian Pierre Novellie, to burrow deeply into one of nature's most extraordinary survival strategies. Across the animal kingdom, hibernation allows creatures to survive harsh winters by dramatically slowing their bodies, conserving energy and waiting out lean times. But what actually happens inside a hibernating animal? Our expert…",
-      "link": "http://www.bbc.co.uk/programmes/m0034mgk",
-      "image": "https://ichef.bbci.co.uk/images/ic/1200x675/p0pfwlz7.jpg",
-      "feed_name": "The Infinite Monkey Cage",
-      "feed_title": "The Infinite Monkey Cage",
-      "category": "science",
-      "feed_url": "https://podcasts.files.bbci.co.uk/b00snr0w.rss",
-      "feed_icon": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0pfwmbx.jpg"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6808pxrzy5po#1",
-      "title": "Whitehouse calls on PM to help save lake fish",
-      "published": "2026-11-26T06:05:36+00:00",
-      "author": null,
-      "description": "The comedian warns extinction beckons for Arctic charr in Windermere after thousands of years.",
-      "link": "https://www.bbc.co.uk/news/articles/c6808pxrzy5po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6cbf/live/bcc47080-e997-11f1-b880-15b494ba858d.jpg",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
-      "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     }
   ]
 }
