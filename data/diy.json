@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-06T22:03:45.686686+00:00",
+  "updated": "2026-12-06T22:33:24.239022+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/i-used-to-love-my-sshd-and-seagate-just-brought-it-back-with-a-much-better-design/",
+      "title": "I used to love my SSHD, and Seagate just brought it back with a much better design",
+      "published": "2026-12-06T22:30:15+00:00",
+      "author": "Patrick Campanale",
+      "description": "8GB of flash couldn't keep up with me, but a 1TB NVMe cache might.",
+      "link": "https://www.howtogeek.com/i-used-to-love-my-sshd-and-seagate-just-brought-it-back-with-a-much-better-design/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/the-seagate-firecuda-forge-hard-drive-sitting-on-a-desk-with-a-computer.png",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/my-jellyfin-server-is-now-a-retro-game-console/",
       "title": "My Jellyfin server is now a retro game console",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/7-new-linux-kernel-updates-are-out-heres-whats-changed/",
-      "title": "7 new Linux kernel updates are out, here's what's changed",
-      "published": "2026-11-23T16:10:07+00:00",
-      "author": "Tyler Cross",
-      "description": "The patch targets multiple bugs found in Linux 6.12 and 7.3, as well as older versions of Linux.",
-      "link": "https://www.howtogeek.com/7-new-linux-kernel-updates-are-out-heres-whats-changed/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/linux-mascot-sitting-next-to-lenovo-laptop-with-floating-download-icon.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
