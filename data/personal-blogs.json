@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-06T15:34:10.516791+00:00",
+  "updated": "2026-12-06T16:03:43.079051+00:00",
   "count": 416,
   "summary": null,
   "items": [
@@ -31,6 +31,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://chriscoyier.net/?p=29994",
+      "title": "Are My Sites Up?",
+      "published": "2026-12-06T15:34:58+00:00",
+      "author": "Chris Coyier",
+      "description": "I think Are My Sites Up? was the first “real” entrepreneurial thing I did. It was Richard Felix Jr.‘s idea. He was the real programmer. I had modest web design skills and a gumption to make money off the internet. We paired up and made it happen. I remember loving our little Yeti mascot dude. […]",
+      "link": "https://chriscoyier.net/2026/12/06/are-my-sites-up/",
+      "image": "https://i0.wp.com/chriscoyier.net/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-12.26.44-PM.png?resize=1024%2C850&quality=80&ssl=1",
+      "feed_name": "Chris Coyier",
+      "feed_title": "Chris Coyier",
+      "category": "personal blogs",
+      "feed_url": "https://chriscoyier.net/feed/",
+      "feed_icon": "https://i0.wp.com/chriscoyier.net/wp-content/uploads/2021/07/IsUISvAq_400x400.jpg?fit=32%2C32&quality=89&ssl=1"
     },
     {
       "id": "01m90d47x067cw73pjtdmcxhhe",
@@ -5099,20 +5113,6 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
-    },
-    {
-      "id": "https://daverupert.com/2026/11/pseudo-pseudo-classes/",
-      "title": "Pseudo-pseudo-classes for maximum interactive demos!",
-      "published": "2026-11-06T15:50:00+00:00",
-      "author": null,
-      "description": "Have you ever wanted to display all variants of a Button next to each other in your Storybook like your designer did in Figma? But then you come to a screeching halt when you realize :hover , :active , :focus don’t work without user-interaction? Blergh. Whatever can we do? I got nerd-sniped by this problem in the ShopTalk Discord when Nils said he was trying to build a simple state machine demo for his components. A handful of immediate options came to my head: Style states using .is-hover util…",
-      "link": "https://daverupert.com/2026/11/pseudo-pseudo-classes/",
-      "image": null,
-      "feed_name": "Dave Rupert",
-      "feed_title": "daverupert.com",
-      "category": "personal blogs",
-      "feed_url": "https://daverupert.com/atom.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=daverupert.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
