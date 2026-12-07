@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-07T17:34:17.252623+00:00",
-  "count": 432,
+  "updated": "2026-12-07T18:03:50.482098+00:00",
+  "count": 431,
   "summary": null,
   "items": [
     {
@@ -73,6 +73,20 @@
       "category": "personal blogs",
       "feed_url": "https://www.raymondcamden.com/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.raymondcamden.com&sz=64"
+    },
+    {
+      "id": "6b16dd542689e302b95a4e14",
+      "title": "Guiding the guidelines: Evals in design systems",
+      "published": "2026-12-07T17:54:29+00:00",
+      "author": "Mariusz Cieśla",
+      "description": "AI-readiness of the design system using agent evals.",
+      "link": "https://writing.mariusz.cc/guiding-the-guidelines-evals-in-design-systems/",
+      "image": "https://images.unsplash.com/photo-1695020005648-2c0fad7d76c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGFwcGxlcyUyMGFuZCUyMG9yYW5nZXN8ZW58MHx8fHwxNzk2NjYwNzIyfDA&ixlib=rb-4.1.0&q=80&w=2000",
+      "feed_name": "Mariusz Ciesla",
+      "feed_title": "Mariusz Cieśla • Product Designer • Berlin, Germany",
+      "category": "personal blogs",
+      "feed_url": "https://writing.mariusz.cc/rss/",
+      "feed_icon": "https://writing.mariusz.cc/favicon.png"
     },
     {
       "id": "01m95ywf7r9e28fgybm05f5379",
@@ -5309,34 +5323,6 @@
       "category": "personal blogs",
       "feed_url": "https://hey.georgie.nu/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hey.georgie.nu&sz=64"
-    },
-    {
-      "id": "https://www.raymondcamden.com/2026/11/07/til-postman-and-oauth",
-      "title": "TIL - Postman and OAuth",
-      "published": "2026-11-07T18:00:00+00:00",
-      "author": "Raymond Camden",
-      "description": "A few years back I shared two cool tips I learned about Postman ( \"Dynamically Creating Variables in Postman\" and \"Creating Visualizations in Postman\" ). At the time, I noted that these were both well documented features in Postman and if I had bothered to actually spend some time in the docs, I would have known about those features already. Obviously after I wrote those posts I made the time to do that. Obviously... right? Of course not. So what follows is something that probably most of you a…",
-      "link": "https://www.raymondcamden.com/2026/11/07/til-postman-and-oauth",
-      "image": "https://static.raymondcamden.com/images/2026/11/pm1a.png",
-      "feed_name": "Raymond Camden",
-      "feed_title": "Raymond Camden",
-      "category": "personal blogs",
-      "feed_url": "https://www.raymondcamden.com/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.raymondcamden.com&sz=64"
-    },
-    {
-      "id": "https://nerdy.dev/www-ep258-the-future-called-its-using-css2?utm_source=rss",
-      "title": "WWW Ep258 The Future Called Its Using CSS2",
-      "published": "2026-11-07T18:00:00+00:00",
-      "author": "adam@whiskey.fm",
-      "description": "Ep #258 The Future Called. It's Using CSS2. Robbie and I sip Chicken Cock small batch bourbon (bubble gum, I swear) and talk building a mobile app with Claude , MySpace coming back, 2026 being 2006 but way more expensive, CSS infinity , Prop for That , whether to yell at you…",
-      "link": "https://nerdy.dev/www-ep258-the-future-called-its-using-css2?utm_source=rss",
-      "image": "https://nerdy.dev/media/www-ep258.jpg",
-      "feed_name": "Adam Argyle",
-      "feed_title": "Adam Argyle",
-      "category": "personal blogs",
-      "feed_url": "https://nerdy.dev/rss.xml",
-      "feed_icon": "https://nerdy.dev/rss-icon.png"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
