@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-07T20:03:50.006852+00:00",
+  "updated": "2026-12-07T20:34:14.510270+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/google-chrome-160-final-update-windows-10-versions-older-than-1809/",
+      "title": "Still running an old Windows 10 version? Chrome 160 is your last update",
+      "published": "2026-12-07T20:32:00+00:00",
+      "author": "Jefferson Mangubat",
+      "description": "Chrome 160 will leave some Windows 10 PCs without browser updates.",
+      "link": "https://www.howtogeek.com/google-chrome-160-final-update-windows-10-versions-older-than-1809/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2024/03/a-close-up-of-a-laptop-screen-with-google-chrome-open-reloading-and-the-word-chrome-in-the-center.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/i-ditched-my-kindle-for-this-rival-ereader-4-years-ago-heres-3-reasons-im-not-going-back/",
+      "title": "I ditched my Kindle for this rival eReader 4 years ago—here's 3 reasons I'm not going back",
+      "published": "2026-12-07T20:30:15+00:00",
+      "author": "Namerah Saud Fatmi",
+      "description": "I swapped my Kindle in favor of an Onyx Boox and there's no going back for me anymore.",
+      "link": "https://www.howtogeek.com/i-ditched-my-kindle-for-this-rival-ereader-4-years-ago-heres-3-reasons-im-not-going-back/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/onyx-boox-note-air-6-c-6.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/most-useful-ai-phone-doesnt-need-internet/",
       "title": "The most useful AI on my phone doesn't need an internet connection",
@@ -67,7 +95,7 @@
       "author": "Anvinraj Valiyathara",
       "description": "A US iOS beta puts author notes on Kindle pages",
       "link": "https://www.makeuseof.com/kindle-author-notes-ios-us-beta/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/spidercat-jailbreak-page-in-the-kindle-browser-showing-a-cartoon-spider-cat-and-a-download-link.jpg",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2025/08/kindle-app-library-displayed-on-an-ipad.jpg",
       "feed_name": "MUO - Feed",
       "feed_title": "MakeUseOf",
       "category": "DIY",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/i-tried-escaping-google-drive-and-learned-what-self-hosting-really-costs/",
-      "title": "I tried escaping Google Drive and learned what self-hosting really costs",
-      "published": "2026-11-24T14:30:16+00:00",
-      "author": "Kanika Gogia",
-      "description": "I explored replacing Google Drive with Nextcloud and uncovered the real costs of self-hosting.",
-      "link": "https://www.makeuseof.com/i-tried-escaping-google-drive-and-learned-what-self-hosting-really-costs/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/nextcloud-on-laptop-screen-with-install-options.png",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/unified-all-smart-home-devices-one-app/",
-      "title": "I unified all my smart devices under one app, and everything feels smoother now",
-      "published": "2026-11-24T14:00:16+00:00",
-      "author": "Jonathon Jachura",
-      "description": "I had multiple smart devices apps; putting them all under one app made things so much simpler.",
-      "link": "https://www.makeuseof.com/unified-all-smart-home-devices-one-app/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2025/11/echo-show-with-iphone-alexa-app-and-smart-home-devices.jpeg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
