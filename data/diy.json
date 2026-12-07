@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-07T13:34:22.927144+00:00",
+  "updated": "2026-12-07T14:03:45.155543+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/tried-switching-to-open-source-software-but-hit-wall-i-didnt-expect/",
+      "title": "I tried switching to open-source software for everything but hit a wall I didn’t expect",
+      "published": "2026-12-07T14:00:17+00:00",
+      "author": "Afam Onyimadu",
+      "description": "Going fully open source offers freedom, but real-life use reveals friction, upkeep, and unexpected limitations daily.",
+      "link": "https://www.makeuseof.com/tried-switching-to-open-source-software-but-hit-wall-i-didnt-expect/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/two-macbooks-synced-with-syncthing.png",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/4-hidden-s-pen-features-galaxy-ultra-owners-keep-missing/",
+      "title": "4 hidden S Pen features Galaxy Ultra owners keep missing",
+      "published": "2026-12-07T14:00:16+00:00",
+      "author": "Sanya Shah",
+      "description": "More than just a stylus",
+      "link": "https://www.howtogeek.com/4-hidden-s-pen-features-galaxy-ultra-owners-keep-missing/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2025/04/a-galaxy-z-fold-6-with-an-s-pen-in-front-of-a-garden.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/google-squoosh-image-compressor/",
       "title": "Google built a surprisingly private alternative to online image compressors",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/this-terminal-update-puts-all-your-command-line-tools-in-one-place/",
-      "title": "This terminal update puts all your command-line tools in one place",
-      "published": "2026-11-23T21:00:16+00:00",
-      "author": "Nimrah Chaudhry",
-      "description": "Kitty turns terminal multitasking from a juggling act into something manageable.",
-      "link": "https://www.howtogeek.com/this-terminal-update-puts-all-your-command-line-tools-in-one-place/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/kitty-feature-image_4080x2720.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1429194",
-      "title": "Debian Comes to the Surface Duo 2",
-      "published": "2026-11-23T21:00:15+00:00",
-      "author": "Navarre Bartz",
-      "description": "With all the hubub about the iPhone Duo, it’s nice to look back on other dual screen devices that have come before. I turns out, some are still seeing active …read more",
-      "link": "https://hackaday.com/2026/11/23/debian-comes-to-the-surface-duo-2/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/OpenDuo-Debian-Surface-Duo-2.png",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
