@@ -1,6 +1,6 @@
 {
   "category": "funny",
-  "updated": "2026-12-07T12:33:30.054990+00:00",
+  "updated": "2026-12-07T13:04:21.500146+00:00",
   "count": 795,
   "summary": null,
   "items": [
@@ -59,6 +59,20 @@
       "category": "funny",
       "feed_url": "https://www.penny-arcade.com/feed",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.penny-arcade.com&sz=64"
+    },
+    {
+      "id": "https://thedailywtf.com/articles/two-turns-around-the-block",
+      "title": "CodeSOD: Two Turns Around the Block",
+      "published": "2026-12-07T06:30:00+00:00",
+      "author": "Remy Porter",
+      "description": "Site regular Argle B ( recently ) sends us another wonderful example of a loop-switch anti-pattern, but makes it one step worse: it's a loop- ternary . private static void FinalizeAnalysisAreaColumnsD () { for ( var i= 0 ; i< 2 ; ++i ) { var columns = i == 0 ? AnalysisColumns : CalculationColumns; columns.FinalizeAnalysisAreaColumnsD(); } } We loop twice. If the loop index is zero, we call a function on AnalysisColumns . If the loop index is one, we call the same function on CalculationColumns…",
+      "link": "https://thedailywtf.com/articles/two-turns-around-the-block",
+      "image": "https://s3.amazonaws.com/remy.jetpackshark.com/remy-thumb.jpg",
+      "feed_name": "The Daily WTF",
+      "feed_title": "The Daily WTF",
+      "category": "funny",
+      "feed_url": "http://syndication.thedailywtf.com/TheDailyWtf",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thedailywtf.com&sz=64"
     },
     {
       "id": "https://cheezburger.com/47592453/46-year-old-spends-grandmas-85k-inheritance-in-4-months-asks-her-33-year-old-sister-to-give-her-part",
@@ -11119,20 +11133,6 @@
       "category": "funny",
       "feed_url": "http://feeds.feedburner.com/icanhascheezburger",
       "feed_icon": "https://i.chzbgr.com/s/unversioned/images/logos/IcanHas_logo_ol.png"
-    },
-    {
-      "id": "https://cheezburger.com/47314437/contractor-uses-neighbors-power-supply-to-build-deck-customer-gets-annoyed-when-neighbor-asks-them",
-      "title": "Contractor uses neighbor's power supply to build deck, customer gets annoyed when neighbor asks them to pay extra $35 on their electric bill: ' This outlet is not available for use'",
-      "published": "2026-11-07T13:00:00+00:00",
-      "author": "Ally Perry",
-      "description": "Another person's utilities are not for public use. Many homeowners pay good money to keep the water running and the lights on . Not only do they not want to have to pay for the usage of others, there is every chance that they can't afford to. Electricity rates rose 5% on average year on year in 2026, and for some people, that extra cost can be the difference between keeping their finances under control and having to cut back on other outgoings to pay on time. Even for those who don't have a pro…",
-      "link": "https://cheezburger.com/47314437/contractor-uses-neighbors-power-supply-to-build-deck-customer-gets-annoyed-when-neighbor-asks-them",
-      "image": "https://i.chzbgr.com/thumb-large/47314437/h9347AD8A/a-contractor-using-a-power-tool-to-construct-a-deck",
-      "feed_name": "FAIL Blog",
-      "feed_title": "FAIL Blog",
-      "category": "funny",
-      "feed_url": "http://feeds.feedburner.com/failblog",
-      "feed_icon": "https://i.chzbgr.com/s/unversioned/images/logos/FailBlog_ol.png"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-07T12:33:30.054990+00:00",
-  "count": 426,
+  "updated": "2026-12-07T13:04:21.500146+00:00",
+  "count": 427,
   "summary": null,
   "items": [
     {
@@ -31,6 +31,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://shkspr.mobi/blog/?p=77431",
+      "title": "Gadget Review: Smart Clock Pro Ultra - Mini WiFi Display ★★★★⯪",
+      "published": "2026-12-07T12:34:11+00:00",
+      "author": "Terence Eden",
+      "description": "Here's a tiny display, with WiFi, powered by USB-C, which is pretty hackable and costs less than a fiver. Well, depending on what AliExpress's algorithm thinks you'll pay. I got this for £3 from the fine retailer at \"Shop1105404926\" - purveyors of high quality, low price, certainly not explosive, discount electronics. Operation is simple - plug in to USB-C power supply (it happily took a PD …",
+      "link": "https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/",
+      "image": "https://shkspr.mobi/blog/wp-content/uploads/2026/11/Default.avif",
+      "feed_name": "Terence Eden’s Blog",
+      "feed_title": "Terence Eden’s Blog",
+      "category": "personal blogs",
+      "feed_url": "https://shkspr.mobi/blog/feed/atom/",
+      "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
     },
     {
       "id": "https://adactio.com/journal/22870",
@@ -115,6 +129,20 @@
       "category": "personal blogs",
       "feed_url": "https://techhub.iodigital.com/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=techhub.iodigital.com&sz=64"
+    },
+    {
+      "id": "https://hamatti.org/posts/indexing-python-lists-with-a-0/",
+      "title": "Indexing Python lists with a ~0",
+      "published": "2026-12-07T00:00:00+00:00",
+      "author": "Juha-Matti Santala (juhis@hamatti.org)",
+      "description": "Late one Saturday night, Dan was explaining one of his Advent of Code solutions when I spotted something curious. return display[:~0] Since it was over a Discord call and small-ish font, I had to double check: “Is that a tilde before the zero? I’ve never seen that. Please teach me something new.” And teach me he did. If you’re new to indexing and slicing in Python, start with this primer and then continue. In Python, display[-1] means “the last item of the list”. That’s different and not symmet…",
+      "link": "https://hamatti.org/posts/indexing-python-lists-with-a-0/",
+      "image": "https://hamatti.org/assets/img/posts/indexing-python-lists-with-a-0/indexing-python-lists-with-a-0-cover.png.webp",
+      "feed_name": "Juha-Matti Santala - Community Builder. Dreamer. Adventurer.",
+      "feed_title": "Juha-Matti Santala - Community Builder. Dreamer. Adventurer.",
+      "category": "personal blogs",
+      "feed_url": "https://hamatti.org/feed/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hamatti.org&sz=64"
     },
     {
       "id": "https://thomasrigby.com/posts/2026-w49/",
@@ -5239,20 +5267,6 @@
       "category": "personal blogs",
       "feed_url": "https://svenluijten.com/feeds/all.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=svenluijten.com&sz=64"
-    },
-    {
-      "id": "https://shkspr.mobi/blog/?p=73538",
-      "title": "Book Review: When the Dust Settles - Stories of Love, Loss and Hope from an Expert in Disaster by Lucy Easthope ★★★★★",
-      "published": "2026-11-07T12:34:34+00:00",
-      "author": "Terence Eden",
-      "description": "This is a difficult but essential book. I was initially put off by how graphically autobiographical it is. The disaster planning I came for was frequently interrupted with the author's loves, disasters, health issues, pains, and domestic issues. As the book wore on, I realised how vital that is. Disasters - whether natural or caused by human actions - cannot be tackled in a dispassionate way.…",
-      "link": "https://shkspr.mobi/blog/2026/11/book-review-when-the-dust-settles-stories-of-love-loss-and-hope-from-an-expert-in-disaster-by-lucy-easthope/",
-      "image": "https://shkspr.mobi/blog/wp-content/uploads/2026/07/hbg-title-when-the-dust-settles-2-32.webp",
-      "feed_name": "Terence Eden’s Blog",
-      "feed_title": "Terence Eden’s Blog",
-      "category": "personal blogs",
-      "feed_url": "https://shkspr.mobi/blog/feed/atom/",
-      "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
