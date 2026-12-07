@@ -1,6 +1,6 @@
 {
   "category": "funny",
-  "updated": "2026-12-07T16:04:35.625051+00:00",
+  "updated": "2026-12-07T16:33:14.010788+00:00",
   "count": 799,
   "summary": null,
   "items": [
@@ -17,6 +17,20 @@
       "category": "funny",
       "feed_url": "http://feeds.feedburner.com/icanhascheezburger",
       "feed_icon": "https://i.chzbgr.com/s/unversioned/images/logos/IcanHas_logo_ol.png"
+    },
+    {
+      "id": "https://www.smbc-comics.com/comic/shared",
+      "title": "Saturday Morning Breakfast Cereal - Shared",
+      "published": "2026-12-07T16:20:00+00:00",
+      "author": "Zach Weinersmith",
+      "description": "Click here to go see the bonus panel! Hovertext: The weird thing is when you can't tell if the left column is just a VR simulation or not. Today's News:",
+      "link": "https://www.smbc-comics.com/comic/shared",
+      "image": "https://www.smbc-comics.com/comics/1796616253-20261207.webp",
+      "feed_name": "Saturday Morning Breakfast Cereal",
+      "feed_title": "Saturday Morning Breakfast Cereal",
+      "category": "funny",
+      "feed_url": "https://www.smbc-comics.com/comic/rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.smbc-comics.com&sz=64"
     },
     {
       "id": "https://cheezburger.com/47593477/26-meowing-memes-to-shoo-your-monday-melancholy-with-cats",
@@ -11175,20 +11189,6 @@
       "category": "funny",
       "feed_url": "http://feeds.feedburner.com/failblog",
       "feed_icon": "https://i.chzbgr.com/s/unversioned/images/logos/FailBlog_ol.png"
-    },
-    {
-      "id": "https://www.smbc-comics.com/comic/theodicy-6",
-      "title": "Saturday Morning Breakfast Cereal - Theodicy",
-      "published": "2026-11-07T16:20:00+00:00",
-      "author": "Zach Weinersmith",
-      "description": "Click here to go see the bonus panel! Hovertext: Once Simulation Theory logic is allowed, you can prove ANYTHING. Today's News:",
-      "link": "https://www.smbc-comics.com/comic/theodicy-6",
-      "image": "https://www.smbc-comics.com/comics/1794016123-20261107.png",
-      "feed_name": "Saturday Morning Breakfast Cereal",
-      "feed_title": "Saturday Morning Breakfast Cereal",
-      "category": "funny",
-      "feed_url": "https://www.smbc-comics.com/comic/rss",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.smbc-comics.com&sz=64"
     }
   ]
 }
