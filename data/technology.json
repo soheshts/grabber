@@ -1,9 +1,23 @@
 {
   "category": "technology",
-  "updated": "2026-12-07T05:33:05.248568+00:00",
+  "updated": "2026-12-07T06:03:43.606803+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://news.slashdot.org/story/26/12/07/0336256/open-source-developer-threatens-to-challenge-synaptics-patents-after-legal-threats-over-displaylink-driver?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "title": "Open-Source Developer Threatens to Challenge Synaptics' Patents After Legal Threats Over DisplayLink Driver",
+      "published": "2026-12-07T05:34:00+00:00",
+      "author": "EditorDavid",
+      "description": "Phoronix complained in June that the original DisplayLink USB display adapters \"were great for working with an upstream, open-source driver,\" but the newer DisplayLink tech \"has been limited to an out-of-tree driver and proprietary user-space daemon.\" But when developer Mike Lothian reverse-engineered an open-source Rust driver for Linux (using Claude), Synaptics in early November \"issued legal threats to take the driver down.\" Lothian has now responded, asking Synaptics to reconsider their pos…",
+      "link": "https://news.slashdot.org/story/26/12/07/0336256/open-source-developer-threatens-to-challenge-synaptics-patents-after-legal-threats-over-displaylink-driver?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+      "feed_name": "Slashdot",
+      "feed_title": "Slashdot",
+      "category": "technology",
+      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
+    },
     {
       "id": "00I4wSYfeTKL7gOxzcTIh44",
       "title": "Hurdle hints and answers for December 7, 2026",
@@ -31,6 +45,20 @@
       "category": "technology",
       "feed_url": "http://feeds.mashable.com/Mashable",
       "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+    },
+    {
+      "id": "TheNextWeb=5556ba09de0211b50086882d59ebce35",
+      "title": "Microsoft UAE’s Amr Kamel: AI must run across entire organisations",
+      "published": "2026-12-07T04:00:01+00:00",
+      "author": "Cristian Dina",
+      "description": "Microsoft wants UAE companies to run AI across whole organisations, not in isolated projects, Microsoft UAE’s managing director told TNW. Amr Kamel answered TNW’s questions by email ahead of GITEX GLOBAL 2026. A bank could rebuild customer service around AI agents, he said. An energy company could use AI across production, and a startup could […] This story continues at The Next Web",
+      "link": "https://thenextweb.com/news/microsoft-uae-amr-kamel-interview-gitex-2026",
+      "image": "https://media.thenextweb.com/2026/11/amr-kamel-microsoft-uae-general-manager-portrait.avif",
+      "feed_name": "The Next Web",
+      "feed_title": "The Next Web",
+      "category": "technology",
+      "feed_url": "https://thenextweb.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
     },
     {
       "id": "05kCKxaVSSjU9lUjWECHU5D",
@@ -213,6 +241,20 @@
       "category": "technology",
       "feed_url": "https://www.engadget.com/rss.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
+    },
+    {
+      "id": "TWiT-1635-1113-863943",
+      "title": "TWiT 1113: The Circus Will Move On - AI Puts Cryptography to the Test & Security Experts on Edge",
+      "published": "2026-12-06T23:50:56+00:00",
+      "author": "TWiT",
+      "description": "NVIDIA's Jensen Huang gets grilled in Washington after a wild week of intrigue, market panic, and a high-profile scandal. Is tech's great man myth crumbling just when we need reliable leadership most? Between urgent government advisories, nervous investors, and privacy landmines in your smart home, this episode tackles why trust in technology has never felt more fragile (or more fiercely debated). Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns AI encryption scare…",
+      "link": "https://twit.tv/shows/this-week-in-tech/episodes/1113",
+      "image": "https://elroy.twit.tv/sites/default/files/styles/twit_slideshow_400x300/public/images/episodes/2026/12/863941/hero/TWIT1113_thumbnail.jpg",
+      "feed_name": "This Week in Tech (Audio)",
+      "feed_title": "This Week in Tech (Audio)",
+      "category": "technology",
+      "feed_url": "https://feeds.twit.tv/twit.xml",
+      "feed_icon": "https://elroy.twit.tv/sites/default/files/styles/twit_album_art_2048x2048/public/images/shows/this_week_in_tech/album_art/audio/twit_2022albumart_standard_2048.jpg"
     },
     {
       "id": "https://www.engadget.com/2334657/under-the-radar-samsung-galaxy-watch-features-you-should-be-using/",
@@ -13961,48 +14003,6 @@
       "category": "technology",
       "feed_url": "https://thenextweb.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "TheNextWeb=f3e3ac334dea11f7cc8a25c6b7500d80",
-      "title": "Jensen Huang faces Congress for the first time since his return to Nvidia",
-      "published": "2026-12-01T13:52:45+00:00",
-      "author": "Ana-Maria Stanciuc",
-      "description": "Jensen Huang arrived on Capitol Hill on Tuesday for his first questioning by Congress since Nvidia’s board reinstated him as chief executive. He went in without making a statement. Inside, he faces a closed-door interview under oath with the leaders of the House Foreign Affairs Committee and the Select Committee on China. US officials suspect […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/jensen-huang-congress-closed-door-interview-trump-nvidia-ties",
-      "image": "https://media.thenextweb.com/2026/11/jensen-huang-donald-trump-us-saudi-investment-forum-2025.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "https://www.engadget.com/2328378/foreign-made-ev-ban-in-united-states-connect-car-rule/",
-      "title": "This government rule is the reason several foreign-made EVs are banned in the US",
-      "published": "2026-12-01T13:45:00+00:00",
-      "author": "Robin Bea",
-      "description": "Affected automakers can request authorization, but Volvo offshoot Polestar was not granted this and will no longer sell cars in America next year.",
-      "link": "https://www.engadget.com/2328378/foreign-made-ev-ban-in-united-states-connect-car-rule/",
-      "image": "https://www.engadget.com/img/gallery/this-government-rule-is-the-reason-several-foreign-made-evs-are-banned-in-the-us/l-intro-1795627613.jpg",
-      "feed_name": "Engadget",
-      "feed_title": "Engadget - Technology News & Expert Reviews",
-      "category": "technology",
-      "feed_url": "https://www.engadget.com/rss.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
-    },
-    {
-      "id": "https://www.engadget.com/2331973/eight-sleep-is-replacing-older-smart-bed-hubs-following-a-mass-bricking-incident/",
-      "title": "Eight Sleep is replacing older smart bed hubs following a 'mass bricking' incident",
-      "published": "2026-12-01T13:36:48+00:00",
-      "author": "Steve Dent",
-      "description": "Eight Sleep is replacing some of its Pod smart mattress covers that have stopped functioning and bricked.",
-      "link": "https://www.engadget.com/2331973/eight-sleep-is-replacing-older-smart-bed-hubs-following-a-mass-bricking-incident/",
-      "image": "https://www.engadget.com/img/gallery/eight-sleep-is-replacing-older-smart-bed-hubs-following-a-mass-bricking-incident/l-intro-1796132142.jpg",
-      "feed_name": "Engadget",
-      "feed_title": "Engadget - Technology News & Expert Reviews",
-      "category": "technology",
-      "feed_url": "https://www.engadget.com/rss.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
     }
   ]
 }
