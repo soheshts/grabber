@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-07T15:33:35.887549+00:00",
-  "count": 428,
+  "updated": "2026-12-07T16:04:35.625051+00:00",
+  "count": 430,
   "summary": null,
   "items": [
     {
@@ -31,6 +31,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://www.raymondcamden.com/2026/12/07/creating-a-new-streaming-movie-email-service",
+      "title": "Creating a New Streaming Movie Email Service",
+      "published": "2026-12-07T18:00:00+00:00",
+      "author": "Raymond Camden",
+      "description": "Last week I blogged about a \"new on streaming services\" page I added to my blog. You can click that link to learn more about how I built it, or just look at my Shows page to see the end result. I made use of the excellent Movie of the Night API to create it. While that page serves as a great way to see what's available now , I also wanted a preview of upcoming releases, and that's what I built next. As I mentioned in the previous post, the Movie of the Night service has a Changes API that tells…",
+      "link": "https://www.raymondcamden.com/2026/12/07/creating-a-new-streaming-movie-email-service",
+      "image": "https://static.raymondcamden.com/images/2026/12/movie1.jpg",
+      "feed_name": "Raymond Camden",
+      "feed_title": "Raymond Camden",
+      "category": "personal blogs",
+      "feed_url": "https://www.raymondcamden.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.raymondcamden.com&sz=64"
     },
     {
       "id": "01m95ywf7r9e28fgybm05f5379",
@@ -171,6 +185,20 @@
       "category": "personal blogs",
       "feed_url": "https://www.oidaisdes.org/rss.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.oidaisdes.org&sz=64"
+    },
+    {
+      "id": "https://meiert.com/blog/image-guard-extended/",
+      "title": "Image Guard Can Now Compress All Your Main Image Assets, Easily, Near-Losslessly",
+      "published": "2026-12-06T23:00:00+00:00",
+      "author": null,
+      "description": "PNG, JPG, GIF, WebP, AVIF, HEIC/HEIF—and, finally, SVG.",
+      "link": "https://meiert.com/blog/image-guard-extended/",
+      "image": "https://d3rdtowr0c5lpf.cloudfront.net/media/social.png",
+      "feed_name": "Blog (Web Development, Mostly) · Jens Oliver Meiert",
+      "feed_title": "Jens Oliver Meiert · Code Optimization, Digital Defense, Models of Reality",
+      "category": "personal blogs",
+      "feed_url": "https://meiert.com/en/feed/",
+      "feed_icon": "https://meiert.com/media/social.png"
     },
     {
       "id": "https://thomasrigby.com/posts/2026-w49/",
