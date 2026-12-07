@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-07T23:03:47.324140+00:00",
+  "updated": "2026-12-07T23:33:28.325882+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/smart-home-sensors-too-expensive-make-your-own/",
+      "title": "These smart home sensors are way too expensive, make your own for a fraction of the price",
+      "published": "2026-12-07T23:30:15+00:00",
+      "author": "Adam Davidson",
+      "description": "Sensors for cents.",
+      "link": "https://www.howtogeek.com/smart-home-sensors-too-expensive-make-your-own/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/08/a-plant-pot-with-a-soil-moisture-sensor-connected-to-an-esp32.png",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/windows-built-in-benchmark-tool/",
       "title": "Windows has a hidden benchmark tool, and it shows your PC's real bottleneck",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/windows-11-hides-half-options-behind-click-how-get-the-classic-menu-back/",
-      "title": "Tired of Windows 11's new right-click menu? Here's how to restore the classic one",
-      "published": "2026-11-24T17:31:15+00:00",
-      "author": "Nimrah Chaudhry",
-      "description": "Windows 11's new context menu is faster and cleaner, but the classic one still has its fans.",
-      "link": "https://www.howtogeek.com/windows-11-hides-half-options-behind-click-how-get-the-classic-menu-back/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/feature-image-classic-context-menu_4080x2720.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
