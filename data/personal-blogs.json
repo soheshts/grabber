@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-07T19:03:50.346994+00:00",
-  "count": 431,
+  "updated": "2026-12-07T19:35:56.493185+00:00",
+  "count": 433,
   "summary": null,
   "items": [
     {
@@ -59,6 +59,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://adrianroselli.com/?p=54352",
+      "title": "AudioEye’s Token-Burning Disability Tax Proposal",
+      "published": "2026-12-07T19:20:06+00:00",
+      "author": "Adrian Roselli",
+      "description": "Yes, a hyperbolic title. You’ll see AudioEye is not claiming to be a party to this (even if one of its C-level Officers is), it’s not proposing a new tax code, and it’s not the one burning tokens (that would be on end users). Just getting that out of the…",
+      "link": "https://adrianroselli.com/2026/12/audioeyes-token-burning-disability-tax-proposal.html",
+      "image": "https://adrianroselli.com/wp-content/uploads/2026/12/AudioEye-token-burning.jpg",
+      "feed_name": "Adrian Roselli",
+      "feed_title": "Adrian Roselli",
+      "category": "personal blogs",
+      "feed_url": "http://adrianroselli.com/feed",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=adrianroselli.com&sz=64"
     },
     {
       "id": "https://www.raymondcamden.com/2026/12/07/creating-a-new-streaming-movie-email-service",
@@ -143,6 +157,20 @@
       "category": "personal blogs",
       "feed_url": "https://manuelmoreale.com/feed/rss",
       "feed_icon": "https://manuelmoreale.com/media/site/768b30cae2-1794047983/avatar.jpg"
+    },
+    {
+      "id": "https://allthingssmitty.com/2026/12/07/you-can-delete-that-transitionend-listener-with-css",
+      "title": "You can delete that transitionend listener with CSS",
+      "published": "2026-12-07T05:00:00+00:00",
+      "author": "Matt Smith",
+      "description": "Fading a dialog in was easy. Fading it out needed JavaScript. @starting-style and allow-discrete can handle it now.",
+      "link": "https://allthingssmitty.com/2026/12/07/you-can-delete-that-transitionend-listener-with-css/",
+      "image": "https://allthingssmitty.com/img/posts/sunset-home-office-min.jpg",
+      "feed_name": "Matt Smith",
+      "feed_title": "Matt Smith",
+      "category": "personal blogs",
+      "feed_url": "https://allthingssmitty.com/atom.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=allthingssmitty.com&sz=64"
     },
     {
       "id": "https://nerdy.dev/anchored-auto-layout?utm_source=rss",
