@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-07T10:03:46.474014+00:00",
-  "count": 423,
+  "updated": "2026-12-07T10:33:29.054508+00:00",
+  "count": 425,
   "summary": null,
   "items": [
     {
@@ -31,6 +31,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://manuelmoreale.com/@/page/2e62hh8hkydjfxbt",
+      "title": "The web, RSS, and the illusion of control",
+      "published": "2026-12-07T10:25:00+00:00",
+      "author": "Manuel Moreale",
+      "description": "There’s an interesting thread unfolding on the 32-bit Cafè forum revolving around private and public RSS, web content, AI scraping, control, and a series of other intertwined topics. I’m not going to summarise what has been said on that thread; the forum is public, you can go read it yourself. And you can even make an account and join the discussion if you think you can contribute to the conversation. The whole discussion started thanks to the existence of Discover . Discover is an interesting…",
+      "link": "https://manuelmoreale.com/thoughts/the-web-rss-and-the-illusion-of-control",
+      "image": null,
+      "feed_name": "Manuel Moreale RSS Feed",
+      "feed_title": "Manuel Moreale — Everything Feed",
+      "category": "personal blogs",
+      "feed_url": "https://manuelmoreale.com/feed/rss",
+      "feed_icon": "https://manuelmoreale.com/media/site/768b30cae2-1794047983/avatar.jpg"
     },
     {
       "id": "https://nerdy.dev/anchored-auto-layout?utm_source=rss",
@@ -73,6 +87,20 @@
       "category": "personal blogs",
       "feed_url": "http://www.heydonworks.com/feed",
       "feed_icon": "https://www.google.com/s2/favicons?domain=heydonworks.com&sz=64"
+    },
+    {
+      "id": "https://techhub.iodigital.com/articles/web-animations-waapi-vs-motion",
+      "title": "Web Animations: WAAPI vs Motion",
+      "published": "2026-12-07T00:00:00+00:00",
+      "author": "iO tech_hub",
+      "description": "A practical guide to choosing between the native Web Animations API and the Motion library. When does the browser give you everything you need, and when should you reach for a library?",
+      "link": "https://techhub.iodigital.com/articles/web-animations-waapi-vs-motion",
+      "image": "https://techhub.iodigital.com/api/og?title=Web+Animations%3A+WAAPI+vs+Motion&author=Luca+Vandenweghe&image=https%3A%2F%2Ftechhub.iodigital.com%2Farticles%2Fweb-animations-waapi-vs-motion%2Fweb-animations-waapi-vs-motion-hero.png",
+      "feed_name": "iO tech_hub",
+      "feed_title": "iO tech_hub",
+      "category": "personal blogs",
+      "feed_url": "https://techhub.iodigital.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=techhub.iodigital.com&sz=64"
     },
     {
       "id": "https://thomasrigby.com/posts/2026-w49/",
