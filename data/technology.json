@@ -1,9 +1,65 @@
 {
   "category": "technology",
-  "updated": "2026-12-07T22:03:45.162939+00:00",
+  "updated": "2026-12-07T22:33:28.752311+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+      "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+      "published": "2026-12-07T22:07:54+00:00",
+      "author": "Beth Mole",
+      "description": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",
+      "link": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2289752682-500x500.jpg",
+      "feed_name": "Ars Technica",
+      "feed_title": "Ars Technica",
+      "category": "technology",
+      "feed_url": "http://feeds.arstechnica.com/arstechnica/index",
+      "feed_icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png"
+    },
+    {
+      "id": "5288952",
+      "title": "Apple Is Reportedly Considering an App Store for AI Agents",
+      "published": "2026-12-07T22:05:12+00:00",
+      "author": "Alex Valdes",
+      "description": "The first half of 2027 should include some less-expensive releases from the iPhone maker, reports Bloomberg’s Mark Gurman.",
+      "link": "https://www.cnet.com/tech/mobile/apple-reportedly-considering-ai-agents-app-store/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/67c45cd6-6e17-4377-becf-61262f36d6f7.jpg",
+      "feed_name": "CNET News",
+      "feed_title": "News – CNET",
+      "category": "technology",
+      "feed_url": "https://www.cnet.com/rss/news/",
+      "feed_icon": "https://www.cnet.com/wp-content/uploads/sites/2/cropped-favicon-480.png?w=32"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1021241",
+      "title": "The Verge’s 2026 fitness and wellness gift guide",
+      "published": "2026-12-07T22:04:32+00:00",
+      "author": "Ryan Waniata",
+      "description": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits. With that in mind, we're […]",
+      "link": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_FITNESS.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "feed_name": "The Verge -  All Posts",
+      "feed_title": "The Verge",
+      "category": "technology",
+      "feed_url": "https://www.theverge.com/rss/index.xml",
+      "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
+    },
+    {
+      "id": "https://it.slashdot.org/story/26/12/07/2032210/max-severity-teamviewer-bug-chain-gives-attackers-rce?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "title": "Max-Severity TeamViewer Bug Chain Gives Attackers RCE",
+      "published": "2026-12-07T22:00:00+00:00",
+      "author": "BeauHD",
+      "description": "TeamViewer is urging users to \"update immediately\" after disclosing a maximum-severity vulnerability chain (CVE-2026-125690, CVSS score 10.0) that allows unauthenticated attackers to remotely execute code on devices running TeamViewer Remote, Tensor and ONE. \"At the time of publication, there is no indication that the vulnerability chain has been exploited,\" the vendor said in its Monday disclosure. \"To the best of our knowledge, it was not publicly known or disclosed before this bulletin.\" The…",
+      "link": "https://it.slashdot.org/story/26/12/07/2032210/max-severity-teamviewer-bug-chain-gives-attackers-rce?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+      "feed_name": "Slashdot",
+      "feed_title": "Slashdot",
+      "category": "technology",
+      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
+    },
     {
       "id": "TheNextWeb=a1d6457103114a534f52465fe15c7c3d",
       "title": "Tesla’s battery production chief leaves as it pushes to make more cells",
@@ -185,6 +241,20 @@
       "category": "technology",
       "feed_url": "https://www.cnet.com/rss/news/",
       "feed_icon": "https://www.cnet.com/wp-content/uploads/sites/2/cropped-favicon-480.png?w=32"
+    },
+    {
+      "id": "07hEa9uTcerpuQ4bHryiLBY",
+      "title": "What YouTubes new AI music rules mean for artists and listeners",
+      "published": "2026-12-07T20:44:48+00:00",
+      "author": null,
+      "description": "YouTube is cutting fully AI-generated songs out of subscription payouts and rolling out a tool that helps singers find and flag AI copies of their voices.",
+      "link": "https://mashable.com/life/youtube-ai-music-subscription-payouts-voice-clones",
+      "image": "https://helios-i.mashable.com/imagery/articles/07hEa9uTcerpuQ4bHryiLBY/hero-image.jpg",
+      "feed_name": "Mashable",
+      "feed_title": "Mashable",
+      "category": "technology",
+      "feed_url": "http://feeds.mashable.com/Mashable",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
     },
     {
       "id": "01M6HETAHMXZFESNG7KRKSXEV0",
@@ -2022,7 +2092,7 @@
     },
     {
       "id": "5285589",
-      "title": "5G at F1: How Your Phone’s 5G Network Gets Fans Closer to the Race at the Las Vegas Grand Prix",
+      "title": "At the F1 Las Vegas Grand Prix, 5G Powers Fans’ Race Experience",
       "published": "2026-12-07T11:00:00+00:00",
       "author": "Jeff Carlson",
       "description": "Formula 1 event partner T-Mobile is using one of the biggest US races as a test bed for new 5G technology applications.",
@@ -13933,76 +14003,6 @@
       "category": "technology",
       "feed_url": "https://www.cnet.com/rss/news/",
       "feed_icon": "https://www.cnet.com/wp-content/uploads/sites/2/cropped-favicon-480.png?w=32"
-    },
-    {
-      "id": "https://www.engadget.com/2329619/waze-vs-google-maps-which-more-reliable-depends-on-user-location/",
-      "title": "Waze vs Google Maps: Their reliability depends on where you are",
-      "published": "2026-12-02T01:00:00+00:00",
-      "author": "Robin Bea",
-      "description": "Your location could matter as much as the app you choose. See how Google Maps and Waze differ so your next road trip goes a little more smoothly.",
-      "link": "https://www.engadget.com/2329619/waze-vs-google-maps-which-more-reliable-depends-on-user-location/",
-      "image": "https://www.engadget.com/img/gallery/waze-vs-google-maps-their-reliability-depends-on-where-you-are/l-intro-1795641291.jpg",
-      "feed_name": "Engadget",
-      "feed_title": "Engadget - Technology News & Expert Reviews",
-      "category": "technology",
-      "feed_url": "https://www.engadget.com/rss.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
-    },
-    {
-      "id": "5272972",
-      "title": "Google Adds AI Training Opt-Out for Search, With One Catch",
-      "published": "2026-12-02T00:40:12+00:00",
-      "author": "Omar Gallaga",
-      "description": "A new setting lets you keep your search history on without feeding Google’s AI, though your past activity remains fair game.",
-      "link": "https://www.cnet.com/news/privacy/google-opt-out-ai-search-history/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2303307045.jpg",
-      "feed_name": "CNET News",
-      "feed_title": "News – CNET",
-      "category": "technology",
-      "feed_url": "https://www.cnet.com/rss/news/",
-      "feed_icon": "https://www.cnet.com/wp-content/uploads/sites/2/cropped-favicon-480.png?w=32"
-    },
-    {
-      "id": "https://www.engadget.com/2329618/what-to-look-for-before-buying-used-anker-power-station/",
-      "title": "Here's what you should look for before buying a used Anker power station",
-      "published": "2026-12-02T00:30:00+00:00",
-      "author": "Jack Peachey",
-      "description": "Thinking about buying a used Anker power station? Check these important details before you hand over your cash so you don't end up with a dud.",
-      "link": "https://www.engadget.com/2329618/what-to-look-for-before-buying-used-anker-power-station/",
-      "image": "https://www.engadget.com/img/gallery/heres-what-you-should-look-for-before-buying-a-used-anker-power-station/l-intro-1795639632.jpg",
-      "feed_name": "Engadget",
-      "feed_title": "Engadget - Technology News & Expert Reviews",
-      "category": "technology",
-      "feed_url": "https://www.engadget.com/rss.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
-    },
-    {
-      "id": "https://www.engadget.com/2329616/fitbit-apple-watch-sleep-tracker-accuracy-study/",
-      "title": "The accuracy of Fitbit, Apple Watch and other sleep trackers might surprise you",
-      "published": "2026-12-02T00:00:00+00:00",
-      "author": "Robin Bea",
-      "description": "Wondering if your Fitbit or Apple Watch is giving you good sleep data? Here's how wearables compare with clinical sleep studies and when their numbers matter.",
-      "link": "https://www.engadget.com/2329616/fitbit-apple-watch-sleep-tracker-accuracy-study/",
-      "image": "https://www.engadget.com/img/gallery/the-accuracy-of-fitbit-apple-watch-and-other-sleep-trackers-might-surprise-you/l-intro-1795637185.jpg",
-      "feed_name": "Engadget",
-      "feed_title": "Engadget - Technology News & Expert Reviews",
-      "category": "technology",
-      "feed_url": "https://www.engadget.com/rss.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
-    },
-    {
-      "id": "https://news.slashdot.org/story/26/12/01/2256209/cyber-monday-2026-was-the-biggest-online-shopping-day-ever?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "title": "Cyber Monday 2026 Was the Biggest Online Shopping Day Ever",
-      "published": "2026-12-02T00:00:00+00:00",
-      "author": "BeauHD",
-      "description": "U.S. shoppers spent a record $15.6 billion online on Cyber Monday, up 9.5% since 2025. \"The new data comes following record-breaking Black Friday spending that saw shoppers spend $13.1 billion online, an 11.1% increase from 2025,\" adds ABC News. From the report: The most popular items purchased this year were apparel, electronics and furniture. Electronics spending, in particular, crossed $4 billion in an increase of 13.5% since last year, fueled in part by an early gaming spike thanks to the r…",
-      "link": "https://news.slashdot.org/story/26/12/01/2256209/cyber-monday-2026-was-the-biggest-online-shopping-day-ever?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-      "feed_name": "Slashdot",
-      "feed_title": "Slashdot",
-      "category": "technology",
-      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
     }
   ]
 }
