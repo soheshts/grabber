@@ -1,6 +1,6 @@
 {
   "category": "fashion",
-  "updated": "2026-12-07T15:04:41.461663+00:00",
+  "updated": "2026-12-07T15:33:35.887549+00:00",
   "count": 1000,
   "summary": null,
   "items": [
@@ -31,6 +31,20 @@
       "category": "fashion",
       "feed_url": "https://www.elle.com/rss/fashion.xml/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.elle.com&sz=64"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/07/style/congress-women-dress-panstuit.html",
+      "title": "Is Congress Becoming Chic?",
+      "published": "2026-12-07T14:51:35+00:00",
+      "author": "Vanessa Friedman",
+      "description": "A reader is struck by Washington, D.C.’s changing style.",
+      "link": "https://www.nytimes.com/2026/12/07/style/congress-women-dress-panstuit.html",
+      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07askvanessa-pantsuit-03-tlmz/07askvanessa-pantsuit-03-tlmz-mediumSquareAt3X.jpg",
+      "feed_name": "NYT > Style",
+      "feed_title": "NYT > Style",
+      "category": "fashion",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/FashionandStyle.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.nytimes.com/2026/12/07/style/is-congress-becoming-chic.html",
@@ -13989,20 +14003,6 @@
       "category": "fashion",
       "feed_url": "https://www.elle.com/rss/fashion.xml/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.elle.com&sz=64"
-    },
-    {
-      "id": "4tknqkzyKxXfpMQNt9Qvxh",
-      "title": "Kristina Bogic and Geena Meszaros on the Making of Netflix's The Body",
-      "published": "2026-11-17T19:49:07+00:00",
-      "author": "Jessica Baker",
-      "description": "Netflix's genre-bending Y2K drama is your next obsession.",
-      "link": "https://www.whowhatwear.com/fashion/celebrity/the-body-netflix-kristina-bogic-geena-meszaros",
-      "image": "https://cdn.mos.cms.futurecdn.net/cxzDfFwLskY73ZJBP5jLbB-1920-80.jpg",
-      "feed_name": "Who What Wear",
-      "feed_title": "Latest from Who What Wear",
-      "category": "fashion",
-      "feed_url": "https://www.whowhatwear.com/rss",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.whowhatwear.com&sz=64"
     }
   ]
 }
