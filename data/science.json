@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-08T11:03:49.724913+00:00",
+  "updated": "2026-12-08T11:33:27.635946+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo#1",
+      "title": "'Serious concerns' over drone factory expansion plans",
+      "published": "2026-12-08T11:07:32+00:00",
+      "author": null,
+      "description": "Some Semley residents say they fear for their safety over plans to expand a military drone factory.",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0840/live/60810de0-f272-11f1-bd79-bb64d71299ee.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "news715927989",
       "title": "A dozen Ecuadorians missing in deadly El Niño floods",
@@ -17,6 +31,20 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
+    {
+      "id": "6b16deeaf02f29c971f65b32",
+      "title": "The Data Center Industry Promises It’s Going to Do Better",
+      "published": "2026-12-08T11:00:00+00:00",
+      "author": "Molly Taft",
+      "description": "A major trade group is requiring members to sign pledges on energy and water use as the industry faces growing public pushback.",
+      "link": "https://www.wired.com/story/data-center-industry-promises-water-energy/",
+      "image": "https://media.wired.com/photos/6b17e2a19a266a7cd6029eea/master/pass/data%20center%20do%20better.jpg",
+      "feed_name": "Science Latest",
+      "feed_title": "Science Latest",
+      "category": "science",
+      "feed_url": "https://www.wired.com/feed/category/science/latest/rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64"
     },
     {
       "id": "news715927962",
@@ -13975,34 +14003,6 @@
       "category": "science",
       "feed_url": "https://www.sciencedaily.com/rss/all.xml",
       "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
-    },
-    {
-      "id": "35b8098c-9ae3-49b9-82e1-7ce4eb0db8ee",
-      "title": "When Maths Goes Wrong: Monster Math Mistakes with Matt Parker (497) [REPEAT]",
-      "published": "2026-11-29T11:00:00+00:00",
-      "author": "Dr Karl",
-      "description": "A replay of one of our most popular episodes from 2019. When maths goes wrong in the real world, the bill can run into the billions. Dr Karl sits down with stand-up mathematician Matt Parker to pick through some monster maths mistakes, with disaster stories involving planes, bridges, drilling and PAC-MAN. Along the way they cover Matt's habit of unboxing calculators for YouTube and the argument for why footballs should really be doughnuts (according to the signs...)",
-      "link": "https://shirtloadsofscience.libsyn.com/when-maths-goes-wrong-monster-math-mistakes-with-matt-parker-repeat",
-      "image": "http://assets.libsyn.com/show/88719?height=250&width=250&overlay=true",
-      "feed_name": "Shirtloads of Science",
-      "feed_title": "Shirtloads of Science",
-      "category": "science",
-      "feed_url": "https://shirtloadsofscience.libsyn.com/rss",
-      "feed_icon": "https://static.libsyn.com/p/assets/d/7/9/c/d79c05514b0c95dd/MISC145_BANNER_Square_AW.jpeg"
-    },
-    {
-      "id": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
-      "title": "Amateur astronomers and AI spot a potential dwarf planet",
-      "published": "2026-11-29T11:00:00+00:00",
-      "author": null,
-      "description": "A software engineer and his colleagues used large language models to find what could be a hidden world",
-      "link": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
-      "image": "https://static.scientificamerican.com/dam/asset/9bdf29cb-96ca-4fd5-abf9-368f9d08bbf0/Planet_nine_artistic_plain.jpg?m=1795640209.45&w=1200",
-      "feed_name": "Scientific American Content: Global",
-      "feed_title": "Scientific American Content: Global",
-      "category": "science",
-      "feed_url": "http://rss.sciam.com/ScientificAmerican-Global",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.scientificamerican.com&sz=64"
     }
   ]
 }

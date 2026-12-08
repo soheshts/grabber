@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-08T11:03:49.724913+00:00",
+  "updated": "2026-12-08T11:33:27.635946+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/this-new-office-suite-is-rethinking-libreoffice/",
+      "title": "A new open-source office suite is taking LibreOffice in a different direction",
+      "published": "2026-12-08T11:30:16+00:00",
+      "author": "Afam Onyimadu",
+      "description": "Its compatibility notes admit what still hasn't been tested yet.",
+      "link": "https://www.makeuseof.com/this-new-office-suite-is-rethinking-libreoffice/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/06/libreoffice-running-on-windows-11.JPG",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/samsungs-galaxy-s27-might-be-its-ugliest-phone-yet-but-it-doesnt-matter/",
+      "title": "Samsung’s Galaxy S27 Ultra might be its ugliest phone yet, but it doesn’t matter",
+      "published": "2026-12-08T11:30:15+00:00",
+      "author": "Cory Gunther",
+      "description": "It's what's on the inside that counts.",
+      "link": "https://www.howtogeek.com/samsungs-galaxy-s27-might-be-its-ugliest-phone-yet-but-it-doesnt-matter/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2025/10/usb-c-port-sim-card-slot-and-s-pen-on-the-bottom-of-the-samsung-galaxy-s25-ultra.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/android-storage-biggest-offender/",
       "title": "I checked what was filling my Android's storage, and the biggest offender wasn't a game",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/unofficial-wear-os-35-original-samsung-galaxy-watch/",
-      "title": "The original Galaxy Watch gets a second life with an unofficial Wear OS port",
-      "published": "2026-11-24T18:50:36+00:00",
-      "author": "Jefferson Mangubat",
-      "description": "Your dusty 2018 Galaxy Watch can now run Wear OS 3.5, if you don't mind risking a brick.",
-      "link": "https://www.howtogeek.com/unofficial-wear-os-35-original-samsung-galaxy-watch/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2022/08/Galaxy-Watch-5-Review-1.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/why-windows-uses-backslashes-in-file-paths/",
-      "title": "The backwards slash in every Windows path has an interesting old explanation",
-      "published": "2026-11-24T18:30:17+00:00",
-      "author": "Oluwademilade Afolabi",
-      "description": "Some relationships last decades because breaking up would be far too expensive.",
-      "link": "https://www.makeuseof.com/why-windows-uses-backslashes-in-file-paths/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/windows-11-file-explorer-address-bar-with-a-backslash-separated-file-path.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-08T11:03:49.724913+00:00",
-  "count": 431,
+  "updated": "2026-12-08T11:33:27.635946+00:00",
+  "count": 433,
   "summary": null,
   "items": [
     {
@@ -61,6 +61,20 @@
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
     },
     {
+      "id": "https://www.trovster.com/483",
+      "title": "Vibe Coding 3D Projects",
+      "published": "2026-12-08T10:30:00+00:00",
+      "author": "Trevor Morris",
+      "description": "I've recently vibe-coded three JavaScript-heavy side projects – a 3D model of my office, an interactive floor plan integrated with Home Assistant, and a recreation of my entire housing estate. All had impressive initial results, followed by hours of refinement.",
+      "link": "https://www.trovster.com/blog/2026/12/vibe-coding-3d-projects",
+      "image": "https://www.trovster.com/img/projects/office/office-1.webp",
+      "feed_name": "code.blog",
+      "feed_title": "Trevor Morris’ latest blog posts",
+      "category": "personal blogs",
+      "feed_url": "https://codeblog.trovster.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.trovster.com&sz=64"
+    },
+    {
       "id": "https://hamatti.org/posts/tinkering-with-hardware-electronics-at-hardware-tinker-night/",
       "title": "Tinkering with hardware electronics at Hardware Tinker Night",
       "published": "2026-12-08T00:00:00+00:00",
@@ -73,6 +87,20 @@
       "category": "personal blogs",
       "feed_url": "https://hamatti.org/feed/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hamatti.org&sz=64"
+    },
+    {
+      "id": "death-of-the-author",
+      "title": "Death of the Author [book]",
+      "published": "2026-12-08T00:00:00+00:00",
+      "author": "remy@remysharp.com (Remy Sharp)",
+      "description": "Complex characters and surprisingly good book within a book. I've always enjoyed Okorafor's books and so when this came out in 2025, the title intrigued me and I immediately bought it. Weirdly this book took me a long time (competitively) to read, but it didn't feel like a slog. Zelu is a fascinating character, and deeply layered. For a large part of the book I really felt for her and her struggles when her family wouldn't listen or support her. I would find myself getting quite upset, frustrat…",
+      "link": "https://remysharp.com/books/2026/death-of-the-author",
+      "image": null,
+      "feed_name": "Remy Sharp",
+      "feed_title": "remy sharp's b:log",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/remysharp",
+      "feed_icon": "https://remysharp.com/images/avatar-125.jpg"
     },
     {
       "id": "https://dariuszwinkler.com/photo/0205/",
