@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-08T14:33:15.751858+00:00",
+  "updated": "2026-12-08T15:03:53.261351+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1432948",
+      "title": "Fictional Moon: Heinlein’s Accidental Moon Base",
+      "published": "2026-12-08T15:00:46+00:00",
+      "author": "Al Williams",
+      "description": "While it is pretty clear we are going to get a moon base at some point, we still don’t have one in 2026. That hasn’t stopped people from imagining what …read more",
+      "link": "https://hackaday.com/2026/12/08/fictional-moon-heinleins-accidental-moon-base/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/project_moonbase_featured.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/pay-for-search-google-looks-worse-every-time-i-go-back/",
+      "title": "I pay for search now, and Google looks worse every time I go back",
+      "published": "2026-12-08T15:00:16+00:00",
+      "author": "Yasir Mahmood",
+      "description": "Google's AI answers started burying the links I actually wanted.",
+      "link": "https://www.makeuseof.com/pay-for-search-google-looks-worse-every-time-i-go-back/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2025/11/kagi-search-engine-on-a-laptop.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/stremio-just-fixed-the-most-annoying-part-of-watching-movies-with-subtitles/",
+      "title": "Stremio just fixed the most annoying part of watching movies with subtitles",
+      "published": "2026-12-08T14:59:48+00:00",
+      "author": "Sara Heritage",
+      "description": "A tidy subtitle overhaul brings automatic timing, language filters, bold formatting, progress rings and fewer encoding glitches across desktop and And",
+      "link": "https://www.makeuseof.com/stremio-just-fixed-the-most-annoying-part-of-watching-movies-with-subtitles/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2016/06/stremio-feat.png",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/dawarich-location-history-map-want-explore/",
       "title": "Dawarich turned my years of location history into a map I actually want to explore",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/kagi-mail-public-beta/",
-      "title": "The company behind Kagi Search just launched a privacy-first Gmail rival",
-      "published": "2026-11-24T21:12:30+00:00",
-      "author": "Jefferson Mangubat",
-      "description": "Kagi wants you to ditch Gmail for its new privacy-first inbox.",
-      "link": "https://www.howtogeek.com/kagi-mail-public-beta/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/11/kagi-mail-announcement.jpeg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/linux-vulnerability-let-attackers-bypass-servers-password-protection/",
-      "title": "This Linux vulnerability could let attackers bypass your server's password protection",
-      "published": "2026-11-24T21:00:16+00:00",
-      "author": "Umair Khurshid",
-      "description": "It turns out that even following recommended SSH hardening practices can leave some servers exposed.",
-      "link": "https://www.howtogeek.com/linux-vulnerability-let-attackers-bypass-servers-password-protection/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/04/a-lenovo-rd440-rack-mount-server-mounted-to-a-27u-rack-in-a-homelab.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1430065",
-      "title": "Watch This (Virtual) Mechanical Watch Do Its Thing",
-      "published": "2026-11-24T21:00:12+00:00",
-      "author": "Al Williams",
-      "description": "Normally, when we write about watches, they are the electronic kind. But we’re also fascinated by mechanical watches. It is amazing that these mechanisms have existed for centuries. [Martin C. …read more",
-      "link": "https://hackaday.com/2026/11/24/watch-this-virtual-mechanical-watch-do-its-thing/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/watch.png",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }

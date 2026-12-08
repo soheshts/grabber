@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-08T14:33:15.751858+00:00",
-  "count": 432,
+  "updated": "2026-12-08T15:03:53.261351+00:00",
+  "count": 433,
   "summary": null,
   "items": [
     {
@@ -59,6 +59,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://www.bennadel.com/blog/4942-reproducing-coldfusions-datasource-could-not-be-found-error.htm",
+      "title": "Reproducing ColdFusion's \"Datasource Could Not Be Found\" Error",
+      "published": "2026-12-08T19:39:18+00:00",
+      "author": null,
+      "description": "Ben Nadel is finally able to create an isolated reproduction of the \"datasource cannot be found\" error when using per-application datasources in Adobe ColdFusion....",
+      "link": "https://www.bennadel.com/blog/4942-reproducing-coldfusions-datasource-could-not-be-found-error.htm",
+      "image": "https://bennadel-cdn.com/images/blog/fallback-unfurling.jpg",
+      "feed_name": "Ben Nadel",
+      "feed_title": "Ben Nadel's Web Development and User Experience Feed @ BenNadel.com",
+      "category": "personal blogs",
+      "feed_url": "http://www.bennadel.com/index.cfm?dax=blog.rss&lst_tag_id=14,16,3,5,9,6,7,13,18,20,10,15",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.bennadel.com&sz=64"
     },
     {
       "id": "https://shkspr.mobi/blog/?p=78496",
