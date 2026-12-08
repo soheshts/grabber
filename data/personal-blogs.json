@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-08T18:33:36.325779+00:00",
-  "count": 433,
+  "updated": "2026-12-08T19:03:51.578188+00:00",
+  "count": 432,
   "summary": null,
   "items": [
     {
@@ -1227,7 +1227,7 @@
       "title": "Open Source May Be More Important Than Ever",
       "published": "2026-12-01T15:28:58+00:00",
       "author": "Dion Almaer",
-      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR I’m addicted to morphing my software to fit my needs now—not next sprint or Q3. Reshaping a tool mid-flow feels like hyper speed; hitting a locked wall I can’t bend makes me genuinely sad. The best workflows strip out […]",
+      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR Abstractions (still) beat from-scratch AI: Clean primitives, tests, and open licenses keep AI sharp and let you morph tools mid-flow instead of waiting on annual releases. Daily loops and “diaries” scale signal: Checking out frameworks locally (like @expo’s Exact), […]",
       "link": "https://blog.almaer.com/open-source-may-be-more-important-than-ever/",
       "image": null,
       "feed_name": "Dion Almaer",
@@ -5337,20 +5337,6 @@
       "category": "personal blogs",
       "feed_url": "https://thomasrigby.com/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=thomasrigby.com&sz=64"
-    },
-    {
-      "id": "https://blog.jim-nielsen.com/2026/addition-by-subtraction/",
-      "title": "Addition By Subtraction",
-      "published": "2026-11-08T19:00:00+00:00",
-      "author": null,
-      "description": "I still think saying no is important. In that vein, here’s something I shipped by removing functionality (and I think my site is better for it). For the longest time on my icon gallery sites , you could view a list of icons in four pixel dimensions: 56×56 128×128 256×256 512×512 Each of these sizes could be accessed via a control on the website. This has been true for years on my site, whether it’s the current site: Or an older version of the site: By default, I loaded the 128-pixel version of…",
-      "link": "https://blog.jim-nielsen.com/2026/addition-by-subtraction/",
-      "image": "https://cdn.jim-nielsen.com/blog/2026/icon-size-newer-site.png",
-      "feed_name": "Jim Nielsen’s Blog",
-      "feed_title": "Jim Nielsen’s Blog",
-      "category": "personal blogs",
-      "feed_url": "https://blog.jim-nielsen.com/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=blog.jim-nielsen.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
