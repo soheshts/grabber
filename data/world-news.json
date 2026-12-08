@@ -1,13 +1,41 @@
 {
   "category": "World News",
-  "updated": "2026-12-08T20:33:26.907651+00:00",
+  "updated": "2026-12-08T21:04:05.996374+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "https://www.nytimes.com/2026/12/08/insider/building-collapse-brookyln-guatemala.html",
+      "title": "One Family’s Story, Reported 2,000 Miles Apart",
+      "published": "2026-12-08T20:40:23+00:00",
+      "author": "Ana Ley, Luis Ferré-Sadurní, Todd Heisler and Lexi Parra",
+      "description": "A man who died in the Brooklyn building collapse last month was buried in his hometown in Guatemala. Times journalists were there for the journey.",
+      "link": "https://www.nytimes.com/2026/12/08/insider/building-collapse-brookyln-guatemala.html",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/00times-insider-building-funeral--01-qhjz/00times-insider-building-funeral--01-qhjz-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html",
+      "title": "A.I. Encryption Alarm Bells",
+      "published": "2026-12-08T20:36:58+00:00",
+      "author": "Katrin Bennhold",
+      "description": "It hasn’t broken the internet yet, but artificial intelligence is finding new ways to crack the math that keeps your data safe.",
+      "link": "https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-theworld-ai-rogue-plht-promo/09int-theworld-ai-rogue-plht-promo-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
       "id": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
       "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-      "published": "2026-12-08T20:32:13+00:00",
+      "published": "2026-12-08T20:36:10+00:00",
       "author": "Devlin Barrett",
       "description": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
       "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
@@ -31,6 +59,20 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/us/a-kentucky-grandmother-cared-for-her-grandchildren-during-school-holidays-and-helped-their-mother-financially-after-her-divorce-years-after-contact-was-cut-off-an-appeals-court-upheld-her-right-to-see-two-of-them/articleshow/136552304.cms",
+      "title": "Kentucky appeals court upholds grandmother’s right to visit two grandchildren after years apart",
+      "published": "2026-12-08T20:30:00+00:00",
+      "author": "TOI World Desk",
+      "description": "A Kentucky grandmother lost contact with her grandchildren after their mother's divorce and later sought visitation rights. After years of involvement in their lives, court granted her visitation despite the mother's objections. The court decided that maintaining the relationship was in the children's best interests. The grandmother provided emotional and financial support following the divorce and demonstrated a close bond with the children.",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-kentucky-grandmother-cared-for-her-grandchildren-during-school-holidays-and-helped-their-mother-financially-after-her-divorce-years-after-contact-was-cut-off-an-appeals-court-upheld-her-right-to-see-two-of-them/articleshow/136552304.cms",
+      "image": "https://static.toiimg.com/photo/msid-136552511,imgsize-1750297.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
       "id": "https://timesofindia.indiatimes.com/real-estate/news/a-regina-homeowner-who-started-building-his-house-in-2016-has-handed-the-lot-to-the-bank-after-the-city-ordered-the-home-torn-down-as-structurally-unstable-and-declared-it-a-nuisance-with-a-174000-mortgage-still-owed/articleshow/136547429.cms",
@@ -320,20 +362,6 @@
       "description": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over the military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday.",
       "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
       "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-ISRAEL-POLITICS-ltgm/08int-ISRAEL-POLITICS-ltgm-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/08/insider/building-collapse-brookyln-guatemala.html",
-      "title": "One Family’s Story, Reported 2,000 Miles Apart",
-      "published": "2026-12-08T19:00:15+00:00",
-      "author": "Ana Ley, Luis Ferré-Sadurní, Todd Heisler and Lexi Parra",
-      "description": "A man who died in the Brooklyn building collapse last month was buried in his hometown in Guatemala. Times journalists were there for the journey.",
-      "link": "https://www.nytimes.com/2026/12/08/insider/building-collapse-brookyln-guatemala.html",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/00times-insider-building-funeral--01-qhjz/00times-insider-building-funeral--01-qhjz-mediumSquareAt3X.jpg",
       "feed_name": "NYT",
       "feed_title": "NYT > World News",
       "category": "World News",
@@ -2039,7 +2067,7 @@
       "title": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident",
       "published": "2026-12-08T08:38:37+00:00",
       "author": "Cait Kelly",
-      "description": "Potential breach affecting Australia and New Zealand prompts Woolworths to temporarily close online shopping and Everyday Rewards Get our breaking news email , free app or daily news podcast Woolworths has shut down its online shopping services after the second cyber-attack on the company within days, while Australia Post says five million customers’ personal details have been affected in a separate incident. Users trying to access the Woolworths website on Tuesday afternoon found a message say…",
+      "description": "Potential breach affecting Australia and New Zealand prompts Woolworths to temporarily close online shopping and Everyday Rewards Get our breaking news email , free app or daily news podcast Woolworths has shut down its online shopping services after the second cyber-attack on the company within days, while Australia Post says 5 million customers’ personal details have been affected in a separate incident. Users trying to access the Woolworths website on Tuesday afternoon found a message saying…",
       "link": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
       "image": null,
       "feed_name": "The Guardian",
@@ -13975,34 +14003,6 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo#1",
-      "title": "Chris Hemsworth charged at by man at Avengers event",
-      "published": "2026-12-04T17:17:58+00:00",
-      "author": null,
-      "description": "Australian police have charged a 27-year-old with causing public nuisance.",
-      "link": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0af/live/ddecb8d0-f004-11f1-9c9e-5f99ba2fa060.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/an-arkansas-man-said-hay-bales-blocked-the-road-his-family-had-used-to-reach-a-farmhouse-for-generations-four-years-later-an-appeals-court-revived-his-claim-to-a-permanent-right-of-way-over-the-land/articleshow/136460063.cms",
-      "title": "Arkansas man gets fresh chance to secure access road blocked by hay bales after decades of use",
-      "published": "2026-12-04T17:00:28+00:00",
-      "author": "TOI World Desk",
-      "description": "Zane Graham's family has used a road for generations to access their farmhouse in Arkansas. After neighbors Megan and Joshua Dewey blocked the entrance with hay bales, Graham sought legal recognition of a right of way. The Arkansas Court of Appeals has overturned a previous ruling that dismissed his claims. The court noted that more evidence is needed to review the old road's status and usage.",
-      "link": "https://timesofindia.indiatimes.com/world/us/an-arkansas-man-said-hay-bales-blocked-the-road-his-family-had-used-to-reach-a-farmhouse-for-generations-four-years-later-an-appeals-court-revived-his-claim-to-a-permanent-right-of-way-over-the-land/articleshow/136460063.cms",
-      "image": "https://static.toiimg.com/photo/msid-136460899,imgsize-1846876.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }

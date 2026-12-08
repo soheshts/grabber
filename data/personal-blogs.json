@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-08T20:33:26.907651+00:00",
+  "updated": "2026-12-08T21:04:05.996374+00:00",
   "count": 433,
   "summary": null,
   "items": [
@@ -87,6 +87,20 @@
       "category": "personal blogs",
       "feed_url": "http://www.bennadel.com/index.cfm?dax=blog.rss&lst_tag_id=14,16,3,5,9,6,7,13,18,20,10,15",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.bennadel.com&sz=64"
+    },
+    {
+      "id": "https://www.raymondcamden.com/2026/12/08/supporting-zip-files-in-eleventy",
+      "title": "Supporting Zip Files in Eleventy",
+      "published": "2026-12-08T18:00:00+00:00",
+      "author": "Raymond Camden",
+      "description": "As I go through my list of blog ideas in my (soon to pass) Microsoft To Do app, I came across this line item from way back in June of 2022: \"Add support for .zip to Eleventy\". With things being incredibly slow this week, I thought it would be a good time to tackle that idea and take it off the list. Before getting into any code, it's important to understand what exactly I'm talking about here. Eleventy is incredibly flexible and configurable. By default, zip files aren't recognized by the tool…",
+      "link": "https://www.raymondcamden.com/2026/12/08/supporting-zip-files-in-eleventy",
+      "image": "https://static.raymondcamden.com/images/2026/12/zip1.jpg",
+      "feed_name": "Raymond Camden",
+      "feed_title": "Raymond Camden",
+      "category": "personal blogs",
+      "feed_url": "https://www.raymondcamden.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.raymondcamden.com&sz=64"
     },
     {
       "id": "https://shkspr.mobi/blog/?p=78496",
@@ -1241,7 +1255,7 @@
       "title": "Open Source May Be More Important Than Ever",
       "published": "2026-12-01T15:28:58+00:00",
       "author": "Dion Almaer",
-      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR Abstractions (still) beat from-scratch AI: Clean primitives, tests, and open licenses keep AI sharp and let you morph tools mid-flow instead of waiting on annual releases. Daily loops and “diaries” scale signal: Checking out frameworks locally (like @expo’s Exact), […]",
+      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR I’m addicted to morphing my software to fit my needs now—not next sprint or Q3. Reshaping a tool mid-flow feels like hyper speed; hitting a locked wall I can’t bend makes me genuinely sad. The best workflows strip out […]",
       "link": "https://blog.almaer.com/open-source-may-be-more-important-than-ever/",
       "image": null,
       "feed_name": "Dion Almaer",
@@ -5337,20 +5351,6 @@
       "category": "personal blogs",
       "feed_url": "https://techhub.iodigital.com/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=techhub.iodigital.com&sz=64"
-    },
-    {
-      "id": "https://thomasrigby.com/posts/2026-w45/",
-      "title": "Weeknotes: 2026-W45",
-      "published": "2026-11-08T20:58:27+00:00",
-      "author": "Thomas Rigby (rss@thomasrigby.com)",
-      "description": "In which Autumn truly arrives and a blast from the past unexpectedly arrives in my inbox",
-      "link": "https://thomasrigby.com/posts/2026-w45/",
-      "image": "https://thomasrigby.com/images/QZVemV9AMs-600.webp",
-      "feed_name": "Thomas Rigby",
-      "feed_title": "Thomas Rigby",
-      "category": "personal blogs",
-      "feed_url": "https://thomasrigby.com/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thomasrigby.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
