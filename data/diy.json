@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-08T19:03:51.578188+00:00",
+  "updated": "2026-12-08T19:33:24.959589+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/dune-books-brian-herbert/",
+      "title": "The Dune books didn’t end with Frank Herbert, but maybe they should have",
+      "published": "2026-12-08T19:31:18+00:00",
+      "author": "Dan Selcke",
+      "description": "Frank Herbert's son Brian continued to write 'Dune' books long after his father's death, but they often feel disconnected from the original series.",
+      "link": "https://www.makeuseof.com/dune-books-brian-herbert/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2026/11/91l6j37iq9l-_sl1500_-1.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1432560",
+      "title": "Observation of Time Reflection at Optical Frequencies",
+      "published": "2026-12-08T19:30:17+00:00",
+      "author": "Maya Posch",
+      "description": "A time reflection occurs when a material that a wave travels through undergoes an abrupt and large change in its properties, such as its refractive index. This phenomenon had previously …read more",
+      "link": "https://hackaday.com/2026/12/08/observation-of-time-reflection-at-optical-frequencies/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/experimental_setup_measuring_time_reflections_ohad_segal_nature_2026.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/msi-pro-mp161e6t-portable-monitor-review/",
       "title": "A touchscreen monitor turned my Samsung phone into a desktop I actually want to use",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/built-messaging-system-home-assistant-love-it/",
-      "title": "I built a messaging system on Home Assistant, and I love it",
-      "published": "2026-11-25T12:01:17+00:00",
-      "author": "Yadullah Abidi",
-      "description": "I replaced shouting across the apartment with an NFC tag",
-      "link": "https://www.makeuseof.com/built-messaging-system-home-assistant-love-it/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/message-on-e-paper-display.JPG",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/microsoft-excel-tested-functions-these-were-useful/",
-      "title": "I tested 10 Excel functions I'd never used before, and these 5 were surprisingly useful",
-      "published": "2026-11-25T12:00:15+00:00",
-      "author": "Tony Phillips",
-      "description": "A hidden date function, a smarter ranking tool, and three more Excel surprises.",
-      "link": "https://www.howtogeek.com/microsoft-excel-tested-functions-these-were-useful/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/excel-function-library-laptop.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
