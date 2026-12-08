@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-08T14:03:57.178357+00:00",
+  "updated": "2026-12-08T14:33:15.751858+00:00",
   "count": 432,
   "summary": null,
   "items": [
@@ -115,6 +115,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/remysharp",
       "feed_icon": "https://remysharp.com/images/avatar-125.jpg"
+    },
+    {
+      "id": "https://macwright.com/2026/12/08/station-identification.html",
+      "title": "Station Identification",
+      "published": "2026-12-08T00:00:00+00:00",
+      "author": "Tom MacWright",
+      "description": "Hello! This is Tom MacWright’s blog. I write about programming, art, running, music, and miscellaneous. I have two big updates to share: I’ve just started a job at Render . Render is one of my favorite companies and I’ve happily used them for two of my last startups. I’m really excited to work there. I’m moving to Columbus Ohio, arriving in January 2027. Please get in touch if you’re in Columbus and want to meet up! Post format cribbed from my friend Sean Gillies",
+      "link": "https://macwright.com/2026/12/08/station-identification.html",
+      "image": "https://macwright.com/images/2026-12-08-radio-flat-rework.jpg",
+      "feed_name": "macwright.org",
+      "feed_title": "macwright.com",
+      "category": "personal blogs",
+      "feed_url": "https://macwright.org/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=macwright.com&sz=64"
     },
     {
       "id": "https://dariuszwinkler.com/photo/0205/",
@@ -5323,20 +5337,6 @@
       "category": "personal blogs",
       "feed_url": "http://www.bennadel.com/index.cfm?dax=blog.rss&lst_tag_id=14,16,3,5,9,6,7,13,18,20,10,15",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.bennadel.com&sz=64"
-    },
-    {
-      "id": "https://manuelmoreale.com/@/page/jezmcnixbwgkyjij",
-      "title": "The web used to belong somewhere",
-      "published": "2026-11-08T14:10:00+00:00",
-      "author": "Manuel Moreale",
-      "description": "There are a couple of related ideas I found myself writing about here and there, either on the IRC server or on Quxnet . Ideas and thoughts about what the web used to be, how it used to feel, about how things have changed, and what can be done to bring at least some of the old web back. We often point fingers at the big social media platforms, with their relentless algorithmic curation as the cause for the awfulness of the modern web. Maybe we blame the SEO folks, or the influencers. There’s a…",
-      "link": "https://manuelmoreale.com/thoughts/the-web-used-to-belong-somewhere",
-      "image": null,
-      "feed_name": "Manuel Moreale RSS Feed",
-      "feed_title": "Manuel Moreale — Everything Feed",
-      "category": "personal blogs",
-      "feed_url": "https://manuelmoreale.com/feed/rss",
-      "feed_icon": "https://manuelmoreale.com/media/site/768b30cae2-1794047983/avatar.jpg"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
