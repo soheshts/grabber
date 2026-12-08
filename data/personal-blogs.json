@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-08T04:33:25.833207+00:00",
+  "updated": "2026-12-08T05:04:35.413724+00:00",
   "count": 431,
   "summary": null,
   "items": [
@@ -87,6 +87,20 @@
       "category": "personal blogs",
       "feed_url": "http://adrianroselli.com/feed",
       "feed_icon": "https://www.google.com/s2/favicons?domain=adrianroselli.com&sz=64"
+    },
+    {
+      "id": "https://blog.jim-nielsen.com/2026/netlitics/",
+      "title": "Netlitics: Mentions for My Netlify Sites",
+      "published": "2026-12-07T19:00:00+00:00",
+      "author": null,
+      "description": "I’ve written about how I use Netlify’s (undocumented) analytics APIs to send myself a daily email detailing what pages are popular on my blog and where the links are coming from. It’s been quite useful because it cues me in on a few things I find particularly interesting, such as: When my site has a surge in traffic (Hacker News, some newsletter, etc.). When a personal blog links to my writing. When an old post suddenly becomes popular. The script that makes this all work has been humming along…",
+      "link": "https://blog.jim-nielsen.com/2026/netlitics/",
+      "image": "https://cdn.jim-nielsen.com/blog/2026/netlitics-screenshots.png",
+      "feed_name": "Jim Nielsen’s Blog",
+      "feed_title": "Jim Nielsen’s Blog",
+      "category": "personal blogs",
+      "feed_url": "https://blog.jim-nielsen.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=blog.jim-nielsen.com&sz=64"
     },
     {
       "id": "https://www.raymondcamden.com/2026/12/07/creating-a-new-streaming-movie-email-service",
@@ -5309,20 +5323,6 @@
       "category": "personal blogs",
       "feed_url": "https://ronaldsvilcins.com/atom.xml",
       "feed_icon": "https://ronaldsvilcins.com/favicon.png"
-    },
-    {
-      "id": "tag:v7.robweychert.com,2025:digest20261108",
-      "title": "Entries logged without comment for the week ending 11/7",
-      "published": "2026-11-08T05:00:00+00:00",
-      "author": "Rob Weychert",
-      "description": "🎬 Added to the film diary : Vampyros Lesbos Jesús Franco , 1971, ★★★ PhilaMOCA , Philadelphia , PA Blade Runner Ridley Scott , 1982, ★★★★ Flow Gints Zilbalodis , 2024, ★★★★ Fear City Abel Ferrara , 1984, ★★½ 💿 Added to the music library : Small Parts Isolated and Destroyed Nomeansno , 1988 Places Remember Events Eerie Enterprise , 2026 Tagged: November 2026 Reply via email Shop discount for RSS subscribers! I make art and zines and art zines. Use the discount code RSS for 20% off your first ord…",
-      "link": "https://v7.robweychert.com/blog/2026/11/",
-      "image": "https://v7.robweychert.com/assets/img/_preview.png",
-      "feed_name": "Rob Weychert",
-      "feed_title": "Rob Weychert",
-      "category": "personal blogs",
-      "feed_url": "http://feeds.feedburner.com/robweychert",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=v7.robweychert.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",

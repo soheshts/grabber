@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-08T04:33:25.833207+00:00",
+  "updated": "2026-12-08T05:04:35.413724+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "news715877306",
+      "title": "AI platform fills missing slices and sharpens 3D electron microscope images",
+      "published": "2026-12-08T04:40:01+00:00",
+      "author": null,
+      "description": "A deep-learning platform called IsoVEM improves axial resolution and reconstructs missing sections in volume electron microscopy (vEM), according to a new study published in Structure on Nov. 25.",
+      "link": "https://phys.org/news/2026-12-ai-platform-slices-sharpens-3d.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/isovem-enables-robust.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
     {
       "id": "news715867809",
       "title": "NASA's DART mission created a huge crater on the asteroid Dimorphos",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "news713186968",
-      "title": "Snapping shrimp without their 'helmets' show signs of disorientation after a blast from a nearby neighbor",
-      "published": "2026-11-28T16:00:01+00:00",
-      "author": null,
-      "description": "Snapping shrimp wield weapons powerful enough to endanger their own nervous systems. By quickly closing an oversized claw, they create a bubble whose collapse releases a shock wave. During fights, rivals can fire these blasts within a centimeter (0.4 inches) of each other's eyes and brains.",
-      "link": "https://phys.org/news/2026-11-snapping-shrimp-helmets-disorientation-blast.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/snapping-shrimp-withou.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
     }
   ]
 }
