@@ -1,13 +1,83 @@
 {
   "category": "World News",
-  "updated": "2026-12-08T10:04:35.904568+00:00",
+  "updated": "2026-12-08T10:33:38.478623+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+      "title": "Live Updates: Far-Right Party Falls Short in First Bid to Run Part of Germany",
+      "published": "2026-12-08T10:30:10+00:00",
+      "author": "The New York Times",
+      "description": "Lawmakers from mainstream parties in the eastern state of Saxony-Anhalt blocked the appointment of a premier from the Alternative for Germany party, or AfD. Another vote is expected and could still reverse that result.",
+      "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08germany-live-promo-5am-ET-hqwk/08germany-live-promo-5am-ET-hqwk-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
+      "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
+      "published": "2026-12-08T10:24:55+00:00",
+      "author": "Agence France-Press in Toronto",
+      "description": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal Mark Carney has increased his control of Canada’s parliament after his Liberal party won two electoral districts in federal byelections, although a surprising loss in Montreal exposed growing unease over his climate policies. Canadians voted in six federal by-elections on Monday, broadly affirming that the Liberals remain Canada’s dominant party nearly two years after Carney replaced the…",
+      "link": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo#0",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "published": "2026-12-08T10:21:37+00:00",
+      "author": null,
+      "description": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo#0",
+      "title": "Nvidia agreed to 'non-public' deal with China, firm's lawyer told Congress",
+      "published": "2026-12-08T10:17:17+00:00",
+      "author": null,
+      "description": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/pakistan/balochistan-militant-attack-blf-claims-pakistan-mining-firm-responsible-for-death/articleshow/136556269.cms",
+      "title": "Reko Diq Attack: BLF blames Pakistan military and Barrick for deaths; warns of further strikes",
+      "published": "2026-12-08T10:12:14+00:00",
+      "author": "Mahima Sharma",
+      "description": "In a bold statement, the Balochistan Liberation Front (BLF) has taken responsibility for an attack on Barrick mining's Reko Diq project, during which several foreign nationals were kidnapped. This action has raised alarms internationally. The BLF has accused both the Pakistani military and Barrick mining of systemic exploitation and human rights abuses, demanding a thorough investigation into the treatment of their workers and hostages.",
+      "link": "https://timesofindia.indiatimes.com/world/pakistan/balochistan-militant-attack-blf-claims-pakistan-mining-firm-responsible-for-death/articleshow/136556269.cms",
+      "image": "https://static.toiimg.com/photo/msid-136556527,imgsize-206096.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
       "id": "108566145",
       "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
-      "published": "2026-12-08T10:02:16+00:00",
+      "published": "2026-12-08T10:10:20+00:00",
       "author": null,
       "description": "Trump threatened to cut military aid to Ukraine and pull U.S. troops from overseas if Congress fails to reach a funding deal and the government shuts down.",
       "link": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
@@ -17,6 +87,34 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cj5y177legd0o#0",
+      "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+      "published": "2026-12-08T10:06:54+00:00",
+      "author": null,
+      "description": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9150/live/353a5380-f2ea-11f1-9540-23dedee026a3.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html",
+      "title": "In Indonesia, Criticizing the Government Is Getting Dangerous",
+      "published": "2026-12-08T10:02:32+00:00",
+      "author": "Muktita Suhartono",
+      "description": "In the world’s third-largest democracy, the consequences of criticizing the government of President Prabowo Subianto are becoming increasingly severe.",
+      "link": "https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-indonesia-freedom-tpzb/08int-indonesia-freedom-tpzb-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
@@ -33,18 +131,18 @@
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
-      "id": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
-      "title": "Live Updates: Far-Right Party Falls Short in First Bid to Run Part of Germany",
-      "published": "2026-12-08T09:59:59+00:00",
-      "author": "The New York Times",
-      "description": "Lawmakers from mainstream parties in the eastern state of Saxony-Anhalt blocked the appointment of a premier from the Alternative for Germany party, or AfD. Another vote is expected and could still reverse that result.",
-      "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08germany-live-promo-5am-ET-hqwk/08germany-live-promo-5am-ET-hqwk-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
+      "id": "https://timesofindia.indiatimes.com/sports/nhl/news/the-dallas-stars-defeat-the-vancouver-canucks-as-rantanen-and-johnston-record-three-points-each/articleshow/136555147.cms",
+      "title": "Stars Beat Canucks 5–2: Oettinger Reaches 200 NHL Wins; Hintz scores 200th NHL goal",
+      "published": "2026-12-08T10:00:00+00:00",
+      "author": "Global Sports Desk",
+      "description": "The Dallas Stars secured a victory over the Vancouver Canucks, with Mikko Rantanen and Wyatt Johnston leading the way with three points each. Both forwards played key roles in Dallas’ offensive performance, helping the team maintain control and overcome Vancouver. Their contributions proved crucial as the Stars delivered a strong performance to earn another important win.",
+      "link": "https://timesofindia.indiatimes.com/sports/nhl/news/the-dallas-stars-defeat-the-vancouver-canucks-as-rantanen-and-johnston-record-three-points-each/articleshow/136555147.cms",
+      "image": "https://static.toiimg.com/photo/msid-136555307,imgsize-6834816.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
       "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
       "id": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest",
@@ -143,20 +241,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cj5y177legd0o#0",
-      "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
-      "published": "2026-12-08T09:33:08+00:00",
-      "author": null,
-      "description": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9150/live/353a5380-f2ea-11f1-9540-23dedee026a3.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
@@ -437,20 +521,6 @@
       "category": "World News",
       "feed_url": "https://www.theguardian.com/world/rss",
       "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo#0",
-      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-      "published": "2026-12-08T08:04:14+00:00",
-      "author": null,
-      "description": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "108566117",
@@ -832,7 +902,7 @@
     },
     {
       "id": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
-      "title": "The Far Right Could Take Power in a German State Today: What to Know",
+      "title": "Far Right Could Take Power in a German State Today for First Time Since 1945: What to Know",
       "published": "2026-12-08T05:01:07+00:00",
       "author": "Jim Tankersley",
       "description": "Lawmakers in a state in eastern Germany are expected to pick a premier from the Alternative for Germany party unless mainstream parties manage to block him.",
@@ -1459,20 +1529,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo#0",
-      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-      "published": "2026-12-08T01:09:29+00:00",
-      "author": null,
-      "description": "Nvidia's general counsel Tim Teter made a series of revelations when he was questioned by Congress.",
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/trumps-iran-war-in-strategic-limbo-us-military-still-figuring-what-victory-means/articleshow/136545074.cms",
@@ -13947,62 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/uk/a-shipping-magnate-reportedly-acquired-a-61cm-chinese-vase-during-a-business-trip-in-the-1960s-decades-later-his-familys-heirloom-has-sold-in-london-for-156240-including-fees-following-a-valuation/articleshow/136404002.cms",
-      "title": "A Chinese vase acquired during a business trip in1960s sold in London for £156,240",
-      "published": "2026-12-04T07:41:55+00:00",
-      "author": "TOI World Desk",
-      "description": "A stunning Chinese porcelain vase that Elias Calogeras purchased back in the 1960s recently made headlines at a London auction. This remarkable famille rose piece fetched an incredible £156,240, surpassing its estimated value by nearly four times. A testament to its artistry, the vase was celebrated at an Asian Art festival, showcasing its beauty and the rich legacy it carries within the Calogeras family as it bids farewell.",
-      "link": "https://timesofindia.indiatimes.com/world/uk/a-shipping-magnate-reportedly-acquired-a-61cm-chinese-vase-during-a-business-trip-in-the-1960s-decades-later-his-familys-heirloom-has-sold-in-london-for-156240-including-fees-following-a-valuation/articleshow/136404002.cms",
-      "image": "https://static.toiimg.com/photo/msid-136404259,imgsize-1036312.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/in-2013-a-louisiana-landowner-discovered-his-neighbours-had-cleared-trees-and-dug-a-ditch-along-a-disputed-18-foot-strip-13-years-later-an-appeals-court-has-awarded-him-59966-99-in-damages/articleshow/136441125.cms",
-      "title": "LA landowner gets $59,966.99 in appeals court after 18-ft strip ditch dispute",
-      "published": "2026-12-04T07:41:27+00:00",
-      "author": "TOI World Desk",
-      "description": "A heated land conflict erupted between Benjamin Lee Bird and the Gills regarding property lines in Louisiana. The dispute ignited after the Gills acquired their land in 2013 and began development. Bird asserted his ownership of a narrow strip adjacent to his land, leading to extensive litigation that spanned years. The appellate court eventually modified the damages, signaling a potential resolution to this prolonged legal battle.",
-      "link": "https://timesofindia.indiatimes.com/world/us/in-2013-a-louisiana-landowner-discovered-his-neighbours-had-cleared-trees-and-dug-a-ditch-along-a-disputed-18-foot-strip-13-years-later-an-appeals-court-has-awarded-him-59966-99-in-damages/articleshow/136441125.cms",
-      "image": "https://static.toiimg.com/photo/msid-136441169,imgsize-1121427.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/a-nine-year-old-virginia-boy-collected-around-700-unwanted-pumpkins-in-one-day-to-feed-animals-at-a-farm-sanctuary-turning-a-family-tradition-that-began-with-a-few-pumpkins-four-years-ago-into-a-community-wide-effort/articleshow/136402951.cms",
-      "title": "A 9-year-old Virginia boy collected 700 unwanted pumpkins in a day to feed animals at a farm sanctuary",
-      "published": "2026-12-04T07:41:19+00:00",
-      "author": "TOI World Desk",
-      "description": "Jack Prescott, hailing from Norfolk, Virginia, has spearheaded a remarkable pumpkin collection drive aimed at providing feed for animals. What started as a family initiative has blossomed into a thriving community event, amassing over 1,200 pumpkins for the Northwest Pines Farm Animal Sanctuary this year alone. This initiative not only fosters community engagement but also promotes sustainability by minimizing food waste while ensuring the animals receive healthy nourishment.",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-nine-year-old-virginia-boy-collected-around-700-unwanted-pumpkins-in-one-day-to-feed-animals-at-a-farm-sanctuary-turning-a-family-tradition-that-began-with-a-few-pumpkins-four-years-ago-into-a-community-wide-effort/articleshow/136402951.cms",
-      "image": "https://static.toiimg.com/photo/msid-136403685,imgsize-344132.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/science/wildlife/florida-scientists-are-exploring-crispr-gene-editing-to-control-invasive-burmese-pythons-the-proposed-method-could-reduce-the-number-of-offspring-produced-over-generations/articleshow/136402366.cms",
-      "title": "Florida scientists explore CRISPR to control Burmese pythons",
-      "published": "2026-12-04T07:40:52+00:00",
-      "author": "TOI Science Desk",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/science/wildlife/florida-scientists-are-exploring-crispr-gene-editing-to-control-invasive-burmese-pythons-the-proposed-method-could-reduce-the-number-of-offspring-produced-over-generations/articleshow/136402366.cms",
-      "image": "https://static.toiimg.com/photo/msid-136402993,imgsize-2451231.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }
