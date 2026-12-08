@@ -1,9 +1,37 @@
 {
   "category": "science",
-  "updated": "2026-12-08T11:33:27.635946+00:00",
+  "updated": "2026-12-08T12:03:44.576704+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo#0",
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "published": "2026-12-08T11:52:41+00:00",
+      "author": null,
+      "description": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
+      "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0647/live/78534990-ee73-11f1-b90e-97940d1d4fba.png",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "news715867485",
+      "title": "A dip in the Big Bang's afterglow reveals a giant pool of hot gas around a distant quasar pair",
+      "published": "2026-12-08T11:40:01+00:00",
+      "author": null,
+      "description": "Supermassive black holes supply their energy to the surrounding gas, either heating it or expelling it, and thereby alter how their host galaxies grow. But this has rarely been measured directly for a single actively feeding black hole. A new study may shed light on how supermassive black holes shape the galaxies around them.",
+      "link": "https://phys.org/news/2026-12-dip-big-afterglow-reveals-giant.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/astronomers-detect-gia.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cq4gnd4p5vnzo#1",
       "title": "'Serious concerns' over drone factory expansion plans",
@@ -157,20 +185,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo#0",
-      "title": "AI told the BBC how to build and detonate a bomb",
-      "published": "2026-12-08T09:51:06+00:00",
-      "author": null,
-      "description": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
-      "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4d5/live/27d96a90-f2d2-11f1-a094-5fdc692f3e33.jpg",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
-      "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "news715927575",
@@ -557,6 +571,20 @@
       "author": "Helen F. Yan, Nicholas K. Dulvy",
       "description": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03618-7 One-quarter of a century’s worth of extinction-risk assessments reveal a growing threat to corals worldwide, redoubling the impetus to lower carbon dioxide levels.",
       "link": "https://www.nature.com/articles/d41586-026-03618-7",
+      "image": null,
+      "feed_name": "Nature",
+      "feed_title": "Nature",
+      "category": "science",
+      "feed_url": "https://www.nature.com/nature.rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=feeds.nature.com&sz=64"
+    },
+    {
+      "id": "https://www.nature.com/articles/d41586-026-03965-5",
+      "title": "How to advance universal health coverage in the poorest countries",
+      "published": "2026-12-08T00:00:00+00:00",
+      "author": "Fabian Moser, Kalipso Chalkidou, Polydor Kabila, Anurag Kumar, Catherine Kyobutungi, Kelechi Ohiri, Kumanan Rasanathan, Beck Smith, John-Arne Røttingen",
+      "description": "Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03965-5 Aid donors should redirect global health funding from fragmented single-disease programmes towards boosting primary care in low-income countries.",
+      "link": "https://www.nature.com/articles/d41586-026-03965-5",
       "image": null,
       "feed_name": "Nature",
       "feed_title": "Nature",
@@ -13975,34 +14003,6 @@
       "category": "science",
       "feed_url": "https://www.wired.com/feed/category/science/latest/rss",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
-      "title": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
-      "published": "2026-11-29T11:26:47+00:00",
-      "author": null,
-      "description": "Scientists have predicted distinctive optical fingerprints that could reveal the identity and arrangement of tiny atomic defects hidden within a material. The breakthrough could help researchers engineer precisely controlled sources of quantum light, opening new possibilities for advanced communication and sensing technologies.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
-      "image": "https://www.sciencedaily.com/images/1920/optical-fingerprints.webp",
-      "feed_name": "Latest Science News -- ScienceDaily",
-      "feed_title": "Latest Science News -- ScienceDaily",
-      "category": "science",
-      "feed_url": "https://www.sciencedaily.com/rss/all.xml",
-      "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
-      "title": "Black hole collisions may obey a surprisingly simple law of nature",
-      "published": "2026-11-29T11:03:12+00:00",
-      "author": null,
-      "description": "Physicists may have uncovered a surprisingly simple rule governing one of the universe’s most violent phenomena: black hole collisions. Instead of relying on enormously complex calculations, researchers found that the principle of maximizing entropy could predict the mass and spin of the resulting black hole with remarkable accuracy.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
-      "image": "https://www.sciencedaily.com/images/1920/colliding-black-holes-merger.webp",
-      "feed_name": "Latest Science News -- ScienceDaily",
-      "feed_title": "Latest Science News -- ScienceDaily",
-      "category": "science",
-      "feed_url": "https://www.sciencedaily.com/rss/all.xml",
-      "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
     }
   ]
 }
