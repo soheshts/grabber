@@ -1,9 +1,37 @@
 {
   "category": "technology",
-  "updated": "2026-12-08T00:33:56.292524+00:00",
+  "updated": "2026-12-08T01:03:47.813339+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.theverge.com/?p=1051747",
+      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+      "published": "2026-12-08T00:40:03+00:00",
+      "author": "Sean Hollister",
+      "description": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers! Today it revealed the third 3D-printed element it's ever shipped at […]",
+      "link": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/blt54cb90d1b34c7f80-11391_WEB_SEC05_NOBG_35c3c3.webp?quality=90&strip=all&crop=0,0,100,100",
+      "feed_name": "The Verge -  All Posts",
+      "feed_title": "The Verge",
+      "category": "technology",
+      "feed_url": "https://www.theverge.com/rss/index.xml",
+      "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
+    },
+    {
+      "id": "https://www.engadget.com/2335539/wifi-router-temperature-limits-explained/",
+      "title": "Your Wi-Fi router can withstand more extreme temperatures than you think",
+      "published": "2026-12-08T00:30:00+00:00",
+      "author": "Robin Bea",
+      "description": "Excessive temperatures can cause router troubles, but they're not the most likely culprit.",
+      "link": "https://www.engadget.com/2335539/wifi-router-temperature-limits-explained/",
+      "image": "https://www.engadget.com/img/gallery/your-wi-fi-router-can-withstand-more-extreme-temperatures-than-you-think/l-intro-1796312497.jpg",
+      "feed_name": "Engadget",
+      "feed_title": "Engadget - Technology News & Expert Reviews",
+      "category": "technology",
+      "feed_url": "https://www.engadget.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
+    },
     {
       "id": "https://www.engadget.com/2338864/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/",
       "title": "The first images from the Nancy Grace Roman Space Telescope are incredible",
@@ -13975,34 +14003,6 @@
       "category": "technology",
       "feed_url": "http://feeds.mashable.com/Mashable",
       "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-    },
-    {
-      "id": "TheNextWeb=10d12f4d6c7b2d0ba3d1d48c1f0e2261",
-      "title": "Opami says its privacy model misses 8.3% of private data, Google 59.5%",
-      "published": "2026-12-02T09:39:12+00:00",
-      "author": "Ana Maria Constantin",
-      "description": "Lisbon startup Opami launched Opami Protect on Wednesday, a model built to hide private data in a text before an AI reads it. On Opami’s own benchmark it hid 91.7% of the private details in full. Google Cloud DLP, OpenAI Privacy Filter and Microsoft Presidio each missed most of them, the company said. The benchmark, […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/opami-protect-private-data-ai-benchmark-lisbon",
-      "image": "https://media.thenextweb.com/2026/12/opami-greg-stoos-founder-cover.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "TheNextWeb=db05699c017ae0d3465e78b7767bceaf",
-      "title": "Anthropic brings Claude voice chats to the Apple Watch on all plans",
-      "published": "2026-12-02T09:29:26+00:00",
-      "author": "Darius Popa",
-      "description": "Anthropic has released its first Claude app for the Apple Watch, and it is built entirely around talking. The launch appeared in the company’s release notes on Monday, and the app is available on every plan, including the free tier. “You can now have voice conversations with Claude from your Apple Watch,” the company wrote […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/anthropic-claude-apple-watch-voice-app",
-      "image": "https://media.thenextweb.com/2026/11/claude-chatgpt-app-icons-iphone-keyboard.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
     }
   ]
 }
