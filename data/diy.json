@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-08T03:03:36.539414+00:00",
+  "updated": "2026-12-08T03:34:12.316338+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1432555",
+      "title": "Single Atom Nuclear Magnetic Resonance With a Local Probe",
+      "published": "2026-12-08T03:00:04+00:00",
+      "author": "Maya Posch",
+      "description": "Sensing and manipulating the nuclear spins of atoms has been done for decades now, mostly through techniques like nuclear magnetic resonance which underlie the very commonly used (nuclear) magnetic resonance …read more",
+      "link": "https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/41467_2026_78801_Fig1_HTML.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/garmins-instinct-3-amoled-is-44-off-with-multi-band-gps-and-a-rugged-45mm-case/",
       "title": "Garmin's Instinct 3 AMOLED is 44% off, with multi-band GPS and a rugged 45mm case",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1353771",
-      "title": "Ask Hackaday: Putting the C in CPU",
-      "published": "2026-11-24T18:00:21+00:00",
-      "author": "Al Williams",
-      "description": "I was once in a meeting where the facilitator asked us to introduce ourselves with the usual information, but also wanted us to share our favorite hobby. I spent a …read more",
-      "link": "https://hackaday.com/2026/11/24/ask-hackaday-putting-the-c-in-cpu/",
-      "image": "https://hackaday.com/wp-content/uploads/2024/04/PCBdesign.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
