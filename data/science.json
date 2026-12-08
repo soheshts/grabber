@@ -1,9 +1,37 @@
 {
   "category": "science",
-  "updated": "2026-12-08T12:03:44.576704+00:00",
+  "updated": "2026-12-08T12:33:38.050460+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "news715930041",
+      "title": "Study finds forest fuel treatments work, but benefits fade over time",
+      "published": "2026-12-08T12:20:04+00:00",
+      "author": null,
+      "description": "Across the western United States, land managers have spent a lot of time and money thinning forests and conducting prescribed burns to reduce the risk of extreme wildfires. But as millions of acres of treated forests grow back, questions remain about how well those treatments work under changing fire weather conditions.",
+      "link": "https://phys.org/news/2026-12-forest-fuel-treatments-benefits.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/wildfires-1.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
+    {
+      "id": "news715929337",
+      "title": "New way to modify polymer chains lets them link into four-armed stars",
+      "published": "2026-12-08T12:10:01+00:00",
+      "author": null,
+      "description": "A research team at Ehime University, led by H. Shimomoto and E. Ihara, has developed a new method for introducing a highly reactive azide group at the chain end of poly(alkoxycarbonylmethylene)s (PACMs). PACMs are carbon–carbon (C–C) backbone polymers with an ester group on every main-chain carbon atom. The team then used the azide group in a click reaction to synthesize a four-armed star polymer with PACM arms. This shows that PACMs can serve as building blocks for complex polymer architecture…",
+      "link": "https://phys.org/news/2026-12-polymer-chains-link-armed-stars.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-new-polymer-building.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo#0",
       "title": "AI told the BBC how to build and detonate a bomb",
@@ -11,7 +39,7 @@
       "author": null,
       "description": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
       "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0647/live/78534990-ee73-11f1-b90e-97940d1d4fba.png",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d723/live/54580440-f300-11f1-99b6-a35a62fa4264.jpg",
       "feed_name": "BBC News - Science & Environment",
       "feed_title": "BBC News",
       "category": "science",
@@ -13975,34 +14003,6 @@
       "category": "science",
       "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c60mdlv0zevro#1",
-      "title": "The stone that helped Darwin study earthworms",
-      "published": "2026-11-29T11:31:19+00:00",
-      "author": null,
-      "description": "A stone is hidden at Leith Hill that helped Charles Darwin prove a theory about earthworms.",
-      "link": "https://www.bbc.co.uk/news/articles/c60mdlv0zevro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9576/live/2ff2b470-e995-11f1-99a1-253766e7ad8b.jpg",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
-      "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "6b00dd79590b61f354165b8b",
-      "title": "Mathematicians Spent Decades Making a Sandwich—Well Sort Of",
-      "published": "2026-11-29T11:30:00+00:00",
-      "author": "Paulina Rowińska",
-      "description": "Solving the graph sandwich conjecture provides a way to map out complex networks that would otherwise be nearly impossible to analyze together.",
-      "link": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/",
-      "image": "https://media.wired.com/photos/6b054c867982c4967c2f533c/master/pass/GraphSandwiches-crKristinaArmitage-Lede.jpg",
-      "feed_name": "Science Latest",
-      "feed_title": "Science Latest",
-      "category": "science",
-      "feed_url": "https://www.wired.com/feed/category/science/latest/rss",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64"
     }
   ]
 }
