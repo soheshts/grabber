@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-09T18:03:48.395118+00:00",
+  "updated": "2026-12-09T18:33:38.074968+00:00",
   "count": 439,
   "summary": null,
   "items": [
@@ -17,6 +17,20 @@
       "category": "personal blogs",
       "feed_url": "https://manuelmoreale.com/feed/rss",
       "feed_icon": "https://manuelmoreale.com/media/site/768b30cae2-1794047983/avatar.jpg"
+    },
+    {
+      "id": "blog/creative-work-is-a-process",
+      "title": "Creative work is a process, not an outcome",
+      "published": "2026-12-09T17:30:00+00:00",
+      "author": "Elliot Jay Stocks",
+      "description": "If our fingerprints aren’t present at every stage, AI-assisted creativity is just mindless direction. Here’s an opinion piece I recently wrote for the Adobe Design blog. Continue reading this blog post on my site",
+      "link": "https://elliotjaystocks.com/blog/creative-work-is-a-process",
+      "image": "https://elliotjaystocks.com/media/pages/blog/creative-work-is-a-process/0a83a6d255-1796837508/illustration.webp",
+      "feed_name": "Elliot Jay Stocks | everything (blog + newsletter + speaking) feed",
+      "feed_title": "Elliot Jay Stocks | Everything (blog + newsletter + speaking) feed",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/elliotjaystocks",
+      "feed_icon": "https://elliotjaystocks.com/images/icons/favicon-196.png"
     },
     {
       "id": "https://www.bennadel.com/blog/4943-stopping-my-coldfusion-app-when-the-datasource-cannot-be-found.htm",
@@ -1437,7 +1451,7 @@
       "title": "Open Source May Be More Important Than Ever",
       "published": "2026-12-01T15:28:58+00:00",
       "author": "Dion Almaer",
-      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR I’m addicted to morphing my software to fit my needs now—not next sprint or Q3. Reshaping a tool mid-flow feels like hyper speed; hitting a locked wall I can’t bend makes me genuinely sad. The best workflows strip out […]",
+      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR Abstractions (still) beat from-scratch AI: Clean primitives, tests, and open licenses keep AI sharp and let you morph tools mid-flow instead of waiting on annual releases. Daily loops and “diaries” scale signal: Checking out frameworks locally (like @expo’s Exact), […]",
       "link": "https://blog.almaer.com/open-source-may-be-more-important-than-ever/",
       "image": null,
       "feed_name": "Dion Almaer",
@@ -5421,20 +5435,6 @@
       "category": "personal blogs",
       "feed_url": "https://www.aaron-gustafson.com/feeds/latest-posts.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.aaron-gustafson.com&sz=64"
-    },
-    {
-      "id": "https://markboulton.co.uk/journal/is-the-future-of-design-systems-in-a-context-layer/",
-      "title": "Is The Future of Design Systems In A Context Layer?",
-      "published": "2026-11-09T18:04:58+00:00",
-      "author": "Mark Boulton (mark@markboulton.co.uk)",
-      "description": "Stuart Frisby nails a problem I’ve been observing for a while. This is where design as infrastructure stops being a slogan and becomes a requirement. If the tool can’t communicate a standard, the standard has to be reachable from any tool. That means the context a designer needs, the system they build within and the operating model that says how decisions get made all have to exist at a level of abstraction that a sketching tool, a prompting tool and a coding agent can each read. Tokens and com…",
-      "link": "https://markboulton.co.uk/journal/is-the-future-of-design-systems-in-a-context-layer/",
-      "image": null,
-      "feed_name": "Mark Boulton's Journal RSS",
-      "feed_title": "Mark Boulton Journal",
-      "category": "personal blogs",
-      "feed_url": "https://markboulton.co.uk/journal/feed/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=markboulton.co.uk&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
