@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-09T14:33:29.885010+00:00",
-  "count": 435,
+  "updated": "2026-12-09T15:03:54.380247+00:00",
+  "count": 436,
   "summary": null,
   "items": [
     {
@@ -157,6 +157,20 @@
       "category": "personal blogs",
       "feed_url": "https://rknight.me/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=rknight.me&sz=64"
+    },
+    {
+      "id": "https://bkardell.com/blog/InputAndHistory.html",
+      "title": "Design and History",
+      "published": "2026-12-09T05:00:00+00:00",
+      "author": null,
+      "description": "One of my favorite things to mention to people is all of the problems with the design of . People seem drawn to propose things like that, with a type attribute (or something similar) as if it is a pattern that we should follow; however, it's largely agreed among browser folk today that it isn't.",
+      "link": "https://bkardell.com/blog/InputAndHistory.html",
+      "image": null,
+      "feed_name": "bkardell.com rss feed",
+      "feed_title": "bkardell.com rss feed",
+      "category": "personal blogs",
+      "feed_url": "https://bkardell.com/blog/feed.rss",
+      "feed_icon": "http://bkardell.com/profile.jpg"
     },
     {
       "id": "https://hamatti.org/posts/the-one-rule-in-magic-that-makes-me-feel-like-a-schoolyard-bully/",
