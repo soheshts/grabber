@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-09T10:34:08.312818+00:00",
+  "updated": "2026-12-09T11:04:37.562944+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/i-tried-the-best-am4-cpu-and-im-not-completely-sold/",
+      "title": "I tried the best AM4 CPU, and I’m not completely sold",
+      "published": "2026-12-09T11:00:17+00:00",
+      "author": "Dipan Saha",
+      "description": "Sometimes, the best isn't what you really need.",
+      "link": "https://www.makeuseof.com/i-tried-the-best-am4-cpu-and-im-not-completely-sold/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2024/10/amd-ryzen-7-5800x3d-cpu.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/used-claude-to-write-wiki-for-my-smart-home/",
+      "title": "I used Claude to write a wiki for my smart home so my family can fix things if I'm away",
+      "published": "2026-12-09T11:00:16+00:00",
+      "author": "Adam Davidson",
+      "description": "RTFM (Read the Family Manual).",
+      "link": "https://www.howtogeek.com/used-claude-to-write-wiki-for-my-smart-home/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/a-web-page-with-a-wiki-for-solving-problems-with-my-smart-home-displayed-on-an-iphone.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1433294",
       "title": "USB Password Manager is Offline By Design",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/samsung-confirms-one-ui-9-battery-fix-but-youll-have-to-wait/",
-      "title": "Samsung confirms One UI 9 battery fix, but you'll have to wait",
-      "published": "2026-11-25T17:44:48+00:00",
-      "author": "Vineet Washington",
-      "description": "Fix incoming, but you’ll have to wait till next year.",
-      "link": "https://www.makeuseof.com/samsung-confirms-one-ui-9-battery-fix-but-youll-have-to-wait/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/galaxy-battery-gree-feature.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/my-windows-pc-took-forever-to-start-until-i-checked-these-startup-apps/",
-      "title": "My Windows PC took forever to start until I checked these startup apps",
-      "published": "2026-11-25T17:30:17+00:00",
-      "author": "Kanika Gogia",
-      "description": "I found a few unnecessary startup apps that were making my Windows PC feel sluggish.",
-      "link": "https://www.makeuseof.com/my-windows-pc-took-forever-to-start-until-i-checked-these-startup-apps/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2025/08/lenovo-laptop-showing-windows-11-startup-screen.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
