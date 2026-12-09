@@ -1,6 +1,6 @@
 {
   "category": "science",
-  "updated": "2026-12-09T08:33:33.799328+00:00",
+  "updated": "2026-12-09T09:03:58.554979+00:00",
   "count": 1000,
   "summary": null,
   "items": [
@@ -423,6 +423,20 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
+    {
+      "id": "https://www.nature.com/articles/d41586-026-04017-8",
+      "title": "AI’s water use is colossal — scientists are now revealing just how big",
+      "published": "2026-12-09T00:00:00+00:00",
+      "author": "Miryam Naddaf",
+      "description": "Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04017-8 AI data centres already devour vast quantities of water. Precisely how much is an open question, but consumption is only going to increase.",
+      "link": "https://www.nature.com/articles/d41586-026-04017-8",
+      "image": null,
+      "feed_name": "Nature",
+      "feed_title": "Nature",
+      "category": "science",
+      "feed_url": "https://www.nature.com/nature.rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=feeds.nature.com&sz=64"
     },
     {
       "id": "news715965485",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://www.sciencedaily.com/rss/all.xml",
       "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
-    },
-    {
-      "id": "news715270381",
-      "title": "A new portable technology for faster detection of respiratory viruses",
-      "published": "2026-12-01T01:20:02+00:00",
-      "author": null,
-      "description": "Rapid, reliable detection of respiratory viruses is essential for controlling infectious diseases and responding to future outbreaks. Polymerase chain reaction (PCR) is widely recognized as a reliable method for identifying viruses, but conventional PCR systems often require bulky equipment, considerable energy and lengthy temperature cycling.",
-      "link": "https://phys.org/news/2026-11-portable-technology-faster-respiratory-viruses.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-new-portable-technol.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-09T08:33:33.799328+00:00",
+  "updated": "2026-12-09T09:03:58.554979+00:00",
   "count": 432,
   "summary": null,
   "items": [
@@ -73,6 +73,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://rknight.me/blog/on-social-media-bans/",
+      "title": "On Social Media Bans",
+      "published": "2026-12-09T08:41:19+00:00",
+      "author": "Robb Knight",
+      "description": "A short thought on the UKs new social media bans for under 16s",
+      "link": "https://rknight.me/blog/on-social-media-bans/",
+      "image": "https://rknight.me/assets/icons/og-image.png",
+      "feed_name": "Robb Knight • Posts • Atom Feed",
+      "feed_title": "Robb Knight • Posts • Atom Feed",
+      "category": "personal blogs",
+      "feed_url": "https://rknight.me/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=rknight.me&sz=64"
     },
     {
       "id": "https://jeffbridgforth.com/?p=12776",
@@ -1283,7 +1297,7 @@
       "title": "Open Source May Be More Important Than Ever",
       "published": "2026-12-01T15:28:58+00:00",
       "author": "Dion Almaer",
-      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR Abstractions (still) beat from-scratch AI: Clean primitives, tests, and open licenses keep AI sharp and let you morph tools mid-flow instead of waiting on annual releases. Daily loops and “diaries” scale signal: Checking out frameworks locally (like @expo’s Exact), […]",
+      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR I’m addicted to morphing my software to fit my needs now—not next sprint or Q3. Reshaping a tool mid-flow feels like hyper speed; hitting a locked wall I can’t bend makes me genuinely sad. The best workflows strip out […]",
       "link": "https://blog.almaer.com/open-source-may-be-more-important-than-ever/",
       "image": null,
       "feed_name": "Dion Almaer",
@@ -5323,20 +5337,6 @@
       "category": "personal blogs",
       "feed_url": "https://rknight.me/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=rknight.me&sz=64"
-    },
-    {
-      "id": "https://www.silvestar.codes/articles/custom-themes-for-my-most-used-apps/",
-      "title": "Custom themes for my most-used apps",
-      "published": "2026-11-09T09:00:00+00:00",
-      "author": "s (Silvestar Bistrović",
-      "description": "I've added custom themes to my favorite macOS apps to make them look more mine.",
-      "link": "https://www.silvestar.codes/articles/custom-themes-for-my-most-used-apps/",
-      "image": "https://www.silvestar.codes/og.png?text=Custom+themes+for+my+most-used+apps",
-      "feed_name": "Blog of fearless web developer Silvestar Bistrović",
-      "feed_title": "Blog of fearless web developer Silvestar Bistrović",
-      "category": "personal blogs",
-      "feed_url": "https://www.silvestar.codes/rss.xml",
-      "feed_icon": "https://www.silvestar.codes/android-chrome-512x512.png"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
