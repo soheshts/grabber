@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-09T18:33:38.074968+00:00",
-  "count": 439,
+  "updated": "2026-12-09T19:03:44.401474+00:00",
+  "count": 438,
   "summary": null,
   "items": [
     {
@@ -5421,20 +5421,6 @@
       "category": "personal blogs",
       "feed_url": "https://meiert.com/en/feed/",
       "feed_icon": "https://meiert.com/media/social.png"
-    },
-    {
-      "id": "https://www.aaron-gustafson.com/notebook/system-colors-need-to-work-together/",
-      "title": "System Colors Need to Work Together",
-      "published": "2026-11-09T18:42:04+00:00",
-      "author": "Aaron Gustafson",
-      "description": "While testing out a recent web component , I discovered the demo I’d built made active buttons totally inaccessible, but only on Android in dark mode. I was baffled because I intentionally use system colors in all my web components and their demos. In the browsers I’d been testing, the pair looked great in both dark and light themes, but over on my phone it was a different story. In Chrome’s dark mode on Android, HighlightText is a mid-tone grey. Highlight is a mid-tone blue. The contrast was a…",
-      "link": "https://www.aaron-gustafson.com/notebook/system-colors-need-to-work-together/",
-      "image": "https://www.aaron-gustafson.com/i/share-cards/system-colors-need-to-work-together.jpg",
-      "feed_name": "Aaron Gustafson",
-      "feed_title": "Aaron Gustafson: Latest Posts",
-      "category": "personal blogs",
-      "feed_url": "https://www.aaron-gustafson.com/feeds/latest-posts.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.aaron-gustafson.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
