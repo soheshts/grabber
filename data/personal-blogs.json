@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-08T23:33:31.689038+00:00",
-  "count": 435,
+  "updated": "2026-12-09T00:04:31.646646+00:00",
+  "count": 434,
   "summary": null,
   "items": [
     {
@@ -1283,7 +1283,7 @@
       "title": "Open Source May Be More Important Than Ever",
       "published": "2026-12-01T15:28:58+00:00",
       "author": "Dion Almaer",
-      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR I’m addicted to morphing my software to fit my needs now—not next sprint or Q3. Reshaping a tool mid-flow feels like hyper speed; hitting a locked wall I can’t bend makes me genuinely sad. The best workflows strip out […]",
+      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR Abstractions (still) beat from-scratch AI: Clean primitives, tests, and open licenses keep AI sharp and let you morph tools mid-flow instead of waiting on annual releases. Daily loops and “diaries” scale signal: Checking out frameworks locally (like @expo’s Exact), […]",
       "link": "https://blog.almaer.com/open-source-may-be-more-important-than-ever/",
       "image": null,
       "feed_name": "Dion Almaer",
@@ -5365,20 +5365,6 @@
       "category": "personal blogs",
       "feed_url": "https://ronaldsvilcins.com/atom.xml",
       "feed_icon": "https://ronaldsvilcins.com/favicon.png"
-    },
-    {
-      "id": "https://techhub.iodigital.com/articles/element-scoped-view-transitions",
-      "title": "Element-scoped View Transitions",
-      "published": "2026-11-09T00:00:00+00:00",
-      "author": "iO tech_hub",
-      "description": "Document view transitions freeze the whole page while they run. Element-scoped view transitions in Chrome 147 keep the rest of the page interactive. Here is how they work and how to build a list that stays clickable.",
-      "link": "https://techhub.iodigital.com/articles/element-scoped-view-transitions",
-      "image": "https://techhub.iodigital.com/api/og?title=Element-scoped+View+Transitions&author=Dave+Bitter&image=https%3A%2F%2Ftechhub.iodigital.com%2Farticles%2Felement-scoped-view-transitions%2Fhero.jpg",
-      "feed_name": "iO tech_hub",
-      "feed_title": "iO tech_hub",
-      "category": "personal blogs",
-      "feed_url": "https://techhub.iodigital.com/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=techhub.iodigital.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
