@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-09T11:33:35.116339+00:00",
-  "count": 433,
+  "updated": "2026-12-09T12:04:30.444037+00:00",
+  "count": 434,
   "summary": null,
   "items": [
     {
@@ -17,6 +17,20 @@
       "category": "personal blogs",
       "feed_url": "http://www.bennadel.com/index.cfm?dax=blog.rss&lst_tag_id=14,16,3,5,9,6,7,13,18,20,10,15",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.bennadel.com&sz=64"
+    },
+    {
+      "id": "https://csswizardry.com/2026/12/web-perf-wednesday-021-cruxs-lcp-improvement-needs-an-explanation/",
+      "title": "Web-Perf Wednesday 021 – CrUX’s LCP Improvement Needs an Explanation",
+      "published": "2026-12-09T12:00:00+00:00",
+      "author": null,
+      "description": "CrUX reports a sharp improvement in LCP without a known cause, while Firefox makes navigation performance easier to measure and improve.",
+      "link": "https://csswizardry.com/2026/12/web-perf-wednesday-021-cruxs-lcp-improvement-needs-an-explanation/",
+      "image": null,
+      "feed_name": "CSS Wizardry",
+      "feed_title": "CSS Wizardry",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/csswizardry",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=csswizardry.com&sz=64"
     },
     {
       "id": "https://christianheilmann.com/2026/12/03/interesting-links-december-3/",
@@ -1311,7 +1325,7 @@
       "title": "Open Source May Be More Important Than Ever",
       "published": "2026-12-01T15:28:58+00:00",
       "author": "Dion Almaer",
-      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR I’m addicted to morphing my software to fit my needs now—not next sprint or Q3. Reshaping a tool mid-flow feels like hyper speed; hitting a locked wall I can’t bend makes me genuinely sad. The best workflows strip out […]",
+      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR Abstractions (still) beat from-scratch AI: Clean primitives, tests, and open licenses keep AI sharp and let you morph tools mid-flow instead of waiting on annual releases. Daily loops and “diaries” scale signal: Checking out frameworks locally (like @expo’s Exact), […]",
       "link": "https://blog.almaer.com/open-source-may-be-more-important-than-ever/",
       "image": null,
       "feed_name": "Dion Almaer",

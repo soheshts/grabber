@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-09T11:33:35.116339+00:00",
+  "updated": "2026-12-09T12:04:30.444037+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/secure-my-homelab-apps-with-google-login/",
+      "title": "I put a free Google login in front of every app in my homelab",
+      "published": "2026-12-09T12:00:17+00:00",
+      "author": "Afam Onyimadu",
+      "description": "Free here means no Cloudflare bill plus one yearly domain fee.",
+      "link": "https://www.makeuseof.com/secure-my-homelab-apps-with-google-login/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/connecting-through-cloudflare-access.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/i-replaced-docker-desktop-with-podman-and-im-not-going-back/",
+      "title": "I replaced Docker Desktop with Podman, and I'm not going back",
+      "published": "2026-12-09T12:00:16+00:00",
+      "author": "David J. Buck",
+      "description": "A surprisingly smooth rootless container setup on an older laptop that cut memory use and sped up services.",
+      "link": "https://www.howtogeek.com/i-replaced-docker-desktop-with-podman-and-im-not-going-back/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/podman-fi.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/i-turned-off-ios-27-connectivity-assist-and-battery-drain-stopped/",
       "title": "I turned off iOS 27's Connectivity Assist and my battery drain stopped",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/aurzen-zip-pro-black-friday-2026/",
-      "title": "Aurzen’s discounted Zip Pro is a big win for gamers and sewing enthusiasts",
-      "published": "2026-11-25T18:06:31+00:00",
-      "author": "Sponsored",
-      "description": "This is article sponsored by Aurzen",
-      "link": "https://www.howtogeek.com/aurzen-zip-pro-black-friday-2026/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/11/gaming-1.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/ssd-health-numbers-explained-crystaldiskinfo/",
-      "title": "I checked my SSD health, and found numbers that didn’t make sense",
-      "published": "2026-11-25T18:00:17+00:00",
-      "author": "Oluwademilade Afolabi",
-      "description": "I've seen less intimidating numbers on a blood test.",
-      "link": "https://www.makeuseof.com/ssd-health-numbers-explained-crystaldiskinfo/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/04/crystaldisk-info-with-nvme-drive-data.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
