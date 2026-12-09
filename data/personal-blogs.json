@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-09T20:03:47.441396+00:00",
-  "count": 438,
+  "updated": "2026-12-09T20:34:09.399633+00:00",
+  "count": 439,
   "summary": null,
   "items": [
     {
@@ -185,6 +185,20 @@
       "category": "personal blogs",
       "feed_url": "https://rknight.me/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=rknight.me&sz=64"
+    },
+    {
+      "id": "https://ronaldsvilcins.com/2026/12/09/css-starting-style-entry-transition/",
+      "title": "Why an Entry Transition Needs @starting-style",
+      "published": "2026-12-09T06:00:00+00:00",
+      "author": "Ronalds Vilciņš",
+      "description": "Give newly rendered elements an initial CSS transition state with @starting-style, without hiding the content in unsupported browsers.",
+      "link": "https://ronaldsvilcins.com/2026/12/09/css-starting-style-entry-transition/",
+      "image": "https://ronaldsvilcins.com/og/af459cbe1eb03c25b664758c2448276795d3c3f6a2315ec6d97b2f1b5f2b70a8.jpg",
+      "feed_name": "Ronalds Vilciņš",
+      "feed_title": "Ronalds Vilciņš",
+      "category": "personal blogs",
+      "feed_url": "https://ronaldsvilcins.com/atom.xml",
+      "feed_icon": "https://ronaldsvilcins.com/favicon.png"
     },
     {
       "id": "https://bkardell.com/blog/InputAndHistory.html",
