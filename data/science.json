@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-09T06:03:46.480457+00:00",
+  "updated": "2026-12-09T06:33:30.999847+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o#0",
+      "title": "Scotland's climate risk outpacing preparedness, advisors warn",
+      "published": "2026-12-09T06:04:41+00:00",
+      "author": null,
+      "description": "The Climate Change Committee says progress is being made but not quickly enough to meet the growing threat.",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3070/live/6204a190-f32b-11f1-99a1-253766e7ad8b.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "https://www.sciencedaily.com/releases/2026/12/261208005149.htm",
       "title": "Taking fish oil? A simple switch could help you absorb 25% more omega-3s",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/11/261128193137.htm",
-      "title": "Revolutionary multi-organ chip reveals how cancer spreads through the human body",
-      "published": "2026-12-01T00:56:43+00:00",
-      "author": null,
-      "description": "Scientists at Columbia University have developed a groundbreaking multi-organ chip that recreates how cancer spreads through the bloodstream and invades distant organs. Using miniature human bone and lung tissues connected by a simulated circulatory system, the researchers observed how breast cancer cells cross blood vessel barriers, infiltrate healthy tissues, and establish themselves in new locations.",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261128193137.htm",
-      "image": "https://www.sciencedaily.com/images/1920/cancer-spread-organ-on-chip.webp",
-      "feed_name": "Latest Science News -- ScienceDaily",
-      "feed_title": "Latest Science News -- ScienceDaily",
-      "category": "science",
-      "feed_url": "https://www.sciencedaily.com/rss/all.xml",
-      "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
     }
   ]
 }
