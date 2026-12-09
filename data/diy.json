@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-09T23:03:51.897061+00:00",
+  "updated": "2026-12-09T23:33:27.223515+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/your-samsung-phone-can-tell-you-how-often-apps-are-waking-the-cpu/",
+      "title": "Your Samsung phone can tell you how often apps are waking the CPU",
+      "published": "2026-12-09T23:30:15+00:00",
+      "author": "Vishwamoorthy Ramakrishnan",
+      "description": "I didn't realize my Samsung phone tracked all this",
+      "link": "https://www.howtogeek.com/your-samsung-phone-can-tell-you-how-often-apps-are-waking-the-cpu/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/11/samsung-galaxy-s26-fe-feature-2.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/i-use-netflix-every-day-and-these-changes-transformed-my-streaming-experience/",
       "title": "I use Netflix every day, and these 5 changes transformed my streaming experience",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/after-15-years-on-ubuntu-server-debian-13-might-finally-win-me-over/",
-      "title": "After 15 years on Ubuntu Server, Debian 13 might finally win me over",
-      "published": "2026-11-26T13:00:15+00:00",
-      "author": "Patrick Campanale",
-      "description": "Rust sudo and coreutils aren't battle-tested yet, and Debian never made the switch.",
-      "link": "https://www.howtogeek.com/after-15-years-on-ubuntu-server-debian-13-might-finally-win-me-over/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/ubuntu-vs-debian-sudo-coreutils.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }

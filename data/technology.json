@@ -1,9 +1,51 @@
 {
   "category": "technology",
-  "updated": "2026-12-09T23:03:51.897061+00:00",
+  "updated": "2026-12-09T23:33:27.223515+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/",
+      "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
+      "published": "2026-12-09T23:21:50+00:00",
+      "author": "Anna Washenko",
+      "description": "It's the first Republican-led federal proposal to limit new data center builds.",
+      "link": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/",
+      "image": "https://www.engadget.com/img/gallery/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/l-intro-1796857949.jpg",
+      "feed_name": "Engadget",
+      "feed_title": "Engadget - Technology News & Expert Reviews",
+      "category": "technology",
+      "feed_url": "https://www.engadget.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
+    },
+    {
+      "id": "https://www.theverge.com/?p=1053443",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "published": "2026-12-09T23:19:04+00:00",
+      "author": "Stevie Bonifield",
+      "description": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0,0,100,100",
+      "feed_name": "The Verge -  All Posts",
+      "feed_title": "The Verge",
+      "category": "technology",
+      "feed_url": "https://www.theverge.com/rss/index.xml",
+      "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
+    },
+    {
+      "id": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+      "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+      "published": "2026-12-09T23:04:03+00:00",
+      "author": "Stephen Clark",
+      "description": "\"There is a time for many words, and there is also a time for sleep.\"",
+      "link": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/mars-odyssey-orbiter-pia04816-500x500.jpg",
+      "feed_name": "Ars Technica",
+      "feed_title": "Ars Technica",
+      "category": "technology",
+      "feed_url": "http://feeds.arstechnica.com/arstechnica/index",
+      "feed_icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png"
+    },
     {
       "id": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
       "title": "Raising the bar on quality in Gemini Notebook",
@@ -17,6 +59,20 @@
       "category": "technology",
       "feed_url": "https://www.blog.google/rss/",
       "feed_icon": "https://blog.google/static/blogv2/images/google.png"
+    },
+    {
+      "id": "https://tech.slashdot.org/story/26/12/09/2148242/photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "title": "Photographer Who Captured Windows XP's Iconic 'Bliss' Wallpaper Has Died",
+      "published": "2026-12-09T23:00:00+00:00",
+      "author": "BeauHD",
+      "description": "Charles \"Chuck\" O'Rear, the photographer who captured Windows XP's iconic \"Bliss\" wallpaper, died on November 17 at the age of 84 following a battle with cancer. Some consider \"Bliss\" the most-viewed photograph of all time. PC Gamer reports: You may not recognize O'Rear's name, but you're almost certainly familiar with Bliss, an image so iconic it has its own Wikipedia entry. Originally entitled Bucolic Green Hills, the photo was taken in 1996 near California's Napa-Sonoma county line: The hill…",
+      "link": "https://tech.slashdot.org/story/26/12/09/2148242/photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+      "feed_name": "Slashdot",
+      "feed_title": "Slashdot",
+      "category": "technology",
+      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
     },
     {
       "id": "https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court/",
@@ -13947,62 +14003,6 @@
       "category": "technology",
       "feed_url": "http://feeds.mashable.com/Mashable",
       "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-    },
-    {
-      "id": "TheNextWeb=517333c366e2e37152804fcfd9c75e99",
-      "title": "ECB’s Boris Vujčić says fast AI adoption could lift euro area productivity growth",
-      "published": "2026-12-04T12:13:37+00:00",
-      "author": "Ana-Maria Stanciuc",
-      "description": "Swift and broad adoption of artificial intelligence could add 0.3 to 0.4 percentage points a year to euro area productivity growth over the next decade, according to ECB staff estimates presented on Friday by Boris Vujčić, the European Central Bank’s vice-president. If adoption is slower, the gain would be roughly half that. Boris Vujčić was […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/cb-vujcic-ai-productivity-euro-area",
-      "image": "https://media.thenextweb.com/2026/12/speaker-at-adopt-ai-podium-with-chart-grand-palais.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "04n3jaIK1Srizro5ybcJhlX",
-      "title": "Subway Takes to the final Chicken Shop Date: 5 podcasts the internet loved this week (Dec. 4)",
-      "published": "2026-12-04T12:02:34+00:00",
-      "author": null,
-      "description": "The internet's favorite podcasts this week, from John Malkovich on \"Subway Takes\" to the final \"Chicken Shop Date\" with Esther Perel.",
-      "link": "https://mashable.com/entertainment/best-podcasts-final-chicken-shop-date-subway-takes-moments-dec-4",
-      "image": "https://helios-i.mashable.com/imagery/articles/04n3jaIK1Srizro5ybcJhlX/hero-image.png",
-      "feed_name": "Mashable",
-      "feed_title": "Mashable",
-      "category": "technology",
-      "feed_url": "http://feeds.mashable.com/Mashable",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-    },
-    {
-      "id": "TheNextWeb=4378add871d58c69d187586ff154f088",
-      "title": "OpenAI’s revenue stalls 20% below its internal target, WSJ reports",
-      "published": "2026-12-04T12:02:08+00:00",
-      "author": "Cristian Dina",
-      "description": "OpenAI ended November with about $50bn in annualised revenue, nearly 20% below the target it set itself for the fourth quarter, The Wall Street Journal reported, citing people familiar with the matter. That figure is roughly where OpenAI stood two months earlier. The Wall Street Journal said sales growth stalled mainly because of a lukewarm […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall",
-      "image": "https://media.thenextweb.com/2026/10/openai-logo-silhouette-hand-smartphone.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "TheNextWeb=ada4282ef97bc816b972a04bc3dd6315",
-      "title": "1 in 5 iPhone shopping apps let Siri trigger actions, NowSecure finds",
-      "published": "2026-12-04T12:01:51+00:00",
-      "author": "Ana Maria Constantin",
-      "description": "NowSecure found Apple’s App Intents framework in 16 of the 79 iPhone shopping apps it reviewed. The mobile security company says it did not check whether any of those Siri actions can complete a purchase. The figure comes from a NowSecure report by Scott Cogan, its product marketing principal, published on 18 November. It draws […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/nowsecure-iphone-shopping-apps-siri-artex",
-      "image": "https://media.thenextweb.com/2026/10/app-store-icon-iphone-home-screen-close-up.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
     }
   ]
 }
