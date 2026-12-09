@@ -1,16 +1,44 @@
 {
   "category": "technology",
-  "updated": "2026-12-09T01:03:29.702514+00:00",
+  "updated": "2026-12-09T01:33:25.603582+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "5290913",
+      "title": "Reddit Will Begin Blocking Features if You Seem Like a Kid",
+      "published": "2026-12-09T01:09:08+00:00",
+      "author": "Alex Valdes",
+      "description": "Adults mistakenly identified as teens by Reddit’s new age-prediction model might have to prove their age through a third party.",
+      "link": "https://www.cnet.com/tech/services-and-software/reddit-age-restrictions-kids-teens-age-prediction-rollout/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/90582d1b-8069-4665-8946-0d182d89f034.jpg",
+      "feed_name": "CNET News",
+      "feed_title": "News – CNET",
+      "category": "technology",
+      "feed_url": "https://www.cnet.com/rss/news/",
+      "feed_icon": "https://www.cnet.com/wp-content/uploads/sites/2/cropped-favicon-480.png?w=32"
+    },
+    {
+      "id": "https://www.engadget.com/2335613/improve-ipad-experience-doing-simple-things/",
+      "title": "Improve your iPad experience by doing these simple things",
+      "published": "2026-12-09T01:00:00+00:00",
+      "author": "Antony Terence",
+      "description": "If your iPad still feels like an oversized phone, a few simple setting changes can improve how it handles your work, notes and daily routine.",
+      "link": "https://www.engadget.com/2335613/improve-ipad-experience-doing-simple-things/",
+      "image": "https://www.engadget.com/img/gallery/improve-your-ipad-experience-by-doing-these-simple-things/l-intro-1796135867.jpg",
+      "feed_name": "Engadget",
+      "feed_title": "Engadget - Technology News & Expert Reviews",
+      "category": "technology",
+      "feed_url": "https://www.engadget.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
+    },
     {
       "id": "5291349",
       "title": "WhatsApp Adds Scam Alert Feature to Detect and Stop Suspicious Chats",
       "published": "2026-12-09T00:50:36+00:00",
       "author": "Mike Sorrentino",
       "description": "The new feature flags chats from unknown senders who may ask for money or personal information.",
-      "link": "https://www.cnet.com/tech/whatsapp-scam-alert/",
+      "link": "https://www.cnet.com/tech/mobile/whatsapp-scam-alert/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/older-person-on-phone-gettyImages-917420308.jpg",
       "feed_name": "CNET News",
       "feed_title": "News – CNET",
@@ -185,6 +213,20 @@
       "category": "technology",
       "feed_url": "https://www.engadget.com/rss.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
+    },
+    {
+      "id": "06RxKkjg0Xtl8rRHdVbKNEp",
+      "title": "This extended Cyber Monday deal brings over 50 AI models together for $40",
+      "published": "2026-12-08T23:00:00+00:00",
+      "author": null,
+      "description": "Make your AI workflow a lot easier with this AskAnyModel AI Pro Plan lifetime subscription, on sale now for just $39.99",
+      "link": "https://mashable.com/tech/dec-8-askanymodel-ai-pro-plan-lifetime-subscription",
+      "image": "https://helios-i.mashable.com/imagery/articles/06RxKkjg0Xtl8rRHdVbKNEp/hero-image.jpg",
+      "feed_name": "Mashable",
+      "feed_title": "Mashable",
+      "category": "technology",
+      "feed_url": "http://feeds.mashable.com/Mashable",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
     },
     {
       "id": "yt:video:PAdfmINSwp8",
@@ -13961,48 +14003,6 @@
       "category": "technology",
       "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
       "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
-    },
-    {
-      "id": "https://www.engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog/",
-      "title": "Jensen Huang testimony: Live updates from the NVIDIA CEO's Senate hearing",
-      "published": "2026-12-03T11:00:00+00:00",
-      "author": "Karissa Bell",
-      "description": "Huang has already been speaking publicly at NVIDIA's GTC event in Washington, DC this week.",
-      "link": "https://www.engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog/",
-      "image": "https://www.engadget.com/img/gallery/jensen-huang-testimony-live-updates-from-the-nvidia-ceos-senate-hearing/l-intro-1796330574.jpg",
-      "feed_name": "Engadget",
-      "feed_title": "Engadget - Technology News & Expert Reviews",
-      "category": "technology",
-      "feed_url": "https://www.engadget.com/rss.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
-    },
-    {
-      "id": "07ix2lzh3ZpN8cQlEmaZkkM",
-      "title": "Bitcoin plunges more than 10% on AI cryptography fears",
-      "published": "2026-12-03T10:55:02+00:00",
-      "author": null,
-      "description": "The price of Bitcoin is down more than 10 percent early on Thursday over fears that its security might be jeopardized by AI.",
-      "link": "https://mashable.com/tech/bitcoin-ai-cryptography-plunge",
-      "image": "https://helios-i.mashable.com/imagery/articles/07ix2lzh3ZpN8cQlEmaZkkM/hero-image.png",
-      "feed_name": "Mashable",
-      "feed_title": "Mashable",
-      "category": "technology",
-      "feed_url": "http://feeds.mashable.com/Mashable",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-    },
-    {
-      "id": "TheNextWeb=780882b4e3a4c6f9ab235e09b37255d0",
-      "title": "Business Insider to cut 25% of staff as AI answers shrink its traffic",
-      "published": "2026-12-03T10:54:49+00:00",
-      "author": "Ana-Maria Stanciuc",
-      "description": "Business Insider will cut about 25% of its staff, the publisher told employees on Wednesday, as traffic from search and social media keeps falling in the age of AI answers. US staff have already been notified, and a separate process is under way for the UK team, according to a memo from CEO Christian Baesler […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/business-insider-cuts-25-percent-staff-ai",
-      "image": "https://media.thenextweb.com/2026/12/people-using-phones-event-audience.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
     }
   ]
 }
