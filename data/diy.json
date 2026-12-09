@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-09T12:33:31.412181+00:00",
+  "updated": "2026-12-09T13:03:56.065306+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/use-old-android-phones-as-distributed-nas/",
+      "title": "I turned old phones into a distributed NAS and gained 2TB of local storage",
+      "published": "2026-12-09T13:01:16+00:00",
+      "author": "Pankil Shah",
+      "description": "NAS doesn't have to be expensive.",
+      "link": "https://www.makeuseof.com/use-old-android-phones-as-distributed-nas/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/old-android-phone-showing-smb-server.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/6-gnome-apps-that-beat-their-windows-alternatives/",
+      "title": "6 GNOME apps that beat their Windows alternatives",
+      "published": "2026-12-09T13:00:16+00:00",
+      "author": "Nimrah Chaudhry",
+      "description": "Maybe Windows users should borrow a few Linux apps.",
+      "link": "https://www.howtogeek.com/6-gnome-apps-that-beat-their-windows-alternatives/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/ubuntu-apps-feature-image_4080x2720-1.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/this-free-os-is-a-love-letter-to-windows-nt-but-its-not-linux/",
       "title": "This free OS is a love letter to Windows NT, but it’s not Linux",
@@ -31,6 +59,20 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1433196",
+      "title": "Exploring the Intel 8087’s Logarithm Algorithms",
+      "published": "2026-12-09T12:16:46+00:00",
+      "author": "Maya Posch",
+      "description": "Among the instructions provided by Intel’s 8087 FPU the logarithm algorithms were probably the most daunting to implement, requiring a relatively slow approximation approach which [Ken Shirriff] deciphers in a …read more",
+      "link": "https://hackaday.com/2026/12/09/exploring-the-intel-8087s-logarithm-algorithms/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/intel_8087_logarithm_die_ken_shirriff.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     },
     {
       "id": "https://www.makeuseof.com/you-can-play-gta-6-on-these-samsung-tv-models-without-a-gaming-console/",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/flippers-busy-bar-gets-50-new-open-source-apps-and-theyre-free-to-use/",
-      "title": "Flipper's Busy Bar gets 50 new open-source apps, and they're free to use",
-      "published": "2026-11-25T19:24:21+00:00",
-      "author": "Tyler Cross",
-      "description": "After setting the feature up in a previous update, Flipper is fleshing out its BUSY Bar with applications",
-      "link": "https://www.howtogeek.com/flippers-busy-bar-gets-50-new-open-source-apps-and-theyre-free-to-use/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/11/new-project.png",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/why-use-control-d-over-nextdns/",
-      "title": "NextDNS is the better ad blocker, but Control D does something it can’t",
-      "published": "2026-11-25T19:00:16+00:00",
-      "author": "Pankil Shah",
-      "description": "And I don't mind paying extra for it.",
-      "link": "https://www.makeuseof.com/why-use-control-d-over-nextdns/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/10/control-d-dns.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/rayneo-gt-max-ar-glasses-review/",
-      "title": "RayNeo's latest AR glasses deliver an unmatched virtual cinematic experience",
-      "published": "2026-11-25T19:00:15+00:00",
-      "author": "Bertel King",
-      "description": "To fully enjoy that experience, you'll also need RayNeo's Pocket TV Pro",
-      "link": "https://www.howtogeek.com/rayneo-gt-max-ar-glasses-review/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/257095.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
