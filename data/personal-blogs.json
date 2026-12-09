@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-09T13:33:41.651669+00:00",
+  "updated": "2026-12-09T14:04:32.407366+00:00",
   "count": 435,
   "summary": null,
   "items": [
@@ -17,6 +17,20 @@
       "category": "personal blogs",
       "feed_url": "http://www.bennadel.com/index.cfm?dax=blog.rss&lst_tag_id=14,16,3,5,9,6,7,13,18,20,10,15",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.bennadel.com&sz=64"
+    },
+    {
+      "id": "https://jeffbridgforth.com/?p=12798",
+      "title": "I miss 24 Ways",
+      "published": "2026-12-09T14:00:00+00:00",
+      "author": "Jeff Bridgforth",
+      "description": "I miss 24 Ways. An advent calendar for Web geeks like me that covered design & development in 24 articles each year The post I miss 24 Ways appeared first on Jeff Bridgforth .",
+      "link": "https://jeffbridgforth.com/i-miss-24-ways/",
+      "image": "https://jeffbridgforth.com/wp-content/uploads/looking-room.jpg",
+      "feed_name": "Jeff Bridgforth",
+      "feed_title": "Jeff Bridgforth",
+      "category": "personal blogs",
+      "feed_url": "http://jeffbridgforth.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=jeffbridgforth.com&sz=64"
     },
     {
       "id": "https://shkspr.mobi/blog/?p=78065",
@@ -1367,7 +1381,7 @@
       "title": "Open Source May Be More Important Than Ever",
       "published": "2026-12-01T15:28:58+00:00",
       "author": "Dion Almaer",
-      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR Abstractions (still) beat from-scratch AI: Clean primitives, tests, and open licenses keep AI sharp and let you morph tools mid-flow instead of waiting on annual releases. Daily loops and “diaries” scale signal: Checking out frameworks locally (like @expo’s Exact), […]",
+      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR I’m addicted to morphing my software to fit my needs now—not next sprint or Q3. Reshaping a tool mid-flow feels like hyper speed; hitting a locked wall I can’t bend makes me genuinely sad. The best workflows strip out […]",
       "link": "https://blog.almaer.com/open-source-may-be-more-important-than-ever/",
       "image": null,
       "feed_name": "Dion Almaer",
@@ -5365,20 +5379,6 @@
       "category": "personal blogs",
       "feed_url": "https://markboulton.co.uk/journal/feed/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=markboulton.co.uk&sz=64"
-    },
-    {
-      "id": "http://finley.im/2026/11/09/his-name-shall-be/",
-      "title": "His Name Shall Be by Charity Gayle",
-      "published": "2026-11-09T14:00:00+00:00",
-      "author": null,
-      "description": "His Name shall be Wonderful, Counselor We sat in Come, Thou Long Expected Jesus and Isaiah 9 last night for family worship. Advent is right around the corner and we are getting excited. Charles Spurgeon put it this way, “Infinite, and an infant. Eternal, and yet born of a woman. Almighty, and yet hanging on a woman’s breast. Supporting a universe, and yet needing to be carried in a mother’s arms.” We both long for and celebrate Christ With Us.",
-      "link": "http://finley.im/2026/11/09/his-name-shall-be/",
-      "image": "https://finley.im/open-graph/2026/11/09/his-name-shall-be.png",
-      "feed_name": "Finley, I am.",
-      "feed_title": "Finley, I am.",
-      "category": "personal blogs",
-      "feed_url": "https://finley.im/rss.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=finley.im&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
