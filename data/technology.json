@@ -1,9 +1,37 @@
 {
   "category": "technology",
-  "updated": "2026-12-09T22:33:36.070228+00:00",
+  "updated": "2026-12-09T23:03:51.897061+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+      "title": "Raising the bar on quality in Gemini Notebook",
+      "published": "2026-12-09T23:00:00+00:00",
+      "author": "Anuja Agrawal, Rahul Nagurtha",
+      "description": "Illustration of Gemini Notebook checking across your sources for verified evidence to build accurate, cited answers.",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Hero_Agentic_RAG_Four_Stage_.max-600x600.format-webp.webp",
+      "feed_name": "The Keyword",
+      "feed_title": "News from Google",
+      "category": "technology",
+      "feed_url": "https://www.blog.google/rss/",
+      "feed_icon": "https://blog.google/static/blogv2/images/google.png"
+    },
+    {
+      "id": "https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court/",
+      "title": "Apple takes its $2 billion EU fine to court",
+      "published": "2026-12-09T22:30:07+00:00",
+      "author": "Ian Carlos Campbell",
+      "description": "Apple's lawyer argued streaming services like Spotify are \"thriving\" under its rules.",
+      "link": "https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court/",
+      "image": "https://www.engadget.com/img/gallery/apple-takes-its-2-billion-eu-fine-to-court/l-intro-1796855210.jpg",
+      "feed_name": "Engadget",
+      "feed_title": "Engadget - Technology News & Expert Reviews",
+      "category": "technology",
+      "feed_url": "https://www.engadget.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
+    },
     {
       "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "title": "Try your Google AI Ultra plan in eligible coding agents",
@@ -13975,34 +14003,6 @@
       "category": "technology",
       "feed_url": "https://thenextweb.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
-      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
-      "published": "2026-12-04T12:00:10+00:00",
-      "author": "Kyle Orland",
-      "description": "Help yourself to prizes by helping us raise money for good causes.",
-      "link": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/charity-500x500.jpg",
-      "feed_name": "Ars Technica",
-      "feed_title": "Ars Technica",
-      "category": "technology",
-      "feed_url": "http://feeds.arstechnica.com/arstechnica/index",
-      "feed_icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png"
-    },
-    {
-      "id": "https://www.theverge.com/?p=1050110",
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "published": "2026-12-04T12:00:00+00:00",
-      "author": "Bo Moore",
-      "description": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
-      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "feed_name": "The Verge -  All Posts",
-      "feed_title": "The Verge",
-      "category": "technology",
-      "feed_url": "https://www.theverge.com/rss/index.xml",
-      "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
     }
   ]
 }

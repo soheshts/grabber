@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-09T22:33:36.070228+00:00",
-  "count": 440,
+  "updated": "2026-12-09T23:03:51.897061+00:00",
+  "count": 439,
   "summary": null,
   "items": [
     {
@@ -1479,7 +1479,7 @@
       "title": "Open Source May Be More Important Than Ever",
       "published": "2026-12-01T15:28:58+00:00",
       "author": "Dion Almaer",
-      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR I’m addicted to morphing my software to fit my needs now—not next sprint or Q3. Reshaping a tool mid-flow feels like hyper speed; hitting a locked wall I can’t bend makes me genuinely sad. The best workflows strip out […]",
+      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR Abstractions (still) beat from-scratch AI: Clean primitives, tests, and open licenses keep AI sharp and let you morph tools mid-flow instead of waiting on annual releases. Daily loops and “diaries” scale signal: Checking out frameworks locally (like @expo’s Exact), […]",
       "link": "https://blog.almaer.com/open-source-may-be-more-important-than-ever/",
       "image": null,
       "feed_name": "Dion Almaer",
@@ -5435,20 +5435,6 @@
       "category": "personal blogs",
       "feed_url": "https://www.tempertemper.net/feeds/main.xml",
       "feed_icon": "https://www.tempertemper.net/assets/img/icons/favicon.png"
-    },
-    {
-      "id": "https://meiert.com/blog/edit-awagam-blocklists/",
-      "title": "How to Create, Edit, and Validate AWAGAM Blocklists",
-      "published": "2026-11-09T23:00:00+00:00",
-      "author": null,
-      "description": "Extending the tooling for the AWAGAM request blocker, a new editor is available to set up and test blocklists and blocklist bundles.",
-      "link": "https://meiert.com/blog/edit-awagam-blocklists/",
-      "image": "https://d3rdtowr0c5lpf.cloudfront.net/media/social.png",
-      "feed_name": "Blog (Web Development, Mostly) · Jens Oliver Meiert",
-      "feed_title": "Jens Oliver Meiert · Code Optimization, Digital Defense, Models of Reality",
-      "category": "personal blogs",
-      "feed_url": "https://meiert.com/en/feed/",
-      "feed_icon": "https://meiert.com/media/social.png"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
