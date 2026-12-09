@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-09T12:04:30.444037+00:00",
+  "updated": "2026-12-09T12:33:31.412181+00:00",
   "count": 434,
   "summary": null,
   "items": [
@@ -90,12 +90,26 @@
     },
     {
       "id": "https://christianheilmann.com/2026/12/08/interesting-links-december-8/",
-      "title": "Interesting links December 08 - Never hurt the shareholder",
+      "title": "Interesting links December 08 - Never hurt the shareholed",
       "published": "2026-12-09T10:30:00+00:00",
       "author": "Chris Heilmann",
       "description": "AI isn't the big gamechanger outside tech, Archive.org as a TV and how to spot LLM UI smells and avoid them with a skill.",
       "link": "https://christianheilmann.com/2026/12/08/interesting-links-december-8/",
       "image": "https://christianheilmann.com/media/shareholder.webp",
+      "feed_name": "Christian Heilmann",
+      "feed_title": "Christian Heilmann",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/chrisheilmann",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://christianheilmann.com/2026/12/09/interesting-links-december-9/",
+      "title": "Interesting links December 09 - Phishing Exempt",
+      "published": "2026-12-09T10:30:00+00:00",
+      "author": "Chris Heilmann",
+      "description": "Watch a web site in Firefox, Chrome and Webkit side-by-side, get a review of your clicks and verify emails in the browser.",
+      "link": "https://christianheilmann.com/2026/12/09/interesting-links-december-9/",
+      "image": "https://christianheilmann.com/media/phishing-test-exempt.jpg",
       "feed_name": "Christian Heilmann",
       "feed_title": "Christian Heilmann",
       "category": "personal blogs",
@@ -5351,20 +5365,6 @@
       "category": "personal blogs",
       "feed_url": "https://shkspr.mobi/blog/feed/atom/",
       "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
-    },
-    {
-      "id": "https://rknight.me/blog/jaffa-cake-jaffa-cam-review/",
-      "title": "Jaffa Cake Jaffa Cam Review",
-      "published": "2026-11-09T12:13:00+00:00",
-      "author": "Robb Knight",
-      "description": "Jaffa Cake made a camera for some reasons so I bought it",
-      "link": "https://rknight.me/blog/jaffa-cake-jaffa-cam-review/",
-      "image": "https://cdn.rknight.me/site/2026/jaffa-cam-action-shot.jpg",
-      "feed_name": "Robb Knight • Posts • Atom Feed",
-      "feed_title": "Robb Knight • Posts • Atom Feed",
-      "category": "personal blogs",
-      "feed_url": "https://rknight.me/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=rknight.me&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
