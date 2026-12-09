@@ -1,9 +1,37 @@
 {
   "category": "technology",
-  "updated": "2026-12-09T11:04:37.562944+00:00",
+  "updated": "2026-12-09T11:33:35.116339+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+      "title": "Bringing a Google quantum computer to MIT’s campus",
+      "published": "2026-12-09T11:30:00+00:00",
+      "author": "Hartmut Neven",
+      "description": "four square images including a quantum computer, wires, a portion of a chip and water",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_Blog_Hero_2784x1566.max-600x600.format-webp.webp",
+      "feed_name": "The Keyword",
+      "feed_title": "News from Google",
+      "category": "technology",
+      "feed_url": "https://www.blog.google/rss/",
+      "feed_icon": "https://blog.google/static/blogv2/images/google.png"
+    },
+    {
+      "id": "TheNextWeb=38480a565ce050816110799f403c3c67",
+      "title": "Meta loses EU court fight over ban on its targeted advertising",
+      "published": "2026-12-09T11:02:42+00:00",
+      "author": "Ana-Maria Stanciuc",
+      "description": "Meta has lost its challenge to the EU order that outlawed the old engine of its advertising business. The General Court on Wednesday dismissed the company’s case against the European Data Protection Board. The judges ruled the board acted lawfully when it banned Meta from processing people’s data for behavioural ads on two legal bases: […] This story continues at The Next Web",
+      "link": "https://thenextweb.com/news/meta-loses-eu-court-targeted-advertising-ban",
+      "image": "https://media.thenextweb.com/2026/10/meta-logo-terracotta-tile-wall-arch.avif",
+      "feed_name": "The Next Web",
+      "feed_title": "The Next Web",
+      "category": "technology",
+      "feed_url": "https://thenextweb.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
+    },
     {
       "id": "https://stratechery.com/?p=21599",
       "title": "iOS and AI, The App Inversion, AI Abstraction",
@@ -17,6 +45,20 @@
       "category": "technology",
       "feed_url": "http://stratechery.com/feed/",
       "feed_icon": "https://i0.wp.com/stratechery.com/wp-content/uploads/2018/03/cropped-android-chrome-512x512-1.png?fit=32%2C32&ssl=1"
+    },
+    {
+      "id": "https://linux.slashdot.org/story/26/12/09/0715229/linux-reaches-for-the-stars-with-a-new-operating-system-for-spacecraft?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "title": "Linux Reaches For the Stars With a New Operating System For Spacecraft",
+      "published": "2026-12-09T11:00:00+00:00",
+      "author": "BeauHD",
+      "description": "BrianFagioli writes: The Linux Foundation has announced the launch of the Space Grade Linux Foundation, an initiative to develop and maintain an open source, Yocto-based reference distribution for spacecraft and satellites. The project originated at a NASA Goddard Space Flight Center workshop and has attracted participation from more than 30 organizations, including Boeing, Sony, and Wind River. The goal is to reduce duplicated engineering efforts by providing a common software foundation, shar…",
+      "link": "https://linux.slashdot.org/story/26/12/09/0715229/linux-reaches-for-the-stars-with-a-new-operating-system-for-spacecraft?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+      "feed_name": "Slashdot",
+      "feed_title": "Slashdot",
+      "category": "technology",
+      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
     },
     {
       "id": "TheNextWeb=498a6f2c3f94ac4a91b55d2c5b9a8d16",
@@ -13961,48 +14003,6 @@
       "category": "technology",
       "feed_url": "https://thenextweb.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "yt:video:ltO3cLJJcXk",
-      "title": "The AI industry is begging you to make it stop | The Vergecast",
-      "published": "2026-12-03T13:00:33+00:00",
-      "author": "The Verge",
-      "description": "The Verge’s Hayden Field joins the show to catch us up on some goings-on in the AI industry, from Anthropic’s encryption research to Jensen Huang’s Congressional testimony to Sam Altman and Dario Amodei begging someone, anyone, to stop them from making bad AI. Some of this stuff matters a lot, some of it doesn’t much at all — we’ll figure it out. 00:00 Intro 01:06 Anthropic cryptography panic 07:21 AI assisted hacks surge 10:26 Altman and Amodei slow down 18:57 Google Search becomes agent 24:22…",
-      "link": "https://www.youtube.com/watch?v=ltO3cLJJcXk",
-      "image": "https://i1.ytimg.com/vi/ltO3cLJJcXk/hqdefault.jpg",
-      "feed_name": "The Verge",
-      "feed_title": "The Verge",
-      "category": "technology",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?user=TheVerge",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=64"
-    },
-    {
-      "id": "4c67d2e2-6e7b-11f1-94bf-1b28dd5f6ede",
-      "title": "The AI industry is begging you to make it stop",
-      "published": "2026-12-03T13:00:00+00:00",
-      "author": "The Verge",
-      "description": "The Verge’s Hayden Field joins the show to catch us up on some goings-on in the AI industry, from Anthropic’s encryption research to Jensen Huang’s Congressional testimony to Sam Altman and Dario Amodei begging someone, anyone, to stop them from making bad AI. Some of this stuff matters a lot, some of it doesn’t much at all — we’ll figure it out. Further reading: Nvidia CEO Jensen Huang is back. What happens next? Six questions Jensen Huang will be grilled on by Congress tomorrow Subscribe to T…",
-      "link": null,
-      "image": null,
-      "feed_name": "The Vergecast",
-      "feed_title": "The Vergecast",
-      "category": "technology",
-      "feed_url": "https://feeds.megaphone.fm/vergecast",
-      "feed_icon": "https://megaphone-images.spotifycdn.com/podcasts/e4c412e6-e1f0-11e8-9bde-83f9d376f059/image/fa367fa8b1b6ca01fc4b8c34d83ba4d8.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-    },
-    {
-      "id": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/",
-      "title": "Supporting the U.S. government's guidance on post-quantum cryptography",
-      "published": "2026-12-03T12:54:00+00:00",
-      "author": "Heather Adkins",
-      "description": "We've long said that the sooner organizations switch to post-quantum cryptography, the safer they’ll be. We’ve been championing this transition since 2015 — and we accel…",
-      "link": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/",
-      "image": "https://blog.google/static/blogv2/images/google-1440x754.jpg?version=pr20261202-2024",
-      "feed_name": "The Keyword",
-      "feed_title": "News from Google",
-      "category": "technology",
-      "feed_url": "https://www.blog.google/rss/",
-      "feed_icon": "https://blog.google/static/blogv2/images/google.png"
     }
   ]
 }
