@@ -1,9 +1,23 @@
 {
   "category": "gaming",
-  "updated": "2026-12-09T00:33:32.967081+00:00",
+  "updated": "2026-12-09T01:03:29.702514+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://store.steampowered.com/news/298076/",
+      "title": "Team Fortress 2 Update Released",
+      "published": "2026-12-09T00:34:00+00:00",
+      "author": "Valve",
+      "description": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security fixes for Mann vs. Machine",
+      "link": "https://store.steampowered.com/news/298076/",
+      "image": "https://store.akamai.steamstatic.com/public/shared/images/responsive/steam_share_image.jpg",
+      "feed_name": "Steam RSS News Feed",
+      "feed_title": "Steam RSS News Feed",
+      "category": "gaming",
+      "feed_url": "https://store.steampowered.com/feeds/news.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.steampowered.com&sz=64"
+    },
     {
       "id": "https://store.steampowered.com/news/297840/",
       "title": "Team Fortress 2 Update Released",
@@ -13989,20 +14003,6 @@
       "category": "gaming",
       "feed_url": "https://www.gamespot.com/feeds/mashup/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.gamespot.com&sz=64"
-    },
-    {
-      "id": "https://www.rockpapershotgun.com/indie-devs-devastated-after-valve-cancels-februarys-steam-next-fest-citing-approval-delays-but-not-mentioning-ai-once",
-      "title": "Indie devs \"devastated\" after Valve cancels February's Steam Next Fest, citing approval delays but not mentioning AI once",
-      "published": "2026-12-01T13:54:20+00:00",
-      "author": "Ashley Schofield",
-      "description": "Valve has announced , with just two months of warning, that it is cancelling February's edition of Steam Next Fest . The statement notes that the \"recent substantial increase in games and their associated content (like demos and DLCs) shipping on Steam had led to significant delays in our review process\"; one example of a game affected by these delays is rhythm-actioner Syncblade, whose developers say might not make its planned release today after a month of review. Valve's announcement also el…",
-      "link": "https://www.rockpapershotgun.com/indie-devs-devastated-after-valve-cancels-februarys-steam-next-fest-citing-approval-delays-but-not-mentioning-ai-once",
-      "image": "https://assetsio.gnwcdn.com/Next-Fest-27.png?width=690&quality=85&format=jpg&auto=webp",
-      "feed_name": "Rock, Paper, Shotgun",
-      "feed_title": "Rock, Paper, Shotgun",
-      "category": "gaming",
-      "feed_url": "http://feeds.feedburner.com/RockPaperShotgun",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.rockpapershotgun.com&sz=64"
     }
   ]
 }
