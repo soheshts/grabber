@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-09T19:33:32.030541+00:00",
+  "updated": "2026-12-09T20:03:47.441396+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/claude-code-forgets-sooner-exactly-sessions-need/",
+      "title": "Claude Code forgets sooner now, and that might be exactly what your sessions need",
+      "published": "2026-12-09T20:00:17+00:00",
+      "author": "Yadullah Abidi",
+      "description": "Claude Code now cuts your 1M session short at 400K and calls it a favor.",
+      "link": "https://www.makeuseof.com/claude-code-forgets-sooner-exactly-sessions-need/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/e-paper-display-showing-claude-code-usage-with-claude-mascot.JPG",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/you-can-add-over-a-thousand-more-apps-to-f-droid-with-a-simple-qr-code/",
+      "title": "You can add over a thousand more apps to F-Droid with a simple QR code",
+      "published": "2026-12-09T20:00:16+00:00",
+      "author": "Bertel King",
+      "description": "It's time to add app stores to your app store",
+      "link": "https://www.howtogeek.com/you-can-add-over-a-thousand-more-apps-to-f-droid-with-a-simple-qr-code/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/289756.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1433441&preview=true&preview_id=1433441",
+      "title": "FLOSS Weekly Episode 884: On the Shoulders of Giants",
+      "published": "2026-12-09T19:30:46+00:00",
+      "author": "Jonathan Bennett",
+      "description": "This week Jonathan chats with Nicholas McMillen about Luma! It’s an opinionated Linux distro that wants to run on all your devices, and isn’t afraid to ruffle some feathers for …read more",
+      "link": "https://hackaday.com/2026/12/09/floss-weekly-episode-884-on-the-shoulders-of-giants/",
+      "image": "https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/i-tried-android-17-desktop-mode-googlebook-os/",
       "title": "I tried Android 17’s desktop mode and Googlebook OS, and Google has a clear winner",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/my-leftover-3d-printing-filament-finally-found-its-perfect-purpose/",
-      "title": "My leftover 3D printing filament finally found its perfect purpose",
-      "published": "2026-11-26T11:00:17+00:00",
-      "author": "Jayric Maning",
-      "description": "I almost threw away my damaged filament, then it fixed my biggest desk problem.",
-      "link": "https://www.makeuseof.com/my-leftover-3d-printing-filament-finally-found-its-perfect-purpose/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/unwanted-3d-printing-filament.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/pctg-best-3d-printer-filament-you-havent-heard-of/",
-      "title": "PCTG is the best 3D printer filament you haven’t heard of",
-      "published": "2026-11-26T11:00:16+00:00",
-      "author": "Tim Brookes",
-      "description": "Move over PETG; there’s a new filament in town.",
-      "link": "https://www.howtogeek.com/pctg-best-3d-printer-filament-you-havent-heard-of/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/11/protopasta-clear-pctg-filament-printed-object.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1430293",
-      "title": "A Toolkit For Identifying RFID Tags",
-      "published": "2026-11-26T09:00:16+00:00",
-      "author": "Zoe Skyforest",
-      "description": "Let’s say you happen across a random RFID or NFC tag. You look at it… it’s in a form factor you haven’t seen before and it’s not easily describable enough …read more",
-      "link": "https://hackaday.com/2026/11/26/a-toolkit-for-identifying-rfid-tags/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/gcenter-l33g.webp",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
