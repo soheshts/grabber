@@ -1,9 +1,65 @@
 {
   "category": "World News",
-  "updated": "2026-12-09T03:03:53.012350+00:00",
+  "updated": "2026-12-09T03:33:31.326737+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "108566857",
+      "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+      "published": "2026-12-09T03:29:16+00:00",
+      "author": null,
+      "description": "Multiple Megaspeed executives were reportedly in contact with China’s top spy agency as U.S. prosecutors brought chip-diversion charges.",
+      "link": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108566651-1796757570537-gettyimages-2308118980-TSCHNEIDER_76366_Megaspeed_International_P9127350.jpeg?v=1796757591&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "108566500",
+      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "published": "2026-12-09T03:22:14+00:00",
+      "author": null,
+      "description": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+      "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108547467-1794318020438-gettyimages-2303986706-AFP_D6ZD2KE.jpeg?v=1796748628&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "108566859",
+      "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+      "published": "2026-12-09T03:14:59+00:00",
+      "author": null,
+      "description": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
+      "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108462472-1792990298190-gettyimages-2256488877-AFP_937K69G.jpeg?v=1792991381&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/08/world/solange-alexandre-dead.html",
+      "title": "Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104",
+      "published": "2026-12-09T03:01:38+00:00",
+      "author": "Adam Nossiter",
+      "description": "On her old green bicycle, she rode hundreds of miles delivering documents, information and correspondence to the anti-German underground.",
+      "link": "https://www.nytimes.com/2026/12/08/world/solange-alexandre-dead.html",
+      "image": null,
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "108566916",
       "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
@@ -37,7 +93,7 @@
       "title": "Tasmanian salmon farms granted emergency permit for florfenicol to manage disease",
       "published": "2026-12-09T02:51:16+00:00",
       "author": "Donna Lu Assistant editor, climate, environment and science",
-      "description": "Conservation groups, fishers and the Greens express concerns about use of antibiotic under permit valid for seven months Australia’s veterinary medicines regulator has granted an emergency permit allowing the use of the antibiotic florfenicol in farmed salmon in Tasmania , amid concerns from conservation groups, fishers and the Greens. The Australian Pesticides and Veterinary Medicines Authority (APVMA) on Wednesday said it had granted the permit for use in the state’s south-east “following a r…",
+      "description": "Conservation groups, fishers and the Greens express concerns about use of antibiotic under permit valid for seven months Get our breaking news email , free app or daily news podcast Australia’s veterinary medicines regulator has granted an emergency permit allowing the use of the antibiotic florfenicol in farmed salmon in Tasmania , amid concerns from conservation groups, fishers and the Greens. The Australian Pesticides and Veterinary Medicines Authority (APVMA) on Wednesday said it had grante…",
       "link": "https://www.theguardian.com/australia-news/2026/dec/09/tasmanian-salmon-farms-antibiotic-florfenicol-emergency-permit",
       "image": null,
       "feed_name": "The Guardian",
@@ -143,20 +199,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "108566859",
-      "title": "China consumer inflation slows to four-month low in November as energy price boost loses steam",
-      "published": "2026-12-09T01:50:33+00:00",
-      "author": null,
-      "description": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
-      "link": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108462472-1792990298190-gettyimages-2256488877-AFP_937K69G.jpeg?v=1792991381&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "108566885",
@@ -320,20 +362,6 @@
       "description": "Marvell Technology CEO Matt Murphy defended the chipmaker's planned acquisition of Lumentum.",
       "link": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html",
       "image": "https://image.cnbcfm.com/api/v1/image/108374028-1791380786533-gettyimages-2278658609-TAIWAN_COMPUTEX.jpeg?v=1791380820&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "108566500",
-      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-      "published": "2026-12-09T00:23:14+00:00",
-      "author": null,
-      "description": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
-      "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108547467-1794318020438-gettyimages-2303986706-AFP_D6ZD2KE.jpeg?v=1796748628&w=1920&h=1080",
       "feed_name": "CNBC",
       "feed_title": "International: Top News And Analysis",
       "category": "World News",
@@ -1459,20 +1487,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/08/world/solange-alexandre-dead.html",
-      "title": "Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104",
-      "published": "2026-12-08T17:04:02+00:00",
-      "author": "Adam Nossiter",
-      "description": "On her old green bicycle, she rode hundreds of miles delivering documents, information and correspondence to the anti-German underground.",
-      "link": "https://www.nytimes.com/2026/12/08/world/solange-alexandre-dead.html",
-      "image": null,
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/a-38-year-old-former-recruiter-bought-a-rolex-for-2400-and-later-sold-it-to-cover-her-mortgage-how-she-used-luxury-goods-and-resale-markets-to-build-wealth/articleshow/136565271.cms",
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/brazils-lula-says-hes-very-happy-with-trump-netanyahu-electoral-defeats-12419874#publisher=newsstand",
-      "title": "Brazil's Lula Says He's 'Very Happy' With Trump, Netanyahu Electoral Defeats",
-      "published": "2026-12-04T22:34:03+00:00",
-      "author": null,
-      "description": "On October 25, the leftist Brazilian defeated Flavio Bolsonaro to win a fourth non-consecutive term.",
-      "link": "https://www.ndtv.com/world-news/brazils-lula-says-hes-very-happy-with-trump-netanyahu-electoral-defeats-12419874#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/1tn295ffu_lula_625x300_05_December_26.jpeg",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     }
   ]
 }
