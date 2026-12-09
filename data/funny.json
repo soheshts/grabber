@@ -1,9 +1,23 @@
 {
   "category": "funny",
-  "updated": "2026-12-09T07:34:21.622001+00:00",
+  "updated": "2026-12-09T08:03:54.302370+00:00",
   "count": 812,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.penny-arcade.com/comic/2026/12/09/disclosure-day",
+      "title": "Disclosure Day",
+      "published": "2026-12-09T08:01:00+00:00",
+      "author": null,
+      "description": "New Comic: Disclosure Day",
+      "link": "https://www.penny-arcade.com/comic/2026/12/09/disclosure-day",
+      "image": "https://assets.penny-arcade.com/comics/20261209-01beEQgP.jpg",
+      "feed_name": "Penny Arcade",
+      "feed_title": "Penny Arcade",
+      "category": "funny",
+      "feed_url": "https://www.penny-arcade.com/feed",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.penny-arcade.com&sz=64"
+    },
     {
       "id": "https://www.penny-arcade.com/news/post/2026/12/09/disclosure-day",
       "title": "Disclosure Day",
@@ -11357,20 +11371,6 @@
       "category": "funny",
       "feed_url": "http://feeds.feedburner.com/failblog",
       "feed_icon": "https://i.chzbgr.com/s/unversioned/images/logos/FailBlog_ol.png"
-    },
-    {
-      "id": "https://www.penny-arcade.com/comic/2026/11/09/the-genesis-device",
-      "title": "The Genesis Device",
-      "published": "2026-11-09T08:01:00+00:00",
-      "author": null,
-      "description": "New Comic: The Genesis Device",
-      "link": "https://www.penny-arcade.com/comic/2026/11/09/the-genesis-device",
-      "image": "https://assets.penny-arcade.com/comics/20261109-FvOgUaE_.jpg",
-      "feed_name": "Penny Arcade",
-      "feed_title": "Penny Arcade",
-      "category": "funny",
-      "feed_url": "https://www.penny-arcade.com/feed",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.penny-arcade.com&sz=64"
     }
   ]
 }
