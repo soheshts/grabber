@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-09T06:33:30.999847+00:00",
+  "updated": "2026-12-09T07:03:54.092137+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/home-assistant-marketplace-integrations-cant-live-without/",
+      "title": "5 Home Assistant Marketplace integrations I can’t live without",
+      "published": "2026-12-09T07:00:15+00:00",
+      "author": "Tim Brookes",
+      "description": "Community contributions that change the game.",
+      "link": "https://www.howtogeek.com/home-assistant-marketplace-integrations-cant-live-without/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/home-assistant-logo-with-marketplace-icon-1.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/your-cpu-has-16-cores-so-why-does-your-game-barely-use-4/",
+      "title": "Your CPU has 16 cores, so why does your game barely use 4?",
+      "published": "2026-12-09T07:00:15+00:00",
+      "author": "Umair Khurshid",
+      "description": "Your expensive gaming CPU might be spending most of its time waiting around!",
+      "link": "https://www.howtogeek.com/your-cpu-has-16-cores-so-why-does-your-game-barely-use-4/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/a-desktop-pc-on-a-black-carbon-fiber-mat-with-blue-led-fans-illuminating-a-amd-card.png",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1433242",
       "title": "A Proper ESP32 OS From Scratch",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/things-never-guess-were-possible-with-esp32/",
-      "title": "6 things you'd never guess were possible with an ESP32",
-      "published": "2026-11-25T17:00:17+00:00",
-      "author": "Adam Davidson",
-      "description": "Stuff to try when you're feeling a little board.",
-      "link": "https://www.howtogeek.com/things-never-guess-were-possible-with-esp32/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/09/esp32-s3-devkit-n16r8-held-in-hand-with-usb-c-cable-and-red-led.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/black-friday-acer-aspire-16-deal-amazon-sale/",
-      "title": "Acer's best budget laptop has crashed to a record low price for Black Friday",
-      "published": "2026-11-25T16:51:05+00:00",
-      "author": "Patrick Farmer",
-      "description": "The Acer Aspire 16 boasts a huge 16-inch display and a Snapdragon chip for only $599.99",
-      "link": "https://www.makeuseof.com/black-friday-acer-aspire-16-deal-amazon-sale/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2026/11/acer-aspire-16-laptop-render.png",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
