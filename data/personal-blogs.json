@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-09T15:34:14.866771+00:00",
+  "updated": "2026-12-09T16:03:48.913334+00:00",
   "count": 436,
   "summary": null,
   "items": [
@@ -160,7 +160,7 @@
     },
     {
       "id": "https://bkardell.com/blog/InputAndHistory.html",
-      "title": "Design and History",
+      "title": "Design, Input and History",
       "published": "2026-12-09T05:00:00+00:00",
       "author": null,
       "description": "One of my favorite things to mention to people is all of the problems with the design of . People seem drawn to propose things like that, with a type attribute (or something similar) as if it is a pattern that we should follow; however, it's largely agreed among browser folk today that it isn't.",
@@ -1395,7 +1395,7 @@
       "title": "Open Source May Be More Important Than Ever",
       "published": "2026-12-01T15:28:58+00:00",
       "author": "Dion Almaer",
-      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR I’m addicted to morphing my software to fit my needs now—not next sprint or Q3. Reshaping a tool mid-flow feels like hyper speed; hitting a locked wall I can’t bend makes me genuinely sad. The best workflows strip out […]",
+      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR Abstractions (still) beat from-scratch AI: Clean primitives, tests, and open licenses keep AI sharp and let you morph tools mid-flow instead of waiting on annual releases. Daily loops and “diaries” scale signal: Checking out frameworks locally (like @expo’s Exact), […]",
       "link": "https://blog.almaer.com/open-source-may-be-more-important-than-ever/",
       "image": null,
       "feed_name": "Dion Almaer",

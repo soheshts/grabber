@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-09T15:34:14.866771+00:00",
+  "updated": "2026-12-09T16:03:48.913334+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/echo-dot-motion-detection/",
+      "title": "I stopped buying motion sensors after discovering this Echo Dot feature",
+      "published": "2026-12-09T16:00:17+00:00",
+      "author": "Jonathon Jachura",
+      "description": "My Echo Dots were already doing the job I almost paid for, though a few quirks kept one room off the list.",
+      "link": "https://www.makeuseof.com/echo-dot-motion-detection/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2025/10/echo-dot-on-black-table.jpeg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/i-built-my-own-bambu-handy-replacement-and-now-my-3d-printers-never-touch-the-cloud/",
+      "title": "I built my own Bambu Handy replacement, and now my 3D printers never touch the cloud",
+      "published": "2026-12-09T16:00:16+00:00",
+      "author": "Patrick Campanale",
+      "description": "Bambuddy and a custom app replaced every Handy feature I actually used.",
+      "link": "https://www.howtogeek.com/i-built-my-own-bambu-handy-replacement-and-now-my-3d-printers-never-touch-the-cloud/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/layerpal-farm-view.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/space-grade-linux-foundation-launched/",
+      "title": "Linux is heading to space with a new foundation backed by NASA",
+      "published": "2026-12-09T15:52:12+00:00",
+      "author": "Jefferson Mangubat",
+      "description": "Space missions get their own Linux platform as industry giants join forces.",
+      "link": "https://www.howtogeek.com/space-grade-linux-foundation-launched/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/space-grade-linux-patch-on-space-suit.jpeg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/apple-diagnostics-used-macbook/",
       "title": "Never buy a used MacBook without running this built-in Apple tool",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/powershell-history-file-security-risk/",
-      "title": "Every command you've pasted into PowerShell is still sitting in a text file on your PC",
-      "published": "2026-11-25T21:00:16+00:00",
-      "author": "Tashreef Shareef",
-      "description": "Pasted passwords and API keys sit unencrypted on your drive, and Clear-History won't erase them.",
-      "link": "https://www.makeuseof.com/powershell-history-file-security-risk/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/windows-powershell-administrator-get-content-history-adb-devices.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/konsole-been-around-for-decades-kde-trying-something-completely-different/",
-      "title": "Konsole has been around for decades. KDE is trying something completely different",
-      "published": "2026-11-25T21:00:15+00:00",
-      "author": "Nimrah Chaudhry",
-      "description": "Kwi has a cute ghost icon, a modern rendering engine, and a few rough edges to iron out.",
-      "link": "https://www.howtogeek.com/konsole-been-around-for-decades-kde-trying-something-completely-different/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/kwi-feature-image.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/us-treasury-attack-cio-was-vibe-coding-game/",
-      "title": "While the U.S. Treasury was under attack, its CIO was busy vibe coding a game",
-      "published": "2026-11-25T20:54:16+00:00",
-      "author": "Tyler Cross",
-      "description": "Was it at least a good game?",
-      "link": "https://www.howtogeek.com/us-treasury-attack-cio-was-vibe-coding-game/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/11/cleanshot-2026-11-25-at-12-33-44-am-2x.png",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
