@@ -1,9 +1,37 @@
 {
   "category": "World News",
-  "updated": "2026-12-10T08:03:45.895530+00:00",
+  "updated": "2026-12-10T08:33:30.083355+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+      "title": "Colombia’s President Says He Was Targeted in a Drone Attack",
+      "published": "2026-12-10T08:24:59+00:00",
+      "author": "Annie Correal",
+      "description": "President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter. Instead, it killed a woman blocks from the landing pad.",
+      "link": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-colombia-tmcw/09int-colombia-tmcw-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+      "title": "Bunnings latest Australian company hit by cyber-attack as Woolworths faces class action threat",
+      "published": "2026-12-10T07:59:43+00:00",
+      "author": "Luca Ittimani and Nick Visser",
+      "description": "At least 15 businesses report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast At least 15 Australian companies have now reported being affected by cyber-attacks that have resulted in millions of customers’ da…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
+    },
     {
       "id": "108567925",
       "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
@@ -17,6 +45,20 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/us/in-2023-a-missouri-bars-registered-agent-filed-his-resignation-the-day-he-received-an-injury-lawsuit-three-years-later-appeals-judges-have-ordered-a-74500-judgment-in-favour-of-the-injured-man-to-be-reinstated/articleshow/136584979.cms",
+      "title": "Missouri bar must reinstate $74,500 award after agent resigns on day of service",
+      "published": "2026-12-10T07:45:00+00:00",
+      "author": "TOI World Desk",
+      "description": "In a recent legal battle, a Missouri bar encountered a lawsuit while its registered agent bungled the handling of legal documents. The appeals court determined that the bar was adequately notified through its registered agent, despite the agent's resignation post-summons receipt. As a result, the court upheld a default judgment of $74,500 in favor of the plaintiff, illustrating that businesses must be held responsible for their agents' actions.",
+      "link": "https://timesofindia.indiatimes.com/world/us/in-2023-a-missouri-bars-registered-agent-filed-his-resignation-the-day-he-received-an-injury-lawsuit-three-years-later-appeals-judges-have-ordered-a-74500-judgment-in-favour-of-the-injured-man-to-be-reinstated/articleshow/136584979.cms",
+      "image": "https://static.toiimg.com/photo/msid-136585262,imgsize-1471156.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/uk/a-52-year-old-british-father-spent-a-year-travelling-more-than-5000-miles-to-photograph-rubbish-bins-across-cheshire-his-12-favourites-now-feature-in-a-15-calendar-that-raises-money-for-charity/articleshow/136573215.cms",
@@ -327,20 +369,6 @@
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
-      "id": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-      "title": "At least 14 Australian companies caught up in cyber-attacks as Woolworths faces class action threat",
-      "published": "2026-12-10T05:49:13+00:00",
-      "author": "Luca Ittimani and Nick Visser",
-      "description": "Growing number of businesses report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast At least 14 Australian companies have now reported being affected by cyber-attacks that have resulted in millions of custome…",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
       "id": "https://www.ndtv.com/world-news/chinese-megaspeed-intermediary-charged-by-us-sold-underwear-before-nvidia-chips-12443211#publisher=newsstand",
       "title": "Chinese Megaspeed Intermediary Charged By US Sold Underwear Before Nvidia Chips",
       "published": "2026-12-10T05:49:06+00:00",
@@ -385,7 +413,7 @@
     {
       "id": "https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html",
       "title": "Russian Court Extends Japanese Journalist’s Detention by 3 Months",
-      "published": "2026-12-10T05:45:49+00:00",
+      "published": "2026-12-10T05:45:50+00:00",
       "author": "Javier C. Hernández",
       "description": "Yuki Imai, a foreign correspondent for the Hokkaido Shimbun, was arrested in October and accused of espionage, which he denies.",
       "link": "https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html",
@@ -595,7 +623,7 @@
     {
       "id": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
       "title": "Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands",
-      "published": "2026-12-10T05:01:06+00:00",
+      "published": "2026-12-10T05:01:07+00:00",
       "author": "Stephen Castle",
       "description": "Who beat Enigma, Germany’s wartime encryption system? Britain takes pride in the accomplishment, but some experts say other mathematicians should share more of the credit.",
       "link": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
@@ -829,20 +857,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-      "title": "Colombia’s President Says He Was Targeted in a Drone Attack",
-      "published": "2026-12-10T03:05:39+00:00",
-      "author": "Annie Correal",
-      "description": "President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter. Instead, it killed a woman blocks from the landing pad.",
-      "link": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-colombia-tmcw/09int-colombia-tmcw-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o#1",
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/chuck-schumer-wont-seek-reelection-as-senate-democratic-leader-in-2028-12425326#publisher=newsstand",
-      "title": "Democrat Chuck Schumer To Retire In 2028, Ending 50 Years In Politics",
-      "published": "2026-12-06T12:15:04+00:00",
-      "author": null,
-      "description": "Democrats elected Schumer as Senate majority leader for the next Congress",
-      "link": "https://www.ndtv.com/world-news/chuck-schumer-wont-seek-reelection-as-senate-democratic-leader-in-2028-12425326#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/2l24ypzib_chuck-schumer_625x300_01_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     }
   ]
 }
