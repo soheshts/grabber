@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-10T20:03:43.789410+00:00",
+  "updated": "2026-12-10T20:34:18.599858+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/replace-windows-11-utilities-glad-i-did/",
+      "title": "I never thought to replace these Windows 11 utilities, but I'm glad I did",
+      "published": "2026-12-10T20:30:16+00:00",
+      "author": "Yadullah Abidi",
+      "description": "Windows 11 ships \"good enough\". I installed better and never looked back.",
+      "link": "https://www.makeuseof.com/replace-windows-11-utilities-glad-i-did/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/04/windows-11-laptop-desk-setup.JPG",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/what-my-biggest-failures-have-taught-me-about-building-a-smart-home/",
+      "title": "What my biggest failures have taught me about building a smart home",
+      "published": "2026-12-10T20:30:15+00:00",
+      "author": "Adam Davidson",
+      "description": "Smart home, dumb decisions.",
+      "link": "https://www.howtogeek.com/what-my-biggest-failures-have-taught-me-about-building-a-smart-home/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/04/shut-down-home-assistant-server-dialog-box.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/samsung-accessibility-menu/",
       "title": "Samsung hides its best one-handed tool in accessibility settings",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1430564",
-      "title": "When Decoupling Capacitors Go Wrong",
-      "published": "2026-11-27T03:00:47+00:00",
-      "author": "Maya Posch",
-      "description": "Popular wisdom holds that decoupling capacitors are good, and thus more decoupling capacitors is better. Unfortunately physics disagrees on that notion, as [Ben Eater] discusses in a recent video, following …read more",
-      "link": "https://hackaday.com/2026/11/26/when-decoupling-capacitors-go-wrong/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/discrete_clock_issue_ben_eater_youtube.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/save-50-on-the-hisense-75-u7-mini-led-tv-and-bring-the-cinema-home/",
-      "title": "Save 50% on Hisense 75\" U7 Mini-LED TV on Amazon",
-      "published": "2026-11-27T01:56:13+00:00",
-      "author": "HTG Deals Desk",
-      "description": "Get the Hisense 75\" U7 Mini-LED TV for 50% off on Amazon, with a 165Hz gaming mode and up to 3,000 nits of peak brightness, per Hisense.",
-      "link": "https://www.howtogeek.com/save-50-on-the-hisense-75-u7-mini-led-tv-and-bring-the-cinema-home/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/11/hisense-75-u7-mini-led.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
