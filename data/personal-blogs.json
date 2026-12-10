@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-09T23:33:27.223515+00:00",
-  "count": 439,
+  "updated": "2026-12-10T00:04:31.455298+00:00",
+  "count": 436,
   "summary": null,
   "items": [
+    {
+      "id": "https://chriscoyier.net/?p=30021",
+      "title": "I Think I Want Closing Any Main Application Window To Be A Meaningless Action",
+      "published": "2026-12-09T23:06:13+00:00",
+      "author": "Chris Coyier",
+      "description": "On macOS, there is no certainty about what any given application will do when you close its main window. Isn’t it weird that you just have to use macOS a lot and develop muscle memory for how different apps behave differently? The application might quit entirely. The Canon EOS Utility I used to use was […]",
+      "link": "https://chriscoyier.net/2026/12/09/just-reopen-please/",
+      "image": "https://i0.wp.com/chriscoyier.net/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-2.41.26-PM.png?resize=1024%2C644&quality=80&ssl=1",
+      "feed_name": "Chris Coyier",
+      "feed_title": "Chris Coyier",
+      "category": "personal blogs",
+      "feed_url": "https://chriscoyier.net/feed/",
+      "feed_icon": "https://i0.wp.com/chriscoyier.net/wp-content/uploads/2021/07/IsUISvAq_400x400.jpg?fit=32%2C32&quality=89&ssl=1"
+    },
     {
       "id": "https://rknight.me/blog/a-review-of-all-the-sneak-energy-drink-flavours/",
       "title": "A Review of All The Sneak Energy Drink Flavours",
@@ -5379,62 +5393,6 @@
       "category": "personal blogs",
       "feed_url": "http://jeffbridgforth.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=jeffbridgforth.com&sz=64"
-    },
-    {
-      "id": "https://www.ryangittings.co.uk/blog/using-a-local-web-designer/",
-      "title": "Do You Need a Local Web Designer?",
-      "published": "2026-11-10T00:00:00+00:00",
-      "author": "Ryan Gittings (hello@ryangittings.co.uk)",
-      "description": "If you've typed \"web designer near me\" into Google, you're not alone. It's one of the most common ways people start looking. But does your web designer actually need to be local? The short answer: usually not. What matters far more is the quality of their work and how well they communicate. There are a few situations where being nearby genuinely helps, though, so here's how to decide. Why people look for a local web designer It's a natural instinct. A local designer feels easier to trust, easie…",
-      "link": "https://www.ryangittings.co.uk/blog/using-a-local-web-designer/",
-      "image": null,
-      "feed_name": "Ryan Gittings Blog",
-      "feed_title": "Ryan Gittings Blog",
-      "category": "personal blogs",
-      "feed_url": "https://www.ryangittings.co.uk/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.ryangittings.co.uk&sz=64"
-    },
-    {
-      "id": "https://www.ryangittings.co.uk/blog/hiring-a-web-designer/",
-      "title": "How to Hire a Freelance Web Designer (and What to Ask)",
-      "published": "2026-11-10T00:00:00+00:00",
-      "author": "Ryan Gittings (hello@ryangittings.co.uk)",
-      "description": "Hiring a web designer is harder than it should be. Everyone's portfolio looks good, every quote is different, and it's hard to know what you're actually comparing. I've been a freelance web designer since 2011, so I've seen this from the other side hundreds of times. This guide is what I'd tell a friend who was about to hire someone, including the questions I'd want them to ask me. If you're looking for a web designer, or want to hire a web developer for the build, the same questions apply. The…",
-      "link": "https://www.ryangittings.co.uk/blog/hiring-a-web-designer/",
-      "image": null,
-      "feed_name": "Ryan Gittings Blog",
-      "feed_title": "Ryan Gittings Blog",
-      "category": "personal blogs",
-      "feed_url": "https://www.ryangittings.co.uk/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.ryangittings.co.uk&sz=64"
-    },
-    {
-      "id": "https://www.ryangittings.co.uk/blog/freelance-web-designer-v-agency/",
-      "title": "Web Design Agency or Freelancer? How to Choose",
-      "published": "2026-11-10T00:00:00+00:00",
-      "author": "Ryan Gittings (hello@ryangittings.co.uk)",
-      "description": "If you're planning a new website, one of the first decisions is who builds it. Do you go to a web design agency, or hire a freelance web designer ? If you're in London, you'll find hundreds of both, so it helps to know which suits your project before you start comparing quotes. I've been the freelancer in that conversation since 2011, so I'm not a neutral party. I'll try to be fair anyway. Both are good options for the right project, and both can go wrong for the wrong one. Here's what I've lea…",
-      "link": "https://www.ryangittings.co.uk/blog/freelance-web-designer-v-agency/",
-      "image": null,
-      "feed_name": "Ryan Gittings Blog",
-      "feed_title": "Ryan Gittings Blog",
-      "category": "personal blogs",
-      "feed_url": "https://www.ryangittings.co.uk/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.ryangittings.co.uk&sz=64"
-    },
-    {
-      "id": "https://www.tempertemper.net/blog/how-to-dismiss-a-popover-or-dialog",
-      "title": "How to dismiss a popover or dialog",
-      "published": "2026-11-10T00:00:00+00:00",
-      "author": "Martin Underhill",
-      "description": "There are a bunch of ways to dismiss popovers and dialogs. Here’s what they are, how they work, and where you might use them.",
-      "link": "https://www.tempertemper.net/blog/how-to-dismiss-a-popover-or-dialog",
-      "image": "https://www.tempertemper.net/assets/img/summary.png",
-      "feed_name": "tempertemper",
-      "feed_title": "tempertemper",
-      "category": "personal blogs",
-      "feed_url": "https://www.tempertemper.net/feeds/main.xml",
-      "feed_icon": "https://www.tempertemper.net/assets/img/icons/favicon.png"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
