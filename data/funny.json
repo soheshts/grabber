@@ -1,7 +1,7 @@
 {
   "category": "funny",
-  "updated": "2026-12-10T06:03:46.800692+00:00",
-  "count": 817,
+  "updated": "2026-12-10T06:34:16.028724+00:00",
+  "count": 816,
   "summary": null,
   "items": [
     {
@@ -11427,20 +11427,6 @@
       "category": "funny",
       "feed_url": "http://feeds.feedburner.com/icanhascheezburger",
       "feed_icon": "https://i.chzbgr.com/s/unversioned/images/logos/IcanHas_logo_ol.png"
-    },
-    {
-      "id": "https://thedailywtf.com/articles/plenty-of-ids",
-      "title": "CodeSOD: Plenty of IDs",
-      "published": "2026-11-10T06:30:00+00:00",
-      "author": "Remy Porter",
-      "description": "Venkat joined a new team in the middle of a big refactoring effort. The code was quite a mess, glued together by long Python scripts with main functions longer than a Tolstoy novel. It was this effort to clean up the code into neat modules that highlighted some logical issues with their implementation. def generate_random_number (): \"\"\" Generate a 5 digit random number. \"\"\" return \"\" .join( map ( str , random.sample( range ( 0 , 10 ), 5 ))) The script this function comes from is a launcher scri…",
-      "link": "https://thedailywtf.com/articles/plenty-of-ids",
-      "image": "https://s3.amazonaws.com/remy.jetpackshark.com/remy-thumb.jpg",
-      "feed_name": "The Daily WTF",
-      "feed_title": "The Daily WTF",
-      "category": "funny",
-      "feed_url": "http://syndication.thedailywtf.com/TheDailyWtf",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thedailywtf.com&sz=64"
     }
   ]
 }

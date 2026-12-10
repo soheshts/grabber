@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-10T06:03:46.800692+00:00",
+  "updated": "2026-12-10T06:34:16.028724+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1433546",
+      "title": "Cheap LED Clock Fixed by New ESP32 Brain",
+      "published": "2026-12-10T06:00:48+00:00",
+      "author": "Donald Papp",
+      "description": "[Adrian] got his hands on a multi-color LED clock that not only looked good but was cheap. Unfortunately, looks and low cost is about all it had going for it. …read more",
+      "link": "https://hackaday.com/2026/12/09/cheap-led-clock-fixed-by-new-esp32-brain/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/Lets-make-this-cheap-Wi-Fi-clock-awesome-11-59-screenshot-banner.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1433498",
       "title": "The Trials and Tribulations of Designing an ASIC in a Short Time",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/i-bought-vr-headset-for-productivity-not-games/",
-      "title": "I bought a VR headset for productivity, not games",
-      "published": "2026-11-26T14:30:16+00:00",
-      "author": "Bertel King",
-      "description": "I'm looking to make this my next PC",
-      "link": "https://www.howtogeek.com/i-bought-vr-headset-for-productivity-not-games/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2025/12/samsung-galaxy-xr-headset-next-to-a-bluetooth-keyboard-and-mouse.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
