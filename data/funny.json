@@ -1,9 +1,23 @@
 {
   "category": "funny",
-  "updated": "2026-12-10T11:33:32.207769+00:00",
+  "updated": "2026-12-10T12:04:36.482473+00:00",
   "count": 815,
   "summary": null,
   "items": [
+    {
+      "id": "https://thedailywtf.com/articles/constant-static",
+      "title": "CodeSOD: Constant Static",
+      "published": "2026-12-10T06:30:00+00:00",
+      "author": "Remy Porter",
+      "description": "Bryan sends us a bit of code that doesn't look too bad. public static int ID = 0 ; public static int SOME_OTHER_FIELD = 0 ; //... This is C#. Without more context, I have some questions about why a field like ID would be static inside of a class definition, but that doesn't look like a WTF to me. There's a bunch of similar static fields in this block. Where's the WTF to this? public class C { # region Constants.. public static int ID = 0 ; public static int SOME_OTHER_FIELD = 0 ; //... # endreg…",
+      "link": "https://thedailywtf.com/articles/constant-static",
+      "image": "https://thedailywtf.com/images/inedo/proget-icon.png",
+      "feed_name": "The Daily WTF",
+      "feed_title": "The Daily WTF",
+      "category": "funny",
+      "feed_url": "http://syndication.thedailywtf.com/TheDailyWtf",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thedailywtf.com&sz=64"
+    },
     {
       "id": "https://cheezburger.com/47629829/sports-fans-debate-which-sports-will-decline-in-popularity-in-the-next-25-years",
       "title": "Sports Fans Debate Which Sports Will Decline in Popularity in the Next 25 Years",
@@ -11399,20 +11413,6 @@
       "category": "funny",
       "feed_url": "http://feeds.feedburner.com/failblog",
       "feed_icon": "https://i.chzbgr.com/s/unversioned/images/logos/FailBlog_ol.png"
-    },
-    {
-      "id": "https://cheezburger.com/47346949/21-kittens-melting-hearts-with-the-power-of-a-thousand-adorable-tiny-stares",
-      "title": "21 Kittens Melting Hearts With the Power of a Thousand Adorable Tiny Stares",
-      "published": "2026-11-10T12:00:00+00:00",
-      "author": "Celeste Mello",
-      "description": "They say a picture is worth a thousand words, but what about one look? Sometimes, all it takes is one look. You know that look your friend gives you when something happens and you both know exactly what the other is thinking? There's no need for words to express what you're feeling. And if there's one group of tiny creatures that seems to have mastered the art of eye contact, it's kittens . Have you ever made eye contact with a kitten? The cuteness overload you feel is immediate. Those enormous…",
-      "link": "https://cheezburger.com/47346949/21-kittens-melting-hearts-with-the-power-of-a-thousand-adorable-tiny-stares",
-      "image": "https://i.chzbgr.com/thumb-large/47346949/hEAC5D0E4/21-kittens-melting-hearts-with-the-power-of-a-thousand-adorable-tiny-stares",
-      "feed_name": "I Can Has Cheezburger?",
-      "feed_title": "I Can Has Cheezburger?",
-      "category": "funny",
-      "feed_url": "http://feeds.feedburner.com/icanhascheezburger",
-      "feed_icon": "https://i.chzbgr.com/s/unversioned/images/logos/IcanHas_logo_ol.png"
     }
   ]
 }
