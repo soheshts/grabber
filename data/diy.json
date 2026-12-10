@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-10T06:34:16.028724+00:00",
+  "updated": "2026-12-10T07:03:54.012267+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/audited-every-flatpak-on-linux-desktop-with-flatseal-what-each-app-touch/",
+      "title": "I audited every Flatpak on my Linux desktop with Flatseal: here's what each app can actually touch",
+      "published": "2026-12-10T07:00:15+00:00",
+      "author": "David J. Buck",
+      "description": "A hands-on Flatseal audit reveals subtle permission quirks and unexpected app limits across a typical Mint setup.",
+      "link": "https://www.howtogeek.com/audited-every-flatpak-on-linux-desktop-with-flatseal-what-each-app-touch/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/flatseal-fi.png",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1433546",
       "title": "Cheap LED Clock Fixed by New ESP32 Brain",
@@ -13984,20 +13998,6 @@
       "description": "It's time to sweep 5.1 aside for PowerShell 7.",
       "link": "https://www.makeuseof.com/microsoft-is-replacing-windows-powershell-after-years-of-neglect/",
       "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/09/windows-powershell-terminal-displaying-command-history.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/6-book-movie-died-after-first-film-golden-compass-eragon-dark-tower/",
-      "title": "6 book-to-movie crossovers that died after the first film",
-      "published": "2026-11-26T14:30:17+00:00",
-      "author": "Dan Selcke",
-      "description": "Several of these books are about to adapted for the screen again, because one failure wasn't enough.",
-      "link": "https://www.makeuseof.com/6-book-movie-died-after-first-film-golden-compass-eragon-dark-tower/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2026/11/eragon.jpg",
       "feed_name": "MUO - Feed",
       "feed_title": "MakeUseOf",
       "category": "DIY",
