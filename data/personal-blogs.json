@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-10T12:04:36.482473+00:00",
-  "count": 434,
+  "updated": "2026-12-10T12:34:23.628610+00:00",
+  "count": 435,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.impressivewebs.com/?p=17761",
+      "title": "Free APIs for Developers: Add Geolocation, Weather, and Stock Data With One API Key",
+      "published": "2026-12-10T11:00:00+00:00",
+      "author": "Louis Lazaris",
+      "description": "[Sponsored] Developers who build front-end apps or JavaScript UIs know the challenges present when dealing with external data. There might be overhead with OAuth tokens or maybe the data returned isn't what you want (e.g. XML instead of JSON). Maybe you've even tried scraping HTML pages, which comes with its own headaches. Finding reliable free APIs for developers that overcome these problems can save you a lot of time. Enter APILayer , a service that brings together 40+ production-ready REST/J…",
+      "link": "https://www.impressivewebs.com/free-apis-for-developers/",
+      "image": "https://s3.amazonaws.com/impressivewebs/2026-12/apilayer.png",
+      "feed_name": "Impressive Webs",
+      "feed_title": "Impressive Webs",
+      "category": "personal blogs",
+      "feed_url": "http://feeds2.feedburner.com/ImpressiveWebs",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.impressivewebs.com&sz=64"
+    },
     {
       "id": "https://chriscoyier.net/?p=30021",
       "title": "I Think I Want Closing Any Main Application Window To Be A Meaningless Action",
