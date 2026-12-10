@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-10T07:34:19.055035+00:00",
-  "count": 433,
+  "updated": "2026-12-10T08:03:45.895530+00:00",
+  "count": 434,
   "summary": null,
   "items": [
     {
@@ -367,6 +367,20 @@
       "category": "personal blogs",
       "feed_url": "https://codeblog.trovster.com/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.trovster.com&sz=64"
+    },
+    {
+      "id": "https://smus.com/idea-machine",
+      "title": "Idea Machine: an antidote to LLM fixation",
+      "published": "2026-12-08T09:00:00+00:00",
+      "author": "Boris Smus",
+      "description": "Ask almost any LLM to pick a random number between one and ten, and it'll pick seven. Ask a person the same question and expect a far greater variety of answers: seven is still the top choice, but only about a third will pick it. The models have learned the favorite but lost the spread. When we design something, our first ideas tend to stick. Designers call this fixation, and it has been studied since at least 1991 . An LLM could be a cure for this problem, but LLMs \"exhibit fixation just as hu…",
+      "link": "https://smus.com/idea-machine",
+      "image": "https://smus.com/favorite-families.svg",
+      "feed_name": "Boris Smus",
+      "feed_title": "Boris Smus",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/smuscom",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=smus.com&sz=64"
     },
     {
       "id": "https://hamatti.org/posts/tinkering-with-hardware-electronics-at-hardware-tinker-night/",
