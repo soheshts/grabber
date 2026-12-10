@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-10T22:03:47.667725+00:00",
+  "updated": "2026-12-10T22:33:22.950440+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/microsoft-rushes-out-an-emergency-iis-patch-for-a-zero-day-under-active-attack/",
+      "title": "Microsoft rushes out an emergency IIS patch for a zero-day under active attack",
+      "published": "2026-12-10T22:09:15+00:00",
+      "author": "Jefferson Mangubat",
+      "description": "Microsoft confirms active exploitation of critical IIS vulnerability CVE-2026-105519.",
+      "link": "https://www.howtogeek.com/microsoft-rushes-out-an-emergency-iis-patch-for-a-zero-day-under-active-attack/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/09/windows-11-logo-with-a-key-and-icons-of-password-security-and-facial-recognition-around-it.avif",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/free-tv-channels-compared/",
       "title": "I compared free channels on Samsung, Roku, Google TV, and Fire TV, and found a clear winner",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1430482",
-      "title": "Classic Pokemon Goes Widescreen",
-      "published": "2026-11-27T12:00:12+00:00",
-      "author": "Zoe Skyforest",
-      "description": "There are a great many handheld gaming platforms on the market these days, many of which are specifically designed for emulating old console games. They can be a great way …read more",
-      "link": "https://hackaday.com/2026/11/27/classic-pokemon-goes-widescreen/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/firered-field.webp",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }

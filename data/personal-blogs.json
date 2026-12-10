@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-10T22:03:47.667725+00:00",
-  "count": 435,
+  "updated": "2026-12-10T22:33:22.950440+00:00",
+  "count": 436,
   "summary": null,
   "items": [
     {
@@ -143,6 +143,20 @@
       "category": "personal blogs",
       "feed_url": "https://www.amitmerchant.com/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.amitmerchant.com&sz=64"
+    },
+    {
+      "id": "https://www.benjystanton.co.uk/blog/benjify-wrapped-2026/",
+      "title": "Benjify Wrapped 2026",
+      "published": "2026-12-10T00:00:00+00:00",
+      "author": "Benjy Stanton (benjystanton@gmail.com)",
+      "description": "A round up of gigs I've been to in 2026. 15 gigs or festivals 13 gigs 2 festivals 11 in Swansea, 2 in Cardiff, 1 in Port Talbot, 1 in Bristol 15 standing 0 seated 38 acts 5 Welsh language acts 🏴󠁧󠁢󠁷󠁬󠁳󠁿 1 Irish language act 0 cover bands 12 indoor 3 outdoor Gig of the year The Flaming Lips My year in gigs In date order, January to December. Hotel Et Al Geese , Westside Cowboy In It Together festival : Madness , Rudimental , Feeder , Maxïmo Park , Zac and The New Men , Craig Charles Subhumans , Ba…",
+      "link": "https://www.benjystanton.co.uk/blog/benjify-wrapped-2026/",
+      "image": "https://www.benjystanton.co.uk/images/flaming-lips-og.jpeg",
+      "feed_name": "Benjy Stanton",
+      "feed_title": "Benjy Stanton",
+      "category": "personal blogs",
+      "feed_url": "https://www.benjystanton.co.uk/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.benjystanton.co.uk&sz=64"
     },
     {
       "id": "https://chriscoyier.net/?p=30021",
@@ -1647,7 +1661,7 @@
       "title": "Open Source May Be More Important Than Ever",
       "published": "2026-12-01T15:28:58+00:00",
       "author": "Dion Almaer",
-      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR Abstractions (still) beat from-scratch AI: Clean primitives, tests, and open licenses keep AI sharp and let you morph tools mid-flow instead of waiting on annual releases. Daily loops and “diaries” scale signal: Checking out frameworks locally (like @expo’s Exact), […]",
+      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR I’m addicted to morphing my software to fit my needs now—not next sprint or Q3. Reshaping a tool mid-flow feels like hyper speed; hitting a locked wall I can’t bend makes me genuinely sad. The best workflows strip out […]",
       "link": "https://blog.almaer.com/open-source-may-be-more-important-than-ever/",
       "image": null,
       "feed_name": "Dion Almaer",
