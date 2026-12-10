@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-10T13:33:31.570699+00:00",
-  "count": 435,
+  "updated": "2026-12-10T14:04:20.682310+00:00",
+  "count": 437,
   "summary": null,
   "items": [
+    {
+      "id": "https://jeffbridgforth.com/?p=12462",
+      "title": "Jury Duty",
+      "published": "2026-12-10T14:00:00+00:00",
+      "author": "Jeff Bridgforth",
+      "description": "I served on my first jury earlier this year. One of the unexpected things about the experience were the new \"friends\" I made in the process. The post Jury Duty appeared first on Jeff Bridgforth .",
+      "link": "https://jeffbridgforth.com/jury-duty/",
+      "image": "https://jeffbridgforth.com/wp-content/uploads/juror-64-edited-1.jpg",
+      "feed_name": "Jeff Bridgforth",
+      "feed_title": "Jeff Bridgforth",
+      "category": "personal blogs",
+      "feed_url": "http://jeffbridgforth.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=jeffbridgforth.com&sz=64"
+    },
     {
       "id": "https://shkspr.mobi/blog/?p=70416",
       "title": "uvx livereload is the easiest server for testing static HTML pages",
@@ -31,6 +45,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds2.feedburner.com/ImpressiveWebs",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.impressivewebs.com&sz=64"
+    },
+    {
+      "id": "https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead",
+      "title": "The Problem With Assuming a Timed-Out Process Is Dead",
+      "published": "2026-12-10T00:00:00+00:00",
+      "author": "Amit Merchant",
+      "description": "When working with child processes in Node.js, it’s quite common to put a timeout on a process. After all, you don’t want a process running indefinitely and consuming resources.",
+      "link": "https://www.amitmerchant.com/the-problem-with-assuming-a-timedout-process-is-dead/",
+      "image": "https://www.amitmerchant.com/cdn/the-problem-with-assuming-a-timedout-process-is-dead.png",
+      "feed_name": "Amit Merchant",
+      "feed_title": "Amit Merchant",
+      "category": "personal blogs",
+      "feed_url": "https://www.amitmerchant.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.amitmerchant.com&sz=64"
     },
     {
       "id": "https://chriscoyier.net/?p=30021",
@@ -1549,7 +1577,7 @@
       "title": "Open Source May Be More Important Than Ever",
       "published": "2026-12-01T15:28:58+00:00",
       "author": "Dion Almaer",
-      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR Abstractions (still) beat from-scratch AI: Clean primitives, tests, and open licenses keep AI sharp and let you morph tools mid-flow instead of waiting on annual releases. Daily loops and “diaries” scale signal: Checking out frameworks locally (like @expo’s Exact), […]",
+      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR I’m addicted to morphing my software to fit my needs now—not next sprint or Q3. Reshaping a tool mid-flow feels like hyper speed; hitting a locked wall I can’t bend makes me genuinely sad. The best workflows strip out […]",
       "link": "https://blog.almaer.com/open-source-may-be-more-important-than-ever/",
       "image": null,
       "feed_name": "Dion Almaer",
