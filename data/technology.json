@@ -1,6 +1,6 @@
 {
   "category": "technology",
-  "updated": "2026-12-10T23:03:51.796684+00:00",
+  "updated": "2026-12-10T23:33:57.463400+00:00",
   "count": 1000,
   "summary": null,
   "items": [
@@ -31,6 +31,20 @@
       "category": "technology",
       "feed_url": "https://www.blog.google/rss/",
       "feed_icon": "https://blog.google/static/blogv2/images/google.png"
+    },
+    {
+      "id": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
+      "title": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
+      "published": "2026-12-10T22:50:58+00:00",
+      "author": "Karissa Bell",
+      "description": "The company says it doesn't allow \"general purpose AI assistants\" like Instinct to use its platform.",
+      "link": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
+      "image": "https://www.engadget.com/img/gallery/meta-is-banning-a-muse-rival-from-whatsapp-in-the-us-and-most-other-countries-founder-says/l-intro-1796942938.jpg",
+      "feed_name": "Engadget",
+      "feed_title": "Engadget - Technology News & Expert Reviews",
+      "category": "technology",
+      "feed_url": "https://www.engadget.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
     },
     {
       "id": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
@@ -118,10 +132,10 @@
     },
     {
       "id": "https://www.theverge.com/?p=1053926",
-      "title": "The PlayStation 5 is back in stock, likely for a very limited time",
+      "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
       "published": "2026-12-10T21:57:50+00:00",
       "author": "Cameron Faulkner",
-      "description": "Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases, or the continued hype surrounding Grand Theft Auto VI, a game that delivered beyond players’ wildest expectations. Well, today there’s good news as a PS5 restock just went […]",
+      "description": "Editor’s note, December 10th: Both Sony and Amazon appear to have sold out of the PlayStation 5 Digital Edition, at least for the time being. Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases, or the continued […]",
       "link": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25072864/110923_new_Playstation_5_Slim_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0,0,100,100",
       "feed_name": "The Verge -  All Posts",
@@ -13989,20 +14003,6 @@
       "category": "technology",
       "feed_url": "http://feeds.mashable.com/Mashable",
       "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-    },
-    {
-      "id": "https://linux.slashdot.org/story/26/12/06/0158217/the-last-supported-kernels-of-the-linux-5x-series-have-reached-end-of-life?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "title": "The Last Supported Kernels of the Linux 5.x Series Have Reached End of Life",
-      "published": "2026-12-06T05:34:00+00:00",
-      "author": "EditorDavid",
-      "description": "\"It was a good run for these,\" Greg Kroah-Hartman wrote this week on the Linux kernel mailing list, \"but people should now move on to a 'modern' release.\" Slashdot reader prisoninmate shares this article about the last Linux 5.x kernels reaching EOL — Linux kernel 5.10 and 5.15 — and looks back on their original release: The Linux 5.10 LTS kernel branch was released six years ago with support for the ARMv8.5 memory tagging extension, the SM2 digital-signature algorithm, the ISO 15765-2:2016 CAN…",
-      "link": "https://linux.slashdot.org/story/26/12/06/0158217/the-last-supported-kernels-of-the-linux-5x-series-have-reached-end-of-life?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-      "feed_name": "Slashdot",
-      "feed_title": "Slashdot",
-      "category": "technology",
-      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
     }
   ]
 }

@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-10T23:03:51.796684+00:00",
+  "updated": "2026-12-10T23:33:57.463400+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/new-board-and-card-games-im-buying-for-the-holidays/",
+      "title": "4 new board and card games I'm buying for the holidays",
+      "published": "2026-12-10T23:30:15+00:00",
+      "author": "Adam Davidson",
+      "description": "Sleigh the competition.",
+      "link": "https://www.howtogeek.com/new-board-and-card-games-im-buying-for-the-holidays/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/wingspan-pocket-game-box-showing-two-orioles-feeding-chicks-in-a-hanging-nest.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/netflix-shows-watch-this-weekend-december-11/",
       "title": "3 best Netflix shows to watch this weekend (December 11-13)",
@@ -622,7 +636,7 @@
     },
     {
       "id": "https://hackaday.com/?p=1432920",
-      "title": "Grounded by a router: One Friday afternoon change stopped American aviation",
+      "title": "Grounded by a Router: One Friday Afternoon Change Stopped American Aviation",
       "published": "2026-12-10T15:00:10+00:00",
       "author": "Mike Kershaw",
       "description": "At about 3:30 in the afternoon Eastern time on Friday, November 13, the network that ties together American air traffic control started to come apart. Radar feeds and communications channels …read more",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/your-pi-hole-might-be-ignoring-all-the-ipv6-devices-on-your-network-do-a-quick-sanity-check-now/",
-      "title": "Your Pi-hole might be ignoring all the IPv6 devices on your network, so do a quick sanity check now",
-      "published": "2026-11-27T12:30:15+00:00",
-      "author": "Monica J. White",
-      "description": "Your Pi-hole isn't blocking everything? Check this IPv6 setting first",
-      "link": "https://www.howtogeek.com/your-pi-hole-might-be-ignoring-all-the-ipv6-devices-on-your-network-do-a-quick-sanity-check-now/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/esp32-pihole-breadboard.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
