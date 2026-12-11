@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-11T13:33:42.932731+00:00",
-  "count": 431,
+  "updated": "2026-12-11T14:03:52.160784+00:00",
+  "count": 430,
   "summary": null,
   "items": [
+    {
+      "id": "https://clagnut.com/blog/2449/",
+      "title": "Glyphfinder web app",
+      "published": "2026-12-11T21:45:39+00:00",
+      "author": "rich@clagnut.com (Richard Rutter)",
+      "description": "Glyphfinder is one of my favourite little apps. It runs in the macOS menu bar and provides a quick way to find and select Unicode characters. I’m often reaching for proper quotes or an en-dash because I’m rubbish at remembering keyboard shortcuts. Through its tagging system, Glyphfinder also lets you search for characters using descriptive keywords like ‘dot’ or by colour. Typing an emoticon will also work :-). I bought a copy of Glyphfinder about five years ago, but its makers Überdosis stoppe…",
+      "link": "https://clagnut.com/blog/2449/",
+      "image": "https://clagnut.com/images/2449/glyphfinder-webapp-screenshot.png",
+      "feed_name": "Clagnut",
+      "feed_title": "Clagnut",
+      "category": "personal blogs",
+      "feed_url": "http://clagnut.com/feeds/fullposts.xml",
+      "feed_icon": "https://clagnut.com/images/clagnut_rss.png"
+    },
     {
       "id": "https://shkspr.mobi/blog/?p=78178",
       "title": "Simple Self-Sovereign OpenBadges (V3)",
@@ -5295,34 +5309,6 @@
       "category": "personal blogs",
       "feed_url": "https://gomakethings.com/feed/index.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=gomakethings.com&sz=64"
-    },
-    {
-      "id": "https://www.lukew.com/ff/entry.asp?2171",
-      "title": "Ask LukeW: in Your AI Tools",
-      "published": "2026-11-11T14:00:00+00:00",
-      "author": "Luke Wroblewski",
-      "description": "To date, the Ask LukeW feature on my website has answered more than 17,000 people's questions about digital product design. Each of them, though, had to make their way to my site for that to happen. Going forward, they won't have to. More than a billion people each month use AI through tools like ChatGPT, Claude, Cursor, and more. An ever increasing number connect these tools to their email, calendar, and apps. Now Ask LukeW's product design advice is available in those places too, through both…",
-      "link": "https://www.lukew.com/ff/2171/ask-lukew-in-your-ai-tools",
-      "image": "http://static.lukew.com/asklukew_ranking_mcp.png",
-      "feed_name": "LukeW | Digital Product Design + Strategy",
-      "feed_title": "LukeW | Digital Product Design + Strategy",
-      "category": "personal blogs",
-      "feed_url": "http://feeds.feedburner.com/FunctioningForm",
-      "feed_icon": "https://static.lukew.com/lukew_space.png"
-    },
-    {
-      "id": "https://htmlcssjavascript.com/?p=11525",
-      "title": "The Fork-and-Edit Sin: Why I Took on Deliberate Tech Debt (And Paid It Off with Tokens)",
-      "published": "2026-11-11T13:45:05+00:00",
-      "author": "Rob Larsen",
-      "description": "Every seasoned software engineer has an internal alarm that rings the second they duplicate code. We’ve had the rules beaten into us for decades: Don’t Repeat Yourself (DRY). Abstract early. Build configurable components. How about- never fork a whole repo just to swap out data 😂 Last week, I ignored every single one of those […]",
-      "link": "https://htmlcssjavascript.com/web/the-fork-and-edit-sin-why-i-took-on-deliberate-tech-debt-and-paid-it-off-with-tokens/",
-      "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f602.png",
-      "feed_name": "HTML + CSS + JavaScript",
-      "feed_title": "HTML + CSS + JavaScript",
-      "category": "personal blogs",
-      "feed_url": "http://feeds.feedburner.com/HtmlCssJavascript",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=htmlcssjavascript.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
