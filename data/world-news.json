@@ -1,9 +1,51 @@
 {
   "category": "World News",
-  "updated": "2026-12-11T01:04:12.355479+00:00",
+  "updated": "2026-12-11T01:33:30.804747+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+      "title": "Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote",
+      "published": "2026-12-11T01:17:44+00:00",
+      "author": "The New York Times",
+      "description": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
+      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-promo530p/10israel-blog-promo530p-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "108568784",
+      "title": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
+      "published": "2026-12-11T01:16:12+00:00",
+      "author": null,
+      "description": "It certainly looks like Costco has gotten back to its winning ways.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108415077-1792082548621-gettyimages-2298322115-dsc0251_costco01_10022026.jpeg?v=1795017291&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+      "title": "Australia cyber-attacks live: PM to address nation on hacking crisis that has spread to government – latest news",
+      "published": "2026-12-11T01:12:43+00:00",
+      "author": "Achol Arok",
+      "description": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Welcome Welcome to Guardian Australia’s live coverage of the hacking crisis that first hit the nation on Tuesday. I’m Achol Arok and I’ll bring you all of today’s developments. Continue reading...",
+      "link": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
+    },
     {
       "id": "108568766",
       "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
@@ -17,20 +59,6 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
-      "title": "Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote",
-      "published": "2026-12-11T00:51:06+00:00",
-      "author": "The New York Times",
-      "description": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
-      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-promo530p/10israel-blog-promo530p-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/a-washington-woman-who-survived-childhood-leukemia-and-spent-years-supporting-a-land-trust-has-chosen-to-have-her-composted-remains-nourish-a-local-forest-where-each-persons-remains-can-support-about-20-trees/articleshow/136616418.cms",
@@ -68,6 +96,20 @@
       "description": "When Lee Woodruff discovered that her husband Bob had sustained grave injuries in a bombing in Iraq, their lives changed forever. As Bob fought through severe brain trauma with the help of healthcare professionals, they made a promise to support other veterans and their families. In 2006, they founded the Bob Woodruff Foundation, which has since provided vital resources to millions of veterans in need.",
       "link": "https://timesofindia.indiatimes.com/world/us/in-2006-he-survived-an-iraqi-blast-while-reporting-news-in-2026-he-is-running-an-organisation-that-has-helped-20-million-wounded-us-veterans-rebuild-their-lives-with-mental-and-financial-assistance/articleshow/136615590.cms",
       "image": "https://static.toiimg.com/photo/msid-136615899,imgsize-1192281.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/us-streamers/i-never-lost-a-race-ishowspeed-recalls-noah-lyles-defeat-that-changed-his-sprinting-ambitions/articleshow/136639413.cms",
+      "title": "IShowSpeed Targets Olympic 100m: Loss to Noah Lyles spurred serious training; still needs to qualify",
+      "published": "2026-12-11T00:29:52+00:00",
+      "author": "Global Sports Desk",
+      "description": "IShowSpeed is training with the aim of competing in the 100m at the 2028 Olympics and winning gold. He says he works out for two to three hours, around four times a week. Losing to Noah Lyles in a 2024 race pushed him to take sprinting seriously and improve his speed and running technique.",
+      "link": "https://timesofindia.indiatimes.com/world/us-streamers/i-never-lost-a-race-ishowspeed-recalls-noah-lyles-defeat-that-changed-his-sprinting-ambitions/articleshow/136639413.cms",
+      "image": "https://static.toiimg.com/photo/msid-136639420,imgsize-1252722.cms",
       "feed_name": "Times of India",
       "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
       "category": "World News",
@@ -149,7 +191,7 @@
       "title": "Australian attorney general’s department hit by cyber-attack as Woolworths remains offline",
       "published": "2026-12-10T23:56:09+00:00",
       "author": "Nick Visser",
-      "description": "‘All of these attacks are coming at the same time but they’re not necessarily coming from the same place,’ treasurer says of incidents spreading across Australia Get our breaking news email , free app or daily news podcast The Woolworths website remains offline as the company continues to investigate a major cyber-attack, while the federal government, which has now also been affected, says a surge in security breaches has added to a sense of “volatility and vulnerability”. Australia is reeling…",
+      "description": "Treasurer says attacks across Australia are coming ‘all at once’ but ‘not necessarily from the same place’ LIVE: Australia cyber-attacks –latest news and updates Get our breaking news email , free app or daily news podcast The Woolworths website remains offline as the company continues to investigate a major cyber-attack, while the federal government, which has now also been affected, says a surge in security breaches has added to a sense of “volatility and vulnerability”. Australia is reeling…",
       "link": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
       "image": null,
       "feed_name": "The Guardian",
@@ -13961,48 +14003,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/a-family-moving-to-florida-found-a-forgotten-chest-of-letters-dating-back-to-1960-that-had-sat-in-an-attic-for-over-20-years-and-with-a-neighbors-help-they-tracked-down-the-man-who-saved-them-and-lost-them/articleshow/136514149.cms",
-      "title": "Letters Returned After Two Decades: Florida man reunites with hundreds of letters; late brother’s letter revives memories",
-      "published": "2026-12-07T10:28:19+00:00",
-      "author": "TOI World Desk",
-      "description": "After twenty years apart, Craig Knutson has been reunited with hundreds of personal letters that chronicle his life journey. Found in a footlocker by Kim Maher during her move to St. Pete Beach, Florida, these vintage letters are more than just paper; they are a portal to his past. Excited to reconnect with long-lost friends and memories, Knutson cherishes this unexpected gift.",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-family-moving-to-florida-found-a-forgotten-chest-of-letters-dating-back-to-1960-that-had-sat-in-an-attic-for-over-20-years-and-with-a-neighbors-help-they-tracked-down-the-man-who-saved-them-and-lost-them/articleshow/136514149.cms",
-      "image": "https://static.toiimg.com/photo/msid-136514206,imgsize-964545.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/a-10-year-old-new-york-girl-noticed-that-some-classmates-lacked-basic-supplies-she-collected-and-returned-10000-bottles-and-cans-to-raise-500-and-used-the-money-to-make-care-kits-for-children-across-her-school-district/articleshow/136514057.cms",
-      "title": "Student Turns Recycling Into Care Kits: Emery Leo raises $500; 10,000 bottles collected",
-      "published": "2026-12-07T10:27:57+00:00",
-      "author": "TOI World Desk",
-      "description": "Emery Leo, a compassionate schoolgirl from Queensbury, New York, embarked on a heartwarming fundraising initiative aimed at assisting underprivileged children. By collecting 10,000 bottles and cans, she was able to generate $500, which went towards creating hygiene care kits. These kits, filled with essential supplies for boys and girls, were distributed in local schools.",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-10-year-old-new-york-girl-noticed-that-some-classmates-lacked-basic-supplies-she-collected-and-returned-10000-bottles-and-cans-to-raise-500-and-used-the-money-to-make-care-kits-for-children-across-her-school-district/articleshow/136514057.cms",
-      "image": "https://static.toiimg.com/photo/msid-136514119,imgsize-764252.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "108565430",
-      "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
-      "published": "2026-12-07T10:25:36+00:00",
-      "author": null,
-      "description": "Binance co-CEO Richard Teng told CNBC Monday that fears around quantum risks were based on \"unfounded rumors,\" and that Bitcoin is nearing its bottom.",
-      "link": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108220953-1762228196789-gettyimages-2206461417-DC_BLOCKCHAIN_SUMMIT.jpeg?v=1768932742&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     }
   ]
 }
