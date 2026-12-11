@@ -1,9 +1,23 @@
 {
   "category": "gaming",
-  "updated": "2026-12-11T23:04:18.936452+00:00",
+  "updated": "2026-12-11T23:33:13.536287+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://store.steampowered.com/news/298873/",
+      "title": "Team Fortress 2 Update Released",
+      "published": "2026-12-11T23:29:00+00:00",
+      "author": "Valve",
+      "description": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Security and stability improvements Updated the Celestial Aegis, Celestial Dial, and Celestial Gyre Unusual effects to fix position and jittering issues",
+      "link": "https://store.steampowered.com/news/298873/",
+      "image": "https://store.fastly.steamstatic.com/public/shared/images/responsive/steam_share_image.jpg",
+      "feed_name": "Steam RSS News Feed",
+      "feed_title": "Steam RSS News Feed",
+      "category": "gaming",
+      "feed_url": "https://store.steampowered.com/feeds/news.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.steampowered.com&sz=64"
+    },
     {
       "id": "https://www.polygon.com/free-games-right-now-steam-epic-ps-plus-dec-11-17/",
       "title": "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 11-17)",
@@ -13989,20 +14003,6 @@
       "category": "gaming",
       "feed_url": "https://www.polygon.com/rss/index.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.polygon.com&sz=64"
-    },
-    {
-      "id": "1984602",
-      "title": "Everything New In Fortnite Infinite (Chapter 8)",
-      "published": "2026-12-05T16:51:09+00:00",
-      "author": "Phil Owen",
-      "description": "It's not just Fortnite Chapter 8, Epic says, but a \"new era\" entirely for Fortnite's Battle Royale. We could spend the rest of the year arguing about whether that's really true or just overblown marketingspeak--Fortnite changes so much so regularly as it is--but the point is that there are some big changes in Fortnite Infinite. For example: you can shoot while sprinting now! That's not one of the bigger changes, of course. Fortnite Infinite has gimmicks coming out the wazoo. But, at the same ti…",
-      "link": "https://www.gamespot.com/articles/everything-new-in-fortnite-infinite-chapter-8/",
-      "image": "https://www.gamespot.com/wp-content/uploads/2026/11/fortnite-infinite.jpg?w=300",
-      "feed_name": "GameSpot - All Content",
-      "feed_title": "GameSpot - All Content",
-      "category": "gaming",
-      "feed_url": "https://www.gamespot.com/feeds/mashup/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.gamespot.com&sz=64"
     }
   ]
 }

@@ -1,9 +1,51 @@
 {
   "category": "technology",
-  "updated": "2026-12-11T23:04:18.936452+00:00",
+  "updated": "2026-12-11T23:33:13.536287+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.theverge.com/?p=1055315",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "published": "2026-12-11T23:13:05+00:00",
+      "author": "Stevie Bonifield",
+      "description": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "feed_name": "The Verge -  All Posts",
+      "feed_title": "The Verge",
+      "category": "technology",
+      "feed_url": "https://www.theverge.com/rss/index.xml",
+      "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
+    },
+    {
+      "id": "https://games.slashdot.org/story/26/12/11/2258242/discord-rolls-out-rust-based-client-with-lower-ram-and-cpu-usage?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "title": "Discord Rolls Out Rust-Based Client With Lower RAM and CPU Usage",
+      "published": "2026-12-11T23:00:00+00:00",
+      "author": "BeauHD",
+      "description": "Discord has begun rolling out Phoenix, a rebuilt desktop and mobile client written in Rust that promises lower RAM and CPU usage and faster startup times. An early build demonstrated by Discord's CTO used just 290 MB of RAM. VideoCardz.com reports: The company is offering early access to Nitro subscribers before making the new client available to all users as a free update. Project Phoenix replaces Electron on desktop and React Native on mobile. The desktop client uses the GPU-accelerated GPUI…",
+      "link": "https://games.slashdot.org/story/26/12/11/2258242/discord-rolls-out-rust-based-client-with-lower-ram-and-cpu-usage?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+      "feed_name": "Slashdot",
+      "feed_title": "Slashdot",
+      "category": "technology",
+      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
+    },
+    {
+      "id": "00LsmJavWojWujTZBw41vdS",
+      "title": "Cancel your AI subscriptions and get lifetime access to dozens of models for $70 with this Cyber Monday deal",
+      "published": "2026-12-11T23:00:00+00:00",
+      "author": null,
+      "description": "1min.AI gives you lifetime access to dozens of AI models for just $69.97",
+      "link": "https://mashable.com/tech/dec-11-1minai-advanced-business-plan-lifetime-subscription",
+      "image": "https://helios-i.mashable.com/imagery/articles/00LsmJavWojWujTZBw41vdS/hero-image.webp",
+      "feed_name": "Mashable",
+      "feed_title": "Mashable",
+      "category": "technology",
+      "feed_url": "http://feeds.mashable.com/Mashable",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+    },
     {
       "id": "5296548",
       "title": "Google Is Making Biometric Verification the Default for Buying Apps in the Play Store",
@@ -13961,48 +14003,6 @@
       "category": "technology",
       "feed_url": "https://www.cnet.com/rss/news/",
       "feed_icon": "https://www.cnet.com/wp-content/uploads/sites/2/cropped-favicon-480.png?w=32"
-    },
-    {
-      "id": "04L3p67aQ7j2kQcEDZjT80X",
-      "title": "Golden Globes nominations 2027: The Odyssey takes a commanding awards season lead",
-      "published": "2026-12-07T15:32:53+00:00",
-      "author": null,
-      "description": "\"The Odyssey\" leads this year's Golden Globe nominations with nine, with \"The Invite\" and \"La Bola Negra\" picking up seven each.",
-      "link": "https://mashable.com/entertainment/golden-globes-nominations-2027",
-      "image": "https://helios-i.mashable.com/imagery/articles/04L3p67aQ7j2kQcEDZjT80X/hero-image.png",
-      "feed_name": "Mashable",
-      "feed_title": "Mashable",
-      "category": "technology",
-      "feed_url": "http://feeds.mashable.com/Mashable",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-    },
-    {
-      "id": "05qcnBj32QkInQEmxlhzQtc",
-      "title": "The Apple AirPods 5 are on sale for $89 — an extra $10 off from last Friday",
-      "published": "2026-12-07T15:31:33+00:00",
-      "author": null,
-      "description": "The Apple AirPods 5 are on sale at Amazon for $89, down from the list price of $129. That's a 31% discount.",
-      "link": "https://mashable.com/tech/dec-7-apple-airpods-5-deal",
-      "image": "https://helios-i.mashable.com/imagery/articles/05qcnBj32QkInQEmxlhzQtc/hero-image.jpg",
-      "feed_name": "Mashable",
-      "feed_title": "Mashable",
-      "category": "technology",
-      "feed_url": "http://feeds.mashable.com/Mashable",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-    },
-    {
-      "id": "https://www.theverge.com/?p=1051213",
-      "title": "Apple and Sony’s latest noise-canceling earbuds have never been cheaper",
-      "published": "2026-12-07T15:20:46+00:00",
-      "author": "Cameron Faulkner",
-      "description": "If all you were hoping to save big on during Black Friday was a set of great wireless earbuds, there were some great deals. Apple’s AirPods Pro 3 were one of the stars of the event, selling at multiple retailers for $149 ($100 off), marking their biggest discount yet. While that deal had a weeklong […]",
-      "link": "https://www.theverge.com/gadgets/1051213/apple-airpods-pro-3-sony-wf1000xm6-pixelsnap-deal-sale",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/airpodssony.png?quality=90&strip=all&crop=0,0,100,100",
-      "feed_name": "The Verge -  All Posts",
-      "feed_title": "The Verge",
-      "category": "technology",
-      "feed_url": "https://www.theverge.com/rss/index.xml",
-      "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
     }
   ]
 }
