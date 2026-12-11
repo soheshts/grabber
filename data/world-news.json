@@ -1,9 +1,65 @@
 {
   "category": "World News",
-  "updated": "2026-12-11T13:03:50.400781+00:00",
+  "updated": "2026-12-11T13:33:42.932731+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "108568814",
+      "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+      "published": "2026-12-11T13:20:05+00:00",
+      "author": null,
+      "description": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
+      "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108550073-1794494540014-gettyimages-2304774536-0d6a6932_boazc2gm.jpeg?v=1794494567&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm782y0v445do#0",
+      "title": "Car bomb kills Ukrainian general in centre of Kyiv",
+      "published": "2026-12-11T13:16:33+00:00",
+      "author": null,
+      "description": "Sources tell the BBC that Brig Gen Serhi Sirchenko was killed and the bombing is being classed as a \"terrorist act\".",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41b4/live/59d8fbd0-f54f-11f1-a3b0-edb0cfb0b68a.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+      "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
+      "published": "2026-12-11T13:08:44+00:00",
+      "author": "Nick Visser and Josh Taylor",
+      "description": "Department store says customer data stolen as intelligence agency boss says ‘literally hundreds of criminal cyber actors involved’ LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email , free app or daily news podcast The prime minister, Anthony Albanese, says he knows people are concerned about this week’s cyber-attacks but the community should be reassured the nation had been “preparing for this” and Australia was not being singled out. Albanese held a press conf…",
+      "link": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+      "title": "Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital",
+      "published": "2026-12-11T13:05:37+00:00",
+      "author": "Carlotta Gall and Oleksandr Chubko",
+      "description": "The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.",
+      "link": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-ukraine-car-bomb-wbgp/11int-ukraine-car-bomb-wbgp-mediumSquareAt3X-v2.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "108568655",
       "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
@@ -115,20 +171,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm782y0v445do#0",
-      "title": "Car bomb kills Ukrainian general in centre of Kyiv",
-      "published": "2026-12-11T12:37:28+00:00",
-      "author": null,
-      "description": "Sources tell the BBC that Brig Gen Serhi Sirchenko was killed and the bombing is being classed as a \"terrorist act\".",
-      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41b4/live/59d8fbd0-f54f-11f1-a3b0-edb0cfb0b68a.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/ohio-widow-ethel-mae-mcfarland-turned-down-offers-of-up-to-763560-for-the-mineral-rights-under-her-century-old-family-farm-then-deeds-appeared-in-her-name-an-appeals-court-has-ruled-they-were-forged/articleshow/136610595.cms",
@@ -243,6 +285,20 @@
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
+      "id": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko#2",
+      "title": "'No siren, no warning': At scene of Kyiv car bomb attack",
+      "published": "2026-12-11T12:20:40+00:00",
+      "author": null,
+      "description": "BBC correspondent Dan Johnson was reporting on a car explosion in Kyiv when Ukrainian officials ordered everyone to take shelter.",
+      "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8795/live/37785870-f562-11f1-a11e-7d1d67700488.png",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
       "id": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
       "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
       "published": "2026-12-11T12:11:13+00:00",
@@ -250,20 +306,6 @@
       "description": "Some marine gastropods carefully choose what to affix to their shells, it turns out. What does that say about our own collecting instincts?",
       "link": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
       "image": null,
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
-      "title": "Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital",
-      "published": "2026-12-11T12:10:30+00:00",
-      "author": "Carlotta Gall and Oleksandr Chubko",
-      "description": "The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.",
-      "link": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
-      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-ukraine-car-bomb-wbgp/11int-ukraine-car-bomb-wbgp-mediumSquareAt3X-v2.jpg",
       "feed_name": "NYT",
       "feed_title": "NYT > World News",
       "category": "World News",
@@ -465,20 +507,6 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-      "title": "David Jones is latest hacking victim as government blames ‘AI in hands of criminal gangs’",
-      "published": "2026-12-11T10:47:02+00:00",
-      "author": "Nick Visser and Josh Taylor",
-      "description": "Department store says customer data stolen as intelligence agency boss says ‘literally hundreds of criminal cyber actors involved’ LIVE: Australia cyber-attacks – latest news and updates Get our breaking news email , free app or daily news podcast The prime minister, Anthony Albanese, says he knows people are concerned about this week’s cyber-attacks but the community should be reassured the nation had been “preparing for this” and Australia was not being singled out. Albanese held a press conf…",
-      "link": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/australia/two-australian-teenagers-swam-150-metres-from-the-beach-to-a-floating-platform-and-spotted-a-shark-circling-them-they-spent-two-hours-playing-games-and-telling-jokes-before-a-rescue-boat-brought-them-ashore/articleshow/136651920.cms",
@@ -1097,20 +1125,6 @@
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
-      "id": "108568814",
-      "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-      "published": "2026-12-11T07:26:54+00:00",
-      "author": null,
-      "description": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
-      "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108550073-1794494540014-gettyimages-2304774536-0d6a6932_boazc2gm.jpeg?v=1794494567&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
       "id": "https://timesofindia.indiatimes.com/world/uk/meet-james-ketchell-british-adventurer-who-cycled-flew-and-sailed-around-the-world-becoming-the-first-person-to-circumnavigate-the-globe-by-land-air-and-sea-after-surviving-a-life-changing-motorcycle-accident/articleshow/136646517.cms",
       "title": "Meet James Ketchell, the adventurer who conquered the globe by land, air and sea",
       "published": "2026-12-11T07:26:31+00:00",
@@ -1574,7 +1588,7 @@
     },
     {
       "id": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
-      "title": "Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.",
+      "title": "Eisenkot, Israel’s New Prime Minister, Faces Pressure to Change Course Quickly",
       "published": "2026-12-11T05:01:08+00:00",
       "author": "David M. Halbfinger",
       "description": "The new prime minister’s coalition could prove fragile as pressure builds to change policy toward Palestinians and repair the country’s image.",
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/auto/news/a-washington-dc-rowhouse-co-owned-by-elise-stefaniks-family-was-bought-for-just-over-1-2-million-in-2010-failed-to-sell-at-1-99-million-in-2025-then-fetched-2-9-million-off-market-in-june-2026-from-an-llc-with-undisclosed-owners/articleshow/136514215.cms",
-      "title": "Unusual Rowhouse Sale: Tax officials flag $2.9 million deal; buyer’s owners remain undisclosed",
-      "published": "2026-12-07T21:20:00+00:00",
-      "author": "TOI World Desk",
-      "description": "A property linked to Republican Elise Stefanik sold for $2.9 million after failing to sell at a lower price. The Washington Post investigated the transaction, revealing the buyer's identity remains unknown and challenging the sale's valuation. Initially listed for $2.195 million, the property was withdrawn from the market before the final sale. The transaction has raised questions due to its substantial price increase despite earlier unsuccessful listings.",
-      "link": "https://timesofindia.indiatimes.com/auto/news/a-washington-dc-rowhouse-co-owned-by-elise-stefaniks-family-was-bought-for-just-over-1-2-million-in-2010-failed-to-sell-at-1-99-million-in-2025-then-fetched-2-9-million-off-market-in-june-2026-from-an-llc-with-undisclosed-owners/articleshow/136514215.cms",
-      "image": "https://static.toiimg.com/photo/msid-136514240,imgsize-820128.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }
