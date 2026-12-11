@@ -1,9 +1,37 @@
 {
   "category": "technology",
-  "updated": "2026-12-11T11:04:00.135357+00:00",
+  "updated": "2026-12-11T11:33:15.276304+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "TheNextWeb=05b88848e4035ce083c47e56b75514fe",
+      "title": "Microsoft issues emergency patch for exploited IIS web server flaw",
+      "published": "2026-12-11T11:12:09+00:00",
+      "author": "Ana Maria Constantin",
+      "description": "Microsoft released an emergency security update on Thursday for a critical flaw in Internet Information Services (IIS), the web server built into Windows and Windows Server, after finding that attackers were already exploiting it. The flaw, tracked as CVE-2026-105519, lets an attacker with no account bypass an application’s access restrictions by sending it a specially […] This story continues at The Next Web",
+      "link": "https://thenextweb.com/news/microsoft-iis-emergency-patch-cve",
+      "image": "https://media.thenextweb.com/2026/10/microsoft-logo-experience-center-new-york.avif",
+      "feed_name": "The Next Web",
+      "feed_title": "The Next Web",
+      "category": "technology",
+      "feed_url": "https://thenextweb.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
+    },
+    {
+      "id": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+      "title": "The passport data of world leaders was exposed by flaws in border systems",
+      "published": "2026-12-11T11:00:59+00:00",
+      "author": "Lily Hay Newman, WIRED.com",
+      "description": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
+      "link": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-74618124-500x500.jpg",
+      "feed_name": "Ars Technica",
+      "feed_title": "Ars Technica",
+      "category": "technology",
+      "feed_url": "http://feeds.arstechnica.com/arstechnica/index",
+      "feed_icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png"
+    },
     {
       "id": "https://stratechery.com/?p=21636",
       "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
@@ -17,6 +45,20 @@
       "category": "technology",
       "feed_url": "http://stratechery.com/feed/",
       "feed_icon": "https://i0.wp.com/stratechery.com/wp-content/uploads/2018/03/cropped-android-chrome-512x512-1.png?fit=32%2C32&ssl=1"
+    },
+    {
+      "id": "https://tech.slashdot.org/story/26/12/10/2346241/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "title": "Cloudflare To Ditch Belgian DNS Service Rather Than Play Copyright Cop",
+      "published": "2026-12-11T11:00:00+00:00",
+      "author": "BeauHD",
+      "description": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, rather than comply with a court order requiring it to block domains associated with unauthorized sports streaming. The move will help it avoid potential fines of $107,600 (100,000 euros) per day while it appeals the ruling but could cause significant internet disruptions for Belgian users. The Register reports: The exit of Cloudflare's 1.1.1.1 public DNS resolver from Belgium means that users of the servic…",
+      "link": "https://tech.slashdot.org/story/26/12/10/2346241/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+      "feed_name": "Slashdot",
+      "feed_title": "Slashdot",
+      "category": "technology",
+      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
     },
     {
       "id": "TheNextWeb=ee73112ae3a9f6872216d4e4c3b15e3d",
@@ -13961,48 +14003,6 @@
       "category": "technology",
       "feed_url": "http://feeds.mashable.com/Mashable",
       "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-    },
-    {
-      "id": "https://www.engadget.com/2333653/how-to-use-one-handed-mode-smartphone/",
-      "title": "How to use one-handed mode on your smartphone",
-      "published": "2026-12-06T15:30:00+00:00",
-      "author": "Nimrod Aldea",
-      "description": "Learn how to use Reachability, the one-handed keyboard and other built-in settings to bring your screen closer to your thumb and make your phone easier to use.",
-      "link": "https://www.engadget.com/2333653/how-to-use-one-handed-mode-smartphone/",
-      "image": "https://www.engadget.com/img/gallery/how-to-use-one-handed-mode-on-your-smartphone/l-intro-1796227052.jpg",
-      "feed_name": "Engadget",
-      "feed_title": "Engadget - Technology News & Expert Reviews",
-      "category": "technology",
-      "feed_url": "https://www.engadget.com/rss.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
-    },
-    {
-      "id": "TheNextWeb=43d6c2806b317261b402da7425f83332",
-      "title": "Anthropic investor Jaan Tallinn tells the BBC AI training should pause",
-      "published": "2026-12-06T15:25:33+00:00",
-      "author": "Cristian Dina",
-      "description": "Jaan Tallinn, the Skype co-founder and an early investor in Anthropic, wants a halt on AI training. He told Laura Kuenssberg of the BBC that he expects “extinction in the next few years” if AI is not kept under human control. His warning closes a week in which Anthropic published its own data on how […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/tallinn-ai-training-moratorium-anthropic-pacing-nasdaq-100",
-      "image": "https://media.thenextweb.com/2026/12/anthropic-logo-phone-screen.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "https://slashdot.org/story/26/12/06/0722227/bitcoin-drops-26-for-the-week-was-warren-buffet-right?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "title": "Bitcoin Drops 26% For the Week. Was Warren Buffet Right?",
-      "published": "2026-12-06T15:24:00+00:00",
-      "author": "EditorDavid",
-      "description": "Bitcoin dropped over 26% in the last five days (as of midnight Saturday) — though for the previous 24 hours it's since risen over 8%. The swings left investors wonder what's going to happen next. \"Four bitcoin wallets that had been inactive since the network's first year each moved 50 BTC to newer, more secure address formats on Thursday,\" reports CoinDesk, \"just hours after a U.S. government warning reignited fears over quantum computing threats to older crypto wallets.\" Bloomberg adds that fr…",
-      "link": "https://slashdot.org/story/26/12/06/0722227/bitcoin-drops-26-for-the-week-was-warren-buffet-right?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-      "feed_name": "Slashdot",
-      "feed_title": "Slashdot",
-      "category": "technology",
-      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
     }
   ]
 }
