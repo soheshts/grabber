@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-11T17:33:41.617535+00:00",
+  "updated": "2026-12-11T18:04:01.937308+00:00",
   "count": 432,
   "summary": null,
   "items": [
@@ -73,6 +73,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://bradfrost.com/links/post/ben-callahan/",
+      "title": "Ben Callahan",
+      "published": "2026-12-11T00:00:00+00:00",
+      "author": "Brad Frost",
+      "description": "Wooo! My pal Ben Callahan 's book Design Systems Maturity is finally out! Insta-buy. After many years of friendship and conference shenanigans, I finally had the privilege to collaborate with Ben on a client project earlier this year and got to see him apply all of the smarts wrapped up in this book. I continue to learn a TON from him, and know that you you will too.",
+      "link": "https://bradfrost.com/links/post/ben-callahan/",
+      "image": "https://bradfrost.com/wp-content/uploads/2017/08/card-image.png",
+      "feed_name": "Brad Frost",
+      "feed_title": "Brad Frost",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/brad-frosts-blog",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=bradfrost.com&sz=64"
     },
     {
       "id": "https://meiert.com/blog/barbarism/",
@@ -5323,20 +5337,6 @@
       "category": "personal blogs",
       "feed_url": "http://www.bennadel.com/index.cfm?dax=blog.rss&lst_tag_id=14,16,3,5,9,6,7,13,18,20,10,15",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.bennadel.com&sz=64"
-    },
-    {
-      "id": "https://www.aaron-gustafson.com/notebook/build-faster-without-leaving-accessibility-behind/",
-      "title": "Build faster without leaving accessibility behind",
-      "published": "2026-11-11T17:46:47+00:00",
-      "author": "Aaron Gustafson",
-      "description": "When accessibility questions come up, not every team has someone who can help answer them. Without that resource, teams can miss how their decisions affect people with disabilities—and leave barriers in place until someone encounters them. AI-assisted development makes that gap more pressing. If the tools helping us build software don’t account for how people with disabilities use technology, they can repeat those mistakes across more interfaces, faster. We need to bring that understanding into…",
-      "link": "https://www.aaron-gustafson.com/notebook/build-faster-without-leaving-accessibility-behind/",
-      "image": "https://www.aaron-gustafson.com/i/share-cards/build-faster-without-leaving-accessibility-behind.jpg",
-      "feed_name": "Aaron Gustafson",
-      "feed_title": "Aaron Gustafson: Latest Posts",
-      "category": "personal blogs",
-      "feed_url": "https://www.aaron-gustafson.com/feeds/latest-posts.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.aaron-gustafson.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
