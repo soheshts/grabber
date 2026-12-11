@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-11T11:33:15.276304+00:00",
-  "count": 433,
+  "updated": "2026-12-11T12:04:32.357174+00:00",
+  "count": 432,
   "summary": null,
   "items": [
     {
@@ -1689,7 +1689,7 @@
       "title": "Open Source May Be More Important Than Ever",
       "published": "2026-12-01T15:28:58+00:00",
       "author": "Dion Almaer",
-      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR Abstractions (still) beat from-scratch AI: Clean primitives, tests, and open licenses keep AI sharp and let you morph tools mid-flow instead of waiting on annual releases. Daily loops and “diaries” scale signal: Checking out frameworks locally (like @expo’s Exact), […]",
+      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR I’m addicted to morphing my software to fit my needs now—not next sprint or Q3. Reshaping a tool mid-flow feels like hyper speed; hitting a locked wall I can’t bend makes me genuinely sad. The best workflows strip out […]",
       "link": "https://blog.almaer.com/open-source-may-be-more-important-than-ever/",
       "image": null,
       "feed_name": "Dion Almaer",
@@ -5337,20 +5337,6 @@
       "category": "personal blogs",
       "feed_url": "https://www.dan-davies.co.uk/feed",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.dan-davies.co.uk&sz=64"
-    },
-    {
-      "id": "https://csswizardry.com/2026/11/web-perf-wednesday-017-prebid-stops-redownloading-its-manifest/",
-      "title": "Web-Perf Wednesday 017 – Prebid Stops Re-downloading Its Manifest",
-      "published": "2026-11-11T12:00:00+00:00",
-      "author": null,
-      "description": "Prebid 11.48 makes its jsDelivr manifest cacheable, removing 67 KB of repeat downloads for sites that use the web bundler.",
-      "link": "https://csswizardry.com/2026/11/web-perf-wednesday-017-prebid-stops-redownloading-its-manifest/",
-      "image": null,
-      "feed_name": "CSS Wizardry",
-      "feed_title": "CSS Wizardry",
-      "category": "personal blogs",
-      "feed_url": "http://feeds.feedburner.com/csswizardry",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=csswizardry.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",

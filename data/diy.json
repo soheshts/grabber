@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-11T11:33:15.276304+00:00",
+  "updated": "2026-12-11T12:04:32.357174+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/windows-11-iso-recovery-repair/",
+      "title": "Your Windows 11 ISO can fix a broken PC, and you're probably deleting it",
+      "published": "2026-12-11T12:00:16+00:00",
+      "author": "Tashreef Shareef",
+      "description": "It can repair, reinstall and upgrade your PC without deleting apps.",
+      "link": "https://www.makeuseof.com/windows-11-iso-recovery-repair/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/windows-11-iso-file-explorer-ventoy-asus-vivobook.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/microsoft-excel-flash-fill-beats-formulas-for-quick-fixes/",
+      "title": "I use Excel every day, and Flash Fill still beats formulas for quick fixes",
+      "published": "2026-12-11T12:00:15+00:00",
+      "author": "Tony Phillips",
+      "description": "I love a clever Excel formula, but sometimes Ctrl+E is all the cleverness I need.",
+      "link": "https://www.howtogeek.com/microsoft-excel-flash-fill-beats-formulas-for-quick-fixes/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/excel-flash-fill-laptop-hero.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/fixed-wifi-change-time-and-date-ssl/",
       "title": "I had a seemingly impossible Wi-Fi problem and I fixed it with a setting I’d never suspect",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/6-open-source-android-apps-id-use-even-if-they-werent-free/",
-      "title": "6 open-source Android apps I’d use even if they weren’t free",
-      "published": "2026-11-27T14:30:16+00:00",
-      "author": "Faisal Rasool",
-      "description": "Some of these aren't even on the Play Store.",
-      "link": "https://www.howtogeek.com/6-open-source-android-apps-id-use-even-if-they-werent-free/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2025/10/person-s-hands-holding-an-android-phone-with-the-termux-app-open-and-a-linux-terminal-visible.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/linux-mint-27-beta-released/",
-      "title": "Linux Mint 27 beta is here, but there’s a catch for dual-boot users",
-      "published": "2026-11-27T14:18:19+00:00",
-      "author": "Jefferson Mangubat",
-      "description": "Laptop users get easier hibernation controls, although the beta isn't quite ready for everyday computing.",
-      "link": "https://www.howtogeek.com/linux-mint-27-beta-released/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2025/12/a-laptop-screen-featuring-linux-apps-listed-on-the-linux-mint-software-browser.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
