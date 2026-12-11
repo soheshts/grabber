@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-11T14:03:52.160784+00:00",
+  "updated": "2026-12-11T14:34:19.966038+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/windows-pc-reveal-who-on-home-network-devices-were-a-mystery-to-me/",
+      "title": "My Windows PC can reveal who's on my home network, and 3 devices were a mystery to me",
+      "published": "2026-12-11T14:30:16+00:00",
+      "author": "Gavin Phillips",
+      "description": "A quick PowerShell command will reveal all.",
+      "link": "https://www.makeuseof.com/windows-pc-reveal-who-on-home-network-devices-were-a-mystery-to-me/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/09/tp-link-deco-be65-wifi-7-router-on-table-with-laptop-front-view.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/stop-writing-nested-ifs-and-ifs-formulas-in-excel-use-switch-instead/",
+      "title": "Stop writing nested IFs and IFS formulas in Excel: Use SWITCH instead",
+      "published": "2026-12-11T14:30:15+00:00",
+      "author": "Tony Phillips",
+      "description": "Write cleaner Excel logic by eliminating repetitive and lengthy formulas.",
+      "link": "https://www.howtogeek.com/stop-writing-nested-ifs-and-ifs-formulas-in-excel-use-switch-instead/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/excel-let-formula-laptop.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/motorola-finally-has-a-samsung-rival-in-the-signature-27/",
       "title": "Motorola finally has a Samsung rival in the Signature 27, but it can’t stop there",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/usb-rea-generates-linux-drivers-windows-only-usb-gear/",
-      "title": "This open-source tool gives Windows-only USB accessories a second chance on Linux",
-      "published": "2026-11-27T15:38:16+00:00",
-      "author": "Jefferson Mangubat",
-      "description": "Stop wrestling with Wireshark: usb-rea builds Linux drivers for Windows-only USB gear automatically.",
-      "link": "https://www.howtogeek.com/usb-rea-generates-linux-drivers-windows-only-usb-gear/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2025/07/an-air-cpu-cooler-with-a-digital-display-surrounded-by-top-and-rear-exhaust-fans.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/closing-vents-raises-heating-bill/",
-      "title": "Why closing vents in unused rooms raises your heating bill, and what to do instead",
-      "published": "2026-11-27T15:30:17+00:00",
-      "author": "Jonathon Jachura",
-      "description": "My furnace had no idea I'd shut those registers, and the ductwork made me pay for it.",
-      "link": "https://www.makeuseof.com/closing-vents-raises-heating-bill/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2025/09/brown-floor-air-vent-on-wood-floor.jpeg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
