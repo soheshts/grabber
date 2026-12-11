@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-11T20:34:15.255614+00:00",
-  "count": 431,
+  "updated": "2026-12-11T21:04:13.993708+00:00",
+  "count": 432,
   "summary": null,
   "items": [
     {
@@ -87,6 +87,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/brad-frosts-blog",
       "feed_icon": "https://www.google.com/s2/favicons?domain=bradfrost.com&sz=64"
+    },
+    {
+      "id": "https://reverentgeek.com/building-an-ai-agent-for-my-website/",
+      "title": "Building an AI Agent for My Website with MongoDB, LangGraph.js, and Claude",
+      "published": "2026-12-11T00:00:00+00:00",
+      "author": "David Neal",
+      "description": "Between my website and GitHub, there are 158 pages and posts, 67 projects, and about 112,000 words. That's the length of a long novel, and nobody wants to read a novel to find the one thing they're looking for. If your site has years of posts behind it, your visitors have the same problem. So I built an AI agent that has read all of it. Click the sticker in the bottom-right corner of this page, ask a question, and you get a short answer with links to the pages it came from. It can also do thing…",
+      "link": "https://reverentgeek.com/building-an-ai-agent-for-my-website/",
+      "image": "https://reverentgeek.com/img/8I_xlFdm0V-438.gif",
+      "feed_name": "ReverentGeek",
+      "feed_title": "ReverentGeek",
+      "category": "personal blogs",
+      "feed_url": "https://reverentgeek.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=reverentgeek.com&sz=64"
     },
     {
       "id": "https://meiert.com/blog/barbarism/",

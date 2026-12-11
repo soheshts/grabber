@@ -1,9 +1,51 @@
 {
   "category": "World News",
-  "updated": "2026-12-11T20:34:15.255614+00:00",
+  "updated": "2026-12-11T21:04:13.993708+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
+      "title": "India’s Prime Minister Visits Canada and, Soon, the U.S.",
+      "published": "2026-12-11T20:48:57+00:00",
+      "author": "Jeremy W. Peters",
+      "description": "Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.",
+      "link": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-modi-canada-U.S.-vcmj/11int-modi-canada-U.S.-vcmj-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "108568989",
+      "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+      "published": "2026-12-11T20:37:45+00:00",
+      "author": null,
+      "description": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+      "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108569106-1796996300975-gettyimages-2293058492-aw1a6858_g6ropkab.jpeg?v=1796996337&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/us/a-new-hampshire-man-went-to-court-over-abuse-he-said-he-suffered-in-state-custody-in-the-1990s-and-won-a-38-million-jury-verdict-in-2024-he-must-now-prove-the-states-responsibility-all-over-again/articleshow/136617673.cms",
+      "title": "Man who won $38 million over alleged abuse at New Hampshire youth centre must fight case again",
+      "published": "2026-12-11T20:27:00+00:00",
+      "author": "TOI World Desk",
+      "description": "A New Hampshire man’s $38 million award over alleged abuse at a state-run youth detention centre has been overturned. The state Supreme Court ordered a fresh trial, ruling that the jury had received incorrect instructions on how to assess the state’s responsibility. The decision means the man must fight his case again, while the compensation remains unresolved.",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-new-hampshire-man-went-to-court-over-abuse-he-said-he-suffered-in-state-custody-in-the-1990s-and-won-a-38-million-jury-verdict-in-2024-he-must-now-prove-the-states-responsibility-all-over-again/articleshow/136617673.cms",
+      "image": "https://static.toiimg.com/photo/msid-136618275,imgsize-164222.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
     {
       "id": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
       "title": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
@@ -31,20 +73,6 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
-      "title": "India’s Prime Minister Visits Canada and, Soon, the U.S.",
-      "published": "2026-12-11T20:19:01+00:00",
-      "author": "Jeremy W. Peters",
-      "description": "Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.",
-      "link": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
-      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-modi-canada-U.S.-vcmj/11int-modi-canada-U.S.-vcmj-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.ndtv.com/world-news/trade-deal-in-focus-as-pm-modi-visits-canada-for-first-bilateral-in-11-years-12452226#publisher=newsstand",
@@ -1095,20 +1123,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "108568989",
-      "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-      "published": "2026-12-11T14:01:23+00:00",
-      "author": null,
-      "description": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
-      "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108569106-1796996300975-gettyimages-2293058492-aw1a6858_g6ropkab.jpeg?v=1796996337&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/georgia-okeeffe-and-ansel-adams-once-visited-this-princeton-mansion-nearly-100-years-later-the-historic-new-jersey-estate-with-six-bedrooms-a-wine-bar-and-a-swimming-pool-is-going-under-the-hammer/articleshow/136647493.cms",
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
-      "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
-      "published": "2026-12-08T05:00:51+00:00",
-      "author": "A reporter in southern Yemen and William Christou in Beirut",
-      "description": "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought them to the Shabwah governorate and told them to get out. They would have to walk the rest of the way. It took Daniel, 25, and his relatives a week to reach Aden after walking hundreds of miles, their only rest given by the occasional lorry d…",
-      "link": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     }
   ]
 }
