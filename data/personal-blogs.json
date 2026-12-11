@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-10T23:33:57.463400+00:00",
-  "count": 436,
+  "updated": "2026-12-11T00:03:59.084555+00:00",
+  "count": 435,
   "summary": null,
   "items": [
+    {
+      "id": "https://htmlcssjavascript.com/?p=11535",
+      "title": "The Dark Salesforce",
+      "published": "2026-12-10T22:57:25+00:00",
+      "author": "Rob Larsen",
+      "description": "How a 25-Year-Old Database Error Became Immortal For roughly twenty-five years, I’ve been getting emails intended for someone named James Grayson. Not a one-off. Not a campaign. Not a single company’s mistake. A continuous trickle for 25 years. Those emails have survived the dot-com crash and a wild matrix of CRM migrations, dozens of cloud […]",
+      "link": "https://htmlcssjavascript.com/web/the-dark-salesforce/",
+      "image": null,
+      "feed_name": "HTML + CSS + JavaScript",
+      "feed_title": "HTML + CSS + JavaScript",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/HtmlCssJavascript",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=htmlcssjavascript.com&sz=64"
+    },
     {
       "id": "https://www.bennadel.com/blog/4944-moving-config-values-from-json-file-to-coldfusion-application-mixin.htm",
       "title": "Moving Config Values From JSON File To ColdFusion Application Mixin",
@@ -5365,34 +5379,6 @@
       "category": "personal blogs",
       "feed_url": "https://ronaldsvilcins.com/atom.xml",
       "feed_icon": "https://ronaldsvilcins.com/favicon.png"
-    },
-    {
-      "id": "https://hamatti.org/posts/theres-a-blog-post-for-everything/",
-      "title": "There’s a blog post for everything",
-      "published": "2026-11-11T00:00:00+00:00",
-      "author": "Juha-Matti Santala (juhis@hamatti.org)",
-      "description": "Also, for those new to Juhis: It’s almost scary how this guy here has a blog post about whatever it is you’re thinking about, and a good one too! - Marijke Luttekes When I joined Djangonaut Space Discord a month ago and introduced myself, Marijke posted the above to my intro thread. It’s a high praise but also funny how it’s often true. In a way, it’s not that surprising though: when you write a lot of things over many years. This blog sits at 639 blog posts at the time of writing, not includin…",
-      "link": "https://hamatti.org/posts/theres-a-blog-post-for-everything/",
-      "image": "https://hamatti.org/assets/img/posts/theres-a-blog-post-for-everything/theres-a-blog-post-for-everything-cover.png.webp",
-      "feed_name": "Juha-Matti Santala - Community Builder. Dreamer. Adventurer.",
-      "feed_title": "Juha-Matti Santala - Community Builder. Dreamer. Adventurer.",
-      "category": "personal blogs",
-      "feed_url": "https://hamatti.org/feed/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hamatti.org&sz=64"
-    },
-    {
-      "id": "https://mattstromawn.com/writing/design-is-a-search-problem/",
-      "title": "Design is a search problem",
-      "published": "2026-11-11T00:00:00+00:00",
-      "author": "Matt Ström-Awn (matthew.h.strom@gmail.com)",
-      "description": "A decade ago, working at a design agency, I lived in fear of one sentence: “this looks nice, can we see a few other options?” I was not an ‘options’ guy. I fashioned myself as Paul Rand, telling Steve Jobs off when he asked for multiple options: “No. I will solve your problem for you and you will pay me. You don’t have to use the solution. If you want options, go talk to other people.” 1 But I didn’t have the guts to tell my clients off, so I dutifully designed a few other options. 2 Recently,…",
-      "link": "https://mattstromawn.com/writing/design-is-a-search-problem/",
-      "image": "https://mattstromawn.com/images/diagrams/search-cube.png",
-      "feed_name": "The personal website of Matthew Ström",
-      "feed_title": "The personal website of Matt Ström-Awn",
-      "category": "personal blogs",
-      "feed_url": "https://matthewstrom.com/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=mattstromawn.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
