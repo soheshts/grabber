@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-11T22:03:52.877378+00:00",
+  "updated": "2026-12-11T22:33:16.212978+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "news716209632",
+      "title": "There's a cat overpopulation crisis in America. Housing feral cats in barns could help",
+      "published": "2026-12-11T22:20:04+00:00",
+      "author": null,
+      "description": "Just over an hour outside New York City, visitors to a farm can see Larry, Moe and Curly, the resident pigs, along with donkeys Franklin and Regina and many chickens.",
+      "link": "https://phys.org/news/2026-12-cat-overpopulation-crisis-america-housing.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/environment-managing-c-6.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
     {
       "id": "news716217841",
       "title": "Next-generation ALMA Band 6 receiver achieves first light",
@@ -115,6 +129,20 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
+    {
+      "id": "https://www.scientificamerican.com/article/how-encryption-works-and-why-ai-has-cryptographers-worried/",
+      "title": "How encryption works, and why AI has cryptographers worried",
+      "published": "2026-12-11T20:43:00+00:00",
+      "author": null,
+      "description": "AI is getting better at solving the kinds of math problems we count on to keep our digital secrets safe. What does that mean for the future of cryptography?",
+      "link": "https://www.scientificamerican.com/article/how-encryption-works-and-why-ai-has-cryptographers-worried/",
+      "image": "https://static.scientificamerican.com/dam/asset/84f5a2a0-5f29-4931-bbfe-1a292dee1562/cryptography-cracking.jpg?m=1797019677.259&w=1200",
+      "feed_name": "Scientific American Content: Global",
+      "feed_title": "Scientific American Content: Global",
+      "category": "science",
+      "feed_url": "http://rss.sciam.com/ScientificAmerican-Global",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.scientificamerican.com&sz=64"
     },
     {
       "id": "news716207123",
@@ -13975,34 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "news715519972",
-      "title": "Measuring the nanoscale chemistry of airborne particles",
-      "published": "2026-12-04T00:00:01+00:00",
-      "author": null,
-      "description": "When Akua Asa-Awuku gazes into the sky, she is looking for more than signs of the day's weather. The professor of chemical and biomolecular engineering at the University of Maryland is searching for the universe of tiny solid particles and liquid droplets suspended in the air: aerosols.",
-      "link": "https://phys.org/news/2026-12-nanoscale-chemistry-airborne-particles.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/pinpointing-pollution-1.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.nature.com/articles/d41586-026-03915-1",
-      "title": "A rare runaway pulsar hurtles away from home",
-      "published": "2026-12-04T00:00:00+00:00",
-      "author": null,
-      "description": "Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03915-1 A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.",
-      "link": "https://www.nature.com/articles/d41586-026-03915-1",
-      "image": null,
-      "feed_name": "Nature",
-      "feed_title": "Nature",
-      "category": "science",
-      "feed_url": "https://www.nature.com/nature.rss",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=feeds.nature.com&sz=64"
     }
   ]
 }

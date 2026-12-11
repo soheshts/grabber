@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-11T22:03:52.877378+00:00",
-  "count": 432,
+  "updated": "2026-12-11T22:33:16.212978+00:00",
+  "count": 433,
   "summary": null,
   "items": [
     {
@@ -33,6 +33,20 @@
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.raymondcamden.com&sz=64"
     },
     {
+      "id": "https://blakewatson.com/journal/ranger-isnt-the-worst-dnd-class/",
+      "title": "Ranger isn’t the worst D&D class",
+      "published": "2026-12-11T16:11:00+00:00",
+      "author": "Blake Watson (blake@blakewatson.com)",
+      "description": "We might as well get one thing out of the way right at the beginning: there isn’t a worst class in D&D. Or, as many Redditors have said, the worst class is the one you don’t enjoy playing. Some people enjoy optimizing their character, mechanically, to the nth degree. In TTRPG world, this is called min-maxing . If you are one of those people, then I still think you should hear me out. But if you have a spreadsheet that says Ranger is worse, then I will leave you to enjoy the hobby as you see fit…",
+      "link": "https://blakewatson.com/journal/ranger-isnt-the-worst-dnd-class/",
+      "image": "https://blakewatson.com/assets/images/og-image.png",
+      "feed_name": "Personal Webpage of Blake Watson",
+      "feed_title": "Personal Webpage of Blake Watson",
+      "category": "personal blogs",
+      "feed_url": "https://blakewatson.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=blakewatson.com&sz=64"
+    },
+    {
       "id": "https://manuelmoreale.com/@/page/ghjigtsg1naowbcg",
       "title": "The website’s maintenance post",
       "published": "2026-12-11T15:40:00+00:00",
@@ -53,7 +67,7 @@
       "author": "Terence Eden",
       "description": "This blog post describes how to generate a cryptographically signed OpenBadges V3 document with the minimal number of external dependencies. Currently the badges are valid, but can't be imported into digital wallets like Credly. This is fairly stream-of-conscious and was written by a fallible human without help from an AI. Table of ContentsWhat's this all about?SignaturesEncoding the public…",
       "link": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/",
-      "image": "https://shkspr.mobi/blog/wp-content/uploads/2026/11/jwtbaked.png",
+      "image": "https://badges.viii.fi/jwtbaked.png",
       "feed_name": "Terence Eden’s Blog",
       "feed_title": "Terence Eden’s Blog",
       "category": "personal blogs",
@@ -1787,7 +1801,7 @@
       "title": "Open Source May Be More Important Than Ever",
       "published": "2026-12-01T15:28:58+00:00",
       "author": "Dion Almaer",
-      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR I’m addicted to morphing my software to fit my needs now—not next sprint or Q3. Reshaping a tool mid-flow feels like hyper speed; hitting a locked wall I can’t bend makes me genuinely sad. The best workflows strip out […]",
+      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR Abstractions (still) beat from-scratch AI: Clean primitives, tests, and open licenses keep AI sharp and let you morph tools mid-flow instead of waiting on annual releases. Daily loops and “diaries” scale signal: Checking out frameworks locally (like @expo’s Exact), […]",
       "link": "https://blog.almaer.com/open-source-may-be-more-important-than-ever/",
       "image": null,
       "feed_name": "Dion Almaer",
