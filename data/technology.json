@@ -1,9 +1,37 @@
 {
   "category": "technology",
-  "updated": "2026-12-11T10:33:52.952614+00:00",
+  "updated": "2026-12-11T11:04:00.135357+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://stratechery.com/?p=21636",
+      "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+      "published": "2026-12-11T11:00:00+00:00",
+      "author": "Ben Thompson",
+      "description": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+      "link": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
+      "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/10/CleanShot-2026-10-23-at-00.20.55%402x.png?resize=1580%2C820&ssl=1",
+      "feed_name": "Stratechery by Ben Thompson",
+      "feed_title": "Stratechery by Ben Thompson",
+      "category": "technology",
+      "feed_url": "http://stratechery.com/feed/",
+      "feed_icon": "https://i0.wp.com/stratechery.com/wp-content/uploads/2018/03/cropped-android-chrome-512x512-1.png?fit=32%2C32&ssl=1"
+    },
+    {
+      "id": "TheNextWeb=ee73112ae3a9f6872216d4e4c3b15e3d",
+      "title": "Volkswagen to design its own car chips at former Dresden factory",
+      "published": "2026-12-11T10:32:39+00:00",
+      "author": "Darius Popa",
+      "description": "Volkswagen will design its own system-on-chips at its former car plant in Dresden, at the centre of Germany’s Silicon Saxony cluster, the carmaker said on Friday, according to Reuters. A system-on-chip puts a vehicle’s main computing functions on a single piece of silicon. The chips will run assisted driving, infotainment, telematics and AI features in […] This story continues at The Next Web",
+      "link": "https://thenextweb.com/news/volkswagen-chips-dresden-transparent-factory",
+      "image": "https://media.thenextweb.com/2026/12/illuminated-vw-logo-sign-dark-facade.avif",
+      "feed_name": "The Next Web",
+      "feed_title": "The Next Web",
+      "category": "technology",
+      "feed_url": "https://thenextweb.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
+    },
     {
       "id": "TheNextWeb=8a477534c70cc5a94e4dbe1ff5421185",
       "title": "Rakuten Securities to pay ¥2,000 each to 2.7 million customers after breach",
@@ -13975,34 +14003,6 @@
       "category": "technology",
       "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
       "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
-    },
-    {
-      "id": "https://www.engadget.com/2333639/chance-nintendo-switch-2-plugged-into-wrong-hdmi-port/",
-      "title": "There's a chance your Nintendo Switch 2 is plugged into the wrong HDMI port",
-      "published": "2026-12-06T15:15:00+00:00",
-      "author": "Charles Burgar",
-      "description": "Using the right port will lead to a better gaming experience.",
-      "link": "https://www.engadget.com/2333639/chance-nintendo-switch-2-plugged-into-wrong-hdmi-port/",
-      "image": "https://www.engadget.com/img/gallery/theres-a-chance-your-nintendo-switch-is-plugged-into-the-wrong-hdmi-port/l-intro-1796229365.jpg",
-      "feed_name": "Engadget",
-      "feed_title": "Engadget - Technology News & Expert Reviews",
-      "category": "technology",
-      "feed_url": "https://www.engadget.com/rss.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
-    },
-    {
-      "id": "TheNextWeb=ad0c4b783fc1535960d24e2339d86743",
-      "title": "Insider used Claude to copy Danish startup Float’s code, Bloomberg says",
-      "published": "2026-12-06T15:06:50+00:00",
-      "author": "Ana-Maria Stanciuc",
-      "description": "Float, a four-person energy startup in Copenhagen, says an insider used an AI agent to take its source code and hide the activity. The agent was Anthropic’s Claude Code, which copied the codebase into the employee’s personal accounts, according to Bloomberg Businessweek. Jordan Robertson and Drake Bennett, with Sanne Wass, rebuilt the case on Wednesday […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/float-claude-code-insider-codebase-theft-bloomberg",
-      "image": "https://media.thenextweb.com/2026/10/claude-opus-4-8-safeguards-notice-laptop.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
     }
   ]
 }
