@@ -1,15 +1,15 @@
 {
   "category": "World News",
-  "updated": "2026-12-11T19:33:33.726408+00:00",
+  "updated": "2026-12-11T20:03:45.522338+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
       "id": "108569068",
-      "title": "Congress gets closer to averting government shutdown after Senate vote",
-      "published": "2026-12-11T19:31:42+00:00",
+      "title": "Daylight saving push jeopardizes government funding deal",
+      "published": "2026-12-11T19:53:01+00:00",
       "author": null,
-      "description": "House and Senate Republicans had been at odds over whether to include additional priorities, like the NDAA and the farm bill, in the funding package.",
+      "description": "Sen. Rick Scott, R-Fla., wants a nationwide daylight saving time standard and said he won't agree to move government funding without a vote on his measure.",
       "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
       "image": "https://image.cnbcfm.com/api/v1/image/108362709-1789418907285-gettyimages-2294809253-SENATE_AI.jpeg?v=1796998308&w=1920&h=1080",
       "feed_name": "CNBC",
@@ -17,6 +17,62 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "108569160",
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "published": "2026-12-11T19:52:02+00:00",
+      "author": null,
+      "description": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+      "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108269130-1771945561289-gettyimages-2262828778-nabe_022426_johnson_011.jpeg?v=1771945592&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "108569284",
+      "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+      "published": "2026-12-11T19:48:24+00:00",
+      "author": null,
+      "description": "Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.",
+      "link": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108341178-1785255008935-gettyimages-2286953242-2s2a7638_7liqjs1f.jpeg?v=1785255057&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+      "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+      "published": "2026-12-11T19:37:26+00:00",
+      "author": "Isabella Kwai and Karla Adam",
+      "description": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
+      "link": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-passports-tgwk/11xp-passports-tgwk-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+      "title": "Putin Says Trump Freed Russian State News Journalist Held by ICE",
+      "published": "2026-12-11T19:37:14+00:00",
+      "author": "Valerie Hopkins and Paul Sonne",
+      "description": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap.",
+      "link": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-putin-trump-jhkl/11int-putin-trump-jhkl-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/a-tennessee-woman-signed-a-divorce-agreement-in-2024-but-her-husband-died-ten-days-before-it-was-filed-in-court-appeals-judges-have-now-overturned-a-ruling-that-denied-her-inheritance-rights-as-his-widow/articleshow/136618668.cms",
@@ -103,6 +159,20 @@
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
+      "id": "https://www.ndtv.com/world-news/pm-modi-among-world-leaders-whose-passport-data-leaked-in-cyberattack-report-12452257#publisher=newsstand",
+      "title": "PM Modi Among World Leaders Whose Passport Data Leaked In Cyberattack: Report",
+      "published": "2026-12-11T18:58:54+00:00",
+      "author": null,
+      "description": "Eaton Zveare said he obtained data by hacking the immigration systems",
+      "link": "https://www.ndtv.com/world-news/pm-modi-among-world-leaders-whose-passport-data-leaked-in-cyberattack-report-12452257#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2024-06/2c4h1tuo_pm-modi_625x300_01_June_24.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
       "id": "https://timesofindia.indiatimes.com/world/us/h-2b-visa-no-problem-trump-administration-expands-visa-program-that-allows-trumps-resorts-to-hire-foreign-workers-for-housekeeping-restaurants/articleshow/136665857.cms",
       "title": "H-2B visa? No problem: Trump administration expands visa program that allows Trump's resorts to hire foreign workers for housekeeping, restaurants",
       "published": "2026-12-11T18:58:09+00:00",
@@ -177,7 +247,7 @@
       "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
       "published": "2026-12-11T18:47:24+00:00",
       "author": null,
-      "description": "Ukraine's President Volodymyr Zelensky condemns Russia's actions as \"absolutely insane, savage\".",
+      "description": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
       "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
       "feed_name": "BBC News - World",
@@ -187,6 +257,34 @@
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
+      "id": "https://www.ndtv.com/world-news/us-sends-nuke-sniffer-aircraft-to-europe-after-blast-at-russian-nuclear-site-12452245#publisher=newsstand",
+      "title": "US Sends Nuke \"Sniffer\" Aircraft To Europe After Blast At Russian Nuclear Site",
+      "published": "2026-12-11T18:47:17+00:00",
+      "author": null,
+      "description": "There has been no official statement on the reasons for the deployment",
+      "link": "https://www.ndtv.com/world-news/us-sends-nuke-sniffer-aircraft-to-europe-after-blast-at-russian-nuclear-site-12452245#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/rue2sjjyz_us-nuke-sniffer_625x300_12_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/trade-deal-in-focus-as-pm-modi-visits-canada-for-first-bilateral-in-11-years-12452226#publisher=newsstand",
+      "title": "Trade Deal In Focus As PM Modi Visits Canada For First Bilateral In 11 Years",
+      "published": "2026-12-11T18:41:44+00:00",
+      "author": null,
+      "description": "The visit is expected to give fresh momentum to the CEPA",
+      "link": "https://www.ndtv.com/world-news/trade-deal-in-focus-as-pm-modi-visits-canada-for-first-bilateral-in-11-years-12452226#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/hqihjye3l_mark-carneynarendra-modi_625x300_08_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
       "id": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
       "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
       "published": "2026-12-11T18:38:08+00:00",
@@ -194,20 +292,6 @@
       "description": "The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years.",
       "link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
       "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-canada-autos-tgfb/11int-canada-autos-tgfb-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
-      "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
-      "published": "2026-12-11T18:37:36+00:00",
-      "author": "Isabella Kwai and Karla Adam",
-      "description": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
-      "link": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
-      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-passports-tgwk/11xp-passports-tgwk-mediumSquareAt3X.jpg",
       "feed_name": "NYT",
       "feed_title": "NYT > World News",
       "category": "World News",
@@ -339,20 +423,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "108569284",
-      "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030, 2034 World Cups",
-      "published": "2026-12-11T17:59:51+00:00",
-      "author": null,
-      "description": "Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.",
-      "link": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108341178-1785255008935-gettyimages-2286953242-2s2a7638_7liqjs1f.jpeg?v=1785255057&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "108568831",
@@ -567,7 +637,7 @@
     {
       "id": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
       "title": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile",
-      "published": "2026-12-11T16:44:00+00:00",
+      "published": "2026-12-11T16:44:01+00:00",
       "author": "Mark Mazzetti, Tyler Pager, Julian E. Barnes, Eric Schmitt, Anatoly Kurmanaev and Jack Nicas",
       "description": "The plan appears to be running into obstacles, with Cuban leaders doubting that the United States will carry out its threat to invade.",
       "link": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
@@ -675,20 +745,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "108569160",
-      "title": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
-      "published": "2026-12-11T16:23:44+00:00",
-      "author": null,
-      "description": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-      "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108269130-1771945561289-gettyimages-2262828778-nabe_022426_johnson_011.jpeg?v=1771945592&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/most-vaunted-president-mvp-trump-gets-fbi-special-agent-badge-of-honor/articleshow/136661586.cms",
@@ -13947,62 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/rest-of-world/quote-of-the-day-by-mother-teresa-when-a-poor-person-dies-of-hunger-it-has-not-happened-because-god-did-not-take-care-of-him-or-her-it-has-happened-because/articleshow/136548008.cms",
-      "title": "Quote of the day by Mother Teresa: \"When a poor person dies of hunger, it has not happened because God did not take care of him or her. It has happened because…”",
-      "published": "2026-12-08T04:49:14+00:00",
-      "author": "TOI World Desk",
-      "description": "Mother Teresa's teachings urge individuals to take personal responsibility for addressing hunger in society. She emphasized the importance of not overlooking those in need and taking action rather than deferring responsibility. Small, meaningful acts can greatly impact individuals suffering from hunger and loneliness. Community involvement, such as volunteering and supporting local food banks, is essential. Ultimately, each person can contribute to alleviating hunger by making a conscious decis…",
-      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/quote-of-the-day-by-mother-teresa-when-a-poor-person-dies-of-hunger-it-has-not-happened-because-god-did-not-take-care-of-him-or-her-it-has-happened-because/articleshow/136548008.cms",
-      "image": "https://static.toiimg.com/photo/msid-136548008,imgsize-77165.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "108566102",
-      "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
-      "published": "2026-12-08T04:48:03+00:00",
-      "author": null,
-      "description": "SpiceJet airline said it plans to raise 55 billion rupees ($593 million) to restore its operations and is actively engaged with potential investors.",
-      "link": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108566103-1796701703570-gettyimages-1850679432-kachroo-notitle231213_npjs3.jpeg?v=1796701718&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
-      "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
-      "published": "2026-12-08T04:47:01+00:00",
-      "author": "Raphael Rashid in Seoul",
-      "description": "Cherished as a symbol of good fortune, the freebie is being seized from the walls of bank branches and even resold online South Korean bank branches have begun taping apologetic notices to their doors after running out of the free new-year calendars that many customers believe will bring them wealth. “We have no calendars. We really don’t have any”, read a sign posted on Monday at a branch of NH NongHyup in Incheon, about 30km west of Seoul. “Please don’t get angry.” Continue reading...",
-      "link": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/a-swiss-watchmakers-one-of-a-kind-steel-wristwatch-was-valued-at-500000-to-1-million-ahead-of-a-new-york-auction-it-has-now-sold-for-7-017-million-setting-a-new-auction-record-for-the-akrivia-brand/articleshow/136546651.cms",
-      "title": "Swiss watchmaker's one-of-a-kind steel wristwatch estimated at $1 million sells for $7 million at New York auction; sets new record for Akrivia",
-      "published": "2026-12-08T04:38:00+00:00",
-      "author": null,
-      "description": "Akrivia's latest wristwatch made waves at a New York auction, selling for an impressive $7 million. This distinctive stainless-steel watch is adorned with a striking multicoloured titanium dial and features a flying tourbillon. This sale set a new auction record for Akrivia and underscored the growing fascination with independent watchmaking. In total, 196 watches found new owners, making this auction the highest-grossing watch event ever held in the United States.",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-swiss-watchmakers-one-of-a-kind-steel-wristwatch-was-valued-at-500000-to-1-million-ahead-of-a-new-york-auction-it-has-now-sold-for-7-017-million-setting-a-new-auction-record-for-the-akrivia-brand/articleshow/136546651.cms",
-      "image": "https://static.toiimg.com/photo/msid-136546680,imgsize-1014065.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }
