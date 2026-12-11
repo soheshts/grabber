@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-11T12:33:43.451257+00:00",
+  "updated": "2026-12-11T13:03:50.400781+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/kde-gnome-both-have-own-linux-distros-now-ubuntu-should-be-worried/",
+      "title": "KDE and GNOME both have their own Linux distros now, and Ubuntu should be worried",
+      "published": "2026-12-11T13:00:15+00:00",
+      "author": "Umair Khurshid",
+      "description": "The next big disruption in desktop Linux could come from the very projects Ubuntu depends on!",
+      "link": "https://www.howtogeek.com/kde-gnome-both-have-own-linux-distros-now-ubuntu-should-be-worried/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/06/a-windows-pc-running-two-virtual-box-vms-one-running-kde-plasma-and-the-other-gnome.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/i-checked-which-android-apps-can-read-my-notifications-and-one-of-them-had-no-reason-to/",
       "title": "I checked which Android apps can read my notifications, and one of them had no reason to",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1430378",
-      "title": "This Week In Security: Federal Breaches, Leaky AI Routers, phpAfterShell, Bluetooth Trailer Brakes",
-      "published": "2026-11-27T15:00:03+00:00",
-      "author": "Mike Kershaw",
-      "description": "The CIA and the Office of the Director of National Intelligence have discovered a breach of an unclassified system used for open-source intelligence: the analysis of news reports, social media, …read more",
-      "link": "https://hackaday.com/2026/11/27/this-week-in-security-federal-breaches-leaky-ai-routers-phpaftershell-bluetooth-trailer-brakes/",
-      "image": "https://hackaday.com/wp-content/uploads/2016/01/darkarts.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }

@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-11T12:33:43.451257+00:00",
+  "updated": "2026-12-11T13:03:50.400781+00:00",
   "count": 431,
   "summary": null,
   "items": [
+    {
+      "id": "https://shkspr.mobi/blog/?p=78178",
+      "title": "Simple Self-Sovereign OpenBadges (V3)",
+      "published": "2026-12-11T12:34:23+00:00",
+      "author": "Terence Eden",
+      "description": "This blog post describes how to generate a cryptographically signed OpenBadges V3 document with the minimal number of external dependencies. Currently the badges are valid, but can't be imported into digital wallets like Credly. This is fairly stream-of-conscious and was written by a fallible human without help from an AI. Table of ContentsWhat's this all about?SignaturesEncoding the public…",
+      "link": "https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/",
+      "image": "https://shkspr.mobi/blog/wp-content/uploads/2026/11/jwtbaked.png",
+      "feed_name": "Terence Eden’s Blog",
+      "feed_title": "Terence Eden’s Blog",
+      "category": "personal blogs",
+      "feed_url": "https://shkspr.mobi/blog/feed/atom/",
+      "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
+    },
     {
       "id": "https://christianheilmann.com/2026/12/11/interesting-links-december-11/",
       "title": "Interesting links December 11 - The little drama boy",
@@ -5309,20 +5323,6 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/HtmlCssJavascript",
       "feed_icon": "https://www.google.com/s2/favicons?domain=htmlcssjavascript.com&sz=64"
-    },
-    {
-      "id": "https://shkspr.mobi/blog/?p=76208",
-      "title": "HowTo: Fix Eufy HomeBase 2 Storage Full Issues",
-      "published": "2026-11-11T12:34:05+00:00",
-      "author": "Terence Eden",
-      "description": "Quick Fix: Insert a USB memory stick, format it in the app, restart the Eufy HomeBase 2, format the internal memory, restart the hub. Background I've had the eufyCam system for over 6 years - which is pretty long-life for IoT devices. The cameras have worked pretty much flawlessly. Four years ago I added their Video Doorbell which has been similarly well behaved. But last night I went to…",
-      "link": "https://shkspr.mobi/blog/2026/11/howto-fix-eufy-homebase-2-storage-full-issues/",
-      "image": "https://shkspr.mobi/blog/wp-content/themes/edent-wordpress-theme/info/okgo.php?ID=76208&HTTP_REFERER=Atom",
-      "feed_name": "Terence Eden’s Blog",
-      "feed_title": "Terence Eden’s Blog",
-      "category": "personal blogs",
-      "feed_url": "https://shkspr.mobi/blog/feed/atom/",
-      "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
