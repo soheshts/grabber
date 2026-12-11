@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-11T05:33:35.719714+00:00",
-  "count": 435,
+  "updated": "2026-12-11T06:03:48.961908+00:00",
+  "count": 434,
   "summary": null,
   "items": [
     {
@@ -5365,20 +5365,6 @@
       "category": "personal blogs",
       "feed_url": "http://rachsmith.com/rss.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=rachsmith.com&sz=64"
-    },
-    {
-      "id": "https://ronaldsvilcins.com/2026/11/11/fix-flexbox-overflow-with-min-width-0/",
-      "title": "Fix Flexbox Overflow With min-width: 0",
-      "published": "2026-11-11T06:00:00+00:00",
-      "author": "Ronalds Vilciņš",
-      "description": "Use min-width: 0 to let flex items shrink below their automatic minimum. Handle long text, ellipsis, and code blocks without hiding useful content.",
-      "link": "https://ronaldsvilcins.com/2026/11/11/fix-flexbox-overflow-with-min-width-0/",
-      "image": "https://ronaldsvilcins.com/og/58488b6bd5b986bc2865947d24738298bfa74711d39698a1d415dd93280d9cc6.jpg",
-      "feed_name": "Ronalds Vilciņš",
-      "feed_title": "Ronalds Vilciņš",
-      "category": "personal blogs",
-      "feed_url": "https://ronaldsvilcins.com/atom.xml",
-      "feed_icon": "https://ronaldsvilcins.com/favicon.png"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
