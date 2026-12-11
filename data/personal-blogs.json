@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-11T15:33:10.783951+00:00",
-  "count": 429,
+  "updated": "2026-12-11T16:03:53.169614+00:00",
+  "count": 431,
   "summary": null,
   "items": [
     {
@@ -17,6 +17,20 @@
       "category": "personal blogs",
       "feed_url": "http://clagnut.com/feeds/fullposts.xml",
       "feed_icon": "https://clagnut.com/images/clagnut_rss.png"
+    },
+    {
+      "id": "https://manuelmoreale.com/@/page/ghjigtsg1naowbcg",
+      "title": "The website’s maintenance post",
+      "published": "2026-12-11T15:40:00+00:00",
+      "author": "Manuel Moreale",
+      "description": "I finally had time to do some small upgrades to this website. I had a series of items sitting in my to-do list for months, and it feels nice to have these gone now. To start, the site now runs on the latest Kirby version . Kirby has powered this website for almost 10 years, and it’s been nothing but a wonderful joy to use this entire time. The admin has slowly adapted to my needs over time, and the fact that I can continually tweak small things here and there based on how I want to grow the sit…",
+      "link": "https://manuelmoreale.com/thoughts/the-website-s-maintenance-post",
+      "image": null,
+      "feed_name": "Manuel Moreale RSS Feed",
+      "feed_title": "Manuel Moreale — Everything Feed",
+      "category": "personal blogs",
+      "feed_url": "https://manuelmoreale.com/feed/rss",
+      "feed_icon": "https://manuelmoreale.com/media/site/768b30cae2-1794047983/avatar.jpg"
     },
     {
       "id": "https://shkspr.mobi/blog/?p=78178",
@@ -45,6 +59,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://meiert.com/blog/barbarism/",
+      "title": "On Social Media and Tech 2026",
+      "published": "2026-12-10T23:00:00+00:00",
+      "author": null,
+      "description": "There’s no life and no future in recklessness and non-accountability.",
+      "link": "https://meiert.com/blog/barbarism/",
+      "image": "https://d3rdtowr0c5lpf.cloudfront.net/media/social.png",
+      "feed_name": "Blog (Web Development, Mostly) · Jens Oliver Meiert",
+      "feed_title": "Jens Oliver Meiert · Code Optimization, Digital Defense, Models of Reality",
+      "category": "personal blogs",
+      "feed_url": "https://meiert.com/en/feed/",
+      "feed_icon": "https://meiert.com/media/social.png"
     },
     {
       "id": "https://htmlcssjavascript.com/?p=11535",
