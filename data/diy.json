@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-12T17:33:36.883465+00:00",
+  "updated": "2026-12-12T18:03:50.989061+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/compress-installed-windows-apps-with-compactgui/",
+      "title": "I shrank my biggest Windows apps and got gigabytes of space back",
+      "published": "2026-12-12T18:00:16+00:00",
+      "author": "Oluwademilade Afolabi",
+      "description": "I was about to spend money on more storage when a free utility talked me out of it.",
+      "link": "https://www.makeuseof.com/compress-installed-windows-apps-with-compactgui/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/compactgui-file-compression-utility-on-a-windows-11-desktop-1.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/this-open-source-app-lets-me-run-a-second-isolated-space-on-my-android-phone-no-it-admin-required/",
+      "title": "This open-source app lets me run a second, isolated space on my Android phone (no IT admin required)",
+      "published": "2026-12-12T18:00:15+00:00",
+      "author": "Joe Fedewa",
+      "description": "The right tool makes all the difference.",
+      "link": "https://www.howtogeek.com/this-open-source-app-lets-me-run-a-second-isolated-space-on-my-android-phone-no-it-admin-required/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/android-phone-with-floating-work-profile.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/exploit-protection-settings-in-windows-broke-my-apps/",
       "title": "I turned on every Exploit protection settings in Windows Security, but the per-app overrides broke my apps",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/why-displayfusion-still-shines-with-more-than-two-monitors/",
-      "title": "Why DisplayFusion still shines if you use more than two monitors",
-      "published": "2026-11-28T19:16:15+00:00",
-      "author": "Rich Hein",
-      "description": "Windows has improved, but DisplayFusion still brings better control and customization to complex multi monitor setups",
-      "link": "https://www.howtogeek.com/why-displayfusion-still-shines-with-more-than-two-monitors/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/03/desk-setup-with-two-monitors-1.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/android-phone-scanning-for-wi-fi-bluetooth-when-off/",
-      "title": "Your Android phone is lowkey scanning for Wi-Fi and Bluetooth even when they’re off, because of one default setting",
-      "published": "2026-11-28T19:00:16+00:00",
-      "author": "Pankil Shah",
-      "description": "It's not worth the battery drain.",
-      "link": "https://www.makeuseof.com/android-phone-scanning-for-wi-fi-bluetooth-when-off/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/quick-settings-panel-on-samsung-phone.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
