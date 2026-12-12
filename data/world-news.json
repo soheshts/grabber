@@ -1,17 +1,59 @@
 {
   "category": "World News",
-  "updated": "2026-12-12T17:03:52.068075+00:00",
+  "updated": "2026-12-12T17:33:36.883465+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o#0",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "published": "2026-12-12T17:15:24+00:00",
+      "author": null,
+      "description": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+      "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/europe/never-again-thousands-protest-across-germany-after-far-right-afd-candidate-wins-historic-election/articleshow/136685661.cms",
+      "title": "Thousands protest across Germany after far-right AfD candidate becomes governor",
+      "published": "2026-12-12T17:11:25+00:00",
+      "author": "Yashasvi Vasistha",
+      "description": "Thousands of people protested across Germany after Ulrich Siegmund of the AfD won Saxony-Anhalt’s governorship. Demonstrations organised by Campact and civic groups took place in 40 locations, including Berlin, Hamburg and Munich. Protesters urged all political parties to oppose the AfD government and reject cooperation with it. In Berlin, demonstrators displayed anti-racism banners, while Campact’s director called for action and solidarity with residents.",
+      "link": "https://timesofindia.indiatimes.com/world/europe/never-again-thousands-protest-across-germany-after-far-right-afd-candidate-wins-historic-election/articleshow/136685661.cms",
+      "image": "https://static.toiimg.com/photo/msid-136686091,imgsize-213498.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
       "id": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
       "title": "Live Updates: At Least 11 Killed in Blasts at Serbian Explosives Plant",
-      "published": "2026-12-12T16:57:19+00:00",
+      "published": "2026-12-12T17:11:12+00:00",
       "author": "The New York Times",
       "description": "More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.",
       "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
       "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12serbia-explosion-ru-twgz-promo2/12serbia-explosion-ru-twgz-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/serbias-arms-industry-for-years-sold-to-ukraines-military-an-audit-shows",
+      "title": "Serbia’s arms industry for years sold to Ukraine’s military, an audit shows.",
+      "published": "2026-12-12T17:06:36+00:00",
+      "author": "Andrew E. Kramer",
+      "description": "The Prva Iskra plant had been previously inspected by an employee of a Ukrainian state-owned defense industry company.",
+      "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/serbias-arms-industry-for-years-sold-to-ukraines-military-an-audit-shows",
+      "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12serbia-explosion-ukraine-topart-kfmc/12serbia-explosion-ukraine-topart-kfmc-mediumSquareAt3X.jpg",
       "feed_name": "NYT",
       "feed_title": "NYT > World News",
       "category": "World News",
@@ -47,20 +89,6 @@
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o#0",
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "published": "2026-12-12T16:41:05+00:00",
-      "author": null,
-      "description": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-      "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
       "id": "https://www.ndtv.com/world-news/belgian-prime-minister-steps-down-after-failing-to-break-budget-deadlock-12455503#publisher=newsstand",
       "title": "Belgian Prime Minister Steps Down After Failing To Break Budget Deadlock",
       "published": "2026-12-12T16:34:52+00:00",
@@ -73,6 +101,20 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/rest-of-world/quote-of-the-day-by-siddhartha-gautama-buddha-an-angry-person-is-ugly-sleeps-poorly-what-buddha-said-about-the-true-cost-of-anger-in-the-kodhana-sutta/articleshow/136684531.cms",
+      "title": "Quote of the day by Gautama Buddha: \"An angry person is ugly & sleeps poorly…\"",
+      "published": "2026-12-12T16:30:48+00:00",
+      "author": "TOI World Desk",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/quote-of-the-day-by-siddhartha-gautama-buddha-an-angry-person-is-ugly-sleeps-poorly-what-buddha-said-about-the-true-cost-of-anger-in-the-kodhana-sutta/articleshow/136684531.cms",
+      "image": "https://static.toiimg.com/photo/msid-136684654,imgsize-215012.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
       "id": "108568607",
@@ -13961,48 +14003,6 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/in-2017-washington-sued-a-private-detention-operator-that-paid-immigrant-detainees-1-a-day-for-their-work-nine-years-later-the-us-supreme-court-has-left-a-17-3-million-back-pay-award-to-over-10000-people-intact/articleshow/136553115.cms",
-      "title": "US Supreme Court leaves $17.3 million back-pay award to over 10,000 immigrant detainees intact after private prison operator paid them $1 a day",
-      "published": "2026-12-08T19:30:00+00:00",
-      "author": "TOI World Desk",
-      "description": "The GEO Group has been ordered by the Supreme Court to compensate immigrant detainees with minimum wage for their labor at a detention facility. This ruling upholds a multi-million-dollar wage judgment, stemming from a 2017 lawsuit from Washington state regarding wage infractions. Despite the company's legal challenges, the court confirmed the detainees' rights to minimum wage. Furthermore, new legislation enforces health and safety regulations for the detention center.",
-      "link": "https://timesofindia.indiatimes.com/world/us/in-2017-washington-sued-a-private-detention-operator-that-paid-immigrant-detainees-1-a-day-for-their-work-nine-years-later-the-us-supreme-court-has-left-a-17-3-million-back-pay-award-to-over-10000-people-intact/articleshow/136553115.cms",
-      "image": "https://static.toiimg.com/photo/msid-136553191,imgsize-1675215.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/in-2020-texas-businessman-harvey-najim-gave-500000-to-help-launch-a-college-tuition-programme-six-years-later-he-has-committed-another-5-million-the-largest-private-gift-to-the-programme-to-date/articleshow/136547052.cms",
-      "title": "Texas philanthropist Harvey Najim donates $5 million to free college tuition programme, six years after his $500,000 contribution helped launch it",
-      "published": "2026-12-08T19:25:00+00:00",
-      "author": "TOI World Desk",
-      "description": "Harvey E. Najim has made a $5 million commitment to AlamoPROMISE, aimed at aiding Bexar County students. This initiative provides last-dollar scholarships to cover remaining tuition costs after other financial aid. The funds are expected to support approximately 500 students annually over the next decade. Najim has been involved with educational initiatives in the community since 2016 and believes in equitable access to education.",
-      "link": "https://timesofindia.indiatimes.com/world/us/in-2020-texas-businessman-harvey-najim-gave-500000-to-help-launch-a-college-tuition-programme-six-years-later-he-has-committed-another-5-million-the-largest-private-gift-to-the-programme-to-date/articleshow/136547052.cms",
-      "image": "https://static.toiimg.com/photo/msid-136547087,imgsize-830320.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/who-is-christopher-rodriguez-13-year-old-accused-of-stomping-chinese-chef-jacky-liang-to-death-on-nyc-subway-faces-murder-charges-he-was-12-on-the-day-of-the-incident/articleshow/136572881.cms",
-      "title": "Who is Christopher Rodriguez? 13-year-old accused of stomping Chinese chef Jacky Liang to death on NYC subway faces murder charges. He was 12 on the day of the incident",
-      "published": "2026-12-08T19:24:03+00:00",
-      "author": "Poulomi Ghosh",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/us/who-is-christopher-rodriguez-13-year-old-accused-of-stomping-chinese-chef-jacky-liang-to-death-on-nyc-subway-faces-murder-charges-he-was-12-on-the-day-of-the-incident/articleshow/136572881.cms",
-      "image": "https://static.toiimg.com/photo/msid-136572909,imgsize-26292.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }

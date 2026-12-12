@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-12T17:03:52.068075+00:00",
+  "updated": "2026-12-12T17:33:36.883465+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/exploit-protection-settings-in-windows-broke-my-apps/",
+      "title": "I turned on every Exploit protection settings in Windows Security, but the per-app overrides broke my apps",
+      "published": "2026-12-12T17:30:15+00:00",
+      "author": "Isaac Akinleye",
+      "description": "Every system settings stayed on without a fuss, and then I added my apps.",
+      "link": "https://www.makeuseof.com/exploit-protection-settings-in-windows-broke-my-apps/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/windows-security-exploit-protection-on-hp-laptop-1.png",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/installed-cachyos-fedora-on-the-same-laptop-and-one-was-clearly-faster/",
+      "title": "I installed CachyOS and Fedora on the same laptop, and one was clearly faster",
+      "published": "2026-12-12T17:30:14+00:00",
+      "author": "Umair Khurshid",
+      "description": "One of the most talked-about performance-focused Linux distros faces a surprisingly tough competitor!",
+      "link": "https://www.howtogeek.com/installed-cachyos-fedora-on-the-same-laptop-and-one-was-clearly-faster/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/lenovo-thinkpad-t14-gen-2-running-fedora-linux-while-being-held-in-one-hand.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/the-creator-of-linux-has-a-surprisingly-simple-productivity-setup/",
       "title": "The creator of Linux has a surprisingly simple productivity setup",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/google-tv-got-rid-of-ads-and-clutter-with-one-free-app/",
-      "title": "I got rid of the ads and clutter on my Google TV with one free app",
-      "published": "2026-11-28T19:00:15+00:00",
-      "author": "Tyler Dupont",
-      "description": "My Google TV ended up neater and it ran a lot smoother.",
-      "link": "https://www.howtogeek.com/google-tv-got-rid-of-ads-and-clutter-with-one-free-app/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/20261126_104054.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/save-20-on-samsungs-portable-ssd-p7-1tb-and-speed-up-your-file-transfers/",
-      "title": "Samsung Portable SSD P7 1TB is 20% off on Amazon",
-      "published": "2026-11-28T18:48:42+00:00",
-      "author": "HTG Deals Desk",
-      "description": "Samsung's Portable SSD P7 1TB is 20% off on Amazon, with USB4 and read speeds up to 4,000MB/s for moving big files.",
-      "link": "https://www.howtogeek.com/save-20-on-samsungs-portable-ssd-p7-1tb-and-speed-up-your-file-transfers/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/11/samsung-portable-ssd-p7-1tb.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
