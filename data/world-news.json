@@ -1,13 +1,27 @@
 {
   "category": "World News",
-  "updated": "2026-12-12T02:03:58.368779+00:00",
+  "updated": "2026-12-12T02:33:34.495423+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html",
+      "title": "Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands",
+      "published": "2026-12-12T02:13:21+00:00",
+      "author": "Vjosa Isai",
+      "description": "Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade deal in Ottawa.",
+      "link": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-canada-rally-top-modi-01-ckjb/11int-canada-rally-top-modi-01-ckjb-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
       "id": "108569068",
       "title": "Senate passes funding bill, averting government shutdown with hours to spare",
-      "published": "2026-12-12T01:58:39+00:00",
+      "published": "2026-12-12T02:05:02+00:00",
       "author": null,
       "description": "The government funding bill will extend funding at current levels through March 2027.",
       "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
@@ -889,7 +903,7 @@
     {
       "id": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
       "title": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
-      "published": "2026-12-11T18:52:52+00:00",
+      "published": "2026-12-11T18:52:53+00:00",
       "author": "Carlotta Gall and Oleksandr Chubko",
       "description": "The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.",
       "link": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo#3",
-      "title": "'I was frustrated at times but our set-up works': The couples whose careers seesaw",
-      "published": "2026-12-08T08:53:27+00:00",
-      "author": null,
-      "description": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
-      "link": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8372/live/f92c34c0-eef8-11f1-a5b4-fff2d6983830.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     }
   ]
 }
