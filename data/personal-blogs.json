@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-12T12:04:33.230457+00:00",
-  "count": 432,
+  "updated": "2026-12-12T12:33:35.138040+00:00",
+  "count": 433,
   "summary": null,
   "items": [
     {
@@ -31,6 +31,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://ronaldsvilcins.com/2026/12/12/css-linear-bounce-animation/",
+      "title": "CSS linear() for a Small Bounce Animation",
+      "published": "2026-12-12T06:00:00+00:00",
+      "author": "Ronalds Vilciņš",
+      "description": "Create a short overshooting transition with CSS linear() and keep a simpler fallback for unsupported browsers and reduced motion.",
+      "link": "https://ronaldsvilcins.com/2026/12/12/css-linear-bounce-animation/",
+      "image": "https://ronaldsvilcins.com/og/1ed44b063ca9bc51fb7dbac13f3d75327a46df7b2aba2425d0208e93525ff934.jpg",
+      "feed_name": "Ronalds Vilciņš",
+      "feed_title": "Ronalds Vilciņš",
+      "category": "personal blogs",
+      "feed_url": "https://ronaldsvilcins.com/atom.xml",
+      "feed_icon": "https://ronaldsvilcins.com/favicon.png"
     },
     {
       "id": "https://hamatti.org/posts/a-little-bit-of-tooling-for-writing-subtitles-with-iina/",
@@ -202,7 +216,7 @@
     },
     {
       "id": "https://meiert.com/blog/barbarism/",
-      "title": "On Social Media and Tech 2026",
+      "title": "On Social Media and Tech, a Comment",
       "published": "2026-12-10T23:00:00+00:00",
       "author": null,
       "description": "There’s no life and no future in recklessness and non-accountability.",

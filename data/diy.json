@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-12T12:04:33.230457+00:00",
+  "updated": "2026-12-12T12:33:35.138040+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/windows-11-26h2-quiet-update-what-actually-changed-after-installing/",
+      "title": "Windows 11 26H2 installed itself on my PC, and I checked what it actually changed",
+      "published": "2026-12-12T12:30:16+00:00",
+      "author": "Digvijay Kumar",
+      "description": "Treat 26H2 like a routine patch and you'll miss key upgrades.",
+      "link": "https://www.makeuseof.com/windows-11-26h2-quiet-update-what-actually-changed-after-installing/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/laptop-displaying-windows-11-pro-version-26h2-settings.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/monitor-settings-i-wouldnt-leave-at-their-factory-defaults/",
+      "title": "6 monitor settings I wouldn't leave at their factory defaults",
+      "published": "2026-12-12T12:30:15+00:00",
+      "author": "Ismar Hrnjicevic",
+      "description": "You paid good money for your monitor, so you might as well get your money's worth.",
+      "link": "https://www.howtogeek.com/monitor-settings-i-wouldnt-leave-at-their-factory-defaults/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/monitor_menu_result.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/i-built-a-virtual-home-network-to-find-out-what-could-go-wrong/",
       "title": "I built a virtual copy of my home network to find out what could go wrong",
@@ -31,6 +59,20 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1434146",
+      "title": "A Dreamy Underwater World, in a 97 kB HTML File",
+      "published": "2026-12-12T12:00:00+00:00",
+      "author": "Donald Papp",
+      "description": "[Noniv]’s Abyssal Garden is a fascinating demonstration of what is possible to pull off in a single, relatively small HTML file that doesn’t need any sort of installation and runs …read more",
+      "link": "https://hackaday.com/2026/12/12/a-dreamy-underwater-world-in-a-97-kb-html-file/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/sponge-garden.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     },
     {
       "id": "https://www.makeuseof.com/i-turned-my-plex-library-into-a-90s-video-store-and-im-not-going-back-to-scrolling/",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/every-pc-should-have-these-free-diagnostic-apps-installed/",
-      "title": "Every PC should have these free diagnostic apps installed",
-      "published": "2026-11-28T14:00:16+00:00",
-      "author": "Ben Stegner",
-      "description": "I never have to wonder what's going on with my PC.",
-      "link": "https://www.makeuseof.com/every-pc-should-have-these-free-diagnostic-apps-installed/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/04/crystaldisk-info-with-nvme-drive-data.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/i-found-a-modded-google-photos-app-with-all-the-ai-removed/",
-      "title": "I found a modded Google Photos app with all the AI removed",
-      "published": "2026-11-28T14:00:15+00:00",
-      "author": "Namerah Saud Fatmi",
-      "description": "I managed to de-AI Google Photos using a clever app modding tool.",
-      "link": "https://www.howtogeek.com/i-found-a-modded-google-photos-app-with-all-the-ai-removed/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/google-photos-morphe-patch-microg-3.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/vlc-is-better-than-windows-media-player-but-this-third-option-is-miles-ahead/",
-      "title": "VLC is better than Windows Media Player, but this third option is miles ahead",
-      "published": "2026-11-28T13:30:16+00:00",
-      "author": "Oluwaseun Bamisile",
-      "description": "VLC is the standard. PotPlayer is the one I actually enjoy using.",
-      "link": "https://www.makeuseof.com/vlc-is-better-than-windows-media-player-but-this-third-option-is-miles-ahead/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/potplayer-on-windows-11-laptop-screen-showing-playlist-sidebar.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
