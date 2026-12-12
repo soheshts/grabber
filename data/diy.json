@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-12T20:03:49.245456+00:00",
+  "updated": "2026-12-12T20:33:15.954406+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/best-roku-channels-for-holiday-movies-and-shows/",
+      "title": "7 Roku channels that go all in on holiday movies and shows",
+      "published": "2026-12-12T20:30:16+00:00",
+      "author": "Bryan M. Wolfe",
+      "description": "Roku's built-in live guide runs Hallmark and Lifetime movies around the clock, while seasonal music adds to the mood.",
+      "link": "https://www.makeuseof.com/best-roku-channels-for-holiday-movies-and-shows/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/roku-holiday.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/i-built-a-santa-tracker-with-an-esp32/",
+      "title": "I built a Santa tracker with an ESP32 (and I'll repurpose the parts afterwards)",
+      "published": "2026-12-12T20:30:15+00:00",
+      "author": "Adam Davidson",
+      "description": "Cheap Yellow Di-sleigh.",
+      "link": "https://www.howtogeek.com/i-built-a-santa-tracker-with-an-esp32/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/a-santa-tracker-running-on-a-cheap-yellow-display.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/your-prime-membership-gets-you-2-free-kindle-books-this-december/",
+      "title": "Your Prime membership gets you 2 free Kindle books this December",
+      "published": "2026-12-12T20:12:16+00:00",
+      "author": "Sara Heritage",
+      "description": "You don't have long to claim - Merry Christmas!",
+      "link": "https://www.makeuseof.com/your-prime-membership-gets-you-2-free-kindle-books-this-december/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/09/kindle-colorsoft-held-in-hand-showing-library.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/my-backups-in-one-place-this-free-docker-container-fixed-it/",
       "title": "My home server's backups were all in one place until this free Docker container fixed it",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/5-little-known-pixel-features-i-use-every-day/",
-      "title": "5 little-known Pixel features I use every day",
-      "published": "2026-11-28T21:30:15+00:00",
-      "author": "Sanya Shah",
-      "description": "My Pixel is smarter than I am",
-      "link": "https://www.howtogeek.com/5-little-known-pixel-features-i-use-every-day/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/pixel-11-pro-fold-being-used-with-sensors-off-7.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1430887",
-      "title": "FARTing Packets Over the Mountains with LinHT SDR",
-      "published": "2026-11-28T21:00:51+00:00",
-      "author": "Tyler August",
-      "description": "Sometimes, you just have to play Quake over a handheld Linux software-defined radio — the LinHT, in the case of [Vlastimil Slinták]. That SDR isn’t set up for WiFi, so …read more",
-      "link": "https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/fart-mokra-yagi-1536x864-1.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/why-google-maps-and-waze-give-different-routes/",
-      "title": "Google owns Maps and Waze, but there’s a reason they give you different routes",
-      "published": "2026-11-28T21:00:16+00:00",
-      "author": "Oluwademilade Afolabi",
-      "description": "I've seen married couples agree on directions more often than these two apps.",
-      "link": "https://www.makeuseof.com/why-google-maps-and-waze-give-different-routes/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/tablet-showing-google-maps-and-waze-side-by-side.png",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
