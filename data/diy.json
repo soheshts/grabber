@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-12T21:03:29.105338+00:00",
+  "updated": "2026-12-12T21:33:30.159324+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/windows-memory-integrity-protects-kernel-slow-games/",
+      "title": "Windows Memory Integrity protects your kernel, but it can slow your games down",
+      "published": "2026-12-12T21:30:16+00:00",
+      "author": "Oluwaseun Bamisile",
+      "description": "It could tank your FPS a bit, but you still might want to leave it on.",
+      "link": "https://www.makeuseof.com/windows-memory-integrity-protects-kernel-slow-games/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/07/windows-memory-integrity.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/you-really-dont-need-icons-on-your-android-home-screen/",
+      "title": "You really don't need icons on your Android home screen",
+      "published": "2026-12-12T21:30:15+00:00",
+      "author": "Sydney Butler",
+      "description": "Clear away icon chaos and let your wallpaper and dock shine, reclaiming attention and shaving seconds off daily taps.",
+      "link": "https://www.howtogeek.com/you-really-dont-need-icons-on-your-android-home-screen/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/20261210_105806.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1433968",
+      "title": "Demonstrating Quantum Memory Based on a Waveguide Cavity",
+      "published": "2026-12-12T21:00:50+00:00",
+      "author": "Maya Posch",
+      "description": "Although quantum processors are slowly coming along, it would be very convenient if quantum states could also be stored in special memory rather than having to make the messy round …read more",
+      "link": "https://hackaday.com/2026/12/12/demonstrating-quantum-memory-based-on-a-waveguide-cavity/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/quantum_memory_setup_liu_et_al_phys_rev_lett_2026.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/tried-building-cheapest-nas-possible/",
       "title": "I tried building the cheapest NAS possible and tracked every dollar",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/switched-retro-gaming-crt-setup-to-s-video-composite-difference-shocking/",
-      "title": "I switched my retro gaming CRT setup to S-Video from composite, and the difference is shocking",
-      "published": "2026-11-28T23:00:15+00:00",
-      "author": "Sydney Butler",
-      "description": "A dusty, sealed Sony cable unlocked a leap from soft composite to cleaner S-Video, rendering sharper edges, truer colors, and clearer menus.",
-      "link": "https://www.howtogeek.com/switched-retro-gaming-crt-setup-to-s-video-composite-difference-shocking/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/1000153735.jpeg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/save-600-on-lenovos-slim-7i-aura-edition-and-get-a-1tb-ssd-and-touchscreen/",
-      "title": "Save $600 on Lenovo's Slim 7i Aura Edition and get a 1TB SSD and touchscreen",
-      "published": "2026-11-28T22:45:55+00:00",
-      "author": "HTG Deals Desk",
-      "description": "A Copilot+ PC with a touchscreen and 16GB of RAM",
-      "link": "https://www.howtogeek.com/save-600-on-lenovos-slim-7i-aura-edition-and-get-a-1tb-ssd-and-touchscreen/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2024/10/rear-of-the-lenovo-yoga-slim-7i-aura-edition-1_54040694624_o.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/i-finally-got-ethernet-to-my-office-without-drilling-holes-or-moving-my-router/",
-      "title": "I finally got Ethernet to my office without drilling holes or moving my router",
-      "published": "2026-11-28T22:30:15+00:00",
-      "author": "Ismar Hrnjicevic",
-      "description": "A better internet connection doesn't have to come with a home renovation.",
-      "link": "https://www.howtogeek.com/i-finally-got-ethernet-to-my-office-without-drilling-holes-or-moving-my-router/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/ethernet_router_result.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
