@@ -1,13 +1,13 @@
 {
   "category": "World News",
-  "updated": "2026-12-12T13:03:50.763475+00:00",
+  "updated": "2026-12-12T13:33:32.924168+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
       "id": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
       "title": "Live Updates: At Least 7 Killed in Blasts at Serbian Explosives Plant",
-      "published": "2026-12-12T12:59:02+00:00",
+      "published": "2026-12-12T13:21:57+00:00",
       "author": "The New York Times",
       "description": "More than 100 people were hospitalized, officials said, after a series of blasts tore through a site outside the capital, Belgrade.",
       "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
@@ -17,6 +17,76 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+      "title": "Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says",
+      "published": "2026-12-12T13:07:34+00:00",
+      "author": "Euan Ward and Ismaeel Naar",
+      "description": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
+      "link": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+      "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Yemen-prison-btpc/12int-Yemen-prison-btpc-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
+      "title": "Here’s the latest.",
+      "published": "2026-12-12T13:03:49+00:00",
+      "author": "Andrew Higgins and Alisa Dogramadzieva",
+      "description": "",
+      "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
+      "image": null,
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/uk/cyber-incident-hits-uks-nuclear-fusion-agency-forcing-shutdown-of-microsoft-services/articleshow/136681234.cms",
+      "title": "Cyber incident hits UK's nuclear fusion agency, forcing shutdown of Microsoft services",
+      "published": "2026-12-12T13:01:28+00:00",
+      "author": "Rajeev Singh",
+      "description": "UK Atomic Energy Authority is restoring services after a cyber incident cut staff off from Microsoft email and Teams on Wednesday. Some Microsoft access remains suspended, though UKAEA said Saturday the incident had been contained. The agency has not disclosed what caused it or when services will return. It stressed that its sites remain safe and its Mast Upgrade reactor was unaffected. UKAEA leads Britain's fusion research.",
+      "link": "https://timesofindia.indiatimes.com/world/uk/cyber-incident-hits-uks-nuclear-fusion-agency-forcing-shutdown-of-microsoft-services/articleshow/136681234.cms",
+      "image": "https://static.toiimg.com/photo/msid-136681345,imgsize-150144.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/us/38-year-old-delaware-man-jailed-in-england-after-he-traveled-to-the-uk-to-stalk-woman-he-met-on-instagram-woman-says-she-even-considered-selling-her-house-as-she-was-worried-that-he-would-turn-up-one-day/articleshow/136681182.cms",
+      "title": "Delaware man jailed in UK for 20 weeks after he travels from the US to Derbyshire to stalk woman he met on Instagram",
+      "published": "2026-12-12T13:01:01+00:00",
+      "author": "TOI World Desk",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/world/us/38-year-old-delaware-man-jailed-in-england-after-he-traveled-to-the-uk-to-stalk-woman-he-met-on-instagram-woman-says-she-even-considered-selling-her-house-as-she-was-worried-that-he-would-turn-up-one-day/articleshow/136681182.cms",
+      "image": "https://static.toiimg.com/photo/msid-136681379,imgsize-38352.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/europe/serbia-blast-at-explosives-factory-how-series-of-explosions-killed-at-least-seven-injured-over-1000/articleshow/136680719.cms",
+      "title": "Serbia blast at factory: How series of explosions killed at least 7, injured over 1,000",
+      "published": "2026-12-12T12:52:29+00:00",
+      "author": "Yashasvi Vasistha",
+      "description": "At least seven people died and over 1,000 were injured in an explosion near Belgrade. Fourteen Chinese nationals were hospitalised, while 122 injured people remained in hospitals, including 41 children requiring care. The blast at Prva Iskra Baric triggered smaller explosions, damaged homes, and prompted evacuation of Baric's 6,000 residents. Firefighters contained flames near explosives, authorities warned against local water, and investigators began examining the cause.",
+      "link": "https://timesofindia.indiatimes.com/world/europe/serbia-blast-at-explosives-factory-how-series-of-explosions-killed-at-least-seven-injured-over-1000/articleshow/136680719.cms",
+      "image": "https://static.toiimg.com/photo/msid-136680970,imgsize-395968.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo#0",
@@ -89,20 +159,6 @@
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
-      "id": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
-      "title": "Here’s the latest.",
-      "published": "2026-12-12T12:13:50+00:00",
-      "author": "Andrew Higgins and Alisa Dogramadzieva",
-      "description": "",
-      "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
-      "image": null,
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
       "id": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/weeks-after-an-election-serbia-is-still-awaiting-a-new-government",
       "title": "Weeks after an election, Serbia is still awaiting a new government.",
       "published": "2026-12-12T12:04:38+00:00",
@@ -129,20 +185,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-      "title": "Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says",
-      "published": "2026-12-12T11:34:42+00:00",
-      "author": "Euan Ward",
-      "description": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
-      "link": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-      "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Yemen-prison-btpc/12int-Yemen-prison-btpc-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o#0",
@@ -13961,48 +14003,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-      "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
-      "published": "2026-12-08T16:52:36+00:00",
-      "author": "Leyland Cecco in Toronto and agencies",
-      "description": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in Montreal Mark Carney ’s Liberal government has increased its parliamentary majority after a series of byelections in Canada but also lost a previously safe district that progressives said indicated the prime minister’s honeymoon with voters “is over”. The results of the six federal byelections on Monday broadly affirmed the Liberals as Canada’s dominant party, nearly two years after Carney replace…",
-      "link": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o#0",
-      "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-      "published": "2026-12-08T16:42:33+00:00",
-      "author": null,
-      "description": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
-      "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o#1",
-      "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-      "published": "2026-12-08T16:42:33+00:00",
-      "author": null,
-      "description": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
-      "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     }
   ]
 }
