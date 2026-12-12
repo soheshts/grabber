@@ -1,6 +1,6 @@
 {
   "category": "science",
-  "updated": "2026-12-12T03:33:17.971027+00:00",
+  "updated": "2026-12-12T04:04:30.196707+00:00",
   "count": 1000,
   "summary": null,
   "items": [
@@ -171,6 +171,20 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
+    {
+      "id": "https://www.nature.com/articles/d41586-026-04068-x",
+      "title": "US lawmakers block controversial White House science overhaul",
+      "published": "2026-12-12T00:00:00+00:00",
+      "author": "Dan Garisto",
+      "description": "Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-x The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweeping White House plan through March.",
+      "link": "https://www.nature.com/articles/d41586-026-04068-x",
+      "image": null,
+      "feed_name": "Nature",
+      "feed_title": "Nature",
+      "category": "science",
+      "feed_url": "https://www.nature.com/nature.rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=feeds.nature.com&sz=64"
     },
     {
       "id": "a0c13a50-ae64-49b1-843d-d923113996dd",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://sciencebasedmedicine.org/?p=126220",
-      "title": "Jay Bhattacharya, Stephen Miller, and Scientists in ICE Custody",
-      "published": "2026-12-04T08:23:00+00:00",
-      "author": "Jonathan Howard",
-      "description": "Being detained by ICE is worse than losing a YouTube video. The post Jay Bhattacharya, Stephen Miller, and Scientists in ICE Custody first appeared on Science-Based Medicine .",
-      "link": "https://sciencebasedmedicine.org/jay-bhattacharya-stephen-miller-ice-and-scientists-in-custody/?utm_source=rss&utm_medium=rss&utm_campaign=jay-bhattacharya-stephen-miller-ice-and-scientists-in-custody",
-      "image": "https://sciencebasedmedicine.org/wp-content/uploads/2026/12/image-1-480x230.png",
-      "feed_name": "Science-Based Medicine",
-      "feed_title": "Science-Based Medicine",
-      "category": "science",
-      "feed_url": "https://sciencebasedmedicine.org/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=sciencebasedmedicine.org&sz=64"
     }
   ]
 }
