@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-12T03:03:56.838247+00:00",
+  "updated": "2026-12-12T03:33:17.971027+00:00",
   "count": 431,
   "summary": null,
   "items": [
@@ -31,6 +31,20 @@
       "category": "personal blogs",
       "feed_url": "http://clagnut.com/feeds/fullposts.xml",
       "feed_icon": "https://clagnut.com/images/clagnut_rss.png"
+    },
+    {
+      "id": "https://blog.jim-nielsen.com/2026/re-infecting/",
+      "title": "re: Infecting",
+      "published": "2026-12-11T19:00:00+00:00",
+      "author": null,
+      "description": "Chris Coyier talks about “infecting” : when you have a request for an AI chatbot that’s like “Where are some places nearby I could find decent ceramic dinner plates I could buy today?”, you purposefully don’t give that to your “main” chatbot […] Like I’m not giving that one to Claude. I don’t wanna infect my Claude with silly stuff like that it might remember and try to do something with again later. It’s like that feeling when you share something mildly personal with someone and they turn it i…",
+      "link": "https://blog.jim-nielsen.com/2026/re-infecting/",
+      "image": null,
+      "feed_name": "Jim Nielsen’s Blog",
+      "feed_title": "Jim Nielsen’s Blog",
+      "category": "personal blogs",
+      "feed_url": "https://blog.jim-nielsen.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=blog.jim-nielsen.com&sz=64"
     },
     {
       "id": "https://www.raymondcamden.com/2026/12/11/add-some-ambiance-to-your-site-with-web-awesome",
@@ -5309,20 +5323,6 @@
       "category": "personal blogs",
       "feed_url": "https://ronaldsvilcins.com/atom.xml",
       "feed_icon": "https://ronaldsvilcins.com/favicon.png"
-    },
-    {
-      "id": "https://nerdy.dev/animation-evolution?utm_source=rss",
-      "title": "Animation Evolution",
-      "published": "2026-11-12T03:12:01+00:00",
-      "author": "atom@argyleink",
-      "description": "animation? where how why now",
-      "link": "https://nerdy.dev/animation-evolution?utm_source=rss",
-      "image": "https://nerdy.dev/media/skull-card.png",
-      "feed_name": "Adam Argyle",
-      "feed_title": "Adam Argyle",
-      "category": "personal blogs",
-      "feed_url": "https://nerdy.dev/rss.xml",
-      "feed_icon": "https://nerdy.dev/rss-icon.png"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
