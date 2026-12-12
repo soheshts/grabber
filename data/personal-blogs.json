@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-11T23:33:13.536287+00:00",
-  "count": 433,
+  "updated": "2026-12-12T00:04:46.043804+00:00",
+  "count": 431,
   "summary": null,
   "items": [
     {
@@ -1815,7 +1815,7 @@
       "title": "Open Source May Be More Important Than Ever",
       "published": "2026-12-01T15:28:58+00:00",
       "author": "Dion Almaer",
-      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR I’m addicted to morphing my software to fit my needs now—not next sprint or Q3. Reshaping a tool mid-flow feels like hyper speed; hitting a locked wall I can’t bend makes me genuinely sad. The best workflows strip out […]",
+      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR Abstractions (still) beat from-scratch AI: Clean primitives, tests, and open licenses keep AI sharp and let you morph tools mid-flow instead of waiting on annual releases. Daily loops and “diaries” scale signal: Checking out frameworks locally (like @expo’s Exact), […]",
       "link": "https://blog.almaer.com/open-source-may-be-more-important-than-ever/",
       "image": null,
       "feed_name": "Dion Almaer",
@@ -5323,34 +5323,6 @@
       "category": "personal blogs",
       "feed_url": "https://nerdy.dev/rss.xml",
       "feed_icon": "https://nerdy.dev/rss-icon.png"
-    },
-    {
-      "id": "https://www.the-haystack.com/public04/",
-      "title": "Designing in public, iteration 4",
-      "published": "2026-11-12T00:00:00+00:00",
-      "author": "Stephen Hay",
-      "description": "My previous favicon was a poorly drawn letter H, in orange, with weird antialiasing. We can't have that. So a new icon it is. I still wanted an H. So I tried a bunch of things. An H, an A, and a Y, stacked. Stacked vertically, stacked oddly against each other, stacked like jumbled puzzle pieces. All black and white. Then some color from the website (which is still only Prot 's ef-dream palette ). Then I looked at a lowercase H. I wanted it chunky. So I opted for Matthew Butterick 's Concourse ,…",
-      "link": "https://www.the-haystack.com/public04/",
-      "image": "https://www.the-haystack.com/assets/images/hay.png",
-      "feed_name": "The Haystack",
-      "feed_title": "The Haystack",
-      "category": "personal blogs",
-      "feed_url": "https://www.the-haystack.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.the-haystack.com&sz=64"
-    },
-    {
-      "id": "https://rachsmith.com/the-new-site/",
-      "title": "The new site",
-      "published": "2026-11-12T00:00:00+00:00",
-      "author": null,
-      "description": "In recent years rachsmith.com has been an Astro static site, hosted on Netlify. Astro is awesome, and I would recommend it to anyone for creating a personal site! I've been really enjoying using Go since we brought it in to the CodePen stack. I decided I wanted to run a site on my own Go web server where I had 100% control and could do anything I wanted. So that's what this site is now. A Go binary, with a SQLite db, sitting on a Digital Ocean droplet, with Bunny CDN and Cloudflare for asset de…",
-      "link": "https://rachsmith.com/the-new-site",
-      "image": "https://rachsmith.b-cdn.net/the-new-site/social.png",
-      "feed_name": "Rach Smith's digital garden",
-      "feed_title": "Rach Smith's notes & nuggets",
-      "category": "personal blogs",
-      "feed_url": "http://rachsmith.com/rss.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=rachsmith.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
