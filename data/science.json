@@ -1,6 +1,6 @@
 {
   "category": "science",
-  "updated": "2026-12-12T22:04:27.802548+00:00",
+  "updated": "2026-12-12T22:33:26.971605+00:00",
   "count": 1000,
   "summary": null,
   "items": [
@@ -17,6 +17,20 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
+    {
+      "id": "9ac0c4de-707c-4f9f-a9af-2792188aa257",
+      "title": "Parasites, Plumbing and Punchlines with Alanta Colley (498) [REPEAT]",
+      "published": "2026-12-12T22:00:00+00:00",
+      "author": "Karl Kruszelnicki",
+      "description": "Dr Karl and Dr Alice Williamson are joined by comedian and public health expert Alanta Colley, who turned her years of fieldwork, and the six parasites she picked up along the way, into a comedy show. In this popular Shirtloads episode from 2021, we dig into the weird world of parasites, why clean water matters so much, and how humour helps science stick.",
+      "link": "https://shirtloadsofscience.libsyn.com/parasites-plumbing-and-punchlines-with-alanta-colley-498-repeat",
+      "image": "http://assets.libsyn.com/show/88719?height=250&width=250&overlay=true",
+      "feed_name": "Shirtloads of Science",
+      "feed_title": "Shirtloads of Science",
+      "category": "science",
+      "feed_url": "https://shirtloadsofscience.libsyn.com/rss",
+      "feed_icon": "https://static.libsyn.com/p/assets/d/7/9/c/d79c05514b0c95dd/MISC145_BANNER_Square_AW.jpeg"
     },
     {
       "id": "news716139829",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/04/science/brain-gene-therapy-death.html",
-      "title": "A Tragic Death Raises Questions About Gene Therapy for Brain Diseases",
-      "published": "2026-12-04T14:31:38+00:00",
-      "author": "Gina Kolata",
-      "description": "The failure showcases why the blood-brain barrier continues to confound us. Doctors aren’t sure what to try next.",
-      "link": "https://www.nytimes.com/2026/12/04/science/brain-gene-therapy-death.html",
-      "image": "https://static01.nyt.com/images/2026/12/04/science/04SCI-gene-therapy/04SCI-gene-therapy-mediumSquareAt3X.jpg",
-      "feed_name": "NYT > Science",
-      "feed_title": "NYT > Science",
-      "category": "science",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     }
   ]
 }
