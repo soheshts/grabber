@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-12T15:03:50.568439+00:00",
+  "updated": "2026-12-12T15:34:15.283890+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro#1",
+      "title": "Investigation after hundreds of fish found dead",
+      "published": "2026-12-12T15:02:22+00:00",
+      "author": null,
+      "description": "The Environment Agency says there has been recent third party repair work to the watercourse.",
+      "link": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fee/live/3e584d70-f635-11f1-bbc1-63997c6f5d9c.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "news716127776",
       "title": "This autonomous hovering robot could explore lunar lava tubes",
@@ -17,20 +31,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro#1",
-      "title": "Investigation after hundreds of fish found dead",
-      "published": "2026-12-12T14:20:27+00:00",
-      "author": null,
-      "description": "The Environment Agency says there has been recent third party repair work to the watercourse.",
-      "link": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fee/live/3e584d70-f635-11f1-bbc1-63997c6f5d9c.jpg",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
-      "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
@@ -221,6 +221,20 @@
       "author": "Will McCurdy",
       "description": "Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.",
       "link": "https://www.nytimes.com/2026/12/12/world/europe/a-company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul.html",
+      "image": "https://static01.nyt.com/images/2026/12/11/science/11sci-pigeon-drones/11sci-pigeon-drones-mediumSquareAt3X.jpg",
+      "feed_name": "NYT > Science",
+      "feed_title": "NYT > Science",
+      "category": "science",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
+      "title": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
+      "published": "2026-12-12T10:01:33+00:00",
+      "author": "Will McCurdy",
+      "description": "Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
       "image": "https://static01.nyt.com/images/2026/12/11/science/11sci-pigeon-drones/11sci-pigeon-drones-mediumSquareAt3X.jpg",
       "feed_name": "NYT > Science",
       "feed_title": "NYT > Science",
@@ -13984,20 +13998,6 @@
       "description": "When floods threaten a neighborhood, households make different decisions about how to protect themselves. Some purchase insurance or elevate their homes, while others relocate or take no action. Understanding what drives these choices is essential to improving disaster preparedness.",
       "link": "https://phys.org/news/2026-12-ai-simulate-household-decisions.html",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2022/flooded-homes.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "news715582479",
-      "title": "Scientists uncover secrets of the grass that changed global coastlines",
-      "published": "2026-12-04T12:50:01+00:00",
-      "author": null,
-      "description": "A grass from Essex (UK) that changed landscapes around the world is helping University of East Anglia scientists understand how plants survive some of the world's harshest environments.",
-      "link": "https://phys.org/news/2026-12-scientists-uncover-secrets-grass-global.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/spartina-anglica.jpg",
       "feed_name": "Phys.org - latest science and technology news stories",
       "feed_title": "Phys.org - latest science and technology news stories",
       "category": "science",
