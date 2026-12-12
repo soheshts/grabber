@@ -1,9 +1,37 @@
 {
   "category": "technology",
-  "updated": "2026-12-12T21:33:30.159324+00:00",
+  "updated": "2026-12-12T22:04:27.802548+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.engadget.com/2338468/how-computers-keep-getting-faster/",
+      "title": "Computers hit a speed wall in the '00s but the tech industry adapted – here's how",
+      "published": "2026-12-12T21:45:00+00:00",
+      "author": "Luke James",
+      "description": "In the early '00s, a looming engineering problem forced a major shift in computing, reshaping processor design and influencing the devices we use today.",
+      "link": "https://www.engadget.com/2338468/how-computers-keep-getting-faster/",
+      "image": "https://www.engadget.com/img/gallery/computers-hit-a-speed-wall-in-the-00s-but-the-tech-industry-adapted-heres-how/l-intro-1796672229.jpg",
+      "feed_name": "Engadget",
+      "feed_title": "Engadget - Technology News & Expert Reviews",
+      "category": "technology",
+      "feed_url": "https://www.engadget.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
+    },
+    {
+      "id": "https://www.engadget.com/2338466/most-useful-samsung-galaxy-one-ui-apps/",
+      "title": "5 of the most useful One UI apps built into your Samsung Galaxy phone",
+      "published": "2026-12-12T21:30:00+00:00",
+      "author": "Max Miller",
+      "description": "These apps come pre-loaded on many newer Samsung devices, and they often outperform alternatives from Google and Apple.",
+      "link": "https://www.engadget.com/2338466/most-useful-samsung-galaxy-one-ui-apps/",
+      "image": "https://www.engadget.com/img/gallery/5-of-the-most-useful-one-ui-apps-built-into-your-samsung-galaxy-phone/l-intro-1796672023.jpg",
+      "feed_name": "Engadget",
+      "feed_title": "Engadget - Technology News & Expert Reviews",
+      "category": "technology",
+      "feed_url": "https://www.engadget.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
+    },
     {
       "id": "https://games.slashdot.org/story/26/12/12/2127227/ai-powered-cyberattacks-can-be-disrupted-with-tetris-pong-and-nethack?utm_source=rss1.0mainlinkanon&utm_medium=feed",
       "title": "AI-powered Cyberattacks Can Be Disrupted with Tetris, Pong, and NetHack",
@@ -13975,34 +14003,6 @@
       "category": "technology",
       "feed_url": "https://www.cnet.com/rss/news/",
       "feed_icon": "https://www.cnet.com/wp-content/uploads/sites/2/cropped-favicon-480.png?w=32"
-    },
-    {
-      "id": "03o0w5ZOpBFo3Ui5WgmuJbf",
-      "title": "UK sets date for teen social media ban in 2027",
-      "published": "2026-12-07T22:46:00+00:00",
-      "author": null,
-      "description": "The UK government expects to ban YouTube, X, Instagram, Snapchat, TikTok, Reddit, and Discord to teens younger than 16.",
-      "link": "https://mashable.com/tech/uk-social-media-ban-date-set-may-2027",
-      "image": "https://helios-i.mashable.com/imagery/articles/03o0w5ZOpBFo3Ui5WgmuJbf/hero-image.jpg",
-      "feed_name": "Mashable",
-      "feed_title": "Mashable",
-      "category": "technology",
-      "feed_url": "http://feeds.mashable.com/Mashable",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-    },
-    {
-      "id": "TheNextWeb=3e664ed22b431187525e82ab01b9db1f",
-      "title": "Fault-mode coverage: a better predictor of production incidents",
-      "published": "2026-12-07T22:42:23+00:00",
-      "author": "Ameya Chhatre",
-      "description": "Two years into my time as Senior Staff Engineer leading mobile quality and tooling infrastructure at Varo Bank, I watched a release pass every gate we had. The Android suite was green, line coverage sat above 85%, and our engineering dashboard looked exactly the way it was supposed to look. Four days after that build […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/fault-mode-coverage-production-incidents-line-coverage",
-      "image": "https://media.thenextweb.com/2026/12/hand-holding-smartphone-lines-of-code-unsplash.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
     }
   ]
 }
