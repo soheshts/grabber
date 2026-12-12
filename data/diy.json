@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-12T22:33:26.971605+00:00",
+  "updated": "2026-12-12T23:04:15.333802+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/ive-tested-8-android-phones-one-setting-i-change/",
+      "title": "I've tested 8 Android phones, and there's one setting I change on every one",
+      "published": "2026-12-12T23:00:16+00:00",
+      "author": "Rob LeFebvre",
+      "description": "Every new phone feels a little sluggish until I change one setting Android hides in Developer options.",
+      "link": "https://www.makeuseof.com/ive-tested-8-android-phones-one-setting-i-change/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/pixel-9-z-fold-8-galaxy-s26-fe-and-oneplus-open-on-desk.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/jules-verne-predicts-modern-tech/",
+      "title": "Two Jules Verne books predicted half the tech in your house, and got the rest hilariously wrong",
+      "published": "2026-12-12T23:00:16+00:00",
+      "author": "Dan Selcke",
+      "description": "Jules Verne was known as a futurist with a reputation for making eerily accurate predictions. But at other times...",
+      "link": "https://www.makeuseof.com/jules-verne-predicts-modern-tech/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2026/12/81a6c0ntfcl-_sl1500_.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/best-netflix-movies-of-all-time-ranked/",
+      "title": "6 best Netflix movies of all time, ranked",
+      "published": "2026-12-12T23:00:15+00:00",
+      "author": "Dan Girolamo",
+      "description": "These Netflix originals are the best the service has to offer. Which movie sits atop the list?",
+      "link": "https://www.howtogeek.com/best-netflix-movies-of-all-time-ranked/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/netflix-abstract-logo.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/aging-pc-parts-you-should-keep-instead-of-replacing-in-2027/",
       "title": "7 aging PC parts you should keep instead of replacing in 2027",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1430935",
-      "title": "Copilot Runs on Raspberry Pi, And This Time It’s Local",
-      "published": "2026-11-29T03:00:34+00:00",
-      "author": "Donald Papp",
-      "description": "[Martin Woodward] provides a step-by-step tutorial on getting a functional coding AI model running on a Raspberry Pi 5 equipped with an official AI accelerator add-on. This setup involves no …read more",
-      "link": "https://hackaday.com/2026/11/28/copilot-runs-on-raspberry-pi-and-this-time-its-local/",
-      "image": "https://hackaday.com/wp-content/uploads/2021/08/GithubCopilot.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/my-biggest-3d-printing-mistake-was-neglecting-my-build-plate-heres-what-i-learned/",
-      "title": "My biggest 3D printing mistake was neglecting my build plate, here's what I learned",
-      "published": "2026-11-29T01:00:15+00:00",
-      "author": "Sydney Butler",
-      "description": "A warped print and spaghetti prints traced back to one neglected surface so careful cleaning and the right scraper saved me.",
-      "link": "https://www.howtogeek.com/my-biggest-3d-printing-mistake-was-neglecting-my-build-plate-heres-what-i-learned/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/20240311_192803-1.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/these-3-third-party-android-launchers-actually-support-my-foldable-phone/",
-      "title": "These 3 third-party Android launchers actually support my foldable phone",
-      "published": "2026-11-29T00:00:15+00:00",
-      "author": "Bertel King",
-      "description": "Your foldable needs a launcher built for two screens",
-      "link": "https://www.howtogeek.com/these-3-third-party-android-launchers-actually-support-my-foldable-phone/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/07/an-unfolded-motorola-razr-fold.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
