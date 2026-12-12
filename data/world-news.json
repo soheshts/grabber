@@ -1,9 +1,37 @@
 {
   "category": "World News",
-  "updated": "2026-12-12T01:33:27.612714+00:00",
+  "updated": "2026-12-12T02:03:58.368779+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "108569068",
+      "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+      "published": "2026-12-12T01:58:39+00:00",
+      "author": null,
+      "description": "The government funding bill will extend funding at current levels through March 2027.",
+      "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108362709-1789418907285-gettyimages-2294809253-SENATE_AI.jpeg?v=1796998308&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/us/an-illinois-mothers-son-suffered-severe-brain-injuries-during-his-birth-in-2023-three-years-later-a-jury-has-awarded-the-family-28-million-following-a-medical-negligence-trial-lasting-21-days/articleshow/136629110.cms",
+      "title": "Illinois family awarded $28 million after son suffers severe brain injuries during birth",
+      "published": "2026-12-12T01:29:00+00:00",
+      "author": "TOI World Desk",
+      "description": "A mother and her son were awarded substantial damages by a jury after they endured profound birth injuries. The civil suit implicated a group of five obstetricians who were charged with negligence during the delivery process. The mother had raised alarms regarding fetal distress, which the medical team allegedly overlooked. Consequently, the child now faces lifelong disabilities that require continuous care.",
+      "link": "https://timesofindia.indiatimes.com/world/us/an-illinois-mothers-son-suffered-severe-brain-injuries-during-his-birth-in-2023-three-years-later-a-jury-has-awarded-the-family-28-million-following-a-medical-negligence-trial-lasting-21-days/articleshow/136629110.cms",
+      "image": "https://static.toiimg.com/photo/msid-136629225,imgsize-68884.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro#0",
       "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
@@ -241,20 +269,6 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "108569068",
-      "title": "Sen. Scott relents on daylight saving push for now, paving way for government funding deal",
-      "published": "2026-12-11T22:52:25+00:00",
-      "author": null,
-      "description": "Sen. Rick Scott, R-Fla., wants a nationwide daylight saving time standard and had threatened not to stall government funding without a vote on his measure.",
-      "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108362709-1789418907285-gettyimages-2294809253-SENATE_AI.jpeg?v=1796998308&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "https://www.ndtv.com/world-news/ukraine-president-volodymyr-zelensky-backs-holiday-ceasefire-after-trump-putin-call-12452563#publisher=newsstand",
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/science/quote-of-the-day-by-alexander-graham-bell-you-cannot-force-ideas-successful-ideas-are-the-result-of-slow-growth/articleshow/136554128.cms",
-      "title": "Quote of the day by Alexander Graham Bell: \"You cannot force......slow growth\"",
-      "published": "2026-12-08T08:52:31+00:00",
-      "author": "TOI Science Desk",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/science/quote-of-the-day-by-alexander-graham-bell-you-cannot-force-ideas-successful-ideas-are-the-result-of-slow-growth/articleshow/136554128.cms",
-      "image": "https://static.toiimg.com/photo/msid-136554330,imgsize-139585.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }
