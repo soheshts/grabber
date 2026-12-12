@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-12T06:03:46.249526+00:00",
+  "updated": "2026-12-12T06:33:32.851868+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1434056",
+      "title": "Baofeng DM-32 Radio Hacked Over-the-Air",
+      "published": "2026-12-12T06:00:08+00:00",
+      "author": "Elliot Williams",
+      "description": "Your Baofeng DM-32 radio is just sitting there listening, when all of a sudden its LEDs start blinking, the screen displays “PWND” and it keys up the transmitter and leaves …read more",
+      "link": "https://hackaday.com/2026/12/11/baofeng-dm-32-radio-hacked-over-the-air/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/baofeng_hack_featured.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1434079",
       "title": "An App Store for a Phone that Doesn’t Exist",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/microsoft-excel-built-meal-planner-writes-my-shopping-list/",
-      "title": "I built a meal planner in Excel that writes my shopping list for me",
-      "published": "2026-11-28T12:00:16+00:00",
-      "author": "Tony Phillips",
-      "description": "The shopping list is automatic. The cooking unfortunately isn't.",
-      "link": "https://www.howtogeek.com/microsoft-excel-built-meal-planner-writes-my-shopping-list/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/excel-meal-planner-hero-photo.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
