@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-12T10:33:49.488006+00:00",
-  "count": 429,
+  "updated": "2026-12-12T11:04:40.851650+00:00",
+  "count": 430,
   "summary": null,
   "items": [
+    {
+      "id": "https://hamatti.org/posts/a-little-bit-of-tooling-for-writing-subtitles-with-iina/",
+      "title": "A little bit of tooling for writing subtitles with IINA",
+      "published": "2026-12-12T00:00:00+00:00",
+      "author": "Juha-Matti Santala (juhis@hamatti.org)",
+      "description": "I’ve been recently writing subtitles for videos for a community I’m involved in. There exist tools for specifically writing subtitles like SubtitleEdit or Subtitle Editor but neither of them felt right for me. My workflow has been to open the video in IINA , my favourite video player, and create and edit a subtitle file in my code editor. I started the process very manually and it took me about 3 hours to write and edit translated subs for a 45 minute video. Once I started working on some extra…",
+      "link": "https://hamatti.org/posts/a-little-bit-of-tooling-for-writing-subtitles-with-iina/",
+      "image": "https://hamatti.org/assets/img/posts/a-little-bit-of-tooling-for-writing-subtitles-with-iina/1.png.webp",
+      "feed_name": "Juha-Matti Santala - Community Builder. Dreamer. Adventurer.",
+      "feed_title": "Juha-Matti Santala - Community Builder. Dreamer. Adventurer.",
+      "category": "personal blogs",
+      "feed_url": "https://hamatti.org/feed/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hamatti.org&sz=64"
+    },
     {
       "id": "df0b8e57cad9b3877b27ea0e81b70903-1786",
       "title": "Sense & Respond: The Sentient Design Sprint",
