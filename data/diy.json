@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-13T21:33:30.581544+00:00",
+  "updated": "2026-12-13T22:03:30.106004+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/linux-apps-used-every-single-day-year-how-completely-changed-workflow/",
+      "title": "3 Linux apps I used every single day this year, and they've completely changed my workflow",
+      "published": "2026-12-13T22:00:14+00:00",
+      "author": "Dibakar Ghosh",
+      "description": "After years of relying on the same small set of apps, this was the year my setup finally changed. These three apps have since become my new mainstays.",
+      "link": "https://www.howtogeek.com/linux-apps-used-every-single-day-year-how-completely-changed-workflow/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/ubuntu-with-a-terminal-window-open-running-sudo-apt-install-apps-of-the-year.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/microsoft-wants-to-put-an-end-to-200gb-pc-game-installs/",
       "title": "Microsoft wants to put an end to 200GB PC game installs",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/google-maps-timeline-auto-delete-backup/",
-      "title": "I checked my Google Maps Timeline settings, and years of location history were one phone reset away from gone",
-      "published": "2026-11-29T23:00:16+00:00",
-      "author": "Judy Sanhz",
-      "description": "Google Maps doesn't back up your Timeline on its own. If you don't want to lose your history in a phone reset, you'll need to change a few settings.",
-      "link": "https://www.makeuseof.com/google-maps-timeline-auto-delete-backup/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/google-maps-timeline-feature.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
