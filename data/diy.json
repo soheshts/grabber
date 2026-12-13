@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-13T14:03:44.918498+00:00",
+  "updated": "2026-12-13T14:33:28.641729+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/ive-been-3d-printing-for-3-years-and-these-settings-waste-the-most-filament/",
+      "title": "I've been 3D printing for 3 years and these settings waste the most filament",
+      "published": "2026-12-13T14:30:16+00:00",
+      "author": "Rob LeFebvre",
+      "description": "Bambu Studio's default flush settings send a chunk of every spool straight into the purge chute.",
+      "link": "https://www.makeuseof.com/ive-been-3d-printing-for-3-years-and-these-settings-waste-the-most-filament/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2024/02/bambu-lab-p1s-and-ams-popp-chute.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/dont-throw-away-your-old-hard-drivesdo-this-instead/",
+      "title": "Don't throw away your old hard drives—do this instead",
+      "published": "2026-12-13T14:30:15+00:00",
+      "author": "Patrick Campanale",
+      "description": "Why throw away perfectly good storage when I can reuse it?",
+      "link": "https://www.howtogeek.com/dont-throw-away-your-old-hard-drivesdo-this-instead/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2025/12/a7303441.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/never-leave-home-without-tiny-security-gadget-not-an-airtag/",
       "title": "I never leave home without this tiny security gadget — and no, it's not an AirTag",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/samsungs-hidden-wi-fi-lab/",
-      "title": "I unlocked Samsung's hidden Wi-Fi lab and found the dead zones in my house",
-      "published": "2026-11-29T15:30:16+00:00",
-      "author": "Brandon Miniman",
-      "description": "Samsung's Wi-Fi tool was very revealing.",
-      "link": "https://www.makeuseof.com/samsungs-hidden-wi-fi-lab/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/feat-12.jpeg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/stopped-paying-for-grammarly-use-a-free-open-source-alternative-instead/",
-      "title": "I stopped paying for Grammarly and use a free open-source alternative instead",
-      "published": "2026-11-29T15:30:15+00:00",
-      "author": "Nimrah Chaudhry",
-      "description": "I write for a living. The last thing I want to pay for is a tool that thinks every sentence needs a makeover.",
-      "link": "https://www.howtogeek.com/stopped-paying-for-grammarly-use-a-free-open-source-alternative-instead/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/harper-feature-image_4080x2720.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
