@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-13T16:33:56.021213+00:00",
+  "updated": "2026-12-13T17:04:31.148617+00:00",
   "count": 427,
   "summary": null,
   "items": [
+    {
+      "id": "https://zeldman.com/?p=21670",
+      "title": "The Tears of my Tracks",
+      "published": "2026-12-13T16:59:02+00:00",
+      "author": "L. Jeffrey Zeldman",
+      "description": "Here I am, boiling a lake so I can save songs I create to my own Music folder on my own computer. The post The Tears of my Tracks appeared first on Jeffrey Zeldman Presents .",
+      "link": "https://zeldman.com/2026/12/13/the-tears-of-my-tracks/",
+      "image": null,
+      "feed_name": "Zeldman on Web and Interaction Design",
+      "feed_title": "Jeffrey Zeldman Presents",
+      "category": "personal blogs",
+      "feed_url": "http://www.zeldman.com/feed/",
+      "feed_icon": "https://i0.wp.com/zeldman.com/wp-content/uploads/2014/12/cropped-default-54a3966bv1_site_icon.png?fit=32%2C32&quality=57&ssl=1"
+    },
     {
       "id": "https://shkspr.mobi/blog/?p=72865",
       "title": "RSS to LinkedIn",
@@ -5253,20 +5267,6 @@
       "category": "personal blogs",
       "feed_url": "http://jeffbridgforth.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=jeffbridgforth.com&sz=64"
-    },
-    {
-      "id": "https://daverupert.com/2026/11/conventional-commit-rules-everything-around-me/",
-      "title": "Conventional Commit rules everything around me",
-      "published": "2026-11-13T16:55:00+00:00",
-      "author": null,
-      "description": "There’s a community standard out there called Conventional Commit for structured git-commit messages. If you don’t know about it already, it recommends a strict type(scope?): description format for describing a code change in a repo. A normal git commit history might look like this: > git log --oneline 9d30ff6 fix typo 3062496 oops d0b38ad shit b5f8df7 redesign site That’s all well and good, but lacks a bit of structure and detail for a big project with lots of contributors. That’s where Conven…",
-      "link": "https://daverupert.com/2026/11/conventional-commit-rules-everything-around-me/",
-      "image": "https://cdn.daverupert.com/posts/2026/github-chats.webp",
-      "feed_name": "Dave Rupert",
-      "feed_title": "daverupert.com",
-      "category": "personal blogs",
-      "feed_url": "https://daverupert.com/atom.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=daverupert.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
