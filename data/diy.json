@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-13T10:34:16.215852+00:00",
+  "updated": "2026-12-13T11:03:25.266013+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/sony-made-the-android-gaming-phone-i-still-wish-someone-would-bring-back/",
+      "title": "Sony made the Android gaming phone I still wish someone would bring back",
+      "published": "2026-12-13T11:00:16+00:00",
+      "author": "Rob LeFebvre",
+      "description": "Sony nailed the PlayStation phone in 2011, then dropped it, and the one company trying to revive it still hasn't shipped.",
+      "link": "https://www.makeuseof.com/sony-made-the-android-gaming-phone-i-still-wish-someone-would-bring-back/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2026/12/xperia-play-from-2011.png",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/how-i-use-home-assistant-control-iphone-mac-notification-trick/",
+      "title": "How I use Home Assistant to control my iPhone and Mac with a notification trick",
+      "published": "2026-12-13T11:00:14+00:00",
+      "author": "Tim Brookes",
+      "description": "Set Focus modes and much more.",
+      "link": "https://www.howtogeek.com/how-i-use-home-assistant-control-iphone-mac-notification-trick/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/home-assistant-notification-on-an-iphone.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1432696",
       "title": "Reviving a Mini Laptop with a Custom SSD",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.apartmenttherapy.com/projects.rss",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.apartmenttherapy.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/opencodes-new-mode-app-build-free-model-pulled-it/",
-      "title": "I gave OpenCode's new mode an app to build, and the free model actually pulled it off",
-      "published": "2026-11-29T12:30:16+00:00",
-      "author": "Yadullah Abidi",
-      "description": "I gave a free AI model a one-page spec and 27 minutes. It shipped an app.",
-      "link": "https://www.makeuseof.com/opencodes-new-mode-app-build-free-model-pulled-it/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/opencode-running-on-a-linux-terminal.JPG",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/old-sata-ssds-become-fast-portable-drives-with-a-cheap-usb-c-enclosure/",
-      "title": "Stop letting old SATA SSDs gather dust: a cheap USB-C enclosure turns them into fast portable storage",
-      "published": "2026-11-29T12:30:15+00:00",
-      "author": "Monica J. White",
-      "description": "Your old SATA SSD is one cheap accessory away from becoming useful again",
-      "link": "https://www.howtogeek.com/old-sata-ssds-become-fast-portable-drives-with-a-cheap-usb-c-enclosure/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/07/portablessd2.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
