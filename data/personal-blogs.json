@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-12T23:33:38.102675+00:00",
-  "count": 436,
+  "updated": "2026-12-13T00:04:37.317435+00:00",
+  "count": 433,
   "summary": null,
   "items": [
     {
@@ -5351,48 +5351,6 @@
       "category": "personal blogs",
       "feed_url": "https://ronaldsvilcins.com/atom.xml",
       "feed_icon": "https://ronaldsvilcins.com/favicon.png"
-    },
-    {
-      "id": "https://hamatti.org/posts/designing-a-simple-audit-log/",
-      "title": "Designing a simple audit log",
-      "published": "2026-11-13T00:00:00+00:00",
-      "author": "Juha-Matti Santala (juhis@hamatti.org)",
-      "description": "This blog post is an update of my journey in Djangonaut Space , an 8-week mentoring program for future open source developers in the Django ecosystem. Series: 3… 2… 1… becoming a Djangonaut Djangonaut Log 1: Lift-off and first week in Djangonaut Space Debugging a flaky test — how I methodologically tamed an annoying bug Assumptions are sneaky Djangonaut Log 2: Leaving the atmosphere and first merged contributions Djangonaut Log 3: Into the orbit! Djangonaut Log 4: Avoiding asteroids Designing a…",
-      "link": "https://hamatti.org/posts/designing-a-simple-audit-log/",
-      "image": "https://hamatti.org/assets/img/posts/designing-a-simple-audit-log/1.png.webp",
-      "feed_name": "Juha-Matti Santala - Community Builder. Dreamer. Adventurer.",
-      "feed_title": "Juha-Matti Santala - Community Builder. Dreamer. Adventurer.",
-      "category": "personal blogs",
-      "feed_url": "https://hamatti.org/feed/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hamatti.org&sz=64"
-    },
-    {
-      "id": "https://www.amitmerchant.com/giving-ai-agents-a-better-way-to-debug-css",
-      "title": "Giving AI Agents a Better Way to Debug CSS",
-      "published": "2026-11-13T00:00:00+00:00",
-      "author": "Amit Merchant",
-      "description": "Have you ever written a CSS rule, only to find out that it doesn’t seem to have any effect on the element you’re trying to style? You inspect the stylesheet, find the declaration, and everything looks perfectly fine. But the browser has other plans.",
-      "link": "https://www.amitmerchant.com/giving-ai-agents-a-better-way-to-debug-css/",
-      "image": "https://www.amitmerchant.com/cdn/giving-ai-agents-a-better-way-to-debug-css.png",
-      "feed_name": "Amit Merchant",
-      "feed_title": "Amit Merchant",
-      "category": "personal blogs",
-      "feed_url": "https://www.amitmerchant.com/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.amitmerchant.com&sz=64"
-    },
-    {
-      "id": "https://hamatti.org/posts/lexing-and-parsing-search-queries-for-pokemon-tcg/",
-      "title": "Lexing and parsing search queries for Pokémon TCG",
-      "published": "2026-11-13T00:00:00+00:00",
-      "author": "Juha-Matti Santala (juhis@hamatti.org)",
-      "description": "This here, is a Pokémon TCG card: Even by just looking at it, youcan see there’s a lot of information on it. If you were to search for this card on a card database, you might search with any of these different pieces of information. First, the most obvious part would be to search for it by its name: Pikachu ex. Or just Pikachu. You might want to be specific and use the exact match with “Pikachu ex”. Already, we’re into a territory where we need to figure out how to deal with our search queries.…",
-      "link": "https://hamatti.org/posts/lexing-and-parsing-search-queries-for-pokemon-tcg/",
-      "image": "https://hamatti.org/assets/img/posts/lexing-and-parsing-search-queries-for-pokemon-tcg/1.png",
-      "feed_name": "Juha-Matti Santala - Community Builder. Dreamer. Adventurer.",
-      "feed_title": "Juha-Matti Santala - Community Builder. Dreamer. Adventurer.",
-      "category": "personal blogs",
-      "feed_url": "https://hamatti.org/feed/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hamatti.org&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
