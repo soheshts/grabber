@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-13T20:03:46.358948+00:00",
+  "updated": "2026-12-13T20:34:14.781205+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/fast-file-copier-windows-teracopy-fastcopy/",
+      "title": "I copied the same files with three Windows tools to find the fastest one",
+      "published": "2026-12-13T20:30:15+00:00",
+      "author": "Tashreef Shareef",
+      "description": "The speed gap was tiny, but one tool handled errors far better.",
+      "link": "https://www.makeuseof.com/fast-file-copier-windows-teracopy-fastcopy/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/teracopy-file-copy-progress-windows.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/cheap-smart-plugs-can-be-a-security-risk-flash-them-or-toss-them-instead/",
+      "title": "Cheap smart plugs can be a security risk, flash them or toss them instead",
+      "published": "2026-12-13T20:30:14+00:00",
+      "author": "Adam Davidson",
+      "description": "The plug stops here.",
+      "link": "https://www.howtogeek.com/cheap-smart-plugs-can-be-a-security-risk-flash-them-or-toss-them-instead/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/a-tp-link-hs100-belkin-wemo-insight-and-gosund-up111-smart-plug-on-a-desk.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/3-free-windows-tools-to-revive-sluggish-pcs/",
+      "title": "3 free Windows tools I use to revive sluggish PCs",
+      "published": "2026-12-13T20:15:14+00:00",
+      "author": "Rich Hein",
+      "description": "These free open source tools help me clean up clutter, free space, and make old Windows PCs feel faster.",
+      "link": "https://www.howtogeek.com/3-free-windows-tools-to-revive-sluggish-pcs/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/a-desktop-setup-with-a-windows-tablet-and-a-ultrawide-monitor-running-cachyos-kde-plasma.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/gmail-became-so-much-more-useful-after-disabling-features/",
       "title": "Gmail became so much more useful after I disabled these \"features\"",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/samsung-galaxy-features-that-badly-need-an-update/",
-      "title": "4 Samsung Galaxy features that badly need an update",
-      "published": "2026-11-29T21:31:15+00:00",
-      "author": "Sanya Shah",
-      "description": "Come on, Samsung, it's 2026",
-      "link": "https://www.howtogeek.com/samsung-galaxy-features-that-badly-need-an-update/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2023/03/0e162938.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/stopped-wrecking-ikea-furniture-once-i-understood-my-drills-clutch/",
-      "title": "I ruined enough IKEA furniture to learn what those numbers on my drill mean",
-      "published": "2026-11-29T21:00:16+00:00",
-      "author": "Dan Feininger",
-      "description": "It might not seem all that important, but the drill's rotating collar does a lot of heavy lifting when you're looking to get high quality results.",
-      "link": "https://www.makeuseof.com/stopped-wrecking-ikea-furniture-once-i-understood-my-drills-clutch/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/dewalt-and-wickes-drills.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/flatpak-is-the-best-thing-to-happen-to-the-linux-desktop/",
-      "title": "Flatpak is the best thing to happen to the Linux desktop",
-      "published": "2026-11-29T21:00:15+00:00",
-      "author": "Sydney Butler",
-      "description": "A single package format that tames dependency chaos and lets developers ship direct updates across distros.",
-      "link": "https://www.howtogeek.com/flatpak-is-the-best-thing-to-happen-to-the-linux-desktop/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/05/gnome-software-open-on-a-star-labs-starlite-linux-tablet.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
