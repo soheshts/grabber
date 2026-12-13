@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-13T18:03:45.916513+00:00",
+  "updated": "2026-12-13T18:33:33.669861+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/ryobi-vacuum-battery-shutdown/",
+      "title": "My Ryobi vacuum keeps shutting down on small batteries, and here's why",
+      "published": "2026-12-13T18:30:16+00:00",
+      "author": "Jonathon Jachura",
+      "description": "The lights said dead, then three bars came back after a short rest, and that clue pointed straight at the real culprit.",
+      "link": "https://www.makeuseof.com/ryobi-vacuum-battery-shutdown/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/01/ryobi-stick-vacuum-battery-inserted.jpeg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/windows-file-explorer-boring-switching-to-free-open-source-file-manager/",
+      "title": "Windows File Explorer feels boring after switching to this free, open-source file manager",
+      "published": "2026-12-13T18:30:14+00:00",
+      "author": "Vishwamoorthy Ramakrishnan",
+      "description": "File management feels faster, smoother, and more enjoyable.",
+      "link": "https://www.howtogeek.com/windows-file-explorer-boring-switching-to-free-open-source-file-manager/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/rustyfiles-file-manager.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1434342",
+      "title": "OpenSCAD Generates a Printable Pet Palace",
+      "published": "2026-12-13T18:00:37+00:00",
+      "author": "Tom Nardi",
+      "description": "We know OpenSCAD isn’t for everyone. Expressing complex 3D designs with code is an acquired taste, to say the least. But if it clicks for you, OpenSCAD is an incredibly …read more",
+      "link": "https://hackaday.com/2026/12/13/openscad-generates-a-printable-pet-palace/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/scadcat_feat.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/tested-31-powershell-scripts-powershell-7-3-broke/",
       "title": "I tested 31 PowerShell scripts before PowerShell 7 takes over, and 3 of them broke",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/eufy-robot-vacuum-settings/",
-      "title": "I changed 6 settings on my eufy S2 Pro the first day, and it stopped these annoyances",
-      "published": "2026-11-29T18:30:16+00:00",
-      "author": "Jonathon Jachura",
-      "description": "By my fourth robot vacuum, I knew exactly which defaults would start bugging me before the week was out.",
-      "link": "https://www.makeuseof.com/eufy-robot-vacuum-settings/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/s2-pro-and-x10-pro-omni-wide.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/4-self-hosted-docker-apps-that-made-my-cloud-subscriptions-unnecessary/",
-      "title": "4 self-hosted Docker apps that made my cloud subscriptions unnecessary",
-      "published": "2026-11-29T18:30:15+00:00",
-      "author": "Nimrah Chaudhry",
-      "description": "I'd rather spend an afternoon configuring a container than another year paying for software I barely use.",
-      "link": "https://www.howtogeek.com/4-self-hosted-docker-apps-that-made-my-cloud-subscriptions-unnecessary/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/05/laptop-showing-jellyfin-movies-library-grid-with-alphabetical-sidebar-1.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1431003",
-      "title": "Z2RAM: a Layered, Twin Take on Single-Transistor DRAM",
-      "published": "2026-11-29T18:00:29+00:00",
-      "author": "Maya Posch",
-      "description": "One of the annoyances in dynamic random access memory (DRAM) is the need to manufacture ever smaller capacitors for the typical one-transistor, one-capacitor (1T-1C) DRAM configuration. Over the past decades, …read more",
-      "link": "https://hackaday.com/2026/11/29/z2ram-a-layered-twin-take-on-single-transistor-dram/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/z2ram_cell_nagare_labs.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }

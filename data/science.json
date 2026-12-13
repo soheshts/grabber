@@ -1,6 +1,6 @@
 {
   "category": "science",
-  "updated": "2026-12-13T18:03:45.916513+00:00",
+  "updated": "2026-12-13T18:33:33.669861+00:00",
   "count": 1000,
   "summary": null,
   "items": [
@@ -121,7 +121,7 @@
       "title": "Rare species of spider found in Wales for the first time",
       "published": "2026-12-13T12:50:20+00:00",
       "author": null,
-      "description": "A Rosser's sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
+      "description": "A Rosser's Sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
       "link": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2bd/live/cba98f40-f572-11f1-9d6e-911d62292df9.jpg",
       "feed_name": "BBC News - Science & Environment",
@@ -135,7 +135,7 @@
       "title": "Rare species of spider found in Wales for the first time",
       "published": "2026-12-13T12:50:20+00:00",
       "author": null,
-      "description": "A Rosser's sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
+      "description": "A Rosser's Sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
       "link": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2bd/live/cba98f40-f572-11f1-9d6e-911d62292df9.jpg",
       "feed_name": "BBC News - Science & Environment",
@@ -157,6 +157,20 @@
       "category": "science",
       "feed_url": "https://www.sciencedaily.com/rss/all.xml",
       "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
+    },
+    {
+      "id": "https://www.scientificamerican.com/article/nasa-reveals-shocking-new-details-about-the-force-field-that-protects-our-solar-system/",
+      "title": "NASA reveals shocking new details about the force field that protects our solar system",
+      "published": "2026-12-13T12:00:00+00:00",
+      "author": null,
+      "description": "The heliosphere is all around us—but scientists still don’t know very much about it",
+      "link": "https://www.scientificamerican.com/article/nasa-reveals-shocking-new-details-about-the-force-field-that-protects-our-solar-system/",
+      "image": "https://static.scientificamerican.com/dam/asset/e5a47b14-40f8-4cc9-afd2-a8dfe5c77283/heliosphere.jpg?m=1797026778.439&w=1200",
+      "feed_name": "Scientific American Content: Global",
+      "feed_title": "Scientific American Content: Global",
+      "category": "science",
+      "feed_url": "http://rss.sciam.com/ScientificAmerican-Global",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.scientificamerican.com&sz=64"
     },
     {
       "id": "https://www.sciencedaily.com/releases/2026/12/261210215129.htm",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "news715608205",
-      "title": "Physicists observe the 'time reflection' of optical light for the first time in the lab",
-      "published": "2026-12-04T17:30:01+00:00",
-      "author": null,
-      "description": "Most people are familiar with reflections that occur at a surface, such as a mirror. But under very specific conditions, the reflection of a wave can also happen in time—without ever hitting a surface. Scientists have done this with some types of waves before, like sound waves and microwaves, but it's far more difficult with optical light. Now, a new study published in Science has reported that physicists have finally found a way to create this \"time reflection\" of optical light in the lab.",
-      "link": "https://phys.org/news/2026-12-physicists-optical-lab.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/physicists-observe-the.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
     }
   ]
 }
