@@ -1,6 +1,6 @@
 {
   "category": "science",
-  "updated": "2026-12-13T01:33:31.169555+00:00",
+  "updated": "2026-12-13T02:03:51.908741+00:00",
   "count": 1000,
   "summary": null,
   "items": [
@@ -31,6 +31,20 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
+    {
+      "id": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/",
+      "title": "Math war erupts as OpenAI undercuts Anthropic proof claims",
+      "published": "2026-12-13T00:20:00+00:00",
+      "author": null,
+      "description": "Collectively, the two companies’ AI-generated proofs could rewrite our theory of numbers and how they work",
+      "link": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/",
+      "image": "https://static.scientificamerican.com/dam/asset/6f1ec1b5-f62a-47dc-885a-7e63e791fffb/Circle-math.jpeg?m=1797120607.969&w=1200",
+      "feed_name": "Scientific American Content: Global",
+      "feed_title": "Scientific American Content: Global",
+      "category": "science",
+      "feed_url": "http://rss.sciam.com/ScientificAmerican-Global",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.scientificamerican.com&sz=64"
     },
     {
       "id": "news716048312",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "b2d35879-e9e8-4973-9d48-39cbd30b898c",
-      "title": "The Almost Perfect Match",
-      "published": "2026-12-04T15:00:00+00:00",
-      "author": "WNYC Studios",
-      "description": "You can cut an organ out of one person and stitch it into another person. But that’s the easy part.",
-      "link": "https://www.radiolab.org",
-      "image": null,
-      "feed_name": "Radiolab",
-      "feed_title": "Radiolab",
-      "category": "science",
-      "feed_url": "http://feeds.wnyc.org/radiolab",
-      "feed_icon": "https://image.simplecastcdn.com/images/2c9187d6-9dff-4257-bc55-469cf13afd48/60a2cfed-b8ca-460b-abb8-8ab0afb3fa8c/3000x3000/radiolab-showsquare-3000x3000.jpg?aid=rss_feed"
     }
   ]
 }
