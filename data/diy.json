@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-13T18:33:33.669861+00:00",
+  "updated": "2026-12-13T19:03:47.328319+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/these-iphone-apps-belong-on-every-carplay-dashboard/",
+      "title": "These iPhone apps belong on every CarPlay dashboard",
+      "published": "2026-12-13T19:00:16+00:00",
+      "author": "Christine Persaud",
+      "description": "If you use Apple CarPlay in your vehicle, take note of these third-party apps that are worth adding to the dashboard and using on your drives.",
+      "link": "https://www.makeuseof.com/these-iphone-apps-belong-on-every-carplay-dashboard/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/apple-carplay-homescreen.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/why-a-raspberry-pi-makes-a-great-first-homelab-but-not-a-nas/",
+      "title": "Why a Raspberry Pi makes a great first homelab, but not a NAS",
+      "published": "2026-12-13T19:00:15+00:00",
+      "author": "Sydney Butler",
+      "description": "A Pi 4 or 5 can host several lightweight services at once, thanks to its capable multi-core CPU and ample RAM, but being a NAS might be a stretch.",
+      "link": "https://www.howtogeek.com/why-a-raspberry-pi-makes-a-great-first-homelab-but-not-a-nas/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2025/11/a-raspberry-pi-4-music-server.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/284677/how-to-upgrade-to-a-larger-hard-drive-without-reinstalling-windows/",
+      "title": "How to upgrade to a larger hard drive without reinstalling Windows",
+      "published": "2026-12-13T18:55:07+00:00",
+      "author": "Matt Klein",
+      "description": "If you find that your old hard drive is bursting at the seams and you want to upgrade to a larger one, it's really easy to do so without losing any of your data.",
+      "link": "https://www.howtogeek.com/284677/how-to-upgrade-to-a-larger-hard-drive-without-reinstalling-windows/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/09/210315.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/ryobi-vacuum-battery-shutdown/",
       "title": "My Ryobi vacuum keeps shutting down on small batteries, and here's why",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/this-is-why-your-pc-passes-a-stress-test-and-is-unstable-anyway/",
-      "title": "This is why your PC passes a stress test and is unstable anyway",
-      "published": "2026-11-29T19:30:15+00:00",
-      "author": "Sydney Butler",
-      "description": "Stress tests that pin every core can miss single core heat spikes and memory paths that destabilize games.",
-      "link": "https://www.howtogeek.com/this-is-why-your-pc-passes-a-stress-test-and-is-unstable-anyway/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/08/52647613759_34daf71748_o.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/macos-27-new-mac-features/",
-      "title": "5 things your Mac does now that it couldn't before macOS 27",
-      "published": "2026-11-29T19:00:16+00:00",
-      "author": "Tashreef Shareef",
-      "description": "Star ratings, Quick Actions, and more small but mighty additions.",
-      "link": "https://www.makeuseof.com/macos-27-new-mac-features/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/mac-mini-desk-setup-lg-monitor-dock.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/i-gave-android-auto-a-second-job-at-my-desk/",
-      "title": "I gave Android Auto a second job at my desk",
-      "published": "2026-11-29T19:00:15+00:00",
-      "author": "Sanya Shah",
-      "description": "Android Auto isn't just for driving",
-      "link": "https://www.howtogeek.com/i-gave-android-auto-a-second-job-at-my-desk/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/09/android-auto-on-phone-screen.avif",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
