@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-13T17:33:33.662677+00:00",
+  "updated": "2026-12-13T18:03:45.916513+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/tested-31-powershell-scripts-powershell-7-3-broke/",
+      "title": "I tested 31 PowerShell scripts before PowerShell 7 takes over, and 3 of them broke",
+      "published": "2026-12-13T18:00:15+00:00",
+      "author": "Yadullah Abidi",
+      "description": "PowerShell 5.1 is deprecated. My 31 scripts have opinions about that.",
+      "link": "https://www.makeuseof.com/tested-31-powershell-scripts-powershell-7-3-broke/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/03/windows-powershell-with-duplicate-file-finding-command.JPG",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/your-android-phone-can-stream-to-airplay-speakers-tvs-with-free-app/",
+      "title": "Your Android phone can now stream to AirPlay speakers and TVs with this free app",
+      "published": "2026-12-13T18:00:14+00:00",
+      "author": "Bertel King",
+      "description": "Casting away from Google",
+      "link": "https://www.howtogeek.com/your-android-phone-can-stream-to-airplay-speakers-tvs-with-free-app/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/45929.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/i-almost-gave-up-on-g-sync-on-my-oled-monitor-until-i-found-this-free-tool/",
       "title": "I almost gave up on G-SYNC on my OLED monitor until I found this free tool",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/unigetui-linux-package-manager/",
-      "title": "I didn’t know this Windows app now runs on Linux, and I’m glad I checked",
-      "published": "2026-11-29T18:00:16+00:00",
-      "author": "Tashreef Shareef",
-      "description": "Originally built for Windows, it works best on Linux.",
-      "link": "https://www.makeuseof.com/unigetui-linux-package-manager/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/asus-vivobook-ubuntu-unigetui-software-updates.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/i-removed-stubborn-samsung-galaxy-bloatware-without-a-pc-or-root-and-it-was-a-walk-in-the-park/",
-      "title": "I removed stubborn Samsung Galaxy bloatware without a PC or root, and it was a walk in the park",
-      "published": "2026-11-29T18:00:15+00:00",
-      "author": "Goran Damnjanovic",
-      "description": "Two free apps are all it takes.",
-      "link": "https://www.howtogeek.com/i-removed-stubborn-samsung-galaxy-bloatware-without-a-pc-or-root-and-it-was-a-walk-in-the-park/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/pxl_20261126_091840151.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
