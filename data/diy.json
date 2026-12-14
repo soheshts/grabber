@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-14T14:03:36.781410+00:00",
+  "updated": "2026-12-14T14:33:56.837517+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/stop-ignoring-the-second-ethernet-port-on-your-nas/",
+      "title": "Stop ignoring the second Ethernet port on your NAS",
+      "published": "2026-12-14T14:30:15+00:00",
+      "author": "Jordan Gloor",
+      "description": "An unused network port on your NAS is a wasted network port.",
+      "link": "https://www.howtogeek.com/stop-ignoring-the-second-ethernet-port-on-your-nas/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2025/08/person-s-hand-plugging-an-ethernet-cable-into-a-synology-ds425-nas-2.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/787213/5-ways-to-open-disk-management-on-windows-10-or-11/",
+      "title": "5 ways to open Disk Management on Windows 10 or Windows 11",
+      "published": "2026-12-14T14:15:15+00:00",
+      "author": "Nick Lewis",
+      "description": "Disk Management is an essential utility if you've got multiple hard drives or partitions.",
+      "link": "https://www.howtogeek.com/787213/5-ways-to-open-disk-management-on-windows-10-or-11/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2023/09/52881619564_54f2fb3ec2_o-1.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/i-found-a-way-to-bring-the-spotify-jam-feature-to-youtube-music/",
       "title": "I found a way to bring the Spotify Jam feature to YouTube Music",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/merged-cells-breaking-spreadsheets-excel-made-fix-easier/",
-      "title": "Merged cells were quietly breaking my spreadsheets, and Excel just made the fix easier to find",
-      "published": "2026-11-30T15:01:16+00:00",
-      "author": "Yasir Mahmood",
-      "description": "Merged cells look tidy until you sort, filter, or run a SUMIFS.",
-      "link": "https://www.makeuseof.com/merged-cells-breaking-spreadsheets-excel-made-fix-easier/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2025/10/picture-of-an-excel-sheet-with-the-excel-logo-in-the-middle.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1431122",
-      "title": "Teardown: Audiovox MVX-450",
-      "published": "2026-11-30T15:00:41+00:00",
-      "author": "Tom Nardi",
-      "description": "The modern smartphone is a wonder of engineering — perhaps the ultimate demonstration of not only the incredible economies of scale, but of miniaturization. A computing device capable of going …read more",
-      "link": "https://hackaday.com/2026/11/30/teardown-audiovox-mvx-450/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/mvx450_feat.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
