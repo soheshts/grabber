@@ -1,9 +1,37 @@
 {
   "category": "World News",
-  "updated": "2026-12-14T20:34:19.030419+00:00",
+  "updated": "2026-12-14T21:04:40.109061+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html",
+      "title": "Egypt’s Journalists on Trial",
+      "published": "2026-12-14T20:43:27+00:00",
+      "author": "Katrin Bennhold",
+      "description": "More than a decade after the Arab Spring, website blocks, state-linked buyouts and terrorism charges have pushed the country’s remaining independent newsrooms to the brink.",
+      "link": "https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html",
+      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-theworld-egypt-press-freedom-promo/15int-theworld-egypt-press-freedom-promo-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
+      "title": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
+      "published": "2026-12-14T20:32:04+00:00",
+      "author": "Ben Doherty",
+      "description": "Australian prime minister also welcomes Christmas ceasefire announcement but says ‘we want this to be permanent’ Get our breaking news email , free app or daily news podcast Anthony Albanese has joined a chorus of G20 leaders demanding Vladimir Putin “end his war”, isolating the absent Russian leader further, as another piecemeal ceasefire was secured. The US president, Donald Trump, announced an additional Christmas ceasefire in the conflict from 24 to 26 December but said he wanted to bring a…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
+    },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/two-new-jersey-brothers-were-the-sole-heirs-to-their-mothers-1-18-million-estate-an-earlier-agreement-over-165000-owed-by-one-brother-led-judges-to-uphold-inheritance-shares-of-619690-and-401373/articleshow/136718641.cms",
       "title": "Two New Jersey brothers' $1.18m inheritance dispute over an earlier $165,000 debt upheld by judges",
@@ -245,7 +273,7 @@
     {
       "id": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
       "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
-      "published": "2026-12-14T19:25:05+00:00",
+      "published": "2026-12-14T19:25:06+00:00",
       "author": "Seth Kugel and Lis Moriconi",
       "description": "Born before his Kayapó people had regular contact with Western society, he helped lead the global fight for the protection of Indigenous lands and cultures. He was 94.",
       "link": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
@@ -432,6 +460,20 @@
       "description": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
       "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1a0/live/f7707480-f7cb-11f1-a177-cdd300155b36.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o#1",
+      "title": "Satellite images reveal scale of Serbia blast damage",
+      "published": "2026-12-14T18:07:22+00:00",
+      "author": null,
+      "description": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
+      "link": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3254/live/c05f9d70-f7e1-11f1-a11e-7d1d67700488.jpg",
       "feed_name": "BBC News - World",
       "feed_title": "BBC News",
       "category": "World News",
@@ -13961,48 +14003,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/quote-of-the-day-by-serena-williams-you-can-be-whatever-size-you-are-and-you-can-be-beautiful-both-inside-and-out-were-always-told-whats-beautiful-and-a-lesson-on-body-positivity-self-acceptance-and-challenging-societys-beauty-standards/articleshow/136621158.cms",
-      "title": "Quote of the day by Serena Williams: \"You can be whatever size you are, and you can be beautiful both inside and out. We're always told what's beautiful and…\"",
-      "published": "2026-12-10T12:30:00+00:00",
-      "author": "TOI World Desk",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/us/quote-of-the-day-by-serena-williams-you-can-be-whatever-size-you-are-and-you-can-be-beautiful-both-inside-and-out-were-always-told-whats-beautiful-and-a-lesson-on-body-positivity-self-acceptance-and-challenging-societys-beauty-standards/articleshow/136621158.cms",
-      "image": "https://static.toiimg.com/photo/msid-136621158,imgsize-79820.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/uk/migrant-repatriation-row-uk-imposes-blanket-visa-ban-on-eritrea-in-first-such-move-against-a-country/articleshow/136623023.cms",
-      "title": "Migrant returns row: UK hits Eritrea with blanket visa ban in first such move against a country",
-      "published": "2026-12-10T12:29:29+00:00",
-      "author": "Karan Manral",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/uk/migrant-repatriation-row-uk-imposes-blanket-visa-ban-on-eritrea-in-first-such-move-against-a-country/articleshow/136623023.cms",
-      "image": "https://static.toiimg.com/photo/msid-136623855,imgsize-143650.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/10/world/europe/london-palm-trees-parks-climate-change.html",
-      "title": "Palms by the Palace: Royal Gardeners Remake London’s Parks for Climate Change",
-      "published": "2026-12-10T12:18:18+00:00",
-      "author": "Leo Sands and Andrew Testa",
-      "description": "The city’s summers are now too hot for many traditional flower beds to survive. To cope, gardeners are introducing hardier exotics.",
-      "link": "https://www.nytimes.com/2026/12/10/world/europe/london-palm-trees-parks-climate-change.html",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/00xp-royalparks-01-wflj-promo/00xp-royalparks-01-wflj-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     }
   ]
 }
