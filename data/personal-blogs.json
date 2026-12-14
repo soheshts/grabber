@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-14T17:03:53.523741+00:00",
+  "updated": "2026-12-14T17:34:15.372048+00:00",
   "count": 433,
   "summary": null,
   "items": [
@@ -59,6 +59,20 @@
       "category": "personal blogs",
       "feed_url": "https://thomasrigby.com/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=thomasrigby.com&sz=64"
+    },
+    {
+      "id": "https://blog.tomayac.com/2026/12/14/i-added-the-crossoriginstorage-attribute-to-my-script-tags-and-you-wont-believe-what-happened-next/",
+      "title": "I added the crossoriginstorage attribute to my script tags, and you won't believe what happened next",
+      "published": "2026-12-14T12:00:00+00:00",
+      "author": "Thomas Steiner (steiner.thomas@gmail.com)",
+      "description": "Note: This is a cross-post of my article I added the crossoriginstorage attribute to my script tags, and you won't believe what happened next , which first appeared on the HTMHell Advent Calendar 2026 . Remember the \"good old days\" when we were all told to use a CDN and to agree on the same CDN URLs for maximum performance due to HTTP cache hits? The \"good old days\" 🔗 Let's teleport us all back to the times when saying \"HTML5\" was considered cutting-edge. HTML5 Rocks. HTML5 Doctor. HTML5 Boiler…",
+      "link": "https://blog.tomayac.com/2026/12/14/i-added-the-crossoriginstorage-attribute-to-my-script-tags-and-you-wont-believe-what-happened-next/",
+      "image": "https://blog.tomayac.com/images/cos-jquery-hash.png",
+      "feed_name": "Blogccasion",
+      "feed_title": "Blogccasion",
+      "category": "personal blogs",
+      "feed_url": "https://blog.tomayac.com/feed/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=blog.tomayac.com&sz=64"
     },
     {
       "id": "https://christianheilmann.com/2026/12/14/interesting-links-december-14/",
@@ -5337,20 +5351,6 @@
       "category": "personal blogs",
       "feed_url": "https://www.raymondcamden.com/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.raymondcamden.com&sz=64"
-    },
-    {
-      "id": "https://www.bennadel.com/blog/4928-tls-1-2-connection-failure-using-commandbox-adobe-coldfusion-and-cfhttp.htm",
-      "title": "TLS 1.2 Connection Failure Using CommandBox, Adobe ColdFusion, And CFHTTP",
-      "published": "2026-11-14T17:34:11+00:00",
-      "author": null,
-      "description": "Ben Nadel looks at enabling TLS 1.2 handshakes for the CFHttp tag running on CommandBox and Adobe ColdFusion....",
-      "link": "https://www.bennadel.com/blog/4928-tls-1-2-connection-failure-using-commandbox-adobe-coldfusion-and-cfhttp.htm",
-      "image": "https://bennadel-cdn.com/images/blog/fallback-unfurling.jpg",
-      "feed_name": "Ben Nadel",
-      "feed_title": "Ben Nadel's Web Development and User Experience Feed @ BenNadel.com",
-      "category": "personal blogs",
-      "feed_url": "http://www.bennadel.com/index.cfm?dax=blog.rss&lst_tag_id=14,16,3,5,9,6,7,13,18,20,10,15",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.bennadel.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
