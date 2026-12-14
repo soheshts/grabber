@@ -1,13 +1,27 @@
 {
   "category": "World News",
-  "updated": "2026-12-14T13:04:05.406091+00:00",
+  "updated": "2026-12-14T13:33:41.951024+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+      "title": "Earthquake in Northwest China Kills at Least 62",
+      "published": "2026-12-14T13:28:09+00:00",
+      "author": "Sui-Lee Wee and Li You",
+      "description": "Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes.",
+      "link": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-china-quake-zkgm/14int-china-quake-zkgm-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
       "id": "108569921",
       "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-      "published": "2026-12-14T13:01:17+00:00",
+      "published": "2026-12-14T13:10:49+00:00",
       "author": null,
       "description": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
       "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
@@ -17,6 +31,48 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "108569939",
+      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+      "published": "2026-12-14T13:08:19+00:00",
+      "author": null,
+      "description": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
+      "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108523975-1793864595075-gettyimages-2278857871-20090101260603-99-617385.jpeg?v=1794424576&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+      "title": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
+      "published": "2026-12-14T13:05:57+00:00",
+      "author": "Adam Goldman and Michael Schwirtz",
+      "description": "The announcement came amid warnings that the Kremlin is likely to increase so-called hybrid attacks in 2027.",
+      "link": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+      "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-uk-russia-01-vglt/13int-uk-russia-01-vglt-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/australia/an-australian-father-left-work-for-lunch-in-1987-and-never-came-home-23-years-later-a-medicare-record-helped-police-find-him-alive-in-queensland/articleshow/136720900.cms",
+      "title": "Australian father missing since 1987 was found in Queensland 23 years later",
+      "published": "2026-12-14T13:00:00+00:00",
+      "author": "TOI World Desk",
+      "description": "When Gabriel Nagy disappeared in Sydney in 1987, police found the car in Redfern, but not Nagy. His wife Pamela and two children waited for answers as investigators suspected foul play. Years later, officer Georgia Robinson reviewed the case. Medicare records led her to Mackay, where Nagy was found to have amnesia from a brain injury. He reunited with his daughter 23 years later.",
+      "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-father-left-work-for-lunch-in-1987-and-never-came-home-23-years-later-a-medicare-record-helped-police-find-him-alive-in-queensland/articleshow/136720900.cms",
+      "image": "https://static.toiimg.com/photo/msid-136721006,imgsize-1323799.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
       "id": "https://www.ndtv.com/world-news/satellite-images-show-houses-in-ruins-massive-damage-after-serbia-blast-12462348#publisher=newsstand",
@@ -33,20 +89,6 @@
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
-      "id": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
-      "title": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
-      "published": "2026-12-14T12:49:05+00:00",
-      "author": "Adam Goldman and Michael Schwirtz",
-      "description": "The announcement came amid warnings that the Kremlin is likely to increase so-called hybrid attacks in 2027.",
-      "link": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
-      "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-uk-russia-01-vglt/13int-uk-russia-01-vglt-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
       "id": "108569986",
       "title": "U.S. Treasury yields waver as investors weigh further rates hikes",
       "published": "2026-12-14T12:47:14+00:00",
@@ -54,20 +96,6 @@
       "description": "U.S. Treasury yields wavered on Monday, as the gap between the 2-year and the 10-year reached its narrowest in two years.",
       "link": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html",
       "image": "https://image.cnbcfm.com/api/v1/image/108569273-17970068292026-12-11t163221z_2028986048_rc2p5pancpgj_rtrmadp_0_usa-stocks.jpeg?v=1797006924&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "108569939",
-      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-      "published": "2026-12-14T12:46:19+00:00",
-      "author": null,
-      "description": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
-      "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108523975-1793864595075-gettyimages-2278857871-20090101260603-99-617385.jpeg?v=1794424576&w=1920&h=1080",
       "feed_name": "CNBC",
       "feed_title": "International: Top News And Analysis",
       "category": "World News",
@@ -135,9 +163,9 @@
       "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
       "published": "2026-12-14T12:36:25+00:00",
       "author": null,
-      "description": "Sir Richard Knighton tells the BBC the UK faces increased threats from Russia but it is \"very clear\" Putin wants to avoid a war with Nato.",
+      "description": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
       "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/337e/live/9a9e7420-f7ab-11f1-b26d-ad117c60d271.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5a7/live/8c261930-f7be-11f1-8195-9b194497d3ab.jpg",
       "feed_name": "BBC News - World",
       "feed_title": "BBC News",
       "category": "World News",
@@ -703,20 +731,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
-      "title": "Earthquake in Northwest China Kills at Least 62",
-      "published": "2026-12-14T10:01:36+00:00",
-      "author": "Sui-Lee Wee and Li You",
-      "description": "Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes.",
-      "link": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-china-quake-zkgm/14int-china-quake-zkgm-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/in-kabul-afghans-look-to-india-for-a-deeper-partnership-12442938#publisher=newsstand",
-      "title": "In Kabul, Afghans Look To India For A Deeper Partnership",
-      "published": "2026-12-10T06:19:24+00:00",
-      "author": null,
-      "description": "The desire for closer ties was echoed by people with very different experiences.",
-      "link": "https://www.ndtv.com/world-news/in-kabul-afghans-look-to-india-for-a-deeper-partnership-12442938#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/4eq3hywnu_kabul_625x300_10_December_26.jpeg",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     }
   ]
 }
