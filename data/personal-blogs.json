@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-14T09:03:53.514060+00:00",
-  "count": 428,
+  "updated": "2026-12-14T09:33:42.125802+00:00",
+  "count": 429,
   "summary": null,
   "items": [
     {
@@ -17,6 +17,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://hamatti.org/posts/crafting-dynamic-querysets-with-q-in-django/",
+      "title": "Crafting dynamic querysets with Q in Django",
+      "published": "2026-12-14T00:00:00+00:00",
+      "author": "Juha-Matti Santala (juhis@hamatti.org)",
+      "description": "In August, during my Python A to Z series , I wrote a short blog post about Django’s Q objects as I was working on building a search engine for my Pokémon TCG tools. I was still very early on into that process when the day of Q came up so my examples were shallow and post short. As I’ve been working more on the search engine and it’s coming along nicely, I decided to write more about how I use Q objects to build complex, dynamic queryset filters based on user input. The code is still in early d…",
+      "link": "https://hamatti.org/posts/crafting-dynamic-querysets-with-q-in-django/",
+      "image": "https://hamatti.org/assets/img/posts/crafting-dynamic-querysets-with-q-in-django/1.png.webp",
+      "feed_name": "Juha-Matti Santala - Community Builder. Dreamer. Adventurer.",
+      "feed_title": "Juha-Matti Santala - Community Builder. Dreamer. Adventurer.",
+      "category": "personal blogs",
+      "feed_url": "https://hamatti.org/feed/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hamatti.org&sz=64"
     },
     {
       "id": "https://www.joedolson.com/?p=52356",
