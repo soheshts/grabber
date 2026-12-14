@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-14T16:33:21.788696+00:00",
-  "count": 431,
+  "updated": "2026-12-14T17:03:53.523741+00:00",
+  "count": 433,
   "summary": null,
   "items": [
     {
@@ -19,6 +19,20 @@
       "feed_icon": "https://adactio.com/images/amplogo.png"
     },
     {
+      "id": "https://www.lukew.com/ff/entry.asp?2176",
+      "title": "Concepts in an Agentic Operating System",
+      "published": "2026-12-14T14:00:00+00:00",
+      "author": "Luke Wroblewski",
+      "description": "Today's AI products are an ever increasing set of features wrapped around chat threads. Every few weeks a new noun shows up (projects, spaces, artifacts, skills, plugins, connectors) each with a different mental model for where things are and how they work. Can all this get simplified to just a few concepts that define a truly agentic operating system? Despite lots of technology and constant iteration , the modern computing paradigm can be expressed pretty simply. You have an interface that run…",
+      "link": "https://www.lukew.com/ff/2176/concepts-in-an-agentic-operating-system",
+      "image": "http://static.lukew.com/alancooper_software_concepts.png",
+      "feed_name": "LukeW | Digital Product Design + Strategy",
+      "feed_title": "LukeW | Digital Product Design + Strategy",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/FunctioningForm",
+      "feed_icon": "https://static.lukew.com/lukew_space.png"
+    },
+    {
       "id": "https://shkspr.mobi/blog/?p=78560",
       "title": "Book Review: The Wizard of the Kremlin by Giuliano da Empoli ★★★☆☆",
       "published": "2026-12-14T12:34:44+00:00",
@@ -31,6 +45,20 @@
       "category": "personal blogs",
       "feed_url": "https://shkspr.mobi/blog/feed/atom/",
       "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
+    },
+    {
+      "id": "https://thomasrigby.com/posts/review-cherry-red-apocalypse-melissa-bonny/",
+      "title": "Review — Cherry Red Apocalypse Melissa Bonny",
+      "published": "2026-12-14T12:28:06+00:00",
+      "author": "Thomas Rigby (rss@thomasrigby.com)",
+      "description": "One of my sporadic reviews",
+      "link": "https://thomasrigby.com/posts/review-cherry-red-apocalypse-melissa-bonny/",
+      "image": null,
+      "feed_name": "Thomas Rigby",
+      "feed_title": "Thomas Rigby",
+      "category": "personal blogs",
+      "feed_url": "https://thomasrigby.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thomasrigby.com&sz=64"
     },
     {
       "id": "https://christianheilmann.com/2026/12/14/interesting-links-december-14/",
