@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-14T03:33:21.582409+00:00",
+  "updated": "2026-12-14T04:03:42.661259+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1434478",
+      "title": "A Close Approach Shines Light on Nearby Asteroids",
+      "published": "2026-12-14T03:00:11+00:00",
+      "author": "Tom Nardi",
+      "description": "Astronomers are currently tracking tens of thousands of near-Earth objects (NEOs), and while none of them pose a threat to the planet so far as we know, it’s still a …read more",
+      "link": "https://hackaday.com/2026/12/13/a-close-approach-shines-light-on-nearby-asteroids/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/approach_feat.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/will-never-own-dream-homelab-computer-good-reason/",
       "title": "I will never own my \"dream\" homelab computer (and there's a good reason for that)",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1431000",
-      "title": "Improving Non-Invasive EEGs by Turning Hair into Electrodes",
-      "published": "2026-11-30T09:00:27+00:00",
-      "author": "Maya Posch",
-      "description": "Measuring brain activity via electroencephalography (EEG) is very useful in medical and research settings, but in non-invasive EEG, the average human skull has an unfortunate insulator that prevents good electrical …read more",
-      "link": "https://hackaday.com/2026/11/30/improving-non-invasive-eegs-by-turning-hair-into-electrodes/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/eeg_hair_shweta_et_al_science_advances_2026.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
