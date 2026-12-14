@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-14T05:34:06.589617+00:00",
+  "updated": "2026-12-14T06:04:34.077585+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro#1",
+      "title": "Landslip leaves 3ft cracks on fast-eroding coast",
+      "published": "2026-12-14T05:59:52+00:00",
+      "author": null,
+      "description": "Road at Aldbrough collapses in places, but residents say they are \"used to living with\" the problem.",
+      "link": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84d8/live/9773e950-f554-11f1-a3b0-edb0cfb0b68a.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "news715869434",
       "title": "Study connects dog and human longevity patterns",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
-      "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
-      "published": "2026-12-04T18:28:02+00:00",
-      "author": null,
-      "description": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could offer a new target for treatment.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
-      "image": "https://www.sciencedaily.com/images/1920/glucosamine-chondroitin-joint-pain-supplement.webp",
-      "feed_name": "Latest Science News -- ScienceDaily",
-      "feed_title": "Latest Science News -- ScienceDaily",
-      "category": "science",
-      "feed_url": "https://www.sciencedaily.com/rss/all.xml",
-      "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
     }
   ]
 }
