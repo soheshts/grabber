@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-14T10:04:33.149373+00:00",
-  "count": 429,
+  "updated": "2026-12-14T10:33:13.461299+00:00",
+  "count": 430,
   "summary": null,
   "items": [
     {
@@ -17,6 +17,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://www.trovster.com/478",
+      "title": "Music in 2026: Summary",
+      "published": "2026-12-14T10:30:00+00:00",
+      "author": "Trevor Morris",
+      "description": "In 2026, I listened to over 35k songs, and went to a handful of gigs. I continued to discover new bands and I built a new music stories section to highlight data and listens from each month and year.",
+      "link": "https://www.trovster.com/blog/2026/12/music-in-2026-summary",
+      "image": "https://www.trovster.com/music/stories/art/35806",
+      "feed_name": "code.blog",
+      "feed_title": "Trevor Morris’ latest blog posts",
+      "category": "personal blogs",
+      "feed_url": "https://codeblog.trovster.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.trovster.com&sz=64"
     },
     {
       "id": "https://hamatti.org/posts/crafting-dynamic-querysets-with-q-in-django/",
