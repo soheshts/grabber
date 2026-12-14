@@ -1,9 +1,23 @@
 {
   "category": "technology",
-  "updated": "2026-12-14T22:03:48.457340+00:00",
+  "updated": "2026-12-14T22:34:26.553216+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "TheNextWeb=5785bd37fc139032a03b653a4600502d",
+      "title": "Jensen Huang reportedly pulls out of Trump’s G20 dinner at the last minute",
+      "published": "2026-12-14T22:09:56+00:00",
+      "author": "Ana-Maria Stanciuc",
+      "description": "Nvidia CEO Jensen Huang pulled out of this week’s G20 summit at the last minute and skipped Monday night’s leaders’ dinner at Donald Trump’s Mar-a-Lago club, Politico reported, citing four people familiar with his plans. “Jensen was invited but regretfully could not attend,” one of the people told Politico, adding that the Nvidia chief was […] This story continues at The Next Web",
+      "link": "https://thenextweb.com/news/jensen-huang-pulls-out-trump-g20-dinner",
+      "image": "https://media.thenextweb.com/2026/12/g20-miami-leaders-round-table-plenary.avif",
+      "feed_name": "The Next Web",
+      "feed_title": "The Next Web",
+      "category": "technology",
+      "feed_url": "https://thenextweb.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
+    },
     {
       "id": "https://www.theverge.com/?p=1055949",
       "title": "Kodiak launches daily driverless freight runs in Texas",
@@ -17,6 +31,48 @@
       "category": "technology",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
+    },
+    {
+      "id": "5298897",
+      "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Tuesday, Dec. 15, #813",
+      "published": "2026-12-14T22:00:00+00:00",
+      "author": "Jon Reed",
+      "description": "Need a Sports Connections hint today? Get a hint for each color group in NYT Connections: Sports Edition #813 on Tuesday, Dec. 15, then all four answers.",
+      "link": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-15-puzzle-813/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
+      "feed_name": "CNET News",
+      "feed_title": "News – CNET",
+      "category": "technology",
+      "feed_url": "https://www.cnet.com/rss/news/",
+      "feed_icon": "https://www.cnet.com/wp-content/uploads/sites/2/cropped-favicon-480.png?w=32"
+    },
+    {
+      "id": "https://entertainment.slashdot.org/story/26/12/14/2042256/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "title": "Logitech Harmony Cloud Outage Leaves TV Remotes Unusable For Days",
+      "published": "2026-12-14T22:00:00+00:00",
+      "author": "BeauHD",
+      "description": "A widespread outage of Logitech's Harmony cloud services has left many users unable to perform basic tasks with their universal remotes since December 9, including turning on their televisions and changing channels. Logitech confirmed that it took the services offline for security maintenance but declined to clarify whether the outage was related to a cyberattack or a recently disclosed Microsoft IIS vulnerability. BleepingComputer reports: \"Logitech took Harmony cloud services offline to perfo…",
+      "link": "https://entertainment.slashdot.org/story/26/12/14/2042256/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+      "feed_name": "Slashdot",
+      "feed_title": "Slashdot",
+      "category": "technology",
+      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
+    },
+    {
+      "id": "TheNextWeb=f1fc15ec1f5f115a9f7917682c29ed67",
+      "title": "UN scientific panel lists 10 ways AI puts children’s rights at risk",
+      "published": "2026-12-14T21:59:36+00:00",
+      "author": "Ana-Maria Stanciuc",
+      "description": "The UN’s Independent International Scientific Panel on AI has identified 10 areas where AI puts children’s rights and safety at risk, in a thematic brief published on Monday. The risks run from sexual exploitation and harmful content to emotional dependence on human-like chatbots. AI systems are rarely designed with children in mind, the panel found, […] This story continues at The Next Web",
+      "link": "https://thenextweb.com/news/un-panel-10-ai-risks-children-rights",
+      "image": "https://media.thenextweb.com/2026/11/un-palais-des-nations-geneva-flag-alley.avif",
+      "feed_name": "The Next Web",
+      "feed_title": "The Next Web",
+      "category": "technology",
+      "feed_url": "https://thenextweb.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
     },
     {
       "id": "01KD5Z831X4F6E6HQPQA9K2K7Y",
@@ -2165,7 +2221,7 @@
       "title": "Big Outage Disrupts Instagram, Facebook And WhatsApp",
       "published": "2026-12-14T08:34:00+00:00",
       "author": "EditorDavid",
-      "description": "Meta's services suffered are experiencing disruptions, reports CNBC, \"with problems reported on its WhatsApp, Instagram and Facebook platforms. CNBC found that images failed to send on WhatsApp, some Facebook feeds wouldn't load and some Instagram profiles displayed the screen shown to new users.\" According to outage-tracking website Downdetector, more than 180,000 reports of problems with Instagram were seen from about 12 a.m. ET Monday, while about 40,000 problem reports were for Facebook sta…",
+      "description": "Meta's services are experiencing disruptions, reports CNBC, \"with problems reported on its WhatsApp, Instagram and Facebook platforms. CNBC found that images failed to send on WhatsApp, some Facebook feeds wouldn't load and some Instagram profiles displayed the screen shown to new users.\" According to outage-tracking website Downdetector, more than 180,000 reports of problems with Instagram were seen from about 12 a.m. ET Monday, while about 40,000 problem reports were for Facebook starting fro…",
       "link": "https://tech.slashdot.org/story/26/12/14/0726219/big-outage-disrupts-instagram-facebook-and-whatsapp?utm_source=rss1.0mainlinkanon&utm_medium=feed",
       "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
       "feed_name": "Slashdot",
@@ -13947,62 +14003,6 @@
       "category": "technology",
       "feed_url": "https://thenextweb.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "07jGUmOVKs3ch6wohY8EmJ7",
-      "title": "Upgrade to 4K streaming before Christmas: Save over $60 on the Roku Ultra at Amazon",
-      "published": "2026-12-09T12:15:07+00:00",
-      "author": null,
-      "description": "As of Dec. 9, the Roku Ultra streaming player is discounted to $88.50 at Amazon, 41% off its list price of $149.99.",
-      "link": "https://mashable.com/tech/dec-9-roku-ultra-deal",
-      "image": "https://helios-i.mashable.com/imagery/articles/07jGUmOVKs3ch6wohY8EmJ7/hero-image.jpg",
-      "feed_name": "Mashable",
-      "feed_title": "Mashable",
-      "category": "technology",
-      "feed_url": "http://feeds.mashable.com/Mashable",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-    },
-    {
-      "id": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
-      "title": "Vinyl in 2026: The state of an unlikely music-industry survivor",
-      "published": "2026-12-09T12:00:04+00:00",
-      "author": "Chris Foresman",
-      "description": "And what do you need if you want to join in on the fun?",
-      "link": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/IMG_6145-500x500.jpg",
-      "feed_name": "Ars Technica",
-      "feed_title": "Ars Technica",
-      "category": "technology",
-      "feed_url": "http://feeds.arstechnica.com/arstechnica/index",
-      "feed_icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png"
-    },
-    {
-      "id": "TheNextWeb=26d6f8ba9fac1626ad8f84e2054d592c",
-      "title": "Huma expands UAE partnerships, invests in MBZUAI venture and plans international headquarters in ADGM",
-      "published": "2026-12-09T12:00:02+00:00",
-      "author": "Sandra Hinshelwood",
-      "description": "Abu Dhabi, UAE and New York, US – December 9, 2026; Huma, the company building the operating system for AI in regulated and mission-critical industries, today announced an expanded partnership with the UAE across government and the private sector. After successfully delivering several large platform deployments, the company is planning to set up its international […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/huma-uae-partnerships-mbzuai-narvo-adgm-headquarters",
-      "image": "https://media.thenextweb.com/2026/12/dan-vahdat-portrait-black-background.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "https://www.theverge.com/?p=1049200",
-      "title": "Oof, tech really got expensive this year",
-      "published": "2026-12-09T12:00:00+00:00",
-      "author": "Jay Peters",
-      "description": "In the early part of 2026, the Mac Mini was such a deal that it became hard to find. AI fanatics were buying them in droves, on a whim, using them to set up experimental OpenClaw machines. At $599 for the base model, it was hard to beat. But thanks to RAMaggedon, that deal is […]",
-      "link": "https://www.theverge.com/tech/1049200/tech-expensive-price-hikes",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PRICE-HIKES.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "feed_name": "The Verge -  All Posts",
-      "feed_title": "The Verge",
-      "category": "technology",
-      "feed_url": "https://www.theverge.com/rss/index.xml",
-      "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
     }
   ]
 }
