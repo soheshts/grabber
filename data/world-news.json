@@ -1,9 +1,37 @@
 {
   "category": "World News",
-  "updated": "2026-12-14T16:04:48.225082+00:00",
+  "updated": "2026-12-14T16:33:21.788696+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+      "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
+      "published": "2026-12-14T16:23:28+00:00",
+      "author": "David M. Halbfinger",
+      "description": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.",
+      "link": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14israel-enquiry-swap-vqtk/14israel-enquiry-swap-vqtk-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o#0",
+      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+      "published": "2026-12-14T16:23:19+00:00",
+      "author": null,
+      "description": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+      "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e158/live/820f6680-f7d8-11f1-b390-bfacab8ed0b3.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o#0",
       "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
@@ -20,6 +48,20 @@
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do#0",
+      "title": "At least 13 killed in armed attack in Colombia, president says",
+      "published": "2026-12-14T15:59:13+00:00",
+      "author": null,
+      "description": "No group has claimed responsibility for the shooting - the latest in a wave of separate attacks across the country.",
+      "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1a0/live/f7707480-f7cb-11f1-a177-cdd300155b36.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do#1",
       "title": "At least 13 killed in armed attack in Colombia, president says",
       "published": "2026-12-14T15:59:13+00:00",
       "author": null,
@@ -423,20 +465,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
-      "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
-      "published": "2026-12-14T13:51:08+00:00",
-      "author": "David M. Halbfinger",
-      "description": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.",
-      "link": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14israel-enquiry-swap-vqtk/14israel-enquiry-swap-vqtk-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.ndtv.com/world-news/meta-says-global-outage-that-took-down-facebook-instagram-and-whatsapp-was-not-because-of-a-cyber-attack-12462591#publisher=newsstand",
@@ -13975,34 +14003,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.ndtv.com/opinion/why-pakistans-frustration-about-not-being-invited-to-g20-is-absurd-12444353#publisher=newsstand",
-      "title": "Opinion: Opinion | Why Pak Shouldn't Really Be So Frustrated About Not Being Invited To G20",
-      "published": "2026-12-10T09:38:29+00:00",
-      "author": null,
-      "description": "Islamabad appears increasingly unable to distinguish between strategic visibility and substantive global relevance.",
-      "link": "https://www.ndtv.com/opinion/why-pakistans-frustration-about-not-being-invited-to-g20-is-absurd-12444353#publisher=newsstand",
-      "image": "https://i.ndtvimg.com/i/2016-06/pakistan-us-flag-reuters-650_650x400_81465912707.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-      "title": "Australia cyber-attacks: Bunnings hit as Chemist Warehouse briefly offline and Woolworths faces class action threat",
-      "published": "2026-12-10T09:28:31+00:00",
-      "author": "Luca Ittimani, Nick Visser and Josh Taylor",
-      "description": "At least 15 companies report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? Get our breaking news email , free app or daily news podcast At least 15 Australian companies and one government department have now reported being affected by cyber-attacks that have resulted…",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     }
   ]
 }
