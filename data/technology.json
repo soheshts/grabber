@@ -1,12 +1,54 @@
 {
   "category": "technology",
-  "updated": "2026-12-14T21:34:20.400000+00:00",
+  "updated": "2026-12-14T22:03:48.457340+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "https://www.theverge.com/?p=1055949",
+      "title": "Kodiak launches daily driverless freight runs in Texas",
+      "published": "2026-12-14T22:00:00+00:00",
+      "author": "Andrew J. Hawkins",
+      "description": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone, […]",
+      "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Kodiak_Driverless_5_1.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "feed_name": "The Verge -  All Posts",
+      "feed_title": "The Verge",
+      "category": "technology",
+      "feed_url": "https://www.theverge.com/rss/index.xml",
+      "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
+    },
+    {
+      "id": "01KD5Z831X4F6E6HQPQA9K2K7Y",
+      "title": "This Quick, Quiet Circuit Workout Can Give You a Break From Hectic Holiday Gatherings",
+      "published": "2026-12-14T21:45:00+00:00",
+      "author": "Meredith Dietz",
+      "description": "Drink, be merry, and do some push-ups before you have a mental breakdown.",
+      "link": "https://lifehacker.com/health/quick-circuit-workout-to-do-when-you-need-a-break-from-holiday-family-gatherings?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01KD5Z831X4F6E6HQPQA9K2K7Y/hero-image.jpg",
+      "feed_name": "Lifehacker",
+      "feed_title": "Lifehacker",
+      "category": "technology",
+      "feed_url": "https://lifehacker.com/rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=lifehacker.com&sz=64"
+    },
+    {
+      "id": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "published": "2026-12-14T21:38:06+00:00",
+      "author": "Dan Goodin",
+      "description": "The NemesIIS fallout is still very much in play.",
+      "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-500x500.jpg",
+      "feed_name": "Ars Technica",
+      "feed_title": "Ars Technica",
+      "category": "technology",
+      "feed_url": "http://feeds.arstechnica.com/arstechnica/index",
+      "feed_icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png"
+    },
+    {
       "id": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-      "title": "SpaceX sets next Starship flight for Sunday, with tweaks to catch booster",
+      "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
       "published": "2026-12-14T21:28:02+00:00",
       "author": "Eric Berger",
       "description": "\"The booster is meant to land with tiny residuals.\"",
@@ -33,6 +75,20 @@
       "feed_icon": "https://www.google.com/s2/favicons?domain=lifehacker.com&sz=64"
     },
     {
+      "id": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+      "title": "Claude can build widgets for iOS and Android devices",
+      "published": "2026-12-14T21:21:53+00:00",
+      "author": "Anna Washenko",
+      "description": "The feature is in beta, but its utility may vary depending on your plan's usage limits.",
+      "link": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+      "image": "https://www.engadget.com/img/gallery/claude-can-build-widgets-for-ios-and-android-devices/l-intro-1797283252.jpg",
+      "feed_name": "Engadget",
+      "feed_title": "Engadget - Technology News & Expert Reviews",
+      "category": "technology",
+      "feed_url": "https://www.engadget.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
+    },
+    {
       "id": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
       "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
       "published": "2026-12-14T21:18:21+00:00",
@@ -45,6 +101,20 @@
       "category": "technology",
       "feed_url": "http://feeds.arstechnica.com/arstechnica/index",
       "feed_icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png"
+    },
+    {
+      "id": "04bbT8xQ8grPQNbDemNDQSZ",
+      "title": "OpenAI launches Skydive, a much faster way for ChatGPT to use your Mac",
+      "published": "2026-12-14T21:02:50+00:00",
+      "author": null,
+      "description": "OpenAI's Skydive lets ChatGPT see your Mac screen and click, type, and navigate apps at high speed. What it does and who gets it.",
+      "link": "https://mashable.com/tech/openai-launches-skydive-faster-way-to-use-chatgpt",
+      "image": "https://helios-i.mashable.com/imagery/articles/04bbT8xQ8grPQNbDemNDQSZ/hero-image.png",
+      "feed_name": "Mashable",
+      "feed_title": "Mashable",
+      "category": "technology",
+      "feed_url": "http://feeds.mashable.com/Mashable",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
     },
     {
       "id": "5298750",
@@ -215,6 +285,20 @@
       "feed_icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png"
     },
     {
+      "id": "04kxQPaM7g4WZ37YCvhJrG7",
+      "title": "Trump Media is merging with a nuclear fusion company. Yes, you read that correctly.",
+      "published": "2026-12-14T20:00:46+00:00",
+      "author": null,
+      "description": "Trump Media shareholders approved a merger with a nuclear fusion developer. Here's what each company gets out of the deal and why Congress is asking questions.",
+      "link": "https://mashable.com/tech/trump-media-tae-nuclear-fusion-merger",
+      "image": "https://helios-i.mashable.com/imagery/articles/04kxQPaM7g4WZ37YCvhJrG7/hero-image.jpg",
+      "feed_name": "Mashable",
+      "feed_title": "Mashable",
+      "category": "technology",
+      "feed_url": "http://feeds.mashable.com/Mashable",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+    },
+    {
       "id": "https://slashdot.org/story/26/12/14/1958229/openais-skydive-feature-lets-users-control-a-computer-by-talking-to-it?utm_source=rss1.0mainlinkanon&utm_medium=feed",
       "title": "OpenAI's 'Skydive' Feature Lets Users Control a Computer By Talking To It",
       "published": "2026-12-14T20:00:00+00:00",
@@ -255,6 +339,20 @@
       "category": "technology",
       "feed_url": "https://thenextweb.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
+    },
+    {
+      "id": "02xdU2FZ2Fx3d7MiOJ4VwsL",
+      "title": "No more, please: Wrapped culture is out of control",
+      "published": "2026-12-14T19:47:34+00:00",
+      "author": null,
+      "description": "So many apps and sites beyond Spotify release Wrappeds. It's gotta stop now.",
+      "link": "https://mashable.com/life/wrapped-end-of-year-roundups-are-out-of-control",
+      "image": "https://helios-i.mashable.com/imagery/articles/02xdU2FZ2Fx3d7MiOJ4VwsL/hero-image.jpg",
+      "feed_name": "Mashable",
+      "feed_title": "Mashable",
+      "category": "technology",
+      "feed_url": "http://feeds.mashable.com/Mashable",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
     },
     {
       "id": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
@@ -13905,104 +14003,6 @@
       "category": "technology",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
-    },
-    {
-      "id": "https://www.theverge.com/?p=1052708",
-      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
-      "published": "2026-12-09T12:00:00+00:00",
-      "author": "Robert Hart",
-      "description": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verge, Hochul's office outlined 516 proposed regulatory changes across […]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305071747.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "feed_name": "The Verge -  All Posts",
-      "feed_title": "The Verge",
-      "category": "technology",
-      "feed_url": "https://www.theverge.com/rss/index.xml",
-      "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
-    },
-    {
-      "id": "01Vx6lhiQr4YAtKvJqrNRga",
-      "title": "Magic: The Gathering Nauctis The Sunken Realm Booster Display Box preorders are under market price — save almost $30",
-      "published": "2026-12-09T11:53:37+00:00",
-      "author": null,
-      "description": "You can now preorder Magic: The Gathering's Nauctis: The Sunken Realm Booster Display Box for only $135.61 at Amazon, saving you 18% ahead of launch.",
-      "link": "https://mashable.com/life/dec-9-magic-the-gathering-nauctis-the-sunken-realm-booster-display-box",
-      "image": "https://helios-i.mashable.com/imagery/articles/01Vx6lhiQr4YAtKvJqrNRga/hero-image.jpg",
-      "feed_name": "Mashable",
-      "feed_title": "Mashable",
-      "category": "technology",
-      "feed_url": "http://feeds.mashable.com/Mashable",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-    },
-    {
-      "id": "01WdTdh6wUeG71feq7RFffe",
-      "title": "Seth Meyers slams Trump for his use of TikTok $400 million settlement",
-      "published": "2026-12-09T11:53:17+00:00",
-      "author": null,
-      "description": "Seth Meyers has reacted to reports of Trump using $300 million of TikTok's recent child privacy settlement to fund D.C. construction projects.",
-      "link": "https://mashable.com/entertainment/seth-meyers-trump-tiktok-settlement-money",
-      "image": "https://helios-i.mashable.com/imagery/videos/01WdTdh6wUeG71feq7RFffe/hero-image.png",
-      "feed_name": "Mashable",
-      "feed_title": "Mashable",
-      "category": "technology",
-      "feed_url": "http://feeds.mashable.com/Mashable",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-    },
-    {
-      "id": "03It6hIXrqflcgPBlF5MQi6",
-      "title": "Amazon just expanded same-day grocery delivery to 3,000+ U.S. cities: How it works",
-      "published": "2026-12-09T11:49:13+00:00",
-      "author": null,
-      "description": "Amazon Grocery's Same-Day Delivery service is now available in over 3,000 locations across the U.S. Plus, Prime members can enjoy Same-Day Delivery for free with orders over $25.",
-      "link": "https://mashable.com/life/amazon-grocery-launch-how-it-works",
-      "image": "https://helios-i.mashable.com/imagery/articles/03It6hIXrqflcgPBlF5MQi6/hero-image.jpg",
-      "feed_name": "Mashable",
-      "feed_title": "Mashable",
-      "category": "technology",
-      "feed_url": "http://feeds.mashable.com/Mashable",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-    },
-    {
-      "id": "06U5tMmOGXrL5BupBNVsAJv",
-      "title": "The Pokémon TCG Mega Forces Tins are close to their all-time low price on Amazon — save nearly $15",
-      "published": "2026-12-09T11:42:56+00:00",
-      "author": null,
-      "description": "Save 28% on Pokémon TCG Mega Forces Tins at Amazon for $35.88, just $0.72 above their Black Friday record-low price.",
-      "link": "https://mashable.com/life/dec-9-pokemon-tcg-mega-forces-tin-deal",
-      "image": "https://helios-i.mashable.com/imagery/articles/06U5tMmOGXrL5BupBNVsAJv/hero-image.jpg",
-      "feed_name": "Mashable",
-      "feed_title": "Mashable",
-      "category": "technology",
-      "feed_url": "http://feeds.mashable.com/Mashable",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-    },
-    {
-      "id": "0008ojkGKvT7JMwVFGOnyUE",
-      "title": "Spotify to lay off 5 percent of its workforce, at least 400 people",
-      "published": "2026-12-09T11:32:57+00:00",
-      "author": null,
-      "description": "Spotify is cutting five percent of its workforce worldwide, the company announced on Wednesday.",
-      "link": "https://mashable.com/tech/spotify-layoffs-staff-cuts",
-      "image": "https://helios-i.mashable.com/imagery/articles/0008ojkGKvT7JMwVFGOnyUE/hero-image.jpg",
-      "feed_name": "Mashable",
-      "feed_title": "Mashable",
-      "category": "technology",
-      "feed_url": "http://feeds.mashable.com/Mashable",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-    },
-    {
-      "id": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
-      "title": "Bringing a Google quantum computer to MIT’s campus",
-      "published": "2026-12-09T11:30:00+00:00",
-      "author": "Hartmut Neven",
-      "description": "four square images including a quantum computer, wires, a portion of a chip and water",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GQAI_Blog_Hero_2784x1566.max-600x600.format-webp.webp",
-      "feed_name": "The Keyword",
-      "feed_title": "News from Google",
-      "category": "technology",
-      "feed_url": "https://www.blog.google/rss/",
-      "feed_icon": "https://blog.google/static/blogv2/images/google.png"
     }
   ]
 }

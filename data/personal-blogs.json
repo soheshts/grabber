@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-14T21:34:20.400000+00:00",
-  "count": 431,
+  "updated": "2026-12-14T22:03:48.457340+00:00",
+  "count": 433,
   "summary": null,
   "items": [
     {
@@ -129,6 +129,34 @@
       "category": "personal blogs",
       "feed_url": "http://www.heydonworks.com/feed",
       "feed_icon": "https://www.google.com/s2/favicons?domain=heydonworks.com&sz=64"
+    },
+    {
+      "id": "https://snook.ca/everything/a-whole-bunch-of-good-songs/",
+      "title": "A Whole Bunch of Good Songs",
+      "published": "2026-12-14T00:00:00+00:00",
+      "author": "Jonathan Snook (jonathan@snook.ca)",
+      "description": "Memory is such a fickle thing sometimes. Back in April, I wrote about a mixtape that my brother had put together back in the early 80s. I said that I couldn’t find any other mixtapes and yet, today, I was looking through my photos and sure enough, the same day I took a picture of Vol 2, I also took a picture of the mixtape that proceeded that: A Whole Bunch of Good Songs. Why I thought there were no other tapes when I clearly took a photo of another such tape is beyond me. Perhaps the tape itse…",
+      "link": "https://snook.ca/everything/a-whole-bunch-of-good-songs/",
+      "image": "https://snook.ca/assets/og-banner-default.webp",
+      "feed_name": "Jonathan Snook",
+      "feed_title": "Snook.ca",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/snookca",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=snook.ca&sz=64"
+    },
+    {
+      "id": "https://www.mikestreety.co.uk/blog/changing-a-gitlab-ci-job-image-based-on-a-previous-job/",
+      "title": "Changing a Gitlab CI job image based on a previous job",
+      "published": "2026-12-14T00:00:00+00:00",
+      "author": null,
+      "description": "We wanted to determine the image for a job which runs as part of a pipeline off a value calculated in an earlier job. We have a shared CI library at Liquid Light which includes jobs for running Playwright tests. This has a pinned image in the CI library but the local versions of Playwright installed in a project could differ. If they didn't match, the CI spent about 45 seconds downloading the relevant browsers before running the job. The fix was to let each project's pipeline choose its own ima…",
+      "link": "https://www.mikestreety.co.uk/blog/changing-a-gitlab-ci-job-image-based-on-a-previous-job/",
+      "image": "https://www.mikestreety.co.uk/assets/img/og/blog-changing-a-gitlab-ci-job-image-based-on-a-previous-job.png",
+      "feed_name": "Mike Street's Blog",
+      "feed_title": "Mike Street's Blog",
+      "category": "personal blogs",
+      "feed_url": "https://www.mikestreety.co.uk/rss",
+      "feed_icon": "https://www.mikestreety.co.uk/assets/img/favicon-512.png"
     },
     {
       "id": "https://www.joedolson.com/?p=52356",
