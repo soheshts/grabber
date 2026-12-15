@@ -1,9 +1,23 @@
 {
   "category": "technology",
-  "updated": "2026-12-15T09:03:57.428590+00:00",
+  "updated": "2026-12-15T09:33:51.749213+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "TheNextWeb=3339acaae1b28119568402555b721666",
+      "title": "Anthropic signs 15-year lease on A$1.1bn Sydney data centre",
+      "published": "2026-12-15T09:18:49+00:00",
+      "author": "Alina Maria Stan",
+      "description": "Anthropic has signed a 15-year lease to become the sole tenant of a Sydney data centre expected to cost about A$1.1bn ($709.5mn) to build, Reuters reports. The announcement on Tuesday sent shares in the facility’s owner, Macquarie Technology, up as much as 26%, towards their biggest intraday gain in nearly 18 years. Under the deal, […] This story continues at The Next Web",
+      "link": "https://thenextweb.com/news/anthropic-sydney-data-centre-lease-macquarie",
+      "image": "https://media.thenextweb.com/2026/11/anthropic-logo-screen-silhouettes-black-white.avif",
+      "feed_name": "The Next Web",
+      "feed_title": "The Next Web",
+      "category": "technology",
+      "feed_url": "https://thenextweb.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
+    },
     {
       "id": "TheNextWeb=b7d6a4073dac61e1871927d6749e1174",
       "title": "OpenAI reportedly offers Australia its security models after cyberattacks",
@@ -31,6 +45,20 @@
       "category": "technology",
       "feed_url": "https://thenextweb.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
+    },
+    {
+      "id": "https://readwrite.com/?p=694753",
+      "title": "Illinois appeals court frees gambling-loss suit against VGW, Zula, PrizePicks from arbitration",
+      "published": "2026-12-15T07:18:34+00:00",
+      "author": "ReadWrite Editor",
+      "description": "Illinois' First District Appellate Court ruled that Illinois Gambling Recovery LLC cannot be forced into arbitration and sent its Loss Recovery Act case against sweepstakes and DFS operators back to Cook County. The published opinion declines to follow Alabama and Massachusetts rulings, giving third-party loss-recovery plaintiffs an Illinois precedent and keeping a treble-damages claim alive in court. The post Illinois appeals court frees gambling-loss suit against VGW, Zula, PrizePicks from ar…",
+      "link": "https://readwrite.com/illinois-appeals-court-frees-gambling-loss-suit-against-vgw-zula-prizepicks-from-arbitration/",
+      "image": "https://readwrite.com/wp-content/uploads/2026/12/richard-j-daley-center-900x598.jpg",
+      "feed_name": "ReadWrite",
+      "feed_title": "ReadWrite",
+      "category": "technology",
+      "feed_url": "https://readwrite.com/feed/",
+      "feed_icon": "https://readwrite.com/wp-content/uploads/2024/10/cropped-readwrite-favicon-32x32.png"
     },
     {
       "id": "TheNextWeb=079ebbb73573d6ac6e249ddb102808ab",
@@ -13975,34 +14003,6 @@
       "category": "technology",
       "feed_url": "https://thenextweb.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "https://www.theverge.com/?p=1052532",
-      "title": "Google is rolling out its Gemini AI agent for work",
-      "published": "2026-12-09T14:30:00+00:00",
-      "author": "Jay Peters",
-      "description": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning […]",
-      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "feed_name": "The Verge -  All Posts",
-      "feed_title": "The Verge",
-      "category": "technology",
-      "feed_url": "https://www.theverge.com/rss/index.xml",
-      "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
-    },
-    {
-      "id": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
-      "title": "Bringing the Gemini agent to businesses everywhere",
-      "published": "2026-12-09T14:30:00+00:00",
-      "author": "Sundar Pichai",
-      "description": "Video advertising the Gemini agent for businesses",
-      "link": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-th.max-600x600.format-webp.webp",
-      "feed_name": "The Keyword",
-      "feed_title": "News from Google",
-      "category": "technology",
-      "feed_url": "https://www.blog.google/rss/",
-      "feed_icon": "https://blog.google/static/blogv2/images/google.png"
     }
   ]
 }
