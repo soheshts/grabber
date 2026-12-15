@@ -1,9 +1,23 @@
 {
   "category": "funny",
-  "updated": "2026-12-15T11:33:54.380956+00:00",
-  "count": 819,
+  "updated": "2026-12-15T12:03:58.285856+00:00",
+  "count": 820,
   "summary": null,
   "items": [
+    {
+      "id": "https://thedailywtf.com/articles/a-true-ui-library",
+      "title": "CodeSOD: A True UI Library",
+      "published": "2026-12-15T06:30:00+00:00",
+      "author": "Remy Porter",
+      "description": "Ryan 's company purchased a suite of libraries from a vendor, and that vendor had an interesting approach to making sure their tools were extensible. For example, there was a grid view UI widget. This grid view widget had an attached column chooser widget, which would let the end user decide which columns they wanted to see. But as a developer, you might not want them to be able to hide all of the columns, so each column had an \"exclude from column picker\" field. Now, you or I might choose to m…",
+      "link": "https://thedailywtf.com/articles/a-true-ui-library",
+      "image": "https://thedailywtf.com/images/inedo/buildmaster-icon.png",
+      "feed_name": "The Daily WTF",
+      "feed_title": "The Daily WTF",
+      "category": "funny",
+      "feed_url": "http://syndication.thedailywtf.com/TheDailyWtf",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thedailywtf.com&sz=64"
+    },
     {
       "id": "https://cheezburger.com/47646469/cozy-cats-and-smol-kittens-claim-every-comfy-spot-in-the-house-to-warm-hearts-and-brighten-the-week",
       "title": "Cozy Cats and Smol Kittens Claim Every Comfy Spot in the House to Warm Hearts and Brighten the Week for Cat Lovers",
