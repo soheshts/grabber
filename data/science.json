@@ -1,9 +1,51 @@
 {
   "category": "science",
-  "updated": "2026-12-15T18:04:28.633740+00:00",
+  "updated": "2026-12-15T18:33:38.056943+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "news716552461",
+      "title": "Team harnesses tiny chipmaking defects to build 4-bit memory cells",
+      "published": "2026-12-15T18:20:10+00:00",
+      "author": null,
+      "description": "Tiny gaps once regarded as defects in semiconductor manufacturing could hold the key to storing more information in memory devices. An international team involving KAIST researchers has harnessed gaps in an oxide layer—a thin insulating layer that helps prevent current leakage—to directly grow nanoscale semiconductor structures at a low temperature. The team demonstrated that a single device could store four times as much information as a conventional binary memory cell.",
+      "link": "https://phys.org/news/2026-12-team-harnesses-tiny-chipmaking-defects.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/team-harnesses-tiny-de.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
+    {
+      "id": "news716550882",
+      "title": "Generations of IQ tests reveal no single trend: Scores rise, fall or hold steady by skill",
+      "published": "2026-12-15T18:20:01+00:00",
+      "author": null,
+      "description": "For decades, changes in intelligence test scores across generations have been among the most widely discussed phenomena in psychological research. For a long time, reports focused primarily on rising IQ test scores. More recent study findings have increasingly shown that results are stagnating or even reversing. An international team led by the University of Vienna has now shown that the previous interpretation of the test results as a uniform trend was too simplistic. Instead, the psychologist…",
+      "link": "https://phys.org/news/2026-12-generations-iq-reveal-trend-scores.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/is-humanity-becoming-m.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
+      "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
+      "published": "2026-12-15T18:03:58+00:00",
+      "author": "Rebecca Robbins and Gina Kolata",
+      "description": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients.",
+      "link": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
+      "image": "https://static01.nyt.com/images/2026/10/19/multimedia/SCI-CANCER-TEST-HFO-stillpromo/SCI-CANCER-TEST-HFO-stillpromo-mediumSquareAt3X.jpg",
+      "feed_name": "NYT > Science",
+      "feed_title": "NYT > Science",
+      "category": "science",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "news716552221",
       "title": "Seeing loved ones in person may help you feel more energized tomorrow",
@@ -59,20 +101,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
-      "title": "F.D.A. Approves Blood Test to Detect a Range of Cancers",
-      "published": "2026-12-15T17:23:41+00:00",
-      "author": "Rebecca Robbins and Gina Kolata",
-      "description": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use and insurance coverage.",
-      "link": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
-      "image": "https://static01.nyt.com/images/2026/10/19/multimedia/SCI-CANCER-TEST-HFO-stillpromo/SCI-CANCER-TEST-HFO-stillpromo-mediumSquareAt3X.jpg",
-      "feed_name": "NYT > Science",
-      "feed_title": "NYT > Science",
-      "category": "science",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "news716551133",
@@ -13975,34 +14003,6 @@
       "category": "science",
       "feed_url": "http://rss.sciam.com/ScientificAmerican-Global",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.scientificamerican.com&sz=64"
-    },
-    {
-      "id": "news715869679",
-      "title": "AI can sound like an expert scientist—but does it actually know what it's talking about?",
-      "published": "2026-12-07T18:00:13+00:00",
-      "author": null,
-      "description": "Artificial intelligence (AI) is increasingly credited with extraordinary scientific breakthroughs. But recent developments raise questions about how results are checked and understood.",
-      "link": "https://phys.org/news/2026-12-ai-expert-scientist.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/chat-with-ai.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "news715858224",
-      "title": "New model improves predictions of peat fires",
-      "published": "2026-12-07T18:00:10+00:00",
-      "author": null,
-      "description": "Scientists from Imperial College London and the Technical University of Crete have developed an improved model for predicting peat fires, offering new tools to protect U.K. peatlands and prevent Southeast Asian haze.",
-      "link": "https://phys.org/news/2026-12-peat.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-model-co-developed.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
     }
   ]
 }
