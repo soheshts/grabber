@@ -1,9 +1,37 @@
 {
   "category": "World News",
-  "updated": "2026-12-15T03:33:32.404410+00:00",
+  "updated": "2026-12-15T04:03:50.765037+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+      "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
+      "published": "2026-12-15T03:45:24+00:00",
+      "author": "The New York Times",
+      "description": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
+      "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14g20-live-promo8p-ghfk/14g20-live-promo8p-ghfk-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/uk/a-joke-about-getting-lost-inside-ikea-became-a-real-42-km-marathon-120-runners-raced-through-a-london-stores-showrooms-warehouse-and-checkout-lanes-with-finishers-receiving-medals-they-had-to-assemble-themselves/articleshow/136729586.cms",
+      "title": "IKEA Store Marathon: 120 runners tackle 42.2 km; nearly 1,000 join waiting list",
+      "published": "2026-12-15T03:35:00+00:00",
+      "author": "TOI World Desk",
+      "description": "IKEA’s Croydon store transformed into an unlikely marathon course on Sunday, December 13, as 120 runners covered 42.2 kilometres over 34 laps past showrooms, warehouse areas and checkout lanes. Organizer Jay McCardle secured approval after managers reviewed footage of his previous events. Entries sold out within minutes; 20 places went to staff, while nearly 1,000 people waited. The £80 fee partly supported Shelter, and runners had until 1 a.m.",
+      "link": "https://timesofindia.indiatimes.com/world/uk/a-joke-about-getting-lost-inside-ikea-became-a-real-42-km-marathon-120-runners-raced-through-a-london-stores-showrooms-warehouse-and-checkout-lanes-with-finishers-receiving-medals-they-had-to-assemble-themselves/articleshow/136729586.cms",
+      "image": "https://static.toiimg.com/photo/msid-136729632,imgsize-175798.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
     {
       "id": "108570591",
       "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
@@ -31,20 +59,6 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
-      "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
-      "published": "2026-12-15T03:10:56+00:00",
-      "author": "The New York Times",
-      "description": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
-      "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14g20-live-promo8p-ghfk/14g20-live-promo8p-ghfk-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/heres-the-latest",
-      "title": "Here’s the latest.",
-      "published": "2026-12-10T17:59:46+00:00",
-      "author": "Aaron Boxerman, Max Bearak, Isabel Kershner and David M. Halbfinger",
-      "description": "",
-      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/heres-the-latest",
-      "image": null,
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     }
   ]
 }
