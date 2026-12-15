@@ -1,12 +1,40 @@
 {
   "category": "DIY",
-  "updated": "2026-12-15T14:04:38.345964+00:00",
+  "updated": "2026-12-15T14:33:19.048342+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "https://www.makeuseof.com/encrypt-google-drive-with-cryptomator/",
+      "title": "I gave Google Drive its own encrypted vault without switching providers",
+      "published": "2026-12-15T14:30:16+00:00",
+      "author": "Afam Onyimadu",
+      "description": "The vault only helps after the sign-in protection has already failed.",
+      "link": "https://www.makeuseof.com/encrypt-google-drive-with-cryptomator/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/using-cryptomator-for-google-drive.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/747405/how-to-create-and-customize-a-waterfall-chart-in-microsoft-excel/",
+      "title": "How to create and customize a waterfall chart in Microsoft Excel",
+      "published": "2026-12-15T14:26:22+00:00",
+      "author": "Sandy Writtenhouse",
+      "description": "It's great for tracking inventories, checking accounts, calculating revenue, and more!",
+      "link": "https://www.howtogeek.com/747405/how-to-create-and-customize-a-waterfall-chart-in-microsoft-excel/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2021/08/ExcelWaterfallChartChecking.png",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
       "id": "https://www.howtogeek.com/android-17-quantum-resistant-security-years-before-threat-arrives/",
-      "title": "Android 17 adds quantum-resistant security years before the threat arrives",
+      "title": "Your Android phone is quietly preparing for a threat that doesn't exist yet",
       "published": "2026-12-15T14:00:15+00:00",
       "author": "Tyler Dupont",
       "description": "Don't believe the fear-mongering, your data is still safe for now.",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/why-id-recommend-gnome-51-over-kde-plasma-to-someone-leaving-windows/",
-      "title": "Why I'd recommend GNOME 51 over KDE Plasma to someone leaving Windows",
-      "published": "2026-12-01T13:00:15+00:00",
-      "author": "Umair Khurshid",
-      "description": "This might upset a few people on the Linux side of the internet!",
-      "link": "https://www.howtogeek.com/why-id-recommend-gnome-51-over-kde-plasma-to-someone-leaving-windows/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2025/12/the-linux-mascot-peeking-from-behind-a-collage-of-linux-desktops-with-the-windows-logo-beside-it.png",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.apartmenttherapy.com/modern-to-brown-living-room-makeover-37702407",
-      "title": "Instead of Modernizing This 2000s Living Room, the Homeowner Did the Opposite",
-      "published": "2026-12-01T13:00:00+00:00",
-      "author": "Sarah Everett",
-      "description": "The DIY coffee table saved tons of money. READ MORE...",
-      "link": "https://www.apartmenttherapy.com/modern-to-brown-living-room-makeover-37702407?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+projects",
-      "image": "https://cdn.apartmenttherapy.info/image/upload//at/home-projects/2024-11/mae-l-living-room/mae-l-living-room-before-tagged-7182",
-      "feed_name": "Apartment Therapy| Saving the world, one room at a time",
-      "feed_title": "Apartment Therapy| Saving the world, one room at a time",
-      "category": "DIY",
-      "feed_url": "https://www.apartmenttherapy.com/projects.rss",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.apartmenttherapy.com&sz=64"
     }
   ]
 }
