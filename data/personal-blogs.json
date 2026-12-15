@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-15T09:33:51.749213+00:00",
-  "count": 427,
+  "updated": "2026-12-15T10:04:29.724081+00:00",
+  "count": 428,
   "summary": null,
   "items": [
     {
@@ -129,6 +129,20 @@
       "category": "personal blogs",
       "feed_url": "https://codeblog.trovster.com/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.trovster.com&sz=64"
+    },
+    {
+      "id": "https://smus.com/books/the-nature-of-technology-by-w-brian-arthur",
+      "title": "The Nature of Technology by W. Brian Arthur",
+      "published": "2026-12-14T09:00:00+00:00",
+      "author": "Boris Smus",
+      "description": "W. Brian Arthur's The Nature of Technology starts from the observation that there is no \"-ology\" of technology. We understand a CPU down to the electrons, and we know the history of the invention of CPUs in detail, but we lack a unified narrative of the process of technological invention and discovery. In this we are like pre-Darwinian naturalists: plenty of species catalogued, but no theory of how they came to be. This book fits into my recent binge on systematizing invention, a good addition…",
+      "link": "https://smus.com/books/the-nature-of-technology-by-w-brian-arthur",
+      "image": "https://smus.com/assets/book-covers/nature-of-technology.jpg",
+      "feed_name": "Boris Smus",
+      "feed_title": "Boris Smus",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/smuscom",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=smus.com&sz=64"
     },
     {
       "id": "https://hamatti.org/posts/crafting-dynamic-querysets-with-q-in-django/",
