@@ -1,9 +1,51 @@
 {
   "category": "World News",
-  "updated": "2026-12-15T00:34:15.846200+00:00",
+  "updated": "2026-12-15T01:04:53.607614+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+      "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
+      "published": "2026-12-15T00:57:48+00:00",
+      "author": "The New York Times",
+      "description": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
+      "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14g20-live-promo5p-kmtl/14g20-live-promo5p-kmtl-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo#0",
+      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "published": "2026-12-15T00:57:29+00:00",
+      "author": null,
+      "description": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+      "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+      "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
+      "published": "2026-12-15T00:39:41+00:00",
+      "author": "Lisa Cox",
+      "description": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’ Get our breaking news email , free app or daily news podcast A controversial open-cut silver, lead and zinc mine proposed near Mudgee in New South Wales has been rejected by the state’s planning commission because of unacceptable risks to human health. Residents of the village of Lue, who have fought the proposal for years, said the Independent Plan…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
+    },
     {
       "id": "108570543",
       "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
@@ -17,6 +59,34 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/uk/a-british-bus-driver-was-assaulted-while-working-and-was-subsequently-dismissed-when-the-trauma-left-him-unable-to-return-to-his-job-a-tribunal-has-ordered-his-former-employer-to-pay-him-33439-in-compensation/articleshow/136719716.cms",
+      "title": "British bus driver sacked after assault wins £33,439 tribunal compensatio",
+      "published": "2026-12-15T00:27:00+00:00",
+      "author": "TOI World Desk",
+      "description": "After a British bus driver was assaulted on the job, physical injuries and psychological trauma left him unable to return to work. His employer dismissed him soon afterward, prompting a legal challenge. A tribunal found against the company and ordered it to pay £33,439. The ruling underscores employers’ responsibilities when workplace violence affects an employee’s health and capacity to perform duties.",
+      "link": "https://timesofindia.indiatimes.com/world/uk/a-british-bus-driver-was-assaulted-while-working-and-was-subsequently-dismissed-when-the-trauma-left-him-unable-to-return-to-his-job-a-tribunal-has-ordered-his-former-employer-to-pay-him-33439-in-compensation/articleshow/136719716.cms",
+      "image": "https://static.toiimg.com/photo/msid-136720325,imgsize-840825.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/us/a-vermont-couple-gave-377-acres-to-the-college-they-attended-in-2011-while-retaining-lifetime-residency-rights-15-years-later-a-conservation-agreement-has-permanently-protected-305-acres-of-their-gift/articleshow/136719206.cms",
+      "title": "Conservation Agreement: Easement protects 305 acres; college plans outdoor classroom",
+      "published": "2026-12-15T00:24:00+00:00",
+      "author": "TOI World Desk",
+      "description": "In Cornwall, Vermont, Middlebury and MALT have permanently conserved 305 acres at Taproot. The Jackson family donated 377 acres—including Taproot and their home—to Middlebury College in 2011. The easement safeguards forests, wetlands, waterways, farmland, priority forest and geological sites, and riparian habitats. It also allows college research and outdoor learning, turning Taproot into a living classroom and strengthening conservation across Addison County.",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-vermont-couple-gave-377-acres-to-the-college-they-attended-in-2011-while-retaining-lifetime-residency-rights-15-years-later-a-conservation-agreement-has-permanently-protected-305-acres-of-their-gift/articleshow/136719206.cms",
+      "image": "https://static.toiimg.com/photo/msid-136719251,imgsize-1705985.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
       "id": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
@@ -33,18 +103,18 @@
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
-      "id": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
-      "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
-      "published": "2026-12-15T00:22:45+00:00",
-      "author": "The New York Times",
-      "description": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
-      "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14g20-live-promo5p-kmtl/14g20-live-promo5p-kmtl-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
+      "id": "https://timesofindia.indiatimes.com/science/nature/an-australian-fishing-enthusiast-proposed-building-an-artificial-reef-off-port-hedland-in-2020-six-years-later-300-concrete-modules-are-being-installed-to-create-the-countrys-largest-reef-of-its-kind/articleshow/136718222.cms",
+      "title": "300 concrete modules are being installed at Port Hedland to create the country's largest such reef",
+      "published": "2026-12-15T00:20:00+00:00",
+      "author": "TOI Science Desk",
+      "description": "After six years of planning and community-industry support, Port Hedland’s offshore reef is being installed. It comprises 300 concrete modules covering more than nine hectares of seabed. Recfishwest expects organisms to colonize them, drawing baitfish first, then predators and other species. Fishing clubs anticipate more activity, while partners expect habitat creation and increased visitation. Residents may submit names by February 12, 2027, to compete for a $500 voucher.",
+      "link": "https://timesofindia.indiatimes.com/science/nature/an-australian-fishing-enthusiast-proposed-building-an-artificial-reef-off-port-hedland-in-2020-six-years-later-300-concrete-modules-are-being-installed-to-create-the-countrys-largest-reef-of-its-kind/articleshow/136718222.cms",
+      "image": "https://static.toiimg.com/photo/msid-136721478,imgsize-116756.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
       "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
       "id": "https://www.ndtv.com/world-news/donald-trump-signs-trade-agreement-with-vietnam-12464757#publisher=newsstand",
@@ -171,6 +241,20 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo#0",
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "published": "2026-12-14T23:27:58+00:00",
+      "author": null,
+      "description": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+      "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/a-florida-company-shared-its-drink-formula-with-a-potential-buyer-under-a-confidentiality-agreement-a-federal-jury-has-now-awarded-it-95-8-million-after-finding-the-information-was-used-to-develop-a-rival-product/articleshow/136719657.cms",
@@ -381,6 +465,20 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/videos/c9143dddyrlno#2",
+      "title": "Diplomacy and Trump branding collide at G20 summit",
+      "published": "2026-12-14T21:38:18+00:00",
+      "author": null,
+      "description": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+      "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46bb/live/232d91f0-f805-11f1-a11e-7d1d67700488.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/a-massachusetts-landlord-returned-a-2150-security-deposit-one-day-late-and-deducted-60-appeals-judges-upheld-a-40429-judgment-covering-triple-deposit-damages-other-claims-and-legal-costs/articleshow/136718556.cms",
@@ -635,20 +733,6 @@
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo#0",
-      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-      "published": "2026-12-14T19:35:45+00:00",
-      "author": null,
-      "description": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-      "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
       "id": "108570333",
       "title": "Options traders see big moves for Oracle's earnings. Here are the trades",
       "published": "2026-12-14T19:34:37+00:00",
@@ -874,6 +958,20 @@
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o#0",
+      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "published": "2026-12-14T18:06:30+00:00",
+      "author": null,
+      "description": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af96/live/8e5b8e10-f782-11f1-8d39-35e8c7b540ed.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o#1",
       "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
       "published": "2026-12-14T18:06:30+00:00",
       "author": null,
@@ -13905,104 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o#1",
-      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-      "published": "2026-12-10T15:21:37+00:00",
-      "author": null,
-      "description": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
-      "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cb7/live/12b4aec0-f478-11f1-a177-cdd300155b36.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/kamala-harris-to-back-alexandria-ocasio-cortezs-senate-bid-praises-her-as-fighter-for-working-people/articleshow/136628588.cms",
-      "title": "Kamala Harris to back Alexandria Ocasio-Cortez’s Senate bid, praises her leadership",
-      "published": "2026-12-10T15:12:32+00:00",
-      "author": "Gokul Ankari",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/us/kamala-harris-to-back-alexandria-ocasio-cortezs-senate-bid-praises-her-as-fighter-for-working-people/articleshow/136628588.cms",
-      "image": "https://static.toiimg.com/photo/msid-136628892,imgsize-809107.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/israel-new-government-coalition-who",
-      "title": "Who could be in the new Israeli government?",
-      "published": "2026-12-10T15:08:07+00:00",
-      "author": "Isabel Kershner and Johnatan Reiss",
-      "description": "",
-      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/israel-new-government-coalition-who",
-      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/00israel-blog-whos-in-1-cvlt/00israel-blog-whos-in-1-cvlt-mediumSquareAt3X-v2.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/nvidia-warns-of-heavy-fines-after-jensen-huang-scandal-cuts-ceos-salary-to-1-12446197#publisher=newsstand",
-      "title": "Nvidia Warns Investors: Jensen Huang Scandal Could Cost Billions In Fines",
-      "published": "2026-12-10T14:55:17+00:00",
-      "author": null,
-      "description": "The company has also cut Huang's annual base salary to $1.",
-      "link": "https://www.ndtv.com/world-news/nvidia-warns-of-heavy-fines-after-jensen-huang-scandal-cuts-ceos-salary-to-1-12446197#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2024-10/44tv9so8_jensen-huang_625x300_24_October_24.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "108566632",
-      "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
-      "published": "2026-12-10T14:47:26+00:00",
-      "author": null,
-      "description": "Bitcoin was built on lack of trust in banks and faith in a new decentralized finance era. That's being tested by the crypto price decline, including in ETFs.",
-      "link": "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108566636-1796756751813-gettyimages-2307678303-Bitcoin.jpeg?v=1796756790&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/uk/as-a-mother-of-three-nicky-hilton-says-sorry-for-her-insensitive-anecdote-of-54-lobster-salad-that-her-maid-wanted/articleshow/136627648.cms",
-      "title": "'As a mother of three...' Nicky Hilton says sorry for her 'insensitive' anecdote of $54 lobster salad that her maid wanted",
-      "published": "2026-12-10T14:37:16+00:00",
-      "author": "Poulomi Ghosh",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/uk/as-a-mother-of-three-nicky-hilton-says-sorry-for-her-insensitive-anecdote-of-54-lobster-salad-that-her-maid-wanted/articleshow/136627648.cms",
-      "image": "https://static.toiimg.com/photo/msid-136627744,imgsize-40112.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/a-passenger-arriving-from-brazil-at-fort-lauderdale-airport-declared-carrying-8000-in-cash-after-us-customs-officers-questioned-the-traveller-and-searched-the-luggage-they-discovered-and-seized-110000/articleshow/136620453.cms",
-      "title": "Passenger declares $8,000 at US airport; customs officers discover and seize $110,000 in luggage",
-      "published": "2026-12-10T14:31:00+00:00",
-      "author": "TOI World Desk",
-      "description": "Reginaldo Goncalves, a Brazilian national, faced arrest at Fort Lauderdale-Hollywood International Airport after being found in possession of $110,000 in undeclared cash. Initially claiming he had only $8,000, he later adjusted this figure to $30,000. Customs officials, aided by a K-9, uncovered the substantial amount, raising suspicions of narcotics involvement. This incident serves as a crucial reminder about the significance of declaring large sums of money while traveling.",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-passenger-arriving-from-brazil-at-fort-lauderdale-airport-declared-carrying-8000-in-cash-after-us-customs-officers-questioned-the-traveller-and-searched-the-luggage-they-discovered-and-seized-110000/articleshow/136620453.cms",
-      "image": "https://static.toiimg.com/photo/msid-136620734,imgsize-130467.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }
