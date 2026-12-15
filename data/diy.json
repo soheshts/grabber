@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-15T14:33:19.048342+00:00",
+  "updated": "2026-12-15T15:03:55.563308+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/professionally-edit-photos-with-skylum-luminar/",
+      "title": "Professionally edit photos directly from your browser with Skylum’s Luminar",
+      "published": "2026-12-15T14:42:29+00:00",
+      "author": "Sponsored",
+      "description": "This article is sponsored by Skylum",
+      "link": "https://www.howtogeek.com/professionally-edit-photos-with-skylum-luminar/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/skylum-luminar-feature.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/encrypt-google-drive-with-cryptomator/",
       "title": "I gave Google Drive its own encrypted vault without switching providers",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/ym-pros-hi-res-engine-beats-every-player-ive-tried/",
-      "title": "I'm an audiophile, and YM Pro's hi-res engine beats every player I've tried",
-      "published": "2026-12-01T13:00:16+00:00",
-      "author": "Varun Krishan",
-      "description": "YM Pro overhauls Macbook's default audio handling process to elevate the experience.",
-      "link": "https://www.makeuseof.com/ym-pros-hi-res-engine-beats-every-player-ive-tried/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/ym-pro-hi-res-audio-player-on-macbook-screen-pink-floyd.png",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
