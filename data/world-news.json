@@ -1,13 +1,41 @@
 {
   "category": "World News",
-  "updated": "2026-12-15T00:04:17.324143+00:00",
+  "updated": "2026-12-15T00:34:15.846200+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "108570543",
+      "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+      "published": "2026-12-15T00:30:14+00:00",
+      "author": null,
+      "description": "The internet may get a lot scarier before it gets safer, according to Cloudflare CEO Matthew Prince.",
+      "link": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108237207-17649373892025-12-05t120145z_1475346012_rc2ldcad4qxk_rtrmadp_0_cloudflare-outages.jpeg?v=1768520371&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+      "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
+      "published": "2026-12-15T00:22:50+00:00",
+      "author": "Jeanna Smialek and Koba Ryckewaert",
+      "description": "As China bites into European industry, Brussels is racing to keep the continent in business.",
+      "link": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-europe-china-01-qtwc/11int-europe-china-01-qtwc-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
       "id": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
       "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
-      "published": "2026-12-14T23:57:32+00:00",
+      "published": "2026-12-15T00:22:45+00:00",
       "author": "The New York Times",
       "description": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
       "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
@@ -17,6 +45,62 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/donald-trump-signs-trade-agreement-with-vietnam-12464757#publisher=newsstand",
+      "title": "Trump Signs Trade Agreement With Vietnam",
+      "published": "2026-12-15T00:13:34+00:00",
+      "author": null,
+      "description": "Trump and Vietnam's top leader To Lam signed a trade deal on the sideline of G20 Summit in Miami.",
+      "link": "https://www.ndtv.com/world-news/donald-trump-signs-trade-agreement-with-vietnam-12464757#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/t8gi8g6zh_us-vietnam-trade-deal_625x300_15_December_26.jpeg",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
+      "id": "108570569",
+      "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+      "published": "2026-12-15T00:06:26+00:00",
+      "author": null,
+      "description": "It comes after the Commodity Futures Trading Commission finalized a rule related to prediction markets earlier this month.",
+      "link": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/106964284-16348615362021-10-21t233844z_1_lynxmpeh9k1cq_rtroptp_0_usa-legal.jpeg?v=1779986538&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/india-us-trade-deal-donald-trump-pm-modi-india-us-sign-interim-trade-deal-what-new-delhi-stands-to-gain-12464598#publisher=newsstand",
+      "title": "17% Tariffs, $500 Billion Trade: What India Stands To Gain From US Deal",
+      "published": "2026-12-14T23:57:11+00:00",
+      "author": null,
+      "description": "Prime Minister Modi described the agreement as an important development.",
+      "link": "https://www.ndtv.com/world-news/india-us-trade-deal-donald-trump-pm-modi-india-us-sign-interim-trade-deal-what-new-delhi-stands-to-gain-12464598#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-11/6upvge9k_trump-modi-_625x300_26_November_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/indigenous-amazon-leader-raoni-metuktire-dies-at-94-brazil-declares-national-mourning-12464736#publisher=newsstand",
+      "title": "Indigenous Amazon Leader Raoni Metuktire Dies At 94, Brazil Declares National Mourning",
+      "published": "2026-12-14T23:54:03+00:00",
+      "author": null,
+      "description": "Raoni Metuktire was in his mid-20s when movements to preserve Brazil's Indigenous people began to grow.",
+      "link": "https://www.ndtv.com/world-news/indigenous-amazon-leader-raoni-metuktire-dies-at-94-brazil-declares-national-mourning-12464736#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/37y4zacoo_raoni-metuktire_625x300_15_December_26.jpeg",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "108569505",
@@ -31,6 +115,20 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/pm-modi-us-visit-live-updates-narendra-modi-donald-trump-meeting-g20-summit-2026-miami-india-us-trade-deal-pm-modi-at-g20-may-seal-trade-with-us-12459722#publisher=newsstand",
+      "title": "G20 Summit LIVE Updates: India-US Sign Landmark Trade Deal",
+      "published": "2026-12-14T23:46:39+00:00",
+      "author": null,
+      "description": "India and the United States signed an interim bilateral trade deal on Tuesday.",
+      "link": "https://www.ndtv.com/world-news/pm-modi-us-visit-live-updates-narendra-modi-donald-trump-meeting-g20-summit-2026-miami-india-us-trade-deal-pm-modi-at-g20-may-seal-trade-with-us-12459722#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/fc0gcvg6z_india-us-trade-deal_625x300_15_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "108566142",
@@ -145,6 +243,20 @@
       "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     },
     {
+      "id": "https://www.ndtv.com/world-news/india-us-trade-pact-sealed-both-sides-release-joint-statement-full-text-12464609#publisher=newsstand",
+      "title": "India-US Interim Trade Deal Sealed, Joint Statement Released: Full Text",
+      "published": "2026-12-14T22:45:03+00:00",
+      "author": null,
+      "description": "The agreement is expected to provide momentum to bilateral ties between US and India",
+      "link": "https://www.ndtv.com/world-news/india-us-trade-pact-sealed-both-sides-release-joint-statement-full-text-12464609#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/xc3u131na_trump-modi_650x400_15_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
       "id": "https://timesofindia.indiatimes.com/world/europe/he-does-not-listen-world-leaders-slam-putin-over-ukraine-war-at-g20-plenary-chaired-by-trump/articleshow/136740043.cms",
       "title": "'He does not listen': World leaders slam Putin at G20 plenary chaired by Trump",
       "published": "2026-12-14T22:30:37+00:00",
@@ -187,25 +299,11 @@
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
-      "id": "https://www.ndtv.com/world-news/pm-modi-us-visit-live-updates-narendra-modi-donald-trump-meeting-g20-summit-2026-miami-india-us-trade-deal-pm-modi-at-g20-may-seal-trade-with-us-12459722#publisher=newsstand",
-      "title": "G20 Summit LIVE Updates: India-US Sign Landmark Trade Deal",
-      "published": "2026-12-14T22:26:04+00:00",
-      "author": null,
-      "description": "PM Modi US Visit LIVE Updates: The US will hand over the chairmanship of the G20 to the UK on Tuesday. Britain will hold the presidency in 2027.",
-      "link": "https://www.ndtv.com/world-news/pm-modi-us-visit-live-updates-narendra-modi-donald-trump-meeting-g20-summit-2026-miami-india-us-trade-deal-pm-modi-at-g20-may-seal-trade-with-us-12459722#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/fc0gcvg6z_india-us-trade-deal_625x300_15_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o#1",
       "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
       "published": "2026-12-14T22:25:15+00:00",
       "author": null,
-      "description": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.",
+      "description": "Naizaya Gaddist will be tried as an adult in criminal court, while the other two suspects, aged 13 and 15, will face charges in family court.",
       "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg",
       "feed_name": "BBC News - World",
@@ -269,34 +367,6 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/india-us-trade-pact-sealed-both-sides-release-joint-statement-full-text-12464609#publisher=newsstand",
-      "title": "India, US Trade Pact Sealed, Joint Statement Released: Full Text",
-      "published": "2026-12-14T22:10:44+00:00",
-      "author": null,
-      "description": "The agreement is expected to provide momentum to bilateral ties between US and India",
-      "link": "https://www.ndtv.com/world-news/india-us-trade-pact-sealed-both-sides-release-joint-statement-full-text-12464609#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/xc3u131na_trump-modi_650x400_15_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/india-us-trade-deal-donald-trump-pm-modi-india-us-sign-interim-trade-deal-what-new-delhi-stands-to-gain-12464598#publisher=newsstand",
-      "title": "India, US Sign Interim Trade Deal. What New Delhi Stands To Gain",
-      "published": "2026-12-14T22:05:30+00:00",
-      "author": null,
-      "description": "Prime Minister Modi described the agreement as an important development.",
-      "link": "https://www.ndtv.com/world-news/india-us-trade-deal-donald-trump-pm-modi-india-us-sign-interim-trade-deal-what-new-delhi-stands-to-gain-12464598#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-11/6upvge9k_trump-modi-_625x300_26_November_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "https://www.ndtv.com/world-news/we-have-free-trade-access-to-3-5-billion-consumers-carney-on-india-canada-deal-12464601#publisher=newsstand",
@@ -2145,20 +2215,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
-      "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
-      "published": "2026-12-14T10:19:54+00:00",
-      "author": "Jeanna Smialek and Koba Ryckewaert",
-      "description": "As China bites into European industry, Brussels is racing to keep the continent in business.",
-      "link": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
-      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-europe-china-01-qtwc/11int-europe-china-01-qtwc-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/g20-showdown-putin-to-skip-ukraine-mention-in-speech-uk-pm-vows-to-confront-russia/articleshow/136724048.cms",
@@ -13947,62 +14003,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/a-pakistani-man-married-a-us-citizen-and-applied-for-a-green-card-but-was-arrested-without-a-warrant-at-a-walmart-in-new-york-seven-months-later-a-federal-judge-ordered-his-immediate-release/articleshow/136626386.cms",
-      "title": "Pakistani man detained at Walmart without warrant wins release after seven months",
-      "published": "2026-12-10T14:31:00+00:00",
-      "author": "TOI World Desk",
-      "description": "After spending over seven months in detention due to an expired visitor visa, Muzammil Amjad was apprehended without a warrant at a Walmart in Oneida, New York. A federal judge deemed his extended detention unconstitutional and mandated his release, highlighting the necessity for immigration practices to respect constitutional boundaries without being punitive. While not granting permanent residency, this ruling is a pivotal moment for Amjad.",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-pakistani-man-married-a-us-citizen-and-applied-for-a-green-card-but-was-arrested-without-a-warrant-at-a-walmart-in-new-york-seven-months-later-a-federal-judge-ordered-his-immediate-release/articleshow/136626386.cms",
-      "image": "https://static.toiimg.com/photo/msid-136626573,imgsize-625357.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/colombian-woman-fights-legal-battle-for-labrador-after-estranged-husband-surrenders-dog-to-rescue/articleshow/136617173.cms",
-      "title": "A Colombian woman brought her Labrador to America four years ago, but her estranged husband handed the dog to a rescue in 2025; a Florida judge has ordered its return, although the new owner refuses",
-      "published": "2026-12-10T14:31:00+00:00",
-      "author": "TOI World Desk",
-      "description": "A Colombian woman who brought her beloved Labrador retriever to the United States four years ago is now fighting a legal battle to get her dog back. In 2025, her estranged husband handed the dog over to an animal rescue in Florida without her knowledge, and the Labrador was subsequently adopted by another family. Although a Florida judge has ordered the dog's return, the new owner is refusing to give her up, leaving the woman waiting for a reunion with her beloved pet. Here's how a family dispu…",
-      "link": "https://timesofindia.indiatimes.com/world/us/colombian-woman-fights-legal-battle-for-labrador-after-estranged-husband-surrenders-dog-to-rescue/articleshow/136617173.cms",
-      "image": "https://static.toiimg.com/photo/msid-136618894,imgsize-60112.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/hillary-clinton-takes-dig-at-trumps-deportation-record-says-clinton-obama-did-more/articleshow/136626976.cms",
-      "title": "Hillary Clinton takes dig at Trump’s deportation record, says Clinton & Obama did more",
-      "published": "2026-12-10T14:16:18+00:00",
-      "author": "Gokul Ankari",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/us/hillary-clinton-takes-dig-at-trumps-deportation-record-says-clinton-obama-did-more/articleshow/136626976.cms",
-      "image": "https://static.toiimg.com/photo/msid-136627088,imgsize-939160.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.theguardian.com/culture/2026/dec/11/state-of-australian-culture-creative-arts-2026-report",
-      "title": "CDs are back and we’re making more films – but not watching them: what’s the state of Australian culture in 2026?",
-      "published": "2026-12-10T14:00:31+00:00",
-      "author": "Sian Cain",
-      "description": "A major new report by Creative Australia tracks the health of the arts industries. Some of it we already knew – but there are a few surprises Get our weekend culture and lifestyle email Creative Australia and Screen Australia have released their inaugural State of Australian Culture report: a sprawling 462-page document spanning books, games, screen, music, visual art, craft and design, dance and theatre. Intended to be “the most comprehensive national picture to date of the health and impact o…",
-      "link": "https://www.theguardian.com/culture/2026/dec/11/state-of-australian-culture-creative-arts-2026-report",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     }
   ]
 }
