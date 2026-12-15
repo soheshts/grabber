@@ -1,9 +1,37 @@
 {
   "category": "technology",
-  "updated": "2026-12-15T23:03:53.336589+00:00",
+  "updated": "2026-12-15T23:34:22.502265+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://news.slashdot.org/story/26/12/15/2121207/canonical-working-to-bring-post-quantum-cryptography-to-ubuntu-2404-lts?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "title": "Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS",
+      "published": "2026-12-15T23:00:00+00:00",
+      "author": "BeauHD",
+      "description": "Canonical is accelerating its rollout of post-quantum cryptography to Ubuntu 24.04 LTS in response to recent government recommendations. \"Ubuntu already ships post-quantum support in 26.04 LTS, and now we want to give teams running older LTS releases a practical way to start testing and adopting it too,\" writes Rui Marques, Engineering Manager in Ubuntu Foundations at Canonical. Phoronix reports: They started with providing an OpenSSL 3.5 build for Ubuntu 24.04 LTS that provides ML-KEM, ML-DSA,…",
+      "link": "https://news.slashdot.org/story/26/12/15/2121207/canonical-working-to-bring-post-quantum-cryptography-to-ubuntu-2404-lts?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+      "feed_name": "Slashdot",
+      "feed_title": "Slashdot",
+      "category": "technology",
+      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
+    },
+    {
+      "id": "https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off/",
+      "title": "Why your TV's motion smoothing is causing the 'soap opera effect' (and how to fix it)",
+      "published": "2026-12-15T23:00:00+00:00",
+      "author": "Adnan Ahmed",
+      "description": "Movies look the way they do for a reason, with a lot of it boiling down to the fact that they run at 24 fps. Motion smoothing ruins that; here's why.",
+      "link": "https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off/",
+      "image": "https://www.engadget.com/img/gallery/why-your-tvs-motion-smoothing-is-causing-the-soap-opera-effect-and-how-to-fix-it/l-intro-1796795855.jpg",
+      "feed_name": "Engadget",
+      "feed_title": "Engadget - Technology News & Expert Reviews",
+      "category": "technology",
+      "feed_url": "https://www.engadget.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
+    },
     {
       "id": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
       "title": "Motorola plans foldable phone launch on January 6 at CES 2027",
@@ -95,7 +123,7 @@
       "author": "Stevie Bonifield",
       "description": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&strip=all&crop=0,0,100,100",
       "feed_name": "The Verge -  All Posts",
       "feed_title": "The Verge",
       "category": "technology",
@@ -13975,34 +14003,6 @@
       "category": "technology",
       "feed_url": "http://feeds.mashable.com/Mashable",
       "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-    },
-    {
-      "id": "TheNextWeb=c6fb5dc19b631aa8df6c96c74dbe4a73",
-      "title": "Nvidia cuts Jensen Huang’s salary to $1 with no bonuses until 2028",
-      "published": "2026-12-10T10:07:58+00:00",
-      "author": "Ana-Maria Stanciuc",
-      "description": "Nvidia will pay Jensen Huang a base salary of $1 a year, with no cash bonus and no new stock awards through its fiscal 2028, which ends in January 2028. The terms, set out in an SEC filing on Wednesday, are the price of his return to the top of the world’s biggest chipmaker. The […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/nvidia-huang-salary-1-dollar-fiscal-2028",
-      "image": "https://media.thenextweb.com/2026/12/jensen-huang-stanford-talk-leather-jacket.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "https://www.theverge.com/?p=1052753",
-      "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
-      "published": "2026-12-10T10:00:00+00:00",
-      "author": "Tom Warren",
-      "description": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support the original Reflex tech, which reduces latency in multiplayer and single-player games, Reflex 2 is only launching in The Finals today. Nvidia isn't saying what took so long to get Reflex […]",
-      "link": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25728971/STK083_NVIDIA_2_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "feed_name": "The Verge -  All Posts",
-      "feed_title": "The Verge",
-      "category": "technology",
-      "feed_url": "https://www.theverge.com/rss/index.xml",
-      "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
     }
   ]
 }
