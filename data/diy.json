@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-15T20:33:31.727541+00:00",
+  "updated": "2026-12-15T21:03:57.118284+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/i-logged-what-ladybird-firefox-and-chrome-contact-while-i-browse/",
+      "title": "I logged every DNS query from Ladybird, Firefox, and Chrome, and Ladybird surprised me",
+      "published": "2026-12-15T21:00:15+00:00",
+      "author": "David J. Buck",
+      "description": "These browsers just keep talking no matter what.",
+      "link": "https://www.howtogeek.com/i-logged-what-ladybird-firefox-and-chrome-contact-while-i-browse/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/ladybird-dns-fi-1.png",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/reclaimed-138gb-space-without-uninstalling-game-app/",
       "title": "I reclaimed 138GB of SSD space without uninstalling a single game or app",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/6-sci-fi-novels-failed-adaptations-neuromancer-vonnegut/",
-      "title": "6 sci-fi novels Hollywood has spent decades failing to adapt",
-      "published": "2026-12-01T19:30:18+00:00",
-      "author": "Dan Selcke",
-      "description": "The long wait for one of these adaptations is finally (almost) over.",
-      "link": "https://www.makeuseof.com/6-sci-fi-novels-failed-adaptations-neuromancer-vonnegut/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2026/03/sci-fi-show-neuromancer-apple-tv-plus.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
