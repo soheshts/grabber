@@ -1,9 +1,65 @@
 {
   "category": "technology",
-  "updated": "2026-12-14T23:34:24.019748+00:00",
+  "updated": "2026-12-15T00:04:17.324143+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "5299042",
+      "title": "iOS 27.3 Springs a Familiar Leak: iCloud Private Relay Not Private Again",
+      "published": "2026-12-14T23:44:55+00:00",
+      "author": "Jeff Carlson",
+      "description": "The iPhone’s latest update breaks the security of Apple’s paid network service.",
+      "link": "https://www.cnet.com/tech/mobile/ios-27-3-icloud-private-relay-leak/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/icloud-private-relay-phone.jpg",
+      "feed_name": "CNET News",
+      "feed_title": "News – CNET",
+      "category": "technology",
+      "feed_url": "https://www.cnet.com/rss/news/",
+      "feed_icon": "https://www.cnet.com/wp-content/uploads/sites/2/cropped-favicon-480.png?w=32"
+    },
+    {
+      "id": "5298983",
+      "title": "After AI-Driven Cyberattacks Hit Government Agencies, World Leaders Issue Warnings",
+      "published": "2026-12-14T23:42:39+00:00",
+      "author": "Tyler Graham",
+      "description": "The wave of hacks comes right as G20 leaders gather to debate limits on AI.",
+      "link": "https://www.cnet.com/tech/ai-driven-cyberattacks-government-agencies-world-leaders-g20-warnings/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2309749823.jpg",
+      "feed_name": "CNET News",
+      "feed_title": "News – CNET",
+      "category": "technology",
+      "feed_url": "https://www.cnet.com/rss/news/",
+      "feed_icon": "https://www.cnet.com/wp-content/uploads/sites/2/cropped-favicon-480.png?w=32"
+    },
+    {
+      "id": "01K6182WX6ZDMX6P1Y4STAJQJ2",
+      "title": "Lifehacker Deals Live Blog: The Best Tech Sales, All in One Place",
+      "published": "2026-12-14T23:39:10+00:00",
+      "author": "Daniel Oropeza",
+      "description": "Keep up with all of the best deals that Lifehacker publishes, including laptops, speakers, TVs, security cameras, and more.",
+      "link": "https://lifehacker.com/lifehacker-deals-live-blog?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01K6182WX6ZDMX6P1Y4STAJQJ2/hero-image.jpg",
+      "feed_name": "Lifehacker",
+      "feed_title": "Lifehacker",
+      "category": "technology",
+      "feed_url": "https://lifehacker.com/rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=lifehacker.com&sz=64"
+    },
+    {
+      "id": "https://www.engadget.com/2340029/reason-using-hdmi-cables-not-always-best-option/",
+      "title": "4 reasons why an HDMI cable might not always be your best option",
+      "published": "2026-12-14T23:30:00+00:00",
+      "author": "Filipe Espósito",
+      "description": "Virtually every TV, gaming console and computer has an HDMI port. But depending on your setup, an HDMI cable might not be the best fit.",
+      "link": "https://www.engadget.com/2340029/reason-using-hdmi-cables-not-always-best-option/",
+      "image": "https://www.engadget.com/img/gallery/4-reasons-why-an-hdmi-cable-might-not-always-be-your-best-option/l-intro-1796759974.jpg",
+      "feed_name": "Engadget",
+      "feed_title": "Engadget - Technology News & Expert Reviews",
+      "category": "technology",
+      "feed_url": "https://www.engadget.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
+    },
     {
       "id": "https://www.theverge.com/?p=1056094",
       "title": "States sue to block rule that would allow sports betting on prediction markets",
@@ -31,6 +87,20 @@
       "category": "technology",
       "feed_url": "https://www.engadget.com/rss.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
+    },
+    {
+      "id": "https://tech.slashdot.org/story/26/12/14/211249/google-overhauls-its-gemini-ai-agent-to-better-compete-with-muse-and-dots?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "title": "Google Overhauls Its Gemini AI Agent to Better Compete With Muse and Dots",
+      "published": "2026-12-14T23:00:00+00:00",
+      "author": "BeauHD",
+      "description": "Google has unveiled its third major overhaul of its consumer AI agent in seven months to help it better compete against Meta's Muse and OpenAI's Dots personal assistants. The new redesign consolidates its previously branded Spark and Tasks offerings into a dedicated Gemini Agent tab that can make phone calls, shop online, monitor prices, sign into websites and proactively manage users' schedules and inboxes through a single, persistent conversation. \"The new agent is rolling out for free in the…",
+      "link": "https://tech.slashdot.org/story/26/12/14/211249/google-overhauls-its-gemini-ai-agent-to-better-compete-with-muse-and-dots?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+      "feed_name": "Slashdot",
+      "feed_title": "Slashdot",
+      "category": "technology",
+      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
     },
     {
       "id": "TheNextWeb=8da79408373a8a6f538f49a41f3fed21",
@@ -11583,20 +11653,6 @@
       "feed_icon": "https://blog.google/static/blogv2/images/google.png"
     },
     {
-      "id": "01K6182WX6ZDMX6P1Y4STAJQJ2",
-      "title": "Lifehacker Deals Live Blog: The Best Tech Sales, All in One Place",
-      "published": "2026-12-10T01:43:06+00:00",
-      "author": "Daniel Oropeza",
-      "description": "Keep up with all of the best deals that Lifehacker publishes, including laptops, speakers, TVs, security cameras, and more.",
-      "link": "https://lifehacker.com/lifehacker-deals-live-blog?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01K6182WX6ZDMX6P1Y4STAJQJ2/hero-image.jpg",
-      "feed_name": "Lifehacker",
-      "feed_title": "Lifehacker",
-      "category": "technology",
-      "feed_url": "https://lifehacker.com/rss",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=lifehacker.com&sz=64"
-    },
-    {
       "id": "030n91rVtjtDXsZze7UyETD",
       "title": "Mormon apostle tells followers, AI cannot create God’",
       "published": "2026-12-10T00:47:19+00:00",
@@ -13947,62 +14003,6 @@
       "category": "technology",
       "feed_url": "http://feeds.mashable.com/Mashable",
       "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-    },
-    {
-      "id": "TheNextWeb=14cf97275c0fa8b72799cf97ad3a8cea",
-      "title": "Claude finds a possible dwarf planet in public NASA telescope data",
-      "published": "2026-12-09T13:16:36+00:00",
-      "author": "Darius Popa",
-      "description": "Anthropic’s Claude has helped find a possible dwarf planet in public images from NASA’s TESS space telescope, after an astronomy student asked the AI model to hunt for Planet Nine. Nolan Koblischke, who is working on an astrophysics PhD at the University of Toronto with a focus on galaxies, gave the task to Claude Fable […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/claude-dwarf-planet-candidate-tess-anthropic",
-      "image": "https://media.thenextweb.com/2026/12/claude-dwarf-planet-tess-archival-collage.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "TheNextWeb=9c185383cfe82e13e38a3fd65a1fad37",
-      "title": "Abby Kearns says attackers now exploit software flaws in under 24 hours",
-      "published": "2026-12-09T13:06:35+00:00",
-      "author": "TNW Studio",
-      "description": "AI code generators are pulling more packages into companies’ software, including malicious ones, Abby Kearns told Cristian Dina in the TNW Podcast. Kearns became CEO of ActiveState this year. “AI is an amazing tool, but it’s also an amazing tool in the hands of malicious actors.” Abby Kearns, ActiveState ActiveState rebuilds open-source packages for programming […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/abby-kearns-activestate-software-supply-chain-ai-tnw-podcast",
-      "image": "https://media.thenextweb.com/2026/12/abby-kearns-activestate-tnw-podcast.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "TheNextWeb=5b8d743642685d58a6ad34d1d0b2995d",
-      "title": "Samsung buys US cooling firm Modexus for $14.5bn, its biggest deal ever",
-      "published": "2026-12-09T13:00:25+00:00",
-      "author": "Cristian Dina",
-      "description": "Samsung Electronics has agreed to buy Modexus Solutions, a US maker of cooling systems for data centres, for about $14.5bn. It is the biggest acquisition in Samsung’s history, and its shares fell in Seoul on Wednesday. Samsung will pay $267.35 a share in cash, the two companies said in a joint announcement on Tuesday. Samsung […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/samsung-modexus-14-5bn-data-centre-cooling-deal",
-      "image": "https://media.thenextweb.com/2026/11/samsung-digital-city-suwon-headquarters-gate.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "yt:video:4H7ihrxyYNY",
-      "title": "The state of the Whoop dupes in 2026 | The Vergecast",
-      "published": "2026-12-09T13:00:21+00:00",
-      "author": "The Verge",
-      "description": "You have questions about Whoop dupes and fitness trackers. The Verge’s Victoria Song has lots of answers. She joins the show to talk about Fitbit, Amazfit, Garmin, and all the rest — and whether you can even hope to avoid AI in your health journey. 0:00 Intro 01:15 Are Any Fitness Trackers for Casual Users? 07:21 The Whoop Dupe Trend Continues 10:45 Oura Ring vs Whoop Dupes 17:35 Is Whoop Overkill? 21:22 Budget Tracker Alternatives 24:24 Fitbit Air vs Edge 26:11 Is Apple Making a Fitness Tracke…",
-      "link": "https://www.youtube.com/watch?v=4H7ihrxyYNY",
-      "image": "https://i1.ytimg.com/vi/4H7ihrxyYNY/hqdefault.jpg",
-      "feed_name": "The Verge",
-      "feed_title": "The Verge",
-      "category": "technology",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?user=TheVerge",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=64"
     }
   ]
 }

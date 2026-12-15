@@ -1,13 +1,27 @@
 {
   "category": "World News",
-  "updated": "2026-12-14T23:34:24.019748+00:00",
+  "updated": "2026-12-15T00:04:17.324143+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+      "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
+      "published": "2026-12-14T23:57:32+00:00",
+      "author": "The New York Times",
+      "description": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
+      "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14g20-live-promo5p-kmtl/14g20-live-promo5p-kmtl-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
       "id": "108569505",
       "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-      "published": "2026-12-14T23:28:34+00:00",
+      "published": "2026-12-14T23:51:05+00:00",
       "author": null,
       "description": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
       "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
@@ -17,6 +31,62 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "108566142",
+      "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+      "published": "2026-12-14T23:41:35+00:00",
+      "author": null,
+      "description": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
+      "link": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108569852-1797209903720-gettyimages-2296339884-TRUMP_XI.jpeg?v=1797210089&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/us/a-michigan-veteran-and-his-wife-say-they-were-charged-for-property-taxes-despite-being-exempt-and-that-4502-in-mortgage-payments-went-uncredited-a-judge-has-temporarily-blocked-foreclosure-on-their-home/articleshow/136724726.cms",
+      "title": "Michigan veteran's home faces foreclosure despite tax exemption, couple alleges",
+      "published": "2026-12-14T23:30:00+00:00",
+      "author": "TOI World Desk",
+      "description": "A Michigan federal judge has extended an order blocking foreclosure on a disabled Air Force veteran's home. The veteran and his wife allege that their mortgage servicers collected property taxes despite an exemption and failed to credit $4,502 in payments. The court cited the risk of serious hardship if the couple lost their home and extended protection until December 17.",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-michigan-veteran-and-his-wife-say-they-were-charged-for-property-taxes-despite-being-exempt-and-that-4502-in-mortgage-payments-went-uncredited-a-judge-has-temporarily-blocked-foreclosure-on-their-home/articleshow/136724726.cms",
+      "image": "https://static.toiimg.com/photo/msid-136725271,imgsize-90024.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
+      "id": "108570467",
+      "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+      "published": "2026-12-14T23:29:10+00:00",
+      "author": null,
+      "description": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.",
+      "link": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108347552-1786393832832-gettyimages-2288110088-img_3986.jpeg?v=1793773271&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/us/a-florida-company-shared-its-drink-formula-with-a-potential-buyer-under-a-confidentiality-agreement-a-federal-jury-has-now-awarded-it-95-8-million-after-finding-the-information-was-used-to-develop-a-rival-product/articleshow/136719657.cms",
+      "title": "Colorado school employee fired 56 days after being named Supervisor of the Year over Bible verse; lawyers seek $1 million",
+      "published": "2026-12-14T23:25:00+00:00",
+      "author": "TOI World Desk",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-florida-company-shared-its-drink-formula-with-a-potential-buyer-under-a-confidentiality-agreement-a-federal-jury-has-now-awarded-it-95-8-million-after-finding-the-information-was-used-to-develop-a-rival-product/articleshow/136719657.cms",
+      "image": "https://static.toiimg.com/photo/msid-136722308,imgsize-1832242.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
       "id": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
@@ -45,20 +115,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
-      "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
-      "published": "2026-12-14T23:01:00+00:00",
-      "author": "The New York Times",
-      "description": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam.",
-      "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14g20-live-promo5p-kmtl/14g20-live-promo5p-kmtl-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
@@ -13947,62 +14003,6 @@
       "category": "World News",
       "feed_url": "https://www.theguardian.com/world/rss",
       "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
-      "id": "https://www.theguardian.com/australia-news/2026/dec/11/palestinian-medecins-sans-frontieres-worker-australian-visa-medical-treatment-ntwnfb",
-      "title": "Australian court overturns denial of visa for Palestinian woman seeking medical care after Gaza bombing",
-      "published": "2026-12-10T14:00:30+00:00",
-      "author": "Adeshola Ore Community affairs reporter",
-      "description": "Decision not to give Médecins Sans Frontières worker visa did not adequately consider her strong reason to go home after treatment, court says Get our breaking news email , free app or daily news podcast The federal government refused to give a temporary medical treatment visa to a Palestinian Médecins Sans Frontières worker injured in an Israeli bombing in Gaza, arguing the conflict would be a disincentive for her to return home. But a court has now quashed the decision, saying officials faile…",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/11/palestinian-medecins-sans-frontieres-worker-australian-visa-medical-treatment-ntwnfb",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
-      "id": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/a-daunting-challenge-for-eisenkot-is-repairing-ties-with-the-united-states",
-      "title": "Eisenkot faces the daunting challenge of repairing ties with the United States.",
-      "published": "2026-12-10T13:54:42+00:00",
-      "author": "David M. Halbfinger",
-      "description": "Gadi Eisenkot in November in Jerusalem.",
-      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/a-daunting-challenge-for-eisenkot-is-repairing-ties-with-the-united-states",
-      "image": "https://static01.nyt.com/images/2026/11/13/multimedia/00israel-blog-us-version/13int-Israel-US-Challenge-cfgw-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/10/world/americas/javier-milei-argentina-economy.html",
-      "title": "Is Javier Milei Making Argentina Great Again?",
-      "published": "2026-12-10T13:50:24+00:00",
-      "author": "Emma Bubola",
-      "description": "The Argentine president has achieved landmark goals of wiping out the budget deficit and lowering inflation, but his citizens are far from enjoying an economic boom.",
-      "link": "https://www.nytimes.com/2026/12/10/world/americas/javier-milei-argentina-economy.html",
-      "image": "https://static01.nyt.com/images/2026/11/25/multimedia/00int-argentina-milei-01-mhzk/00int-argentina-milei-01-mhzk-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/europe/if-you-want-to-come-putin-invites-zelenskyy-to-moscow-for-talks-guarantees-safety/articleshow/136626189.cms",
-      "title": "Putin invites Zelenskyy to Moscow for talks, guarantees safety",
-      "published": "2026-12-10T13:47:53+00:00",
-      "author": "Pranjal Pandey",
-      "description": "Russian President Vladimir Putin has invited Ukrainian President Volodymyr Zelenskyy to Moscow for a potential meeting. Putin assured Zelenskyy of his security should he decide to accept the invitation. Zelenskyy has repeatedly declined to meet in Moscow and suggested alternative locations instead. The ongoing conflict has resulted in significant differences over the terms of a possible peace agreement.",
-      "link": "https://timesofindia.indiatimes.com/world/europe/if-you-want-to-come-putin-invites-zelenskyy-to-moscow-for-talks-guarantees-safety/articleshow/136626189.cms",
-      "image": "https://static.toiimg.com/photo/msid-136626282,imgsize-64782.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }
