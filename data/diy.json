@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-15T12:03:58.285856+00:00",
+  "updated": "2026-12-15T12:33:37.210825+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/25gbe-makes-more-sense-than-10gbe-for-a-home-network-in-2026/",
+      "title": "2.5GbE makes more sense than 10GbE for a home network in 2026",
+      "published": "2026-12-15T12:30:15+00:00",
+      "author": "Sydney Butler",
+      "description": "A faster LAN can help as local data moves between devices, yet selective upgrades may beat an all-10GbE setup.",
+      "link": "https://www.howtogeek.com/25gbe-makes-more-sense-than-10gbe-for-a-home-network-in-2026/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/08/geekom-it13-max-rear-ports-with-usb-c-pd-input-and-dual-2-5gbe.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/improve-android-battery-life-tips/",
+      "title": "Android's battery usage menu misses the things that drain your phone most",
+      "published": "2026-12-15T12:30:15+00:00",
+      "author": "Pankil Shah",
+      "description": "It's not just apps that are to blame for battery drain.",
+      "link": "https://www.makeuseof.com/improve-android-battery-life-tips/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/10/pixel-battery-summaries-6.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1434790",
+      "title": "Skip Waiting for Toasted Bread with a 12 kW Toaster",
+      "published": "2026-12-15T12:00:42+00:00",
+      "author": "Maya Posch",
+      "description": "As useful as toasters are to quickly thaw out frozen bread and to get nicely crispy brown warm toast at the breakfast table, they can take quite some time to …read more",
+      "link": "https://hackaday.com/2026/12/15/skip-waiting-for-toasted-bread-with-a-12-kw-toaster/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/12kw_toaster_asgeir_arnevik_youtube.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/tv-as-pc-monitor-settings/",
       "title": "I use my TV as a giant PC monitor, and these settings make it work properly",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1431368",
-      "title": "Repairing a Much-Abused Sony Zoom Lens",
-      "published": "2026-12-01T09:00:06+00:00",
-      "author": "Maya Posch",
-      "description": "Although lenses for DSLRs and similar cameras are pretty hefty and solid, they’re also amazingly fragile if you happen to drop one on a hard surface. Case in point the …read more",
-      "link": "https://hackaday.com/2026/12/01/repairing-a-much-abused-sony-zoom-lens/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/camera_repair_evan_monsma_youtube.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/put-rustdesk-against-anydesk-teamviewer-results-were-not-what-i-expected/",
-      "title": "I put RustDesk up against AnyDesk and TeamViewer, and the results were not what I expected",
-      "published": "2026-12-01T07:00:15+00:00",
-      "author": "Nimrah Chaudhry",
-      "description": "Remote access shouldn't feel like a second job. RustDesk seems to understand that.",
-      "link": "https://www.howtogeek.com/put-rustdesk-against-anydesk-teamviewer-results-were-not-what-i-expected/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/rustdesk-feature-image.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1431531",
-      "title": "Reading Jeep ECUs With AI And Arduino",
-      "published": "2026-12-01T06:00:43+00:00",
-      "author": "Zoe Skyforest",
-      "description": "Let’s say you’ve got one of the best Jeeps ever made, the XJ Cherokee. You might, now and then, want to read the ECU and get an idea of what’s …read more",
-      "link": "https://hackaday.com/2026/11/30/reading-jeep-ecus-with-ai-and-arduino/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/Claude-reverse-engineered-my-32-year-old-Jeep.-Then-it-started-controlling-it.-0-2-screenshot.png",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
