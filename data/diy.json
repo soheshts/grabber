@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-15T06:33:32.511369+00:00",
+  "updated": "2026-12-15T07:03:59.297525+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/replaced-vlc-on-windows-pc-with-mpv-watching-videos-is-way-faster-now/",
+      "title": "I replaced VLC on my Windows PC with mpv, and watching videos is way faster now",
+      "published": "2026-12-15T07:00:15+00:00",
+      "author": "Jorge A. Aguilar",
+      "description": "VLC does too much before your video plays, so I switched to mpv on Windows.",
+      "link": "https://www.howtogeek.com/replaced-vlc-on-windows-pc-with-mpv-watching-videos-is-way-faster-now/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/a-video-playing-on-mpv-on-a-pc-monitor-of-a-ghostly-woman-talking-to-the-side.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1434691",
       "title": "Telly Boy Makes Color TV On Any Microcontroller",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/best-paramount-plus-movies-to-watch-this-week-november-30/",
-      "title": "4 best Paramount+ movies to watch this week (November 30-December 6)",
-      "published": "2026-11-30T23:00:15+00:00",
-      "author": "Tyler Dupont",
-      "description": "Start December off right with these fresh picks.",
-      "link": "https://www.howtogeek.com/best-paramount-plus-movies-to-watch-this-week-november-30/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/a-mountain-with-the-paramount-logo-at-the-center-and-stars-forming-an-arc-above-the-mountain-peak.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
