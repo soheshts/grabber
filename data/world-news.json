@@ -1,15 +1,15 @@
 {
   "category": "World News",
-  "updated": "2026-12-15T22:33:34.590018+00:00",
+  "updated": "2026-12-15T23:03:53.336589+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
       "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-      "title": "G20 Live Updates: Trump Answering Questions After Summit Ends",
-      "published": "2026-12-15T22:30:06+00:00",
+      "title": "G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner",
+      "published": "2026-12-15T23:01:21+00:00",
       "author": "The New York Times",
-      "description": "Global leaders at the Group of 20 gathering sharply criticized Russia, calling for it to stop the fighting. President Trump is set to dine later with China’s leader, Xi Jinping.",
+      "description": "President Trump discussed his plans with reporters at the end of the two-day G20 summit. The two leaders are scheduled to meet this evening.",
       "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
       "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15g20-live-promo5p-lgwp/15g20-live-promo5p-lgwp-mediumSquareAt3X.jpg",
       "feed_name": "NYT",
@@ -17,6 +17,20 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/nvidia-shares-down-50-or-almost-2-9-trillion-from-peak-12469952#publisher=newsstand",
+      "title": "Nvidia Shares Down 50%, Or Almost $2.9 Trillion, From Peak",
+      "published": "2026-12-15T22:53:09+00:00",
+      "author": null,
+      "description": "The cumulative hit to Nvidia's market value is almost $2.9 trillion.",
+      "link": "https://www.ndtv.com/world-news/nvidia-shares-down-50-or-almost-2-9-trillion-from-peak-12469952#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/d3g5ae2r0_nvidia_625x300_15_December_26.png?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "108571215",
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/3-ukrainian-army-officials-among-4-killed-in-kyiv-car-bomb-blast-12450978#publisher=newsstand",
-      "title": "3 Ukrainian Army Officials Among 4 Killed In Kyiv Car Bomb Blast",
-      "published": "2026-12-11T14:08:43+00:00",
-      "author": null,
-      "description": "Ukraine's Prosecutor General's Office said that the car explosion was an act of terrorism.",
-      "link": "https://www.ndtv.com/world-news/3-ukrainian-army-officials-among-4-killed-in-kyiv-car-bomb-blast-12450978#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/tzv1266j1_car-blast-kyiv_625x300_11_December_26.jpeg",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     }
   ]
 }
