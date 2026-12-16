@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-15T23:34:22.502265+00:00",
-  "count": 429,
+  "updated": "2026-12-16T00:03:56.077043+00:00",
+  "count": 427,
   "summary": null,
   "items": [
     {
@@ -1353,7 +1353,7 @@
       "title": "Contemporary Web Architecture Guidance",
       "published": "2026-12-08T00:00:00+00:00",
       "author": "Alex Russell (alex@infrequently.org)",
-      "description": "Video and slides of my war stories from performance.now() are up. For reasons covered in the talk, it's challenging to publicly discuss the disasters that have been crossing my desk on a weekly basis for the past decade. Contents Performance is a Function of Mastery \"It's dangerous to go alone! Take this.\" Notes for Managers The unceasing parade of failure has systemic root causes. False stories, propagated through wilful ignorance and the quasi-religion of frameworkism, have encouraged intelle…",
+      "description": "Video and slides of my war stories from performance.now() are up. For reasons covered in the talk, it's challenging to publicly discuss the disasters that have been crossing my desk on a weekly basis for the past decade. Contents Performance is a Function of Mastery \"It's dangerous to go alone! Take this.\" Notes for Managers The unending march of gloom has systemic root causes. False stories, propagated through wilful ignorance and the quasi-religion of frameworkism, have encouraged intellectua…",
       "link": "https://infrequently.org/2026/12/contemporary-web-architecture-guidance/",
       "image": null,
       "feed_name": "Infrequently Noted",
@@ -5267,34 +5267,6 @@
       "category": "personal blogs",
       "feed_url": "http://jeffbridgforth.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=jeffbridgforth.com&sz=64"
-    },
-    {
-      "id": "https://www.sarasoueidan.com/blog/caret-styling-accessibility/",
-      "title": "The CSS caret-* properties and custom caret accessibility",
-      "published": "2026-11-16T00:00:00+00:00",
-      "author": "Sara Soueidan (hello@sarasoueidan.com)",
-      "description": "What do you usually think about when you think about focus indicators? Probably outlines? Maybe borders and background color changes, too? That’s what I would normally think about. When we talk about focus indicators, the discussion usually revolves around outlines, borders, and maybe background color changes, because these styles for focus indicators are universal—you can modify these properties on all focusable elements in a similar manner. You may even design one universal outline that would…",
-      "link": "https://www.sarasoueidan.com/blog/caret-styling-accessibility/",
-      "image": "https://www.sarasoueidan.com/assets/images/article--caret/macos-prefer-non-blinking-cursor.png",
-      "feed_name": "Articles on SaraSoueidan.com",
-      "feed_title": "Sara Soueidan — UI developer",
-      "category": "personal blogs",
-      "feed_url": "https://www.sarasoueidan.com/blog/index.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.sarasoueidan.com&sz=64"
-    },
-    {
-      "id": "https://bradfrost.com/blog/post/foundations-matter-more-than-ever/",
-      "title": "Foundations matter more than ever",
-      "published": "2026-11-16T00:00:00+00:00",
-      "author": "Brad Frost",
-      "description": "Oh boy! Our biggest sale of the year starts today; you can master design systems, join a vibrant community, and save over 33% on all of our courses . That's right, it's that time of the year where we bust out our Black Friday tap-dancing shoes. We know that tap dancing can be obnoxious, but fear not! We actually have a ton of really useful stuff we've been too busy to share, so we're using this sale as the opportunity to announce some genuinely useful stuff. Foundations matter more than ever I…",
-      "link": "https://bradfrost.com/blog/post/foundations-matter-more-than-ever/",
-      "image": "https://assets.buttondown.email/images/155fc099-b564-4440-9b4c-7b3bd7446e24.png?w=960&fit=max",
-      "feed_name": "Brad Frost",
-      "feed_title": "Brad Frost",
-      "category": "personal blogs",
-      "feed_url": "http://feeds.feedburner.com/brad-frosts-blog",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=bradfrost.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
