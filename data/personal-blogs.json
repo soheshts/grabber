@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-16T13:33:39.112829+00:00",
-  "count": 419,
+  "updated": "2026-12-16T14:04:46.076364+00:00",
+  "count": 420,
   "summary": null,
   "items": [
+    {
+      "id": "https://shkspr.mobi/blog/?p=78663",
+      "title": "Variable Tab Widths in Pure CSS",
+      "published": "2026-12-16T12:34:01+00:00",
+      "author": "Terence Eden",
+      "description": "All real programmers use tabs to indent their code. Holding down the spacebar until things look right is a mug's game. The joy of tabs is that you can set their width to match your mood, screen size, or style-guide. CSS has a tab-size property - you'll never guess what it does! This block of pseudo-code has a manually set tab-size of 3. function example() { if ( a == b ) { return true; } } …",
+      "link": "https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/",
+      "image": "https://shkspr.mobi/blog/wp-content/themes/edent-wordpress-theme/info/okgo.php?ID=78663&HTTP_REFERER=Atom",
+      "feed_name": "Terence Eden’s Blog",
+      "feed_title": "Terence Eden’s Blog",
+      "category": "personal blogs",
+      "feed_url": "https://shkspr.mobi/blog/feed/atom/",
+      "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
+    },
     {
       "id": "https://csswizardry.com/2026/12/web-perf-wednesday-022-safari-moves-more-animations-off-the-main-thread/",
       "title": "Web-Perf Wednesday 022 – Safari Moves More Animations off the Main Thread",
