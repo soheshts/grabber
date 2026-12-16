@@ -1,13 +1,27 @@
 {
   "category": "World News",
-  "updated": "2026-12-16T19:34:02.629637+00:00",
+  "updated": "2026-12-16T20:05:08.261928+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+      "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
+      "published": "2026-12-16T20:02:11+00:00",
+      "author": "André Paultre, David C. Adams and Frances Robles",
+      "description": "A massive anti-gang offensive in Carrefour failed to protect its half million civilians, many of whom are risking their lives in an attempt to escape.",
+      "link": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-haiti-flee-kfgp/16int-haiti-flee-kfgp-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
       "id": "108572441",
       "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-      "published": "2026-12-16T19:31:52+00:00",
+      "published": "2026-12-16T20:01:23+00:00",
       "author": null,
       "description": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
       "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
@@ -17,6 +31,76 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "108572274",
+      "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+      "published": "2026-12-16T19:46:38+00:00",
+      "author": null,
+      "description": "Democrats have vowed when they take majorities in the House and Senate in January to prioritize regulating AI.",
+      "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108554433-17950251292026-11-18t173113z_1495664332_rc2gqoaucb06_rtrmadp_0_usa-congress-democrats.jpeg?v=1795026680&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
+      "title": "German Far Right, in First Move Since Taking Power, Targets Public TV",
+      "published": "2026-12-16T19:45:25+00:00",
+      "author": "Christopher F. Schuetze",
+      "description": "The far-right AfD party has long accused mainstream media of bias. In its first major move since winning office in a German state, it voted on Wednesday to cancel a contract with public broadcasters.",
+      "link": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-Germany-AfD-kbmc/16int-Germany-AfD-kbmc-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "108572306",
+      "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
+      "published": "2026-12-16T19:40:34+00:00",
+      "author": null,
+      "description": "The Muse co-founder Kathryn Minshew explores what Jensen Huang’s return to Nvidia says about CEO power and offers a better way forward for corporate leadership.",
+      "link": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108564291-1796353973391-gettyimages-2307458941-AFP_D9EN4HT.jpeg?v=1797441807&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "108572263",
+      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "published": "2026-12-16T19:37:50+00:00",
+      "author": null,
+      "description": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108571020-17973516232026-12-15t161341z_1453464073_rc2d8paiarh0_rtrmadp_0_usa-stocks.jpeg?v=1797351721&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/us/a-minnesota-womans-home-insurance-policy-allowed-two-years-to-sue-over-most-types-of-damage-but-just-one-year-for-hail-she-sued-state-farm-exactly-two-years-after-a-storm-and-appeals-judges-have-rejected-her-case/articleshow/136748943.cms",
+      "title": "Minnesota woman’s hail damage lawsuit fails over missed insurance deadline",
+      "published": "2026-12-16T19:28:00+00:00",
+      "author": "TOI World Desk",
+      "description": "A Minnesota woman has lost her case against State Farm after filing a lawsuit two years after hail damaged her home. Her policy allowed one year to sue over hail damage, despite having a general two-year deadline for other losses. The appeals court upheld the shorter limit and rejected her request for an appraisal.",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-minnesota-womans-home-insurance-policy-allowed-two-years-to-sue-over-most-types-of-damage-but-just-one-year-for-hail-she-sued-state-farm-exactly-two-years-after-a-storm-and-appeals-judges-have-rejected-her-case/articleshow/136748943.cms",
+      "image": "https://static.toiimg.com/photo/msid-136749300,imgsize-176062.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
       "id": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
@@ -59,6 +143,20 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/us/jay-z-grew-up-in-brooklyns-marcy-houses-and-went-on-to-become-a-billionaire-the-foundation-he-co-founded-with-his-mother-has-now-handed-out-gifts-to-more-than-2300-children-and-teenagers-near-his-childhood-home/articleshow/136776513.cms",
+      "title": "Jay-Z went from Brooklyn's Marcy Houses to billionaire status; now his foundation has gifted over 2,300 local children near his childhood home",
+      "published": "2026-12-16T19:23:00+00:00",
+      "author": "TOI World Desk",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/world/us/jay-z-grew-up-in-brooklyns-marcy-houses-and-went-on-to-become-a-billionaire-the-foundation-he-co-founded-with-his-mother-has-now-handed-out-gifts-to-more-than-2300-children-and-teenagers-near-his-childhood-home/articleshow/136776513.cms",
+      "image": "https://static.toiimg.com/photo/msid-136776781,imgsize-1029835.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/spacex-president-gwynne-shotwell-and-her-husband-pledged-shares-in-the-company-to-american-children-in-july-the-us-treasury-has-now-confirmed-that-the-first-deposits-reached-about-two-million-accounts/articleshow/136786251.cms",
@@ -117,20 +215,6 @@
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
-      "id": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
-      "title": "German Far Right, in First Move Since Taking Power, Targets Public TV",
-      "published": "2026-12-16T18:56:45+00:00",
-      "author": "Christopher F. Schuetze",
-      "description": "The far-right AfD party has long accused mainstream media of bias. In its first major move since winning office in a German state, it voted on Wednesday to cancel a contract with public broadcasters.",
-      "link": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-Germany-AfD-kbmc/16int-Germany-AfD-kbmc-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
       "id": "108572279",
       "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
       "published": "2026-12-16T18:52:01+00:00",
@@ -157,20 +241,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "108572274",
-      "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-      "published": "2026-12-16T18:44:55+00:00",
-      "author": null,
-      "description": "Democrats have vowed when they take majorities in the House and Senate in January to prioritize regulating AI.",
-      "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108554433-17950251292026-11-18t173113z_1495664332_rc2gqoaucb06_rtrmadp_0_usa-congress-democrats.jpeg?v=1795026680&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/a-texas-ranch-president-hired-a-lawyer-who-saved-the-ranch-from-foreclosure-but-unpaid-legal-bills-led-to-a-60958-judgment-against-him-and-the-company-a-court-has-now-removed-his-personal-liability/articleshow/136799379.cms",
@@ -355,20 +425,6 @@
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
-      "id": "108572263",
-      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-      "published": "2026-12-16T18:09:56+00:00",
-      "author": null,
-      "description": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
-      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108571020-17973516232026-12-15t161341z_1453464073_rc2d8paiarh0_rtrmadp_0_usa-stocks.jpeg?v=1797351721&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
       "id": "108563813",
       "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
       "published": "2026-12-16T18:01:41+00:00",
@@ -437,20 +493,6 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
-      "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
-      "published": "2026-12-16T17:45:29+00:00",
-      "author": "André Paultre, David C. Adams and Frances Robles",
-      "description": "A massive anti-gang offensive in Carrefour failed to protect its half million civilians, many of whom are risking their lives in an attempt to escape.",
-      "link": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-haiti-flee-kfgp/16int-haiti-flee-kfgp-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.nytimes.com/2026/12/16/world/americas/why-are-el-salvadors-troops-fighting-gangs-in-haiti.html",
@@ -13961,48 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/europe/watch-thousands-protest-in-turkey-against-inflation-rising-living-costs-and-erdogan-government/articleshow/136683202.cms",
-      "title": "Watch: Thousands protest in Turkey against inflation, rising living costs & Erdogan govt",
-      "published": "2026-12-12T15:16:13+00:00",
-      "author": "Yashasvi Vasistha",
-      "description": "Thousands gathered in Ankara on Saturday to protest poverty and demand democracy amid inflation and living costs. A rally at Tandogan Square was organised by trade unions and civil society groups, with opposition parties supporting it. Participants called for resources to be distributed fairly and sought workers’ rights and prospects for youth and retirees. Official data showed inflation reached 30.",
-      "link": "https://timesofindia.indiatimes.com/world/europe/watch-thousands-protest-in-turkey-against-inflation-rising-living-costs-and-erdogan-government/articleshow/136683202.cms",
-      "image": "https://static.toiimg.com/photo/msid-136683462,imgsize-183462.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/two-texas-couples-who-had-known-each-other-for-years-agreed-on-a-1-2-million-loan-in-2010-but-later-disputed-whether-it-was-an-investment-16-years-later-appeals-judges-have-upheld-a-700000-repayment-judgment/articleshow/136683326.cms",
-      "title": "Texas appeals court upholds $700,000 judgment in 16-year dispute over $1.2 million loan between two couples",
-      "published": "2026-12-12T14:56:59+00:00",
-      "author": "TOI World Desk",
-      "description": "A Texas appeals court upheld a $700,000 repayment judgment over a 2010 loan between couples. Borrowers tied $300,000 to venture shares, while lenders said the funds paid property liabilities and construction costs. The court upheld the note, found a default, and credited $500,000 toward principal. It ordered repayment with five per cent annual interest from January 25, 2018, rejecting challenges to the accounting and fraud claim.",
-      "link": "https://timesofindia.indiatimes.com/world/us/two-texas-couples-who-had-known-each-other-for-years-agreed-on-a-1-2-million-loan-in-2010-but-later-disputed-whether-it-was-an-investment-16-years-later-appeals-judges-have-upheld-a-700000-repayment-judgment/articleshow/136683326.cms",
-      "image": "https://static.toiimg.com/photo/msid-136683568,imgsize-1943768.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/the-authorities-are-not-ruling-out-sabotage-in-explosives-factory-blast",
-      "title": "The authorities are not ruling out sabotage in explosives factory blast.",
-      "published": "2026-12-12T14:48:02+00:00",
-      "author": "Andrew Higgins",
-      "description": "The remains of an explosives factory after a series of explosions, in Baric, Serbia, on Saturday.",
-      "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/the-authorities-are-not-ruling-out-sabotage-in-explosives-factory-blast",
-      "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12serbia-explosion-europe-jcpl/12serbia-explosion-europe-jcpl-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     }
   ]
 }
