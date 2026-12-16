@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-16T14:04:46.076364+00:00",
-  "count": 420,
+  "updated": "2026-12-16T14:34:11.130629+00:00",
+  "count": 421,
   "summary": null,
   "items": [
     {
@@ -73,6 +73,20 @@
       "category": "personal blogs",
       "feed_url": "https://hamatti.org/feed/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hamatti.org&sz=64"
+    },
+    {
+      "id": "https://9elements.com/blog/ai-glossary-2-0/",
+      "title": "AI Glossary 2.0",
+      "published": "2026-12-16T00:00:00+00:00",
+      "author": "Philipp Doll",
+      "description": "IntroIn November 2023 I wrote our first AI Glossary. Back then, the hot words were LLM, GPT and Tokens. So let's update this list with the new buzzwords, concepts and tooling that have emerged since then. Today almost no one just \"chats with an AI\"...",
+      "link": "https://9elements.com/blog/ai-glossary-2-0/",
+      "image": "https://www.datocms-assets.com/138996/1797256600-ai-glossary2.jpg?fit=crop&fp-x=0.5&fp-y=0.5&w=2000&h=1125",
+      "feed_name": "9elements Blog",
+      "feed_title": "The 9elements Blog",
+      "category": "personal blogs",
+      "feed_url": "https://9elements.com/blog/rss.xml",
+      "feed_icon": "https://9elements.com/assets/images/meta/icon-180.png"
     },
     {
       "id": "https://blog.jim-nielsen.com/2026/motivated-explanations/",
