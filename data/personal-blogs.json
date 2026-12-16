@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-16T09:33:41.645117+00:00",
-  "count": 420,
+  "updated": "2026-12-16T10:04:36.871134+00:00",
+  "count": 422,
   "summary": null,
   "items": [
+    {
+      "id": "https://csswizardry.com/2026/12/web-perf-wednesday-022-safari-moves-more-animations-off-the-main-thread/",
+      "title": "Web-Perf Wednesday 022 – Safari Moves More Animations off the Main Thread",
+      "published": "2026-12-16T12:00:00+00:00",
+      "author": null,
+      "description": "Safari 27.3 moves more animations off the main thread, while Prebid reduces auction cloning and Chromium expands prerendering.",
+      "link": "https://csswizardry.com/2026/12/web-perf-wednesday-022-safari-moves-more-animations-off-the-main-thread/",
+      "image": null,
+      "feed_name": "CSS Wizardry",
+      "feed_title": "CSS Wizardry",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/csswizardry",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=csswizardry.com&sz=64"
+    },
     {
       "id": "https://christianheilmann.com/2026/12/16/interesting-links-december-16/",
       "title": "Interesting links December 16 - Buffy says no to old people",
@@ -31,6 +45,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://hamatti.org/posts/advent-of-code-2026-retrospective/",
+      "title": "Advent of Code 2026 retrospective",
+      "published": "2026-12-16T00:00:00+00:00",
+      "author": "Juha-Matti Santala (juhis@hamatti.org)",
+      "description": "12th year of Advent of Code has come and gone. Elves had gotten into a bit of trouble again with the preparations and we just had to help like always. I ended up with 20 stars out of the 24 this year. I solved the puzzles in Python and wrote explanations to help new people learn Python, programming and puzzle solving . This year was one of my least favourite Advent of Code calendars unfortunately. There was quite a significant gap between the first parts and the second parts of the daily puzzle…",
+      "link": "https://hamatti.org/posts/advent-of-code-2026-retrospective/",
+      "image": null,
+      "feed_name": "Juha-Matti Santala - Community Builder. Dreamer. Adventurer.",
+      "feed_title": "Juha-Matti Santala - Community Builder. Dreamer. Adventurer.",
+      "category": "personal blogs",
+      "feed_url": "https://hamatti.org/feed/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hamatti.org&sz=64"
     },
     {
       "id": "https://blog.jim-nielsen.com/2026/motivated-explanations/",
