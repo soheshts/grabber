@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-16T16:34:21.316229+00:00",
-  "count": 422,
+  "updated": "2026-12-16T17:04:44.883254+00:00",
+  "count": 424,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.raymondcamden.com/2026/12/16/geminis-decisions-api-updated",
+      "title": "Gemini's Decisions API Updated",
+      "published": "2026-12-16T18:00:00+00:00",
+      "author": "Raymond Camden",
+      "description": "Last month I shared a quick note, and demo, about Google's new Decisions API: A Quick Demo of Gemini's Decisions API . I won't rehash the content from that post, but the TLDR is that this API lets you get quick decisions (and answers) about your input without having to wait for a model to generate text. You pass a set of questions where each question has a specific type, pass your input data, and you get a quick result that answers those questions - emphasis on the quick. Yesterday Google annou…",
+      "link": "https://www.raymondcamden.com/2026/12/16/geminis-decisions-api-updated",
+      "image": "https://static.raymondcamden.com/images/2026/12/gd1.jpg",
+      "feed_name": "Raymond Camden",
+      "feed_title": "Raymond Camden",
+      "category": "personal blogs",
+      "feed_url": "https://www.raymondcamden.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.raymondcamden.com&sz=64"
+    },
     {
       "id": "https://www.lukew.com/ff/entry.asp?2177",
       "title": "AI's Increasing Blast Radius",
@@ -73,6 +87,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://ronaldsvilcins.com/2026/12/16/css-isolation-component-stacking/",
+      "title": "Keep z-index inside a component with isolation: isolate",
+      "published": "2026-12-16T06:00:00+00:00",
+      "author": "Ronalds Vilciņš",
+      "description": "Create a local stacking context for layered components with isolation: isolate instead of escalating z-index values across the page.",
+      "link": "https://ronaldsvilcins.com/2026/12/16/css-isolation-component-stacking/",
+      "image": "https://ronaldsvilcins.com/og/d30ec4777b642890f127e1c3602af37458a61557400904e75d958368f0f5ee53.jpg",
+      "feed_name": "Ronalds Vilciņš",
+      "feed_title": "Ronalds Vilciņš",
+      "category": "personal blogs",
+      "feed_url": "https://ronaldsvilcins.com/atom.xml",
+      "feed_icon": "https://ronaldsvilcins.com/favicon.png"
     },
     {
       "id": "https://hamatti.org/posts/advent-of-code-2026-retrospective/",
