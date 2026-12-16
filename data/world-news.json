@@ -1,9 +1,37 @@
 {
   "category": "World News",
-  "updated": "2026-12-16T20:05:08.261928+00:00",
+  "updated": "2026-12-16T20:33:36.444391+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "108572441",
+      "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+      "published": "2026-12-16T20:17:21+00:00",
+      "author": null,
+      "description": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
+      "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108572287-1797440270841-108572287-1797440170075-gettyimages-2271640259-tk4l1039_6fzttpu1.jpg?v=1797440283&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "108572279",
+      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "published": "2026-12-16T20:13:36+00:00",
+      "author": null,
+      "description": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+      "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108572284-1797439863914-Pirro_Trump.jpg?v=1797444741&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
     {
       "id": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
       "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
@@ -17,20 +45,6 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "108572441",
-      "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-      "published": "2026-12-16T20:01:23+00:00",
-      "author": null,
-      "description": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
-      "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108572287-1797440270841-108572287-1797440170075-gettyimages-2271640259-tk4l1039_6fzttpu1.jpg?v=1797440283&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "108572274",
@@ -208,20 +222,6 @@
       "description": "The 18,000-seat venue will sit next to Universal's newest theme park, Epic Universe, in Orlando.",
       "link": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
       "image": "https://image.cnbcfm.com/api/v1/image/107309566-1696077660700-gettyimages-1697874426-AA_30092023_1360176.jpeg?v=1753733720&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "108572279",
-      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-      "published": "2026-12-16T18:52:01+00:00",
-      "author": null,
-      "description": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
-      "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108572284-1797439863914-Pirro_Trump.jpg?v=1797444741&w=1920&h=1080",
       "feed_name": "CNBC",
       "feed_title": "International: Top News And Analysis",
       "category": "World News",
@@ -2229,6 +2229,20 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
+      "id": "https://www.theguardian.com/business/2026/dec/16/thrust-into-the-dark-ages-the-chaos-behind-the-scenes-at-one-woolworths-supermarket-after-double-cyber-attack",
+      "title": "‘Thrust into the dark ages’: the chaos behind the scenes at one Woolworths supermarket after double cyber-attack",
+      "published": "2026-12-16T06:46:05+00:00",
+      "author": "Achol Arok",
+      "description": "Staff have been dealing with no deliveries for a week, manual rosters, hand-printed labels, store phones not working and offline CCTV Woolworths says online shopping won’t return until 2027 after cyber-attacks Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks It has been a week since a cyber-attack shut down Woolworths . Supermarket staff left to cope say they feel thrown into mayhem and as though they…",
+      "link": "https://www.theguardian.com/business/2026/dec/16/thrust-into-the-dark-ages-the-chaos-behind-the-scenes-at-one-woolworths-supermarket-after-double-cyber-attack",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/in-1903-pennsylvania-established-a-forestry-academy-that-eventually-became-part-of-penn-state-university-123-years-later-the-university-has-approved-the-sale-of-that-campus-and-two-others-for-just-1-each/articleshow/136756933.cms",
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/on-camera-massive-blasts-rock-serbian-explosives-factory-prva-iskra-11-killed-over-1-600-injured-12455235#publisher=newsstand",
-      "title": "On Camera, Massive Blasts Rock Serbian Factory, 11 Killed, Over 1,600 Injured",
-      "published": "2026-12-12T15:28:14+00:00",
-      "author": null,
-      "description": "Hospitals were overwhelmed with the number of injured being brought in",
-      "link": "https://www.ndtv.com/world-news/on-camera-massive-blasts-rock-serbian-explosives-factory-prva-iskra-11-killed-over-1-600-injured-12455235#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/nd4ofog0z_serbia-factory_625x300_12_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     }
   ]
 }
