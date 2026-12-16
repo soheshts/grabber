@@ -1,9 +1,37 @@
 {
   "category": "World News",
-  "updated": "2026-12-16T03:03:36.972096+00:00",
+  "updated": "2026-12-16T03:34:12.283337+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+      "title": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
+      "published": "2026-12-16T03:05:43+00:00",
+      "author": "The New York Times",
+      "description": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
+      "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15g20-live-promo730p-hmgj/15g20-live-promo730p-hmgj-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/india-to-buy-most-of-its-coal-from-us-trumps-big-500-billion-trade-claim-12470218#publisher=newsstand",
+      "title": "'India To Buy Most Of Its Coal From US': Trump's Big $500 Billion Trade Claim",
+      "published": "2026-12-16T02:59:32+00:00",
+      "author": null,
+      "description": "Trump tied the coal purchases to two states he carried",
+      "link": "https://www.ndtv.com/world-news/india-to-buy-most-of-its-coal-from-us-trumps-big-500-billion-trade-claim-12470218#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/a0ggnam2q_modi-trump_625x300_15_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
     {
       "id": "108571413",
       "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
@@ -19,18 +47,32 @@
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
-      "id": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-      "title": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
-      "published": "2026-12-16T02:53:12+00:00",
-      "author": "The New York Times",
-      "description": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
-      "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15g20-live-promo730p-hmgj/15g20-live-promo730p-hmgj-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
+      "id": "https://www.ndtv.com/world-news/russia-ukraine-swap-1-000-prisoners-in-first-phase-of-largest-exchange-russia-ukraine-war-12470281#publisher=newsstand",
+      "title": "Russia, Ukraine Swap 1,000 Prisoners In First Phase Of 'Largest' Exchange",
+      "published": "2026-12-16T02:42:49+00:00",
+      "author": null,
+      "description": "A released Ukrainian POW is moved by wheelchair upon his arrival after a prisoner exchange",
+      "link": "https://www.ndtv.com/world-news/russia-ukraine-swap-1-000-prisoners-in-first-phase-of-largest-exchange-russia-ukraine-war-12470281#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/c9oo4qlt4_russiaukraine-war-afp_625x300_16_December_26.jpeg",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
       "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/donald-trump-rejects-global-ai-regulations-open-to-talking-safety-rules-with-china-us-china-relations-12470306#publisher=newsstand",
+      "title": "Trump Rejects Global AI Regulations, Open To Talking Safety Rules With China",
+      "published": "2026-12-16T02:40:16+00:00",
+      "author": null,
+      "description": "Xi Jinping did not comment on the possibility of US and China including other nations in AI talks",
+      "link": "https://www.ndtv.com/world-news/donald-trump-rejects-global-ai-regulations-open-to-talking-safety-rules-with-china-us-china-relations-12470306#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/bdqcvgwwk_donald-trump-xi-jinping_625x300_16_December_26.jpeg",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po#0",
@@ -59,6 +101,20 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/pet-raccoon-mauls-4-month-old-girl-to-death-at-us-daycare-12470268#publisher=newsstand",
+      "title": "Pet Raccoon Mauls 4-Month-Old Girl To Death At US Daycare",
+      "published": "2026-12-16T02:19:27+00:00",
+      "author": null,
+      "description": "The animal will be euthanised and tested for rabies.",
+      "link": "https://www.ndtv.com/world-news/pet-raccoon-mauls-4-month-old-girl-to-death-at-us-daycare-12470268#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/n4yh9wr3u_raccoon_625x300_16_December_26.jpeg",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
@@ -101,20 +157,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/india-to-buy-most-of-its-coal-from-us-trumps-big-500-billion-trade-claim-12470218#publisher=newsstand",
-      "title": "'India To Buy Most Of Its Coal From US': Trump's Big $500 Billion Trade Claim",
-      "published": "2026-12-16T01:58:49+00:00",
-      "author": null,
-      "description": "Trump tied the coal purchases to two states he carried",
-      "link": "https://www.ndtv.com/world-news/india-to-buy-most-of-its-coal-from-us-trumps-big-500-billion-trade-claim-12470218#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/aetpzm8pg_donald-trump_625x300_16_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "https://www.ndtv.com/world-news/baloch-rebels-kill-10-civilians-soldier-in-paks-balochistan-army-12470213#publisher=newsstand",
@@ -13961,48 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/science/wildlife/a-house-cat-sized-crocodile-relative-once-hunted-on-land-in-idaho-100-million-years-ago-rare-fossils-reveal-unexpected-links-between-north-america-asia-and-europe/articleshow/136655840.cms",
-      "title": "100 million year old crocodile relative fossils in Idaho reveal unexpected links",
-      "published": "2026-12-11T17:20:00+00:00",
-      "author": "TOI Science Desk",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/science/wildlife/a-house-cat-sized-crocodile-relative-once-hunted-on-land-in-idaho-100-million-years-ago-rare-fossils-reveal-unexpected-links-between-north-america-asia-and-europe/articleshow/136655840.cms",
-      "image": "https://static.toiimg.com/photo/msid-136656335,imgsize-2342376.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/michelle-obamas-2024-remarks-on-children-robbing-homes-go-viral-after-killing-of-chinese-chef-jacky-liang-in-new-york-by-teens-why-wouldnt-i-break-down-your-house-or-rob-you-or-try-to-take-your-car/articleshow/136662621.cms",
-      "title": "Michelle Obama’s 2024 remarks on children robbing homes go viral after killing of Chinese chef Jacky Liang in New York by teens: 'Why wouldn't I break down your house or rob you or try to take your car?'",
-      "published": "2026-12-11T17:09:44+00:00",
-      "author": "TOI World Desk",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/us/michelle-obamas-2024-remarks-on-children-robbing-homes-go-viral-after-killing-of-chinese-chef-jacky-liang-in-new-york-by-teens-why-wouldnt-i-break-down-your-house-or-rob-you-or-try-to-take-your-car/articleshow/136662621.cms",
-      "image": "https://static.toiimg.com/photo/msid-136663124,imgsize-24790.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/europe/us-deploys-radiation-detecting-aircraft-to-europe-after-explosion-at-russian-nuclear-site-report/articleshow/136662787.cms",
-      "title": "US deploys radiation-detecting aircraft to Europe after explosion at Russian nuke site",
-      "published": "2026-12-11T17:08:59+00:00",
-      "author": "Yashasvi Vasistha",
-      "description": "The United States sent a radiation-detection aircraft to England two days after Sarov's facility explosion. It flew two missions towards Novaya Zemlya, a military zone associated with nuclear weapons testing. Rosatom said the blast occurred in a conventional ammunition workshop and killed five employees there. Authorities reported normal radiation levels; Germany also found no release, and the IAEA sought information.",
-      "link": "https://timesofindia.indiatimes.com/world/europe/us-deploys-radiation-detecting-aircraft-to-europe-after-explosion-at-russian-nuclear-site-report/articleshow/136662787.cms",
-      "image": "https://static.toiimg.com/photo/msid-136663128,imgsize-69550.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }
