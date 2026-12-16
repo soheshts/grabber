@@ -1,6 +1,6 @@
 {
   "category": "DIY",
-  "updated": "2026-12-16T00:03:56.077043+00:00",
+  "updated": "2026-12-16T00:33:38.179016+00:00",
   "count": 1000,
   "summary": null,
   "items": [
@@ -17,6 +17,20 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1435044",
+      "title": "Tiny BASIC For Arduino Goes To ‘Hello World’ in a Flash",
+      "published": "2026-12-16T00:00:02+00:00",
+      "author": "Donald Papp",
+      "description": "[Dilshan] had a vision of letting students and hobbyists have a taste of what it felt like to sit at a vintage personal computer by making it as simple as …read more",
+      "link": "https://hackaday.com/2026/12/15/tiny-basic-for-arduino-goes-to-hello-world-in-a-flash/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/tiny-basic-sample-code-banner.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     },
     {
       "id": "https://www.howtogeek.com/ways-to-use-ryobi-batteries-to-stay-warm-this-winter/",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1431535",
-      "title": "A 3D Printed Microscope Stage For Accurate Motion",
-      "published": "2026-12-01T21:00:57+00:00",
-      "author": "Zoe Skyforest",
-      "description": "Let’s say you’re looking at something through a microscope. You might want to move it to look at a different part of the sample, but it can be tough to …read more",
-      "link": "https://hackaday.com/2026/12/01/a-3d-printed-microscope-stage-for-accurate-motion/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/nema11-precision-stage-e1796085155944.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
