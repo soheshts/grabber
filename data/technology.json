@@ -1,9 +1,23 @@
 {
   "category": "technology",
-  "updated": "2026-12-16T21:03:39.400668+00:00",
+  "updated": "2026-12-16T21:33:19.637474+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "5301756",
+      "title": "Google Is Rolling Out Immersive Audio Overviews for Gemini Notebook",
+      "published": "2026-12-16T21:14:22+00:00",
+      "author": "Blake Stimac",
+      "description": "You can create your own custom “show” that includes music and more.",
+      "link": "https://www.cnet.com/tech/services-and-software/google-audio-overviews-gemini-notebook/",
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Gemini-Notebook-Immersive-AOs.png",
+      "feed_name": "CNET News",
+      "feed_title": "News – CNET",
+      "category": "technology",
+      "feed_url": "https://www.cnet.com/rss/news/",
+      "feed_icon": "https://www.cnet.com/wp-content/uploads/sites/2/cropped-favicon-480.png?w=32"
+    },
     {
       "id": "https://news.slashdot.org/story/26/12/16/1945225/uk-plans-to-charge-every-household-to-fund-the-bbc?utm_source=rss1.0mainlinkanon&utm_medium=feed",
       "title": "UK Plans To Charge Every Household To Fund the BBC",
@@ -17,6 +31,20 @@
       "category": "technology",
       "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
       "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
+    },
+    {
+      "id": "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/",
+      "title": "The risks of giving ChatGPT access to your computer",
+      "published": "2026-12-16T21:00:00+00:00",
+      "author": "Jack Peachey",
+      "description": "Thinking about letting ChatGPT run your computer? OpenAI's Skydive is fast and impressive but it comes with security and privacy concerns worth knowing first.",
+      "link": "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/",
+      "image": "https://www.engadget.com/img/gallery/the-risks-of-giving-chatgpt-access-to-your-computer/l-intro-1797446770.jpg",
+      "feed_name": "Engadget",
+      "feed_title": "Engadget - Technology News & Expert Reviews",
+      "category": "technology",
+      "feed_url": "https://www.engadget.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
     },
     {
       "id": "http://relay.fm/clockwise/687",
@@ -73,6 +101,20 @@
       "category": "technology",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
+    },
+    {
+      "id": "1850866758",
+      "title": "The Best Sales on Headphones and Earbuds Right Now",
+      "published": "2026-12-16T20:30:00+00:00",
+      "author": "Daniel Oropeza",
+      "description": "Find great prices on headphones and earbuds from Apple, Sony, Beats, and more.",
+      "link": "https://lifehacker.com/best-deals-on-earbuds-and-headphones-right-now?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01HF2HFA1NX2ZENNBGHJ79AMPW/hero-image.png",
+      "feed_name": "Lifehacker",
+      "feed_title": "Lifehacker",
+      "category": "technology",
+      "feed_url": "https://lifehacker.com/rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=lifehacker.com&sz=64"
     },
     {
       "id": "TheNextWeb=6871b6a7bd90a7e5fbad6f7c22bf7531",
@@ -1571,6 +1613,20 @@
       "category": "technology",
       "feed_url": "https://www.cnet.com/rss/news/",
       "feed_icon": "https://www.cnet.com/wp-content/uploads/sites/2/cropped-favicon-480.png?w=32"
+    },
+    {
+      "id": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
+      "title": "Drive more ROI in 2027 with December’s Google Marketing Platform Drop",
+      "published": "2026-12-16T14:00:00+00:00",
+      "author": null,
+      "description": "Boost campaign ROI with 2026 Google Marketing Platform launches, including Commerce Media Suite and Gemini tools. See what's new.",
+      "link": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/0118-GMPWrapped_16x9-Frame01.max-600x600.format-webp.webp",
+      "feed_name": "The Keyword",
+      "feed_title": "News from Google",
+      "category": "technology",
+      "feed_url": "https://www.blog.google/rss/",
+      "feed_icon": "https://blog.google/static/blogv2/images/google.png"
     },
     {
       "id": "TheNextWeb=490ac8f3364fae6d5c3dae347fbe1e1e",
@@ -13947,62 +14003,6 @@
       "category": "technology",
       "feed_url": "http://feeds.mashable.com/Mashable",
       "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-    },
-    {
-      "id": "https://www.theverge.com/?p=1054482",
-      "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-      "published": "2026-12-11T02:57:18+00:00",
-      "author": "Sean Hollister",
-      "description": "Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.\" After giving the audience nearly half a minute to clap and shout, he added a call to action: He asked […]",
-      "link": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_V1kBCc0VT6.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "feed_name": "The Verge -  All Posts",
-      "feed_title": "The Verge",
-      "category": "technology",
-      "feed_url": "https://www.theverge.com/rss/index.xml",
-      "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
-    },
-    {
-      "id": "5295271",
-      "title": "Lady Gaga Joins Witcher 4, Shocks The Game Awards’ Audience",
-      "published": "2026-12-11T02:37:21+00:00",
-      "author": "Adam Benjamin",
-      "description": "Also, we finally saw Geralt.",
-      "link": "https://www.cnet.com/tech/witcher-4-2028-lady-gaga/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Screenshot-2026-12-10-at-6.01.50-PM.png",
-      "feed_name": "CNET News",
-      "feed_title": "News – CNET",
-      "category": "technology",
-      "feed_url": "https://www.cnet.com/rss/news/",
-      "feed_icon": "https://www.cnet.com/wp-content/uploads/sites/2/cropped-favicon-480.png?w=32"
-    },
-    {
-      "id": "https://www.theverge.com/?p=1054431",
-      "title": "Fallout season 3 streams in the summer",
-      "published": "2026-12-11T01:59:20+00:00",
-      "author": "Andrew Webster",
-      "description": "It's looking like a post-apocalyptic summer in 2027. Amazon revealed that season 3 of its live-action Fallout series will debut next summer, and we also got a very brief teaser trailer hinting at what's in store. It's less than a minute long, but the clip shows the main cast of characters all in very different […]",
-      "link": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/FalloutS2FLimage3_3000.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "feed_name": "The Verge -  All Posts",
-      "feed_title": "The Verge",
-      "category": "technology",
-      "feed_url": "https://www.theverge.com/rss/index.xml",
-      "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
-    },
-    {
-      "id": "https://www.theverge.com/?p=1054313",
-      "title": "The next BioShock is a new shooter called Memento Mori",
-      "published": "2026-12-11T01:29:29+00:00",
-      "author": "Jay Peters",
-      "description": "BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the franchise. Memento Mori doesn't have a release window, but the remake is set to launch in early 2028 on […]",
-      "link": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_58049.png?quality=90&strip=all&crop=0,0,100,100",
-      "feed_name": "The Verge -  All Posts",
-      "feed_title": "The Verge",
-      "category": "technology",
-      "feed_url": "https://www.theverge.com/rss/index.xml",
-      "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
     }
   ]
 }
