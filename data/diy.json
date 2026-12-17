@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-17T10:33:35.636163+00:00",
+  "updated": "2026-12-17T11:04:31.094878+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/not-canceling-music-streaming-subscription-home-assistant/",
+      "title": "I’m not canceling my music streaming subscription; I’m sharing it with Home Assistant instead",
+      "published": "2026-12-17T11:00:15+00:00",
+      "author": "Tim Brookes",
+      "description": "Get your money's worth.",
+      "link": "https://www.howtogeek.com/not-canceling-music-streaming-subscription-home-assistant/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/music-assistant-logo-1.png",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/windows-could-soon-turn-your-old-android-device-into-a-secondary-display/",
       "title": "Windows could soon turn your Android phone or tablet into a secondary display",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/microsoft-excel-ctrl-t-shortcut-changed-how-build-every-sheet/",
-      "title": "I use Excel every day, and Ctrl+T is the shortcut that changed how I build every sheet",
-      "published": "2026-12-02T18:30:16+00:00",
-      "author": "Tony Phillips",
-      "description": "The real benefit of Ctrl+T is everything that happens after I press it.",
-      "link": "https://www.howtogeek.com/microsoft-excel-ctrl-t-shortcut-changed-how-build-every-sheet/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/excel-purchases-workbook-hero.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
