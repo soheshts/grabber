@@ -1,6 +1,6 @@
 {
   "category": "funny",
-  "updated": "2026-12-17T16:03:53.574013+00:00",
+  "updated": "2026-12-17T16:33:50.728371+00:00",
   "count": 837,
   "summary": null,
   "items": [
@@ -45,6 +45,20 @@
       "category": "funny",
       "feed_url": "http://feeds.feedburner.com/icanhascheezburger",
       "feed_icon": "https://i.chzbgr.com/s/unversioned/images/logos/IcanHas_logo_ol.png"
+    },
+    {
+      "id": "https://www.smbc-comics.com/comic/blush",
+      "title": "Saturday Morning Breakfast Cereal - Blush",
+      "published": "2026-12-17T16:20:00+00:00",
+      "author": "Zach Weinersmith",
+      "description": "Click here to go see the bonus panel! Hovertext: Wonder what the instagram algorithm will do about the viscera. Today's News:",
+      "link": "https://www.smbc-comics.com/comic/blush",
+      "image": "https://www.smbc-comics.com/comics/1797476343-20261217.webp",
+      "feed_name": "Saturday Morning Breakfast Cereal",
+      "feed_title": "Saturday Morning Breakfast Cereal",
+      "category": "funny",
+      "feed_url": "https://www.smbc-comics.com/comic/rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.smbc-comics.com&sz=64"
     },
     {
       "id": "https://cheezburger.com/47696645/a-midnight-meowfest-featuring-cats-who-think-the-entire-household-should-be-awake-at-3-am",
@@ -11707,20 +11721,6 @@
       "category": "funny",
       "feed_url": "http://feeds.feedburner.com/failblog",
       "feed_icon": "https://i.chzbgr.com/s/unversioned/images/logos/FailBlog_ol.png"
-    },
-    {
-      "id": "https://www.smbc-comics.com/comic/butt",
-      "title": "Saturday Morning Breakfast Cereal - Butt",
-      "published": "2026-11-17T16:20:00+00:00",
-      "author": "Zach Weinersmith",
-      "description": "Click here to go see the bonus panel! Hovertext: Oh my gosh, now we're getting cast out! Adventure time! Today's News:",
-      "link": "https://www.smbc-comics.com/comic/butt",
-      "image": "https://www.smbc-comics.com/comics/1794795693-20261117.png",
-      "feed_name": "Saturday Morning Breakfast Cereal",
-      "feed_title": "Saturday Morning Breakfast Cereal",
-      "category": "funny",
-      "feed_url": "https://www.smbc-comics.com/comic/rss",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.smbc-comics.com&sz=64"
     }
   ]
 }
