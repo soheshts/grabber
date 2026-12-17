@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-17T12:33:37.415035+00:00",
+  "updated": "2026-12-17T13:03:38.345914+00:00",
   "count": 426,
   "summary": null,
   "items": [
+    {
+      "id": "https://shkspr.mobi/blog/?p=78789",
+      "title": "Theatre Review: Choir of Man ★★☆☆☆",
+      "published": "2026-12-17T12:34:47+00:00",
+      "author": "Terence Eden",
+      "description": "There's a a part in every pantomime where the cast throw out sweeties in order to buy the juvenile audience's waning affections. The Choir of Man throw out packets of crisps and hand out free pints, for much the same reason. This is a desperately dull show which is only enlivened by the prospect of being close enough to the front row to win a glass of lager. It has all the forced jollity of a…",
+      "link": "https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/",
+      "image": "https://shkspr.mobi/blog/wp-content/uploads/2026/12/choirofman.webp",
+      "feed_name": "Terence Eden’s Blog",
+      "feed_title": "Terence Eden’s Blog",
+      "category": "personal blogs",
+      "feed_url": "https://shkspr.mobi/blog/feed/atom/",
+      "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
+    },
     {
       "id": "https://rachelandrew.co.uk/?p=4015",
       "title": "Betting on the humans",
@@ -5239,20 +5253,6 @@
       "category": "personal blogs",
       "feed_url": "https://gomakethings.com/feed/index.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=gomakethings.com&sz=64"
-    },
-    {
-      "id": "https://shkspr.mobi/blog/?p=75544",
-      "title": "HomeAssistant - shrink a HAOS qcow2 filesystem",
-      "published": "2026-11-17T12:34:37+00:00",
-      "author": "Terence Eden",
-      "description": "Mostly notes to myself, I hope they're helpful to you too! My HomeAssistant OS (HAOS) was originally thinly provisioned with a 30GB virtual disk stored in a qcow2 file. In theory, the file should only take up as much space as the virtual filesystem. In reality, it grows to accommodate the maximum size allowed. My HAOS was showing only 10GB used: But running ls -lh showed 32GB was allocated.…",
-      "link": "https://shkspr.mobi/blog/2026/11/homeassistant-shrink-a-haos-qcow2-filesystem/",
-      "image": "https://shkspr.mobi/blog/wp-content/uploads/2026/09/Disk-Metrics.webp",
-      "feed_name": "Terence Eden’s Blog",
-      "feed_title": "Terence Eden’s Blog",
-      "category": "personal blogs",
-      "feed_url": "https://shkspr.mobi/blog/feed/atom/",
-      "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
