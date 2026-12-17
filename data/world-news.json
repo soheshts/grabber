@@ -1,17 +1,45 @@
 {
   "category": "World News",
-  "updated": "2026-12-17T23:04:01.040418+00:00",
+  "updated": "2026-12-17T23:33:37.730267+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o#0",
+      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "published": "2026-12-17T23:22:33+00:00",
+      "author": null,
+      "description": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
       "id": "108572798",
       "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-      "published": "2026-12-17T23:02:24+00:00",
+      "published": "2026-12-17T23:21:06+00:00",
       "author": null,
       "description": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
       "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
       "image": "https://image.cnbcfm.com/api/v1/image/108371026-1790863073462-Sanjay2.jpg?v=1790863086&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "108573906",
+      "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+      "published": "2026-12-17T23:15:12+00:00",
+      "author": null,
+      "description": "It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway.",
+      "link": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108573912-1797547292121-Glemway.jpg?v=1797548907&w=1920&h=1080",
       "feed_name": "CNBC",
       "feed_title": "International: Top News And Analysis",
       "category": "World News",
@@ -31,6 +59,20 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+      "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+      "published": "2026-12-17T22:51:33+00:00",
+      "author": "Josh Butler and Agence France-Presse",
+      "description": "Duggan, accused by the US of illegally training Chinese military pilots, faces up to 65 years in prison Get our breaking news email , free app or daily news podcast Daniel Duggan faces up to 65 years in prison and will appear before a US court as soon as Friday, the United States Department of Justice has confirmed, after he was extradited from Australia over charges of allegedly training Chinese fighter pilots. Duggan, a former US military pilot who became an Australian citizen in 2012, was ta…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     },
     {
       "id": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
@@ -283,20 +325,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o#0",
-      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-      "published": "2026-12-17T21:20:29+00:00",
-      "author": null,
-      "description": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://www.ndtv.com/world-news/jd-vance-or-marco-rubio-donald-trump-on-2028-white-house-race-12480443#publisher=newsstand",
@@ -3419,20 +3447,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
-      "title": "Former US marines pilot Daniel Duggan extradited from Australia to US",
-      "published": "2026-12-17T02:05:08+00:00",
-      "author": "Josh Butler and Agence France-Presse",
-      "description": "Duggan, accused by the US of illegally training Chinese military pilots, is ‘on his way to the US’, according to his wife Get our breaking news email , free app or daily news podcast Daniel Duggan has been extradited from Australia to the US, his wife said in a statement on Thursday, to face charges over allegedly training Chinese fighter pilots. The US has sought the extradition of Duggan, a former US military pilot who became an Australian citizen in 2012, on charges of arms trafficking and m…",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o#0",
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.theguardian.com/australia-news/2026/dec/14/mick-gatto-cfmeu-big-build-royal-commission-victoria-ntwnfb",
-      "title": "Big Build inquiry hears CFMEU became ‘more akin to a bikie club’ than union, as Mick Gatto attends as spectator",
-      "published": "2026-12-14T08:07:21+00:00",
-      "author": "Australian Associated Press",
-      "description": "Union administrator Michael Crosby gives frank assessment to royal commission into alleged corruption in Victoria’s construction sector Get our breaking news email , free app or daily news podcast The man tasked with reforming the CFMEU has told Victoria’s Big Build royal commission it had begun to resemble a bikie club more than a union. The union administrator, Michael Crosby, gave a frank assessment of the CFMEU’s organised crime links to the royal commission into alleged corruption in Victo…",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/14/mick-gatto-cfmeu-big-build-royal-commission-victoria-ntwnfb",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     }
   ]
 }

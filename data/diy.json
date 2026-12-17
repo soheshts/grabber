@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-17T23:04:01.040418+00:00",
+  "updated": "2026-12-17T23:33:37.730267+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/i-let-claude-audit-my-smart-home-security/",
+      "title": "I let Claude audit my smart home security, and it found that one stolen laptop could unlock my entire house",
+      "published": "2026-12-17T23:30:15+00:00",
+      "author": "Adam Davidson",
+      "description": "The biggest vulnerability turns out to be me.",
+      "link": "https://www.howtogeek.com/i-let-claude-audit-my-smart-home-security/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/claude-code-on-a-macbook-asks-for-permission-to-scan-a-home-network-next-to-an-echo-show-on-a-wooden-desk.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/nvidia-reflex-2-is-the-only-upgrade-my-rtx-4060-pc-needed/",
       "title": "Nvidia Reflex 2 is the only upgrade my old RTX 4060 PC needed",
@@ -31,6 +45,20 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.apartmenttherapy.com/portable-laundry-room-glow-up-37704246",
+      "title": "A $70 Makeover Made This Unconventional Laundry Area Feel Chic and Organized",
+      "published": "2026-12-17T23:00:00+00:00",
+      "author": "Cullen Ormond",
+      "description": "The makeover only took two days and cost $70. READ MORE...",
+      "link": "https://www.apartmenttherapy.com/portable-laundry-room-glow-up-37704246?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+projects",
+      "image": "https://cdn.apartmenttherapy.info/image/upload//at/home-projects/2026/2026-12/jenny-s-laundry-room/jenny-s-laundry-room-before-tagged",
+      "feed_name": "Apartment Therapy| Saving the world, one room at a time",
+      "feed_title": "Apartment Therapy| Saving the world, one room at a time",
+      "category": "DIY",
+      "feed_url": "https://www.apartmenttherapy.com/projects.rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.apartmenttherapy.com&sz=64"
     },
     {
       "id": "https://www.makeuseof.com/6-4k-christmas-classic-remasters-scrooged-grinch-scissorhands/",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/save-40-on-samsungs-49-inch-odyssey-oled-g9-and-expand-your-field-of-view/",
-      "title": "Save 40% on Samsung's 49-inch Odyssey OLED G9 Monitor",
-      "published": "2026-12-03T17:15:16+00:00",
-      "author": "HTG Deals Desk",
-      "description": "Samsung's 49-inch Odyssey OLED G9 is 40% off on Amazon and features a curved OLED panel, a 144Hz refresh rate, and a 0.03ms response time.",
-      "link": "https://www.howtogeek.com/save-40-on-samsungs-49-inch-odyssey-oled-g9-and-expand-your-field-of-view/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/samsung-odyssey-g9.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/i-gamed-on-a-10-year-old-graphics-card-for-a-week-and-it-held-up-better-than-i-expected/",
-      "title": "I gamed on a 10-year-old graphics card for a week, and it held up better than I expected",
-      "published": "2026-12-03T17:01:16+00:00",
-      "author": "Monica J. White",
-      "description": "Even an aging GPU can be surprisingly decent if you help it out",
-      "link": "https://www.howtogeek.com/i-gamed-on-a-10-year-old-graphics-card-for-a-week-and-it-held-up-better-than-i-expected/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/04/busted-fan-ziptied-to-gpu.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
