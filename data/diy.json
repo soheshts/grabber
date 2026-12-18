@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-18T19:33:30.606542+00:00",
+  "updated": "2026-12-18T20:04:35.732745+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/built-wi-fi-alert-tool-raspberry-pi-powershell/",
+      "title": "I built a Wi-Fi alert tool with a Raspberry Pi and PowerShell, and the first stranger it caught was my own AC",
+      "published": "2026-12-18T20:00:16+00:00",
+      "author": "Yadullah Abidi",
+      "description": "My Pi now snitches on every new gadget and says nothing otherwise.",
+      "link": "https://www.makeuseof.com/built-wi-fi-alert-tool-raspberry-pi-powershell/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/04/a-raspberry-pi-4-held-in-front-of-a-smart-tv.jpeg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/phone-cameras-too-good-now-making-your-photos-boring/",
+      "title": "Phone cameras are too good now, and it's making your photos boring",
+      "published": "2026-12-18T20:00:15+00:00",
+      "author": "Tyler Dupont",
+      "description": "Just because a photo is technically clean doesn't mean it is nice to look at.",
+      "link": "https://www.howtogeek.com/phone-cameras-too-good-now-making-your-photos-boring/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/20261215_124051.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/new-open-source-apps-worth-trying/",
       "title": "6 new open-source apps worth making room for this weekend",
@@ -31,6 +59,20 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1439295",
+      "title": "Flippin’ Awesome 50×9 Display Only Needs 9 Solenoids and a Motor",
+      "published": "2026-12-18T19:30:00+00:00",
+      "author": "Tyler August",
+      "description": "Flip dot displays are great, but wiring up all those flip dots is a major PITA. What if you didn’t have to? [griffotron] flips the whole idea of the electromechanical …read more",
+      "link": "https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/FlipTrack-feat.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     },
     {
       "id": "https://www.howtogeek.com/microsoft-finally-brings-this-important-feature-to-the-snipping-tool/",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/youtube-tv-is-going-up-to-90-a-month/",
-      "title": "YouTube TV now costs more than $1,000 per year",
-      "published": "2026-12-04T14:37:24+00:00",
-      "author": "Hamed Paydarfar",
-      "description": "Over 100 channels, three streams and six accounts collide with a price that now nears $1,080 a year commitment.",
-      "link": "https://www.makeuseof.com/youtube-tv-is-going-up-to-90-a-month/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/playing-videos-on-youtube-premium-app.png",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/this-one-wi-fi-setting-might-be-why-your-smart-tv-is-buffering/",
-      "title": "This one Wi-Fi setting might be why your smart TV is buffering",
-      "published": "2026-12-04T14:30:15+00:00",
-      "author": "Sydney Butler",
-      "description": "Learn how a simple Wi-Fi mistake could be ruining your TV viewing",
-      "link": "https://www.howtogeek.com/this-one-wi-fi-setting-might-be-why-your-smart-tv-is-buffering/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/20261126_103009.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/samsungs-one-ui-9-shows-you-what-its-ai-is-doing-behind-your-back/",
-      "title": "Samsung's One UI 9 shows you what its AI is doing behind your back",
-      "published": "2026-12-04T14:00:15+00:00",
-      "author": "T.M. Amrita",
-      "description": "Keep track of AI assistant activity from a simple dashboard.",
-      "link": "https://www.howtogeek.com/samsungs-one-ui-9-shows-you-what-its-ai-is-doing-behind-your-back/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/img_6047.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
