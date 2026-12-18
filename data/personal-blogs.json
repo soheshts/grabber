@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-18T16:33:39.460774+00:00",
+  "updated": "2026-12-18T17:04:36.965864+00:00",
   "count": 419,
   "summary": null,
   "items": [
@@ -101,6 +101,20 @@
       "category": "personal blogs",
       "feed_url": "http://www.bennadel.com/index.cfm?dax=blog.rss&lst_tag_id=14,16,3,5,9,6,7,13,18,20,10,15",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.bennadel.com&sz=64"
+    },
+    {
+      "id": "https://heydonworks.com/article/the-del-element/",
+      "title": "The del element",
+      "published": "2026-12-18T00:00:00+00:00",
+      "author": null,
+      "description": "An unofficial guide to the HTML del element",
+      "link": "https://heydonworks.com/article/the-del-element/",
+      "image": "https://heydonworks.com/images/unofficial.png",
+      "feed_name": "HeydonWorks",
+      "feed_title": "HeydonWorks",
+      "category": "personal blogs",
+      "feed_url": "http://www.heydonworks.com/feed",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=heydonworks.com&sz=64"
     },
     {
       "id": "https://jeffbridgforth.com/?p=12823",
@@ -5141,20 +5155,6 @@
       "category": "personal blogs",
       "feed_url": "https://blog.jim-nielsen.com/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=blog.jim-nielsen.com&sz=64"
-    },
-    {
-      "id": "https://katiekodes.com/lead-appsec",
-      "title": "AppSec in my performance review",
-      "published": "2026-11-18T17:00:00+00:00",
-      "author": "Katie",
-      "description": "I'm beaming",
-      "link": "https://katiekodes.com/lead-appsec/",
-      "image": "https://res.cloudinary.com/kkcl/image/upload/t_kkogfbk/w_750,h_380,c_fit,co_white,g_north_west,x_80,y_190,l_text:Inter-bold.otf_80_bold:AppSec%20in%20my%20performance%20review/t_wKK/kk-og-bg-roomier.jpg",
-      "feed_name": "Katie Kodes",
-      "feed_title": "Katie Kodes",
-      "category": "personal blogs",
-      "feed_url": "https://katiekodes.com/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=katiekodes.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
