@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-18T12:33:38.879479+00:00",
+  "updated": "2026-12-18T13:03:29.468688+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/proxmox-can-run-docker-containers-without-vm-now-its-best-change-in-years/",
+      "title": "Proxmox can run Docker containers without a VM now, and it's the best change in years",
+      "published": "2026-12-18T13:00:15+00:00",
+      "author": "Umair Khurshid",
+      "description": "One of the biggest inconveniences of running a Proxmox home server is finally becoming a thing of the past!",
+      "link": "https://www.howtogeek.com/proxmox-can-run-docker-containers-without-vm-now-its-best-change-in-years/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/angled-desktop-monitor-displaying-the-proxmox-ve-9-3-1-dashboard-with-an-nginx-container-s-resource-usage-and-cpu-activity-graph.png",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/google-maps-measure-distance-and-area/",
       "title": "Google Maps can measure things that have absolutely nothing to do with roads",
@@ -13984,20 +13998,6 @@
       "description": "Gamepad support, drag-and-drop desks, and six free months of Play Pass aren't a bad start.",
       "link": "https://www.makeuseof.com/googlebook-users-asked-for-fixes-googles-december-update-delivers/",
       "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/phone-link-vs-googlebook-4.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/my-gpu-said-100-but-half-of-it-was-sitting-around-doing-nothing/",
-      "title": "My GPU said 100%, but half of it was sitting around doing nothing",
-      "published": "2026-12-03T20:30:16+00:00",
-      "author": "Shaheer Khan",
-      "description": "A GPU's utilization measures the processing capacity within the given moment, not how busy it is overall.",
-      "link": "https://www.makeuseof.com/my-gpu-said-100-but-half-of-it-was-sitting-around-doing-nothing/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/07/close-up-of-dual-fans-on-an-msi-geforce-gtx-1080-graphics-card-installed-in-the-case.jpeg",
       "feed_name": "MUO - Feed",
       "feed_title": "MakeUseOf",
       "category": "DIY",
