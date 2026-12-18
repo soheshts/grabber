@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-18T06:03:46.120352+00:00",
+  "updated": "2026-12-18T06:33:30.788627+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1435487",
+      "title": "Tearing Down Defunct Mining Hardware",
+      "published": "2026-12-18T06:00:14+00:00",
+      "author": "Zoe Skyforest",
+      "description": "Rowan Energy was a startup with an oddball pitch—it would measure the solar output of individual houses, and reward the owners with cryptocurrency in turn. The company is now defunct, …read more",
+      "link": "https://hackaday.com/2026/12/17/tearing-down-defunct-mining-hardware/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/739771295-b466b01e-3032-4750-8794-61f70d471051_48f6cb-e1797484664722.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1435484",
       "title": "An Automated Wildfire Defense System",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/windows-11-boot-failures-from-ancient-optical-disc-driver/",
-      "title": "Windows 11's recent boot failures have a surprising culprit hiding in your PC",
-      "published": "2026-12-03T17:38:13+00:00",
-      "author": "Jefferson Mangubat",
-      "description": "Your old disc-burning software might be causing trouble even if you haven't used it in years.",
-      "link": "https://www.howtogeek.com/windows-11-boot-failures-from-ancient-optical-disc-driver/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/11/8gb_ram.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
