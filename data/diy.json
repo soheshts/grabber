@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-18T21:03:53.658610+00:00",
+  "updated": "2026-12-18T21:33:38.416575+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/how-to-have-a-faster-android-phone-without-buying-a-new-one/",
+      "title": "How to have a faster Android phone (without buying a new one)",
+      "published": "2026-12-18T21:31:15+00:00",
+      "author": "Namerah Saud Fatmi",
+      "description": "There are several hacks, tips, and tricks that can be used to make a slow Android phone feel faster.",
+      "link": "https://www.howtogeek.com/how-to-have-a-faster-android-phone-without-buying-a-new-one/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/android-17-continue-on-phone-and-tablet-2.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/i-tried-running-gta-6-on-a-pc-without-a-dedicated-graphics-card/",
+      "title": "I tried running GTA 6 on a PC without a dedicated graphics card",
+      "published": "2026-12-18T21:30:16+00:00",
+      "author": "Dipan Saha",
+      "description": "It's actually playable.",
+      "link": "https://www.makeuseof.com/i-tried-running-gta-6-on-a-pc-without-a-dedicated-graphics-card/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/ps5-controller-with-gta-6-in-the-background.jpeg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1439302",
+      "title": "Which Is Faster, Z80 Or 6502? Answering The Ultimate 1980s Playground Question",
+      "published": "2026-12-18T21:00:43+00:00",
+      "author": "Jenny List",
+      "description": "In the height of the 1980s home computer revolution, probably 95% or so of schoolkids would spend their time playing Elite, or Jet Set Willy. The other 5% would take their computers …read more",
+      "link": "https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/z80vs6502-featured.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/my-c-drive-kept-shrinking-so-i-built-an-app-that-catches-whats-eating-it/",
       "title": "My C drive lost 4GB overnight, so I built a tool that logs every change",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.ikeahackers.net/feed",
       "feed_icon": "https://ikeahackers.net/wp-content/uploads/2026/12/cropped-ikea-hackers-site-icon-512-32x32.png"
-    },
-    {
-      "id": "https://www.makeuseof.com/brandon-sanderson-sci-fi-fantasy-recs-murderbot-arcane-trek-thrones/",
-      "title": "Brandon Sanderson wants you to watch these 6 sci-fi and fantasy shows",
-      "published": "2026-12-04T16:00:17+00:00",
-      "author": "Dan Selcke",
-      "description": "Everyone listen to the hardest working author in fantasy.",
-      "link": "https://www.makeuseof.com/brandon-sanderson-sci-fi-fantasy-recs-murderbot-arcane-trek-thrones/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2026/11/murderbot_photo_010208.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/i-built-pocket-door-wall-learned-difference-between-drill-and-impact-driver-hard-way/",
-      "title": "I built a pocket door wall and learned the difference between a drill and an impact driver the hard way",
-      "published": "2026-12-04T15:30:17+00:00",
-      "author": "Dan Feininger",
-      "description": "It's all about power versus range.",
-      "link": "https://www.makeuseof.com/i-built-pocket-door-wall-learned-difference-between-drill-and-impact-driver-hard-way/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/drill-and-driver-1.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/pi-hole-and-caddy-give-my-homelab-real-https-domains-without-forwarding-a-single-port/",
-      "title": "Pi-hole and Caddy give my homelab real HTTPS domains without forwarding a single port",
-      "published": "2026-12-04T15:30:16+00:00",
-      "author": "Patrick Campanale",
-      "description": "Some self-hosted services belong on the internet. Most of mine don't.",
-      "link": "https://www.howtogeek.com/pi-hole-and-caddy-give-my-homelab-real-https-domains-without-forwarding-a-single-port/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/pihole-dashboard-iphone.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }

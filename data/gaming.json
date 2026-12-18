@@ -1,9 +1,23 @@
 {
   "category": "gaming",
-  "updated": "2026-12-18T21:03:53.658610+00:00",
+  "updated": "2026-12-18T21:33:38.416575+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-18-24/",
+      "title": "Every Free Game on Steam, Epic, and Xbox Right Now (Dec. 18-24)",
+      "published": "2026-12-18T21:03:02+00:00",
+      "author": "Ashely Claudino",
+      "description": "Check out the free games you can try out this week across all digital platforms.",
+      "link": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-dec-18-24/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/palworld-boss_pw-1.jpg",
+      "feed_name": "Polygon -  All",
+      "feed_title": "Polygon.com",
+      "category": "gaming",
+      "feed_url": "https://www.polygon.com/rss/index.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.polygon.com&sz=64"
+    },
     {
       "id": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-18-20/",
       "title": "8 New TV Shows to Watch this Weekend on Netflix, Prime Video, and Paramount Plus (December 18 – 20)",
@@ -157,6 +171,20 @@
       "category": "gaming",
       "feed_url": "http://feeds.ign.com/ign/all",
       "feed_icon": "https://s3.amazonaws.com/o.assets.images.ign.com/kraken/IGN-Logo-RSS.png"
+    },
+    {
+      "id": "urn:uuid:54d7417e-76a6-4e36-aaff-6a224fe09d61",
+      "title": "Official PlayStation Podcast Episode 555: GOTY and Holiday Cheer",
+      "published": "2026-12-18T19:32:21+00:00",
+      "author": "O’Dell Harmon Jr. (he/him)",
+      "description": "Email us at PSPodcast@sony.com! Subscribe via Apple Podcasts, Spotify, or download here Hey, y’all! Sid, Brett, Tim, and I are back this week for the last show of 2026 to talk about our favorite gaming experiences of the year, go over PlayStation Blog GOTW awards 2026 winners, and prepare for more gaming discussions in the […]",
+      "link": "https://blog.playstation.com/2026/12/18/official-playstation-podcast-episode-555-goty-and-holiday-cheer/",
+      "image": "https://blog.playstation.com/tachyon/2026/09/1c3481bf10fb1f00372ad48b52fcb3e181dfb759.jpg",
+      "feed_name": "PlayStation.Blog",
+      "feed_title": "PlayStation.Blog",
+      "category": "gaming",
+      "feed_url": "http://feeds.feedburner.com/psblog",
+      "feed_icon": "https://blog.playstation.com/tachyon/2019/03/cropped-pslogo.png?fit=32%2C32"
     },
     {
       "id": "https://kotaku.com/?p=2001010817",
@@ -13975,34 +14003,6 @@
       "category": "gaming",
       "feed_url": "https://www.polygon.com/rss/index.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.polygon.com&sz=64"
-    },
-    {
-      "id": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
-      "title": "With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet",
-      "published": "2026-12-11T15:09:20+00:00",
-      "author": "Matt Wales",
-      "description": "More specifically, Rockstar's billion dollar crime caper secured the top spot across eight categories: GTA 6 won Game of the Year, Best Game Direction, Best Narrative, Best Score & Music, Best Audio Design, Best Action/Adventure Game, and was the top pick for the Player's Voice award. Additionally, Manni L. Perez was the extremely well-deserved winner in the Best Performance category for her portrayal of Lucia in GTA 6. Read more",
-      "link": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
-      "image": "https://assetsio.gnwcdn.com/TGA-GTA.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "feed_name": "Eurogamer.net",
-      "feed_title": "Eurogamer.net Latest Articles Feed",
-      "category": "gaming",
-      "feed_url": "https://www.eurogamer.net/?format=rss",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.eurogamer.net&sz=64"
-    },
-    {
-      "id": "https://news.xbox.com/en-us/?p=229174",
-      "title": "Next Week on XBOX: New Games for December 14 to 18",
-      "published": "2026-12-11T15:00:00+00:00",
-      "author": "Will Fulton, XBOX Wire Editor",
-      "description": "Welcome to Next Week on XBOX! In this weekly feature we cover all the games coming soon to XBOX Series X|S, XBOX One, XBOX on PC, and Game Pass! Get more details on these upcoming games below and click their profiles for further info (release dates subject to change). Let’s jump in! Sanitarium Enhanced – […] The post Next Week on XBOX: New Games for December 14 to 18 appeared first on XBOX Wire .",
-      "link": "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18/",
-      "image": "https://store-images.s-microsoft.com/image/apps.22185.13893396622111701.d81e237c-b895-4fb9-b206-5b90f082b793.3edddb1e-2f69-413c-bb50-168d2fa3447f?w=400&h=600",
-      "feed_name": "Xbox's Major Nelson",
-      "feed_title": "XBOX Wire",
-      "category": "gaming",
-      "feed_url": "https://majornelson.com/feed/",
-      "feed_icon": "https://xboxwire.thesourcemediaassets.com/sites/2/2019/12/Nexus_GRN_on_WHT2.png"
     }
   ]
 }
