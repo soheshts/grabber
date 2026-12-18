@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-18T02:04:14.386842+00:00",
+  "updated": "2026-12-18T02:33:39.838396+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "news716728262",
+      "title": "AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates",
+      "published": "2026-12-18T02:20:04+00:00",
+      "author": null,
+      "description": "Researchers from the Shanghai Astronomical Observatory (SHAO) of the Chinese Academy of Sciences (CAS), in collaboration with Jinan University, have made new progress in near-Earth asteroid (NEA) orbit determination. By combining artificial intelligence (AI) with traditional celestial mechanics, the team has proposed a new method for the initial orbit determination of NEAs from too-short-arc (TSA) observations.",
+      "link": "https://phys.org/news/2026-12-ai-celestial-mechanics-asteroid-sightings.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-develop-ai-20.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
     {
       "id": "news716728164",
       "title": "Mining to meet tech and data centers' insatiable need for critical minerals is fueling river pollution around the world",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/09/health/kay-dickersin-dead.html",
-      "title": "Can We Trust Medical Research? Kay Dickersin Resolved to Find Out.",
-      "published": "2026-12-09T22:31:02+00:00",
-      "author": "Michael S. Rosenwald",
-      "description": "She brought the zeal of an investigative reporter to uncovering how scientists and pharmaceutical companies bury inconvenient results. She has died at 74.",
-      "link": "https://www.nytimes.com/2026/12/09/health/kay-dickersin-dead.html",
-      "image": null,
-      "feed_name": "NYT > Science",
-      "feed_title": "NYT > Science",
-      "category": "science",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     }
   ]
 }
