@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-18T20:33:16.792459+00:00",
+  "updated": "2026-12-18T21:03:53.658610+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/my-c-drive-kept-shrinking-so-i-built-an-app-that-catches-whats-eating-it/",
+      "title": "My C drive lost 4GB overnight, so I built a tool that logs every change",
+      "published": "2026-12-18T21:00:15+00:00",
+      "author": "Zunaid Ali",
+      "description": "Time to reclaim all those lost space.",
+      "link": "https://www.howtogeek.com/my-c-drive-kept-shrinking-so-i-built-an-app-that-catches-whats-eating-it/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/windows-c-drive.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/nvidia-gaming-laptop-210mhz-bug-fix-tool/",
+      "title": "Your Nvidia gaming laptop isn't necessarily dying, this free tool targets bug that pins it at 210MHz",
+      "published": "2026-12-18T20:57:25+00:00",
+      "author": "Kunal K.",
+      "description": "The utility modifies how Nvidia's driver interprets GPU power readings, potentially restoring normal clock speeds without flashing the physical VBIOS.",
+      "link": "https://www.makeuseof.com/nvidia-gaming-laptop-210mhz-bug-fix-tool/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2022/09/a-gaming-laptop.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/a-pocketable-projector-thats-actually-worth-using/",
+      "title": "A pocketable projector that's actually worth using",
+      "published": "2026-12-18T20:46:16+00:00",
+      "author": "Yadullah Abidi",
+      "description": "The Aurzen ZIP Pro changes everything.",
+      "link": "https://www.makeuseof.com/a-pocketable-projector-thats-actually-worth-using/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2026/12/aurzen-zip-pro-projector-best-of-2026.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/windows-file-explorer-vertical-tabs-alternative/",
       "title": "I switched to vertical tabs in Windows and it’s so much better than File Explorer",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/i-put-off-bios-updates-for-years-and-it-turns-out-windows-update-cant-fix-everything/",
-      "title": "I put off BIOS updates for years, and it turns out Windows Update can’t fix everything",
-      "published": "2026-12-04T15:15:17+00:00",
-      "author": "Afam Onyimadu",
-      "description": "Expired 2011 certificates left working PCs without new boot protections",
-      "link": "https://www.makeuseof.com/i-put-off-bios-updates-for-years-and-it-turns-out-windows-update-cant-fix-everything/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/05/lenovo-laptop-showing-bios-menu.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/doordash-data-breach-details/",
-      "title": "DoorDash confirms data breach exposed customer contact details",
-      "published": "2026-12-04T15:06:16+00:00",
-      "author": "Jefferson Mangubat",
-      "description": "DoorDash users face a new phishing risk after hackers access personal information.",
-      "link": "https://www.howtogeek.com/doordash-data-breach-details/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2025/11/doordash.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/samsung-galaxy-partial-screen-recording/",
-      "title": "I stopped oversharing thanks to this Galaxy screen recording feature",
-      "published": "2026-12-04T15:00:17+00:00",
-      "author": "Judy Sanhz",
-      "description": "Screen recording beat typing out every step, until a private text pops up halfway through. Turns out your Galaxy can keep that out of the shot.",
-      "link": "https://www.makeuseof.com/samsung-galaxy-partial-screen-recording/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/galaxy-screen-recorder-feature.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
