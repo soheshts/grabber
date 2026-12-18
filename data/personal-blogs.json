@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-18T12:03:46.267913+00:00",
-  "count": 423,
+  "updated": "2026-12-18T12:33:38.879479+00:00",
+  "count": 424,
   "summary": null,
   "items": [
+    {
+      "id": "https://rknight.me/blog/weeknote-2031/",
+      "title": "Weeknote #2031",
+      "published": "2026-12-18T11:50:04+00:00",
+      "author": "Robb Knight",
+      "description": "YouTube drama, more GTA, more cool things",
+      "link": "https://rknight.me/blog/weeknote-2031/",
+      "image": "https://cdn.rknight.me/site/2026/keenan-will-not-be-doing-a-comedy-rap.jpg",
+      "feed_name": "Robb Knight • Posts • Atom Feed",
+      "feed_title": "Robb Knight • Posts • Atom Feed",
+      "category": "personal blogs",
+      "feed_url": "https://rknight.me/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=rknight.me&sz=64"
+    },
     {
       "id": "https://christianheilmann.com/2026/12/18/interesting-links-december-18/",
       "title": "Interesting links December 18 - Electrolytes, it is what plants crave",
@@ -17,6 +31,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://ronaldsvilcins.com/2026/12/18/custom-controls-forced-colors/",
+      "title": "Making Custom Controls Work in Forced Colors Mode",
+      "published": "2026-12-18T06:00:00+00:00",
+      "author": "Ronalds Vilciņš",
+      "description": "Keep custom controls recognisable in forced colors mode with visible borders, system colors, and native checkbox behaviour.",
+      "link": "https://ronaldsvilcins.com/2026/12/18/custom-controls-forced-colors/",
+      "image": "https://ronaldsvilcins.com/og/053e5f57ee92844223fa908f9f6715ccf11c49a42621fca5683a6a594ca4aa5a.jpg",
+      "feed_name": "Ronalds Vilciņš",
+      "feed_title": "Ronalds Vilciņš",
+      "category": "personal blogs",
+      "feed_url": "https://ronaldsvilcins.com/atom.xml",
+      "feed_icon": "https://ronaldsvilcins.com/favicon.png"
     },
     {
       "id": "https://www.bennadel.com/blog/4946-code-kata-array-flat-mapping-in-coldfusion.htm",
@@ -5197,20 +5225,6 @@
       "category": "personal blogs",
       "feed_url": "https://shkspr.mobi/blog/feed/atom/",
       "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
-    },
-    {
-      "id": "https://kilianvalkhof.com/?p=3537",
-      "title": "State of HTML results",
-      "published": "2026-11-18T12:15:07+00:00",
-      "author": "Kilian Valkhof",
-      "description": "The 2026 State of HTML survey results are out, and I’ve been reading through them with much interest. I do that every year, but this year especially because I got asked to write the conclusion! What makes the State of HTML interesting is that it’s more broadly the state of the “platform”. Much of browser […] The post State of HTML results first appeared on Kilian Valkhof .",
-      "link": "https://kilianvalkhof.com/2026/css-html/state-of-html-results/",
-      "image": "https://kilianvalkhof.com/wp-content/uploads/2026.stateofhtml.com_en-US-State-of-HTML-2026-2026-11-18-12.14.04.png",
-      "feed_name": "Kilian Valkhof",
-      "feed_title": "Kilian Valkhof",
-      "category": "personal blogs",
-      "feed_url": "http://feeds.feedburner.com/Kilianvalkhofcom",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=kilianvalkhof.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",

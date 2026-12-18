@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-18T12:03:46.267913+00:00",
+  "updated": "2026-12-18T12:33:38.879479+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/google-maps-measure-distance-and-area/",
+      "title": "Google Maps can measure things that have absolutely nothing to do with roads",
+      "published": "2026-12-18T12:30:16+00:00",
+      "author": "Oluwademilade Afolabi",
+      "description": "The nosy neighbor in me is having far too much fun with this feature.",
+      "link": "https://www.makeuseof.com/google-maps-measure-distance-and-area/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/google-maps-lot-measurement-on-ultrawide-monitor.png",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/can-you-actually-tell-dlss-from-native-i-ran-a-blind-test-to-find-out/",
+      "title": "Can you actually tell DLSS from native? I ran a blind test to find out",
+      "published": "2026-12-18T12:30:15+00:00",
+      "author": "Monica J. White",
+      "description": "Can you spot the difference between DLSS Quality and native? I tested myself",
+      "link": "https://www.howtogeek.com/can-you-actually-tell-dlss-from-native-i-ran-a-blind-test-to-find-out/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/20261216_0649142.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/task-manager-has-a-hidden-tool-that-shows-why-an-app-froze-and-it-found-the-culprit-in-seconds/",
       "title": "Task Manager has a hidden tool that shows why an app froze, and it found the culprit in seconds",
@@ -31,6 +59,20 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1435486",
+      "title": "Line Follower Uses Reinforcement Learning",
+      "published": "2026-12-18T12:00:28+00:00",
+      "author": "Zoe Skyforest",
+      "description": "Line followers have been a popular project since the analog electronics days, through now in the digital era microcontrollers have largely taken the job over. Recently, [PeithonKing] set about building …read more",
+      "link": "https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     },
     {
       "id": "https://www.makeuseof.com/someone-used-fable-neon-and-astra-to-make-mp3-sound-better/",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/things-the-rp2040-does-better-than-an-esp32/",
-      "title": "4 things the RP2040 does better than an ESP32",
-      "published": "2026-12-03T20:30:15+00:00",
-      "author": "Adam Davidson",
-      "description": "Let the chips fall where they may.",
-      "link": "https://www.howtogeek.com/things-the-rp2040-does-better-than-an-esp32/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/04/pile-of-pi-pico-rp2040.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/one-free-app-turned-my-android-home-button-into-a-shortcut-for-anything/",
-      "title": "One free app turned my Android home button into a shortcut for anything",
-      "published": "2026-12-03T20:00:17+00:00",
-      "author": "Sagar Naresh",
-      "description": "Old app but a useful one",
-      "link": "https://www.makeuseof.com/one-free-app-turned-my-android-home-button-into-a-shortcut-for-anything/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/homebot-hero.JPG",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/airsync-is-androids-answer-to-iphone-continuity-and-i-love-it/",
-      "title": "AirSync is Android's answer to iPhone Continuity, and I love it",
-      "published": "2026-12-03T20:00:16+00:00",
-      "author": "Joe Fedewa",
-      "description": "My Android phone feels more at home on my Mac.",
-      "link": "https://www.howtogeek.com/airsync-is-androids-answer-to-iphone-continuity-and-i-love-it/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/airsync-on-pixel-11-and-macbook.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
