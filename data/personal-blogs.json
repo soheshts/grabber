@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-18T18:03:54.486429+00:00",
-  "count": 419,
+  "updated": "2026-12-18T18:35:07.651054+00:00",
+  "count": 420,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.raymondcamden.com/2026/12/18/adding-webmcp-to-my-blog-and-testing-napsters-omniagent",
+      "title": "Adding WebMCP to My Blog (and testing Napster's Omniagent)",
+      "published": "2026-12-18T18:00:00+00:00",
+      "author": "Raymond Camden",
+      "description": "WebMCP has been around for a little while now, but I've refrained from playing with it because it suffered from a bit of a chicken and egg problem. First, it was only supported on Chrome, behind a flag, and then most importantly, there wasn't a real nice way to see it in action, outside of a Chrome extension. This is all still the case, but support is coming, and there's ways to use it now (via a shim) that are really compelling. This post won't be a \"What is/Intro to\" type thing. I'm actually…",
+      "link": "https://www.raymondcamden.com/2026/12/18/adding-webmcp-to-my-blog-and-testing-napsters-omniagent",
+      "image": "https://static.raymondcamden.com/images/2026/12/mcp1.jpg",
+      "feed_name": "Raymond Camden",
+      "feed_title": "Raymond Camden",
+      "category": "personal blogs",
+      "feed_url": "https://www.raymondcamden.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.raymondcamden.com&sz=64"
+    },
     {
       "id": "https://chriscoyier.net/?p=30098",
       "title": "The Important Culture Artifacts of “dissin It” Videos",
