@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-18T00:03:50.025667+00:00",
+  "updated": "2026-12-18T00:33:35.716330+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1435483",
+      "title": "A Versatile Keyboard Firmware Written In Rust",
+      "published": "2026-12-18T00:00:32+00:00",
+      "author": "Zoe Skyforest",
+      "description": "A keyboard isn’t too hard to build from the ground up. With that said, there is a certain degree of reinventing the wheel when it comes to things like the firmware. …read more",
+      "link": "https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/pando-e1797481707924.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/i-broke-my-home-assistant-install-to-test-its-most-important-feature/",
       "title": "I broke my Home Assistant install to test its most important feature",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/frozen-furnace-vent-pipes/",
-      "title": "This tiny tube can stop your furnace from working when you need it most",
-      "published": "2026-12-03T17:30:17+00:00",
-      "author": "Jonathon Jachura",
-      "description": "My six-month-old furnace quit on Christmas Eve, and the problem wasn't anywhere inside the house.",
-      "link": "https://www.makeuseof.com/frozen-furnace-vent-pipes/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/gas-furnace-with-side-filter-cabinet.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
