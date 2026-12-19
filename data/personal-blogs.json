@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-19T16:34:19.618985+00:00",
-  "count": 412,
+  "updated": "2026-12-19T17:04:14.239425+00:00",
+  "count": 413,
   "summary": null,
   "items": [
     {
@@ -101,6 +101,20 @@
       "category": "personal blogs",
       "feed_url": "https://hamatti.org/feed/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hamatti.org&sz=64"
+    },
+    {
+      "id": "https://reverentgeek.com/why-use-a-static-site-generator-lets-build-a-website-with-sitesquatch/",
+      "title": "Why Use a Static Site Generator? Let's Build a Website with SiteSquatch",
+      "published": "2026-12-19T00:00:00+00:00",
+      "author": "David Neal",
+      "description": "On January 1, 2021, I challenged myself to draw a dad joke every day for a month. I got a little carried away and ended up drawing 365 dad jokes ! Along the way, folks suggested I turn the illustrations into a book, a daily calendar, a website where you could get your daily dose of dad jokes, and even a dad joke API. I published the book . Let's build the website! I'm calling it The Daily Groan . We'll use SiteSquatch ( ssqch on the command line) to build the site and a little JavaScript to ser…",
+      "link": "https://reverentgeek.com/why-use-a-static-site-generator-lets-build-a-website-with-sitesquatch/",
+      "image": "https://reverentgeek.com/img/y4NnTqi4wA-1200.png",
+      "feed_name": "ReverentGeek",
+      "feed_title": "ReverentGeek",
+      "category": "personal blogs",
+      "feed_url": "https://reverentgeek.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=reverentgeek.com&sz=64"
     },
     {
       "id": "https://www.raymondcamden.com/2026/12/18/adding-webmcp-to-my-blog-and-testing-napsters-omniagent",
