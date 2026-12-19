@@ -1,9 +1,23 @@
 {
   "category": "World News",
-  "updated": "2026-12-19T01:33:30.333144+00:00",
+  "updated": "2026-12-19T02:03:33.788868+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html",
+      "title": "2026 in Pictures",
+      "published": "2026-12-19T01:51:33+00:00",
+      "author": "David Seekamp, Coleman Lowndes, Aaron Byrd, Laura Bult, Karen Hanley and Jordan Winters",
+      "description": "New York Times photographers showcase some of their most powerful images of 2026.",
+      "link": "https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html",
+      "image": null,
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
       "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
@@ -339,20 +353,6 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html",
-      "title": "2026 in Pictures",
-      "published": "2026-12-18T22:04:04+00:00",
-      "author": "David Seekamp, Coleman Lowndes, Aaron Byrd, Laura Bult, Karen Hanley and Jordan Winters",
-      "description": "New York Times photographers showcase some of their most powerful images of 2026.",
-      "link": "https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html",
-      "image": null,
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "108574729",
