@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-19T20:33:32.156809+00:00",
-  "count": 413,
+  "updated": "2026-12-19T21:03:20.288071+00:00",
+  "count": 414,
   "summary": null,
   "items": [
     {
@@ -17,6 +17,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://www.bram.us/?p=37099",
+      "title": "Configurable spring animations in pure CSS with CSS Mixins",
+      "published": "2026-12-19T20:39:29+00:00",
+      "author": "Bramus!",
+      "description": "With the CSS linear() easing function, spring animations have been possible in CSS for quite a while now. With the experimental CSS Custom Functions and Mixins spec, you can move that entire spring solver into CSS itself.",
+      "link": "https://www.bram.us/2026/12/19/configurable-spring-animations-in-pure-css-with-css-mixins/",
+      "image": "https://www.bram.us/wordpress/wp-content/uploads/2026/12/recording.avif",
+      "feed_name": "Bram.us",
+      "feed_title": "Bram.us",
+      "category": "personal blogs",
+      "feed_url": "https://www.bram.us/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.bram.us&sz=64"
     },
     {
       "id": "https://adactio.com/journal/22884",
