@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-19T01:03:45.127798+00:00",
+  "updated": "2026-12-19T01:33:30.333144+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "news716824159",
+      "title": "How a bacterial motor captures proteins during membrane translocation",
+      "published": "2026-12-19T01:20:01+00:00",
+      "author": null,
+      "description": "Living cells constantly synthesize proteins, many of which must cross biological membranes to reach the places where they carry out their functions. In bacteria, many unfolded protein chains pass through a membrane channel called SecYEG in a process known as translocation. Because this channel cannot transport proteins alone, it relies on molecular motors like SecA and SecDF. While SecA pushes proteins into the channel from inside the cell, SecDF works on the opposite side, using energy from a…",
+      "link": "https://phys.org/news/2026-12-bacterial-motor-captures-proteins-membrane.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-a-bacterial-motor.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
     {
       "id": "news716797865",
       "title": "East Asia sees more heat waves followed by heavy rainfall",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/08/climate/california-solar-tax-deduction-ending.html",
-      "title": "Solar Savings May Vanish for Many Californians Amid New Tax Hit",
-      "published": "2026-12-10T17:36:49+00:00",
-      "author": "Evan Halper",
-      "description": "A key property tax exemption is going away, changing the math for going solar and alarming the rooftop industry nationwide.",
-      "link": "https://www.nytimes.com/2026/12/08/climate/california-solar-tax-deduction-ending.html",
-      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/00cli-solar-kzvm/00cli-solar-kzvm-mediumSquareAt3X.jpg",
-      "feed_name": "NYT > Science",
-      "feed_title": "NYT > Science",
-      "category": "science",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     }
   ]
 }
