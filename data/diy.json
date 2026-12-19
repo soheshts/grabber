@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-19T19:03:50.796574+00:00",
+  "updated": "2026-12-19T19:33:13.050801+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/dune-butlerian-jihad-erewhon/",
+      "title": "Nearly a century before Dune, this book imagined humanity's war on thinking machines",
+      "published": "2026-12-19T19:30:15+00:00",
+      "author": "Dan Selcke",
+      "description": "Discover the origins of the Butlerian Jihad.",
+      "link": "https://www.makeuseof.com/dune-butlerian-jihad-erewhon/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2026/12/dune-prophecy-machine-war-1-1.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/why-an-intel-n150-mini-pc-beats-a-cheap-synology-for-jellyfin/",
+      "title": "Why an Intel N150 mini PC beats a cheap Synology for Jellyfin",
+      "published": "2026-12-19T19:30:14+00:00",
+      "author": "Monica J. White",
+      "description": "Stop making your NAS do all the heavy lifting in Jellyfin",
+      "link": "https://www.howtogeek.com/why-an-intel-n150-mini-pc-beats-a-cheap-synology-for-jellyfin/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/04/rear-side-view-of-the-synology-ds225-plus-2-bay-nas-with-fan-and-ports-visible.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/samsung-auto-blocker-maximum-restrictions-six-days/",
       "title": "I kept Auto Blocker's Maximum mode on for 6 days, and it barely got in my way",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1432422",
-      "title": "Magnetic Core Memory as a USB Drive",
-      "published": "2026-12-05T06:00:04+00:00",
-      "author": "Jenny List",
-      "description": "Magnetic core memory is one of those fascinating technologies from electronic computing’s first couple of decades which has long ago been superseded by integrated circuits but which continues to exert …read more",
-      "link": "https://hackaday.com/2026/12/04/magnetic-core-memory-as-a-usb-drive/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/core-memory-featured.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/android-18-beta-1-pixel-features-not-live-developers-first/",
-      "title": "Android 18 Beta 1 lands early with memory upgrades, but the lock screen shortcuts are missing",
-      "published": "2026-12-05T03:43:15+00:00",
-      "author": "Anvinraj Valiyathara",
-      "description": "Google's first beta is aimed squarely at app developers",
-      "link": "https://www.makeuseof.com/android-18-beta-1-pixel-features-not-live-developers-first/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/android-phone-showing-google-app-alternatives-on-home-screen.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
