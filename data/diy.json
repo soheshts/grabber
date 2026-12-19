@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-19T14:04:40.921136+00:00",
+  "updated": "2026-12-19T14:33:33.065865+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/tested-ways-free-home-server-access/",
+      "title": "I tried three free ways to put my home server online, and each one has a catch",
+      "published": "2026-12-19T14:30:15+00:00",
+      "author": "Afam Onyimadu",
+      "description": "A perfect router setup can still leave your server unreachable.",
+      "link": "https://www.makeuseof.com/tested-ways-free-home-server-access/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/tailscale-subnet-router-key-expired-1.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/how-open-source-quietly-won-the-software-wars/",
+      "title": "How open source quietly won the software wars",
+      "published": "2026-12-19T14:30:14+00:00",
+      "author": "Sydney Butler",
+      "description": "An open relationship with plenty of benefits for all.",
+      "link": "https://www.howtogeek.com/how-open-source-quietly-won-the-software-wars/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/05/three-criminally-underrated-open-source-apps-open-in-windows-11.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/clearing-cookies-useless-real-way-to-stop-tracking/",
       "title": "Clearing cookies is useless — here's the real way to stop tracking",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/i-disabled-windows-11s-memory-integrity-to-boost-fps-but-i-barely-noticed-a-difference/",
-      "title": "I disabled Windows 11's Memory Integrity to boost FPS, but I barely noticed a difference",
-      "published": "2026-12-04T21:00:16+00:00",
-      "author": "Ismar Hrnjicevic",
-      "description": "As it turns out, not every Windows performance optimization is worth doing.",
-      "link": "https://www.howtogeek.com/i-disabled-windows-11s-memory-integrity-to-boost-fps-but-i-barely-noticed-a-difference/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/integrity.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1432026",
-      "title": "Meshtastic Pager Rebuild Gets Phone Pairing, Product Launch",
-      "published": "2026-12-04T21:00:03+00:00",
-      "author": "Tyler August",
-      "description": "A while back we featured a project that converted a Motorola T900 pager into an ESP32 Meshtastic node, and it’s since turned into a product for people who miss their …read more",
-      "link": "https://hackaday.com/2026/12/04/meshtastic-pager-rebuild-gets-phone-paring-product-launch/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/est900-firmware-web.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
