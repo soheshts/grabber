@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-19T14:33:33.065865+00:00",
+  "updated": "2026-12-19T15:03:50.393325+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/linux-mint-27-end-of-era/",
+      "title": "Linux Mint 27 marks the end of an era for the beloved Linux distro",
+      "published": "2026-12-19T15:00:15+00:00",
+      "author": "Afam Onyimadu",
+      "description": "Newest and longest-supported are no longer the same Mint release.",
+      "link": "https://www.makeuseof.com/linux-mint-27-end-of-era/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/linux-mint-27-on-a-dell-computer.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/i-found-a-way-to-use-bambuddy-without-ditching-bambus-cloud-and-it-changed-everything-for-me/",
+      "title": "I found a way to use Bambuddy without ditching Bambu's cloud and it changed everything for me",
+      "published": "2026-12-19T15:00:14+00:00",
+      "author": "Patrick Campanale",
+      "description": "A low-risk way to test Bambuddy before giving up Bambu Handy.",
+      "link": "https://www.howtogeek.com/i-found-a-way-to-use-bambuddy-without-ditching-bambus-cloud-and-it-changed-everything-for-me/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/layerpal-developer-mode-warning-closeup.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/tested-ways-free-home-server-access/",
       "title": "I tried three free ways to put my home server online, and each one has a catch",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/kindle-scribes-latest-update-fixes-my-main-issue-with-its-notes-tool/",
-      "title": "Kindle Scribe's latest update fixes my main issue with its notes tool",
-      "published": "2026-12-04T21:22:30+00:00",
-      "author": "Sara Heritage",
-      "description": "Messy handwriting transforms into clean, straightened text with auto-refinement and precise annotation tools.",
-      "link": "https://www.makeuseof.com/kindle-scribes-latest-update-fixes-my-main-issue-with-its-notes-tool/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2025/01/amazon-kindle-scribe-note-refine.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/running-ai-locally-on-phone/",
-      "title": "Running AI locally on your phone sounds better than it actually is",
-      "published": "2026-12-04T21:00:17+00:00",
-      "author": "Yadullah Abidi",
-      "description": "My phone's AI put the Great Pyramid in Chicago. At 2 tokens a second.",
-      "link": "https://www.makeuseof.com/running-ai-locally-on-phone/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/runanywhere-on-pixel-9a-with-claude-code-mascot.JPG",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }

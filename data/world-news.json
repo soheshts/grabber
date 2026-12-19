@@ -1,9 +1,51 @@
 {
   "category": "World News",
-  "updated": "2026-12-19T14:33:33.065865+00:00",
+  "updated": "2026-12-19T15:03:50.393325+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "108574110",
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "published": "2026-12-19T14:59:19+00:00",
+      "author": null,
+      "description": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+      "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108556547-1795190092364-gettyimages-2305402107-GTA_VI_RELEASE.jpeg?v=1795190131&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo#0",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "published": "2026-12-19T14:58:49+00:00",
+      "author": null,
+      "description": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/619d/live/345317c0-fbb1-11f1-9e45-9b61e08bd868.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/canada/two-canadian-brothers-inherited-a-home-on-95-acres-valued-at-c1-175-million-in-2022-one-delayed-its-sale-while-trying-to-buy-it-himself-and-a-judge-has-ordered-him-to-pay-c154604-after-its-value-fell/articleshow/136879152.cms",
+      "title": "Canadian man ordered to pay C$154,604 after delaying sale of inherited 95-acre property",
+      "published": "2026-12-19T14:34:34+00:00",
+      "author": "TOI World Desk",
+      "description": "A dispute over an Ontario estate ended with C$154,604.68 removed from Kevin Craig’s share. The court found he failed to cooperate with Paul’s request to sell their mother’s property publicly and delayed the process while pursuing a buyout. The home’s value fell from C$1.175 million in 2022 to a 2024 sale price of C$855,000, contributing to a calculated estate loss of C$309,209.",
+      "link": "https://timesofindia.indiatimes.com/world/canada/two-canadian-brothers-inherited-a-home-on-95-acres-valued-at-c1-175-million-in-2022-one-delayed-its-sale-while-trying-to-buy-it-himself-and-a-judge-has-ordered-him-to-pay-c154604-after-its-value-fell/articleshow/136879152.cms",
+      "image": "https://static.toiimg.com/photo/msid-136879275,imgsize-1847118.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/in-2023-new-york-homeowners-built-a-detached-two-car-garage-that-was-taller-than-allowed-and-sat-in-front-of-their-house-the-town-refused-to-grant-exceptions-and-appeals-judges-have-now-upheld-that-decision/articleshow/136877387.cms",
       "title": "New York couple lose appeal over oversized garage built in front of their home",
@@ -409,20 +451,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "108574110",
-      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-      "published": "2026-12-19T09:46:52+00:00",
-      "author": null,
-      "description": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
-      "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556547-1795190092364-gettyimages-2305402107-GTA_VI_RELEASE.jpeg?v=1795190131&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/a-california-racetrack-closed-in-2024-after-83-years-of-horse-racing-the-full-175-million-needed-to-buy-its-161-acres-has-now-been-secured-clearing-the-way-for-a-public-park-linking-nearly-10-miles-of-shoreline/articleshow/136839936.cms",
@@ -13975,34 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/uk-police-officer-fired-for-telling-foreigners-youre-a-guest-here-dismissal-sparks-political-row-12467014#publisher=newsstand",
-      "title": "UK Cop Fired For Telling Foreigners \"You're A Guest Here\", Dismissal Sparks Political Row",
-      "published": "2026-12-15T10:46:45+00:00",
-      "author": null,
-      "description": "The panel found that his comments showed a lack of impartiality and amounted to gross misconduct.",
-      "link": "https://www.ndtv.com/world-news/uk-police-officer-fired-for-telling-foreigners-youre-a-guest-here-dismissal-sparks-political-row-12467014#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/x0n8ayywh_met-police_625x300_15_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "108570663",
-      "title": "Read the email threatening to end the Lakers' TV deal",
-      "published": "2026-12-15T10:29:23+00:00",
-      "author": null,
-      "description": "Charter Communications informed the Lakers on Monday that it plans to stop paying the team its annual TV rights fees as soon as Dec. 31.",
-      "link": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108570662-1797301442730-gettyimages-2306664785-71_11272026_lakers_spurs_pantozzi_0695.jpeg?v=1797301496&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     }
   ]
 }
