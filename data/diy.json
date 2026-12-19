@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-19T17:04:14.239425+00:00",
+  "updated": "2026-12-19T17:34:23.182777+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/businesses-can-survive-internet-outages-and-you-can-too/",
+      "title": "Businesses figured out how to survive internet outages and you can too",
+      "published": "2026-12-19T17:30:15+00:00",
+      "author": "Gregory Gibson",
+      "description": "Three internet outages without once reaching for my phone",
+      "link": "https://www.makeuseof.com/businesses-can-survive-internet-outages-and-you-can-too/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/openwrt-automatic-internet-failover.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/linux-file-managers-that-are-better-than-windows-11s-file-explorer/",
+      "title": "4 Linux file managers that are better than Windows 11's File Explorer",
+      "published": "2026-12-19T17:30:14+00:00",
+      "author": "Jorge A. Aguilar",
+      "description": "Dolphin, Krusader, Nemo, and Yazi can all do what File Explorer can't.",
+      "link": "https://www.howtogeek.com/linux-file-managers-that-are-better-than-windows-11s-file-explorer/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/07/dolphin-file-manager-downloads-folder-contents-visible.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/5-things-you-didnt-know-were-invented-by-microsoft/",
+      "title": "5 things you didn't know were invented by Microsoft",
+      "published": "2026-12-19T17:15:14+00:00",
+      "author": "Goran Damnjanovic",
+      "description": "Did you know Microsoft invented skill-based matchmaking?",
+      "link": "https://www.howtogeek.com/5-things-you-didnt-know-were-invented-by-microsoft/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/feature-microsoft-digital-image-standard-final.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/cards-view-for-excel-on-our-phones/",
       "title": "I stopped fighting Excel on my phone once I found this view",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/my-external-ssd-was-running-at-half-speed-and-this-free-tool-showed-me-why/",
-      "title": "A free Windows tool showed why my SSD was running at half speed",
-      "published": "2026-12-04T23:31:15+00:00",
-      "author": "Robin John",
-      "description": "Not all USB-C ports are created equal, and your external SSD might be paying the price.",
-      "link": "https://www.makeuseof.com/my-external-ssd-was-running-at-half-speed-and-this-free-tool-showed-me-why/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/samsung-t7-shield-ssd-held-in-palm.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/home-assistant-projects-to-try-this-weekend-dec-4-6/",
-      "title": "3 festive Home Assistant projects to try this weekend (Dec 4-6)",
-      "published": "2026-12-04T23:30:15+00:00",
-      "author": "Adam Davidson",
-      "description": "Ho Ho Home Assistant.",
-      "link": "https://www.howtogeek.com/home-assistant-projects-to-try-this-weekend-dec-4-6/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/a-photo-frame-display-with-an-ipad-screen-showing-a-poster-that-reads-21-days-until-christmas.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/nintendos-switch-2-and-mario-kart-world-bundle-is-499-at-amazon/",
-      "title": "Nintendo's Switch 2 and Mario Kart World bundle is $499 at Amazon",
-      "published": "2026-12-04T23:29:15+00:00",
-      "author": "HTG Deals Desk",
-      "description": "It even comes with three months of Nintendo Switch Online",
-      "link": "https://www.howtogeek.com/nintendos-switch-2-and-mario-kart-world-bundle-is-499-at-amazon/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/mario-kart-world.avif",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
