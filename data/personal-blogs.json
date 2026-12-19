@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-19T20:03:43.670129+00:00",
-  "count": 412,
+  "updated": "2026-12-19T20:33:32.156809+00:00",
+  "count": 413,
   "summary": null,
   "items": [
     {
@@ -124,6 +124,20 @@
       "description": "On January 1, 2021, I challenged myself to draw a dad joke every day for a month. I got a little carried away and ended up drawing 365 dad jokes ! Along the way, folks suggested I turn the illustrations into a book, a daily calendar, a website where you could get your daily dose of dad jokes, and even a dad joke API. I published the book . Let's build the website! I'm calling it The Daily Groan . We'll use SiteSquatch ( ssqch on the command line) to build the site and a little JavaScript to ser…",
       "link": "https://reverentgeek.com/why-use-a-static-site-generator-lets-build-a-website-with-sitesquatch/",
       "image": "https://reverentgeek.com/img/y4NnTqi4wA-1200.png",
+      "feed_name": "ReverentGeek",
+      "feed_title": "ReverentGeek",
+      "category": "personal blogs",
+      "feed_url": "https://reverentgeek.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=reverentgeek.com&sz=64"
+    },
+    {
+      "id": "https://reverentgeek.com/how-a-blog-can-pass-every-link-check-and-still-break-a-bookmark/",
+      "title": "How a Blog Can Pass Every Link Check and Still Break a Bookmark",
+      "published": "2026-12-19T00:00:00+00:00",
+      "author": "David Neal",
+      "description": "Suppose you’re the author of a blog post called I Know What I Saw . Someone has sent you a better photograph. You’d like to add the word Probably . One word. How much trouble could that be? The post is in the starter blog that comes with SiteSquatch , a website builder I’ve been working on. Its title lives in a Markdown file. Change the title and build the blog again. The home page, the post, the list of sightings, and the feed all pick up the correction. So do the Markdown copies. Nine files c…",
+      "link": "https://reverentgeek.com/how-a-blog-can-pass-every-link-check-and-still-break-a-bookmark/",
+      "image": "https://reverentgeek.com/img/NujLp_7oEn-1200.png",
       "feed_name": "ReverentGeek",
       "feed_title": "ReverentGeek",
       "category": "personal blogs",
