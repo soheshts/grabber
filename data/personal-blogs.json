@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-19T15:33:35.977759+00:00",
-  "count": 411,
+  "updated": "2026-12-19T16:03:39.884209+00:00",
+  "count": 412,
   "summary": null,
   "items": [
     {
@@ -17,6 +17,34 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://www.bram.us/?p=37085",
+      "title": "CSS animation-speed with CSS Typed Arithmetic",
+      "published": "2026-12-19T15:48:15+00:00",
+      "author": "Bramus!",
+      "description": "CSS lets you define how long an animation takes (using animation-duration ), not how fast it moves. When elements share the same duration but have to travel different distances, the ones covering more ground race ahead while shorter ones crawl. While CSS doesn’t have a native animation-speed property yet, it can be faked: thanks to CSS Typed Arithmetic, you can already derive constant-speed durations in pure CSS by dividing a travel distance by a custom --animation-speed property.",
+      "link": "https://www.bram.us/2026/12/19/css-animation-speed-with-css-typed-arithmetic/",
+      "image": "https://www.bram.us/wordpress/wp-content/uploads/2026/12/css-animation-speed-560x228.png",
+      "feed_name": "Bram.us",
+      "feed_title": "Bram.us",
+      "category": "personal blogs",
+      "feed_url": "https://www.bram.us/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.bram.us&sz=64"
+    },
+    {
+      "id": "https://gomakethings.com/articles/audhd-honesty/",
+      "title": "AuDHD Honesty",
+      "published": "2026-12-19T14:30:00+00:00",
+      "author": null,
+      "description": "Something I’ve noticed a lot over my career: my ADHD/AuDHD tendency to just be honest and say what I mean is a career asset during the hiring phase, and a liability when I point out issues no one wants to actually address. As my internet friend Kyle Shevlin pointed out… Everyone loves your candor until it points out something they don’t want others noticing. My friend Eric Bailey also reminded me that this is closely related to neurodivergent pattern matching and the Cassandra Complex.",
+      "link": "https://gomakethings.com/articles/audhd-honesty/",
+      "image": "https://gomakethings.com/img/og.png",
+      "feed_name": "Go Make Things",
+      "feed_title": "Go Make Things",
+      "category": "personal blogs",
+      "feed_url": "https://gomakethings.com/feed/index.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=gomakethings.com&sz=64"
     },
     {
       "id": "https://shkspr.mobi/blog/?p=78796",
@@ -5029,20 +5057,6 @@
       "category": "personal blogs",
       "feed_url": "http://globalmoxie.com/bm~feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=bigmedium.com&sz=64"
-    },
-    {
-      "id": "https://katiekodes.com/genai-endpoints-doctorow",
-      "title": "Platforms, Endpoint MCP, and Cory Doctorow",
-      "published": "2026-11-19T16:00:00+00:00",
-      "author": "Katie",
-      "description": "On balancing safety and freedom, I think",
-      "link": "https://katiekodes.com/genai-endpoints-doctorow/",
-      "image": "https://res.cloudinary.com/kkcl/image/upload/t_kkogfbk/w_750,h_380,c_fit,co_white,g_north_west,x_80,y_190,l_text:Inter-bold.otf_80_bold:Platforms%252C%20Endpoint%20MCP%252C%20and%20Cory%20Doctorow/t_wKK/kk-og-bg-roomier.jpg",
-      "feed_name": "Katie Kodes",
-      "feed_title": "Katie Kodes",
-      "category": "personal blogs",
-      "feed_url": "https://katiekodes.com/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=katiekodes.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
