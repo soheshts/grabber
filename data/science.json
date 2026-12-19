@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-19T02:03:33.788868+00:00",
+  "updated": "2026-12-19T02:33:32.737862+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
+      "title": "E.P.A. Weakens Limits on Pollution From Trucks",
+      "published": "2026-12-19T02:17:17+00:00",
+      "author": "Maxine Joselow",
+      "description": "A new rule loosens measures designed to reduce poisonous gases that can cause asthma and other health problems.",
+      "link": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18cli-truck-rollback-jvgw/18cli-truck-rollback-jvgw-mediumSquareAt3X.jpg",
+      "feed_name": "NYT > Science",
+      "feed_title": "NYT > Science",
+      "category": "science",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "news716814638",
       "title": "IRS Direct File helped taxpayers but ended due to industry opposition, shifting political priorities",
@@ -409,20 +423,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
-      "title": "E.P.A. Weakens Limits on Pollution From Trucks",
-      "published": "2026-12-18T19:30:42+00:00",
-      "author": "Maxine Joselow",
-      "description": "A new rule loosens measures designed to reduce poisonous gases that can cause asthma and other health problems.",
-      "link": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18cli-truck-rollback-jvgw/18cli-truck-rollback-jvgw-mediumSquareAt3X.jpg",
-      "feed_name": "NYT > Science",
-      "feed_title": "NYT > Science",
-      "category": "science",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "news716815201",
