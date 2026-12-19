@@ -1,9 +1,37 @@
 {
   "category": "technology",
-  "updated": "2026-12-19T11:04:32.214565+00:00",
+  "updated": "2026-12-19T11:34:17.591023+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "TheNextWeb=1baf23c2d82504607fcff3a4f9562e37",
+      "title": "Commvault says post-quantum fixes can’t save traffic already intercepted",
+      "published": "2026-12-19T11:03:45+00:00",
+      "author": "Ana Maria Constantin",
+      "description": "No upgrade can protect backup traffic that already crossed networks under quantum-vulnerable encryption, Commvault’s Vidya Shankaran told TNW. Upgrading the software also cannot reach security anchors built into hardware. Shankaran is field CTO and head of the Americas at the data protection company. She has worked at Commvault since 2016 and took the Americas role […] This story continues at The Next Web",
+      "link": "https://thenextweb.com/news/commvault-post-quantum-backups-vidya-shankaran-interview",
+      "image": "https://media.thenextweb.com/2026/12/vidya-shankaran-commvault-portrait.avif",
+      "feed_name": "The Next Web",
+      "feed_title": "The Next Web",
+      "category": "technology",
+      "feed_url": "https://thenextweb.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
+    },
+    {
+      "id": "https://linux.slashdot.org/story/26/12/19/0348243/googlebooks-are-getting-a-new-apps-lab-for-running-linux-apps?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "title": "Googlebooks Are Getting a New Apps Lab For Running Linux Apps",
+      "published": "2026-12-19T11:00:00+00:00",
+      "author": "BeauHD",
+      "description": "Google has released an early preview of Apps Lab, a new Googlebook feature that lets users run desktop Linux applications in their own windows (alternative source) without going through the Terminal app. It's available on Intel and Qualcomm Googlebooks, though only applications compiled for the device's CPU architecture will run. The Verge's Stevie Bonifield reports: When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab…",
+      "link": "https://linux.slashdot.org/story/26/12/19/0348243/googlebooks-are-getting-a-new-apps-lab-for-running-linux-apps?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+      "feed_name": "Slashdot",
+      "feed_title": "Slashdot",
+      "category": "technology",
+      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
+    },
     {
       "id": "https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud/",
       "title": "US soldier who won $400,000 on Polymarket from Maduro bet convicted of wire fraud",
@@ -3716,10 +3744,10 @@
     },
     {
       "id": "5303543",
-      "title": "First iOS 27.4 Beta Brings New Ways to Search in Safari",
+      "title": "First iOS 27.4 Beta Introduces New Ways to Search in Safari and More",
       "published": "2026-12-17T21:21:10+00:00",
       "author": "Zachary McAuliffe",
-      "description": "The first beta is pretty light on features, but it also includes code hinting at more to come.",
+      "description": "The first beta is light on features, but it reportedly includes code hinting at more to come.",
       "link": "https://www.cnet.com/tech/services-and-software/ios-27-4-features/",
       "image": "https://www.cnet.com/wp-content/uploads/sites/2/CNET-iOS27-R2-07.jpg",
       "feed_name": "CNET News",
@@ -13975,34 +14003,6 @@
       "category": "technology",
       "feed_url": "https://lifehacker.com/rss",
       "feed_icon": "https://www.google.com/s2/favicons?domain=lifehacker.com&sz=64"
-    },
-    {
-      "id": "03c1DuPL34mRuvyeIegfWUX",
-      "title": "The Pokémon TCG Delta Reign Booster Display Box is under $190 at Amazon",
-      "published": "2026-12-14T14:33:18+00:00",
-      "author": null,
-      "description": "Save on the Pokémon TCG Delta Reign Booster Display Box ahead of Christmas, now down to $199 on Amazon.",
-      "link": "https://mashable.com/life/dec-14-pokemon-tcg-delta-reign-booster-display-box-deal",
-      "image": "https://helios-i.mashable.com/imagery/articles/03c1DuPL34mRuvyeIegfWUX/hero-image.jpg",
-      "feed_name": "Mashable",
-      "feed_title": "Mashable",
-      "category": "technology",
-      "feed_url": "http://feeds.mashable.com/Mashable",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-    },
-    {
-      "id": "TheNextWeb=5cb55df6da2aea07d20068176f967c81",
-      "title": "ClickHouse raises $500M at $25B valuation in Goldman Sachs-led round",
-      "published": "2026-12-14T14:22:33+00:00",
-      "author": "Darius Popa",
-      "description": "Database company ClickHouse has raised $500M in a Series E round led by Growth Equity at Goldman Sachs Alternatives, valuing the business at $25B. The price marks a 67% jump from the $15B set at its Series D in January, less than a year ago. The pace is striking even by current AI standards, because […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/clickhouse-500m-series-e-25b-valuation-goldman",
-      "image": "https://media.thenextweb.com/2026/12/clickhouse-founders-katz-milovidov-izrailevsky.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
     }
   ]
 }
