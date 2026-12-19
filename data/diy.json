@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-19T21:33:33.118181+00:00",
+  "updated": "2026-12-19T22:03:40.378615+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/gemini-4-neon-comes-free-with-my-google-storage-but-i-still-choose-claude-to-run-my-homelab/",
+      "title": "Gemini 4 Neon comes free with my Google storage, but I still choose Claude to run my homelab",
+      "published": "2026-12-19T22:00:14+00:00",
+      "author": "Patrick Campanale",
+      "description": "Claude refused to run its own rm -rf command, and that's why it runs my homelab",
+      "link": "https://www.howtogeek.com/gemini-4-neon-comes-free-with-my-google-storage-but-i-still-choose-claude-to-run-my-homelab/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/claude-code-terminal-macbook-desk.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/i-replaced-file-explorer-with-a-free-open-source-app-for-a-week-and-tabs-finally-work-the-way-i-wanted/",
       "title": "I replaced File Explorer with a free open-source app for a week, and tabs finally work the way I wanted",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/windows-11-26h2-windows-11-update-recommend-to-windows-10-holdouts/",
-      "title": "Windows 11 26H2 is the first Windows 11 version I'd recommend to Windows 10 holdouts",
-      "published": "2026-12-05T13:00:16+00:00",
-      "author": "Nimrah Chaudhry",
-      "description": "Windows 11 is finally learning to take a hint.",
-      "link": "https://www.howtogeek.com/windows-11-26h2-windows-11-update-recommend-to-windows-10-holdouts/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/10/asus-vivobook-laptop-windows-11-desktop-on-box.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
