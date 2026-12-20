@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-20T21:33:47.448528+00:00",
+  "updated": "2026-12-20T22:04:01.944531+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/i-tried-ladybird-for-an-entire-workday-heres-what-happened/",
+      "title": "I tried Ladybird for an entire workday—here's what happened",
+      "published": "2026-12-20T22:00:14+00:00",
+      "author": "David J. Buck",
+      "description": "I used the Ladybird browser alpha for a full workday, and it held up better than I expected.",
+      "link": "https://www.howtogeek.com/i-tried-ladybird-for-an-entire-workday-heres-what-happened/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/ladybird-workday-fi.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/why-windows-uses-system32-and-syswow64/",
       "title": "Windows puts 64-bit files in System32 and 32-bit files in SysWOW64 for a reason",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/undervolting-your-gpu-is-free-performance-but-most-pc-gamers-skip-it/",
-      "title": "Undervolting your GPU boosts frames and cuts noise, and it costs exactly $0",
-      "published": "2026-12-06T12:30:16+00:00",
-      "author": "Monica J. White",
-      "description": "The free GPU tweak that could get you better performance without overclocking",
-      "link": "https://www.howtogeek.com/undervolting-your-gpu-is-free-performance-but-most-pc-gamers-skip-it/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/rtx-geforce-gpu-htg.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
