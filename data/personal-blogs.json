@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-20T13:33:59.347373+00:00",
+  "updated": "2026-12-20T14:10:25.421203+00:00",
   "count": 408,
   "summary": null,
   "items": [
@@ -17,6 +17,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://www.bram.us/?p=37111",
+      "title": "Replacing IDREFs with CSS Selectors in HTML using selectorrefs",
+      "published": "2026-12-20T13:58:47+00:00",
+      "author": "Bramus!",
+      "description": "Linking HTML elements with for , popovertarget , commandfor , or aria-* forces you to invent global id s. It works, but it doesn’t exactly scale. What if you could use CSS selectors and jQuery-like helpers such as $(+ input) or $.find() right inside those attributes instead? Meet selectorrefs — a tiny prolyfill I built to test that idea.",
+      "link": "https://www.bram.us/2026/12/20/replacing-idrefs-with-css-selectors-in-html-using-selectorrefs/",
+      "image": "https://www.bram.us/wordpress/wp-content/uploads/2026/12/selectorrefs.jpg",
+      "feed_name": "Bram.us",
+      "feed_title": "Bram.us",
+      "category": "personal blogs",
+      "feed_url": "https://www.bram.us/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.bram.us&sz=64"
     },
     {
       "id": "https://shkspr.mobi/blog/?p=78432",
@@ -4987,20 +5001,6 @@
       "category": "personal blogs",
       "feed_url": "https://rknight.me/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=rknight.me&sz=64"
-    },
-    {
-      "id": "https://www.lukew.com/ff/entry.asp?2173",
-      "title": "Crazy Agent Scale: Companies All-in on AI",
-      "published": "2026-11-20T14:00:00+00:00",
-      "author": "Luke Wroblewski",
-      "description": "At the Crazy Agent Scale event at Sutter Hill Ventures, Clement Pang, David Cramer, Shawn Wang, Quinn Slack, and John Hayes demonstrated what pushing agents to their limits looks like today. To kick things off, I shared an Alan Kay quote: \"you can live in the future if you're willing to pay for it\". In the 70s, Xerox PARC gave everyone a ridiculously expensive Alto computer and, as a result, lived ten to fifteen years in the future. The goal of this event was to see what living in the future lo…",
-      "link": "https://www.lukew.com/ff/2173/crazy-agent-scale-companies-all-in-on-ai",
-      "image": "http://static.lukew.com/crazyagent_long2.png",
-      "feed_name": "LukeW | Digital Product Design + Strategy",
-      "feed_title": "LukeW | Digital Product Design + Strategy",
-      "category": "personal blogs",
-      "feed_url": "http://feeds.feedburner.com/FunctioningForm",
-      "feed_icon": "https://static.lukew.com/lukew_space.png"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
