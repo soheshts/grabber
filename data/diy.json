@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-20T00:33:13.017887+00:00",
+  "updated": "2026-12-20T01:04:34.482362+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/services-i-will-never-self-host-at-home/",
+      "title": "4 services I will never self-host at home",
+      "published": "2026-12-20T01:00:14+00:00",
+      "author": "Tim Brookes",
+      "description": "It’s just not worth it.",
+      "link": "https://www.howtogeek.com/services-i-will-never-self-host-at-home/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/image-of-caddy-tr3000-portable-router.png",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1458964",
       "title": "A Private, Self-Hosted 5G Network On Consumer Hardware",
@@ -619,6 +633,20 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.apartmenttherapy.com/bold-paint-kitchen-makeover-love-letter-37707898",
+      "title": "Of All the Kitchen Makeovers I Saw in 2026, My Favorite Cost Just $300",
+      "published": "2026-12-19T14:00:00+00:00",
+      "author": "Cullen Ormond",
+      "description": "I immediately wrote down the two paint colors. READ MORE...",
+      "link": "https://www.apartmenttherapy.com/bold-paint-kitchen-makeover-love-letter-37707898?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+projects",
+      "image": "https://cdn.apartmenttherapy.info/image/upload//at/house%20tours/2026/april/sarah-l/before-after/tours-nyc-sarah-l-before-tagged-3069",
+      "feed_name": "Apartment Therapy| Saving the world, one room at a time",
+      "feed_title": "Apartment Therapy| Saving the world, one room at a time",
+      "category": "DIY",
+      "feed_url": "https://www.apartmenttherapy.com/projects.rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.apartmenttherapy.com&sz=64"
     },
     {
       "id": "https://www.makeuseof.com/the-library-of-congress-has-a-free-movie-collection-most-people-dont-know-exists/",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1432484",
-      "title": "Don’t Forget the Test Points",
-      "published": "2026-12-05T15:00:27+00:00",
-      "author": "Elliot Williams",
-      "description": "I just spent an hour awkwardly debugging a project before I gave in and hooked up a test harness to it. And of course, once I did so, all of …read more",
-      "link": "https://hackaday.com/2026/12/05/dont-forget-the-test-points/",
-      "image": "https://hackaday.com/wp-content/uploads/2024/04/PCBdesign.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/dlss-5-already-works-on-gta-6/",
-      "title": "DLSS 5 already works on GTA 6",
-      "published": "2026-12-05T15:00:16+00:00",
-      "author": "Suman Biswas",
-      "description": "We got DLSS 5 in GTA 6 before an official PC port.",
-      "link": "https://www.makeuseof.com/dlss-5-already-works-on-gta-6/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/gta-6-dlss-5.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
