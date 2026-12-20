@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-20T12:03:34.981451+00:00",
-  "count": 406,
+  "updated": "2026-12-20T12:34:23.076877+00:00",
+  "count": 407,
   "summary": null,
   "items": [
     {
@@ -467,6 +467,20 @@
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
     },
     {
+      "id": "https://www.trovster.com/484",
+      "title": "Music in 2026: More Releases from 2020s Discoveries",
+      "published": "2026-12-17T10:30:00+00:00",
+      "author": "Trevor Morris",
+      "description": "There were even more albums and EPs released this year that I've listened to. These are more albums from this year that deserve attention. I need to spend some more time with these, but here is a list where you might find a hidden gem.",
+      "link": "https://www.trovster.com/blog/2026/12/music-in-2026-more-releases-from-2020s-discoveries",
+      "image": "https://www.trovster.com/images/music/album/e94a9803257ca58dbb481f03f464c0dd.jpg",
+      "feed_name": "code.blog",
+      "feed_title": "Trevor Morris’ latest blog posts",
+      "category": "personal blogs",
+      "feed_url": "https://codeblog.trovster.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.trovster.com&sz=64"
+    },
+    {
       "id": "https://localghost.dev/blog/xkcd-internet-friends/",
       "title": "xkcd - Internet Friends",
       "published": "2026-12-17T00:00:00+00:00",
@@ -605,6 +619,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://www.trovster.com/480",
+      "title": "Music in 2026: Releases from 2020s Discoveries",
+      "published": "2026-12-16T10:30:00+00:00",
+      "author": "Trevor Morris",
+      "description": "The artists I discovered this decade continue to release albums, and this page covers some of my favourites. I would recommend listening to any of these albums.",
+      "link": "https://www.trovster.com/blog/2026/12/music-in-2026-releases-from-2020s-discoveries",
+      "image": "https://www.trovster.com/images/music/album/35804.jpg",
+      "feed_name": "code.blog",
+      "feed_title": "Trevor Morris’ latest blog posts",
+      "category": "personal blogs",
+      "feed_url": "https://codeblog.trovster.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.trovster.com&sz=64"
     },
     {
       "id": "https://ronaldsvilcins.com/2026/12/16/css-isolation-component-stacking/",
@@ -4959,20 +4987,6 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/FunctioningForm",
       "feed_icon": "https://static.lukew.com/lukew_space.png"
-    },
-    {
-      "id": "https://shkspr.mobi/blog/?p=76319",
-      "title": "Connect a USB Zigbee Device to HAOS",
-      "published": "2026-11-20T12:34:19+00:00",
-      "author": "Terence Eden",
-      "description": "I plugged a Zigbee dongle into my HomeAssistant box, but I couldn't find it in the UI. Here's how to get it working. Buy a USB Zigbee dongle Shove it in the computer running HomeAssistant OS (HAOS) On the command line of your computer, run lsusb Get the two IDs of your Zigbee device - for example 10c4:ea60 Silicon Labs CP210x UART Bridge In the same directory as your HAOS image, create a new…",
-      "link": "https://shkspr.mobi/blog/2026/11/connect-a-usb-zigbee-device-to-haos/",
-      "image": "https://shkspr.mobi/blog/wp-content/uploads/2026/10/Discovered.webp",
-      "feed_name": "Terence Eden’s Blog",
-      "feed_title": "Terence Eden’s Blog",
-      "category": "personal blogs",
-      "feed_url": "https://shkspr.mobi/blog/feed/atom/",
-      "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
