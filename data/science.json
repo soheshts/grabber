@@ -1,9 +1,37 @@
 {
   "category": "science",
-  "updated": "2026-12-20T07:04:19.603759+00:00",
+  "updated": "2026-12-20T07:33:17.781020+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o#1",
+      "title": "Ancient woodland purchase expands nature reserve",
+      "published": "2026-12-20T07:05:49+00:00",
+      "author": null,
+      "description": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccb8/live/a9e5f310-fbc3-11f1-9370-d5018922a27d.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "6b219e78e217532856ae66b1",
+      "title": "Sunday Pick: Creative collaboration with Jon Batiste and Suleika Jaouad | from ReThinking with Adam Grant",
+      "published": "2026-12-20T07:00:00+00:00",
+      "author": "TED",
+      "description": "Grammy-winning musician Jon Batiste and Emmy-winning writer Suleika Jaouad have a unique creative partnership, and it’s not just because they’re married. In this episode, Adam sits down with the dynamic duo at the World Economic Forum in Davos to discuss the lessons they’ve learned from watching each other live and work. Suleika gives advice on overcoming writer’s block, Jon reframes music as a restorative practice, and Adam challenges each of them to describe the other’s creative process. Host…",
+      "link": "http://ted.com/podcasts",
+      "image": null,
+      "feed_name": "TED Talks Daily (SD video)",
+      "feed_title": "TED Talks Daily",
+      "category": "science",
+      "feed_url": "https://pa.tedcdn.com/feeds/talks.rss",
+      "feed_icon": "https://assets.pippa.io/shows/67587e77c705e441797aff96/show-cover.png"
+    },
     {
       "id": "news716558859",
       "title": "Digital transformation together with eco-innovation improves company productivity",
@@ -13975,34 +14003,6 @@
       "category": "science",
       "feed_url": "http://rss.sciam.com/ScientificAmerican-Global",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.scientificamerican.com&sz=64"
-    },
-    {
-      "id": "news716127421",
-      "title": "Silicon-related semiconductor shows unusual quantum effects",
-      "published": "2026-12-10T21:20:03+00:00",
-      "author": null,
-      "description": "Silicon is the foundation of modern chip manufacturing. But other Group-IV elements of the periodic table can also be integrated relatively easily into CMOS processes because of their similar chemical properties and crystal structures. Germanium, for example, has a long history in semiconductor technology: The very first transistor, built in 1947, was based on this material.",
-      "link": "https://phys.org/news/2026-12-silicon-semiconductor-unusual-quantum-effects.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/silicon-related-semico.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "news716117155",
-      "title": "New robot tech finds platypus DNA in waterways",
-      "published": "2026-12-10T21:20:01+00:00",
-      "author": null,
-      "description": "A rapid, portable test developed by University of the Sunshine Coast researchers has found platypus genes at almost 100 freshwater sites in one council area, in a new process that could speed up environmental decision-making across Australia.",
-      "link": "https://phys.org/news/2026-12-robot-tech-platypus-dna-waterways.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-robot-tech-finds-p.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
     }
   ]
 }
