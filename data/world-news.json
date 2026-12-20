@@ -1,9 +1,37 @@
 {
   "category": "World News",
-  "updated": "2026-12-20T16:33:34.005119+00:00",
+  "updated": "2026-12-20T17:03:56.077944+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+      "published": "2026-12-20T16:54:43+00:00",
+      "author": "Andrew E. Kramer",
+      "description": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.",
+      "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-ukraine-attack-01-qljz/20int-ukraine-attack-01-qljz-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+      "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+      "published": "2026-12-20T16:34:34+00:00",
+      "author": "Aaron Boxerman and Heedo Abu Laban",
+      "description": "Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.",
+      "link": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-aftermath-01-gzqk/20int-israel-aftermath-01-gzqk-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
       "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
@@ -367,20 +395,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
-      "title": "Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again",
-      "published": "2026-12-20T13:17:00+00:00",
-      "author": "Aaron Boxerman",
-      "description": "Right-wing activists against the new government of Gadi Eisenkot clashed with the police. Since losing power, Benjamin Netanyahu has urged supporters onto the streets.",
-      "link": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-aftermath-01-gzqk/20int-israel-aftermath-01-gzqk-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo#0",
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "https://www.theguardian.com/world/rss",
       "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko#0",
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "published": "2026-12-16T01:44:27+00:00",
-      "author": null,
-      "description": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1e9/live/8b4eb760-f8ef-11f1-a177-cdd300155b36.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     }
   ]
 }
