@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-20T22:04:01.944531+00:00",
+  "updated": "2026-12-20T22:34:09.891273+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/why-a-30-managed-switch-beats-a-new-router-for-a-homelab/",
+      "title": "Why a $30 managed switch beats a new router for a homelab",
+      "published": "2026-12-20T22:30:14+00:00",
+      "author": "Monica J. White",
+      "description": "Your homelab probably needs a managed switch more than a better router",
+      "link": "https://www.howtogeek.com/why-a-30-managed-switch-beats-a-new-router-for-a-homelab/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2025/12/ethernet-cables-plugged-into-a-ubiquiti-flex-mini-managed-network-switch-3.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/i-tried-ladybird-for-an-entire-workday-heres-what-happened/",
       "title": "I tried Ladybird for an entire workday—here's what happened",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.apartmenttherapy.com/projects.rss",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.apartmenttherapy.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/microsoft-to-do-shutdown-local-task-management-alternatives/",
-      "title": "Microsoft To Do is shutting down, and I’m done trusting cloud apps with my tasks",
-      "published": "2026-12-06T12:30:17+00:00",
-      "author": "Oluwademilade Afolabi",
-      "description": "I wasn't expecting to add finding a new to-do list to my to-do list.",
-      "link": "https://www.makeuseof.com/microsoft-to-do-shutdown-local-task-management-alternatives/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/microsoft-to-do-running-on-windows-11.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }

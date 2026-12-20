@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-20T22:04:01.944531+00:00",
-  "count": 408,
+  "updated": "2026-12-20T22:34:09.891273+00:00",
+  "count": 409,
   "summary": null,
   "items": [
     {
@@ -17,6 +17,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://www.bram.us/?p=37125",
+      "title": "Making View Transitions Interruptible using Relative Additive Animations",
+      "published": "2026-12-20T22:29:10+00:00",
+      "author": "Bramus!",
+      "description": "By default, View Transitions are not interruptible: when you call document.startViewTransition() while another transition is still running, the browser immediately skips the active transition to its final state before capturing the next snapshot. Making View Transitions interruptible (or better said: retargetable ) has been one of the top developer requests since day one. While we wait for a native implementation, there is a workaround you can use today, now packaged up in view-transitions-tool…",
+      "link": "https://www.bram.us/2026/12/20/retargetable-view-transitions/",
+      "image": "https://www.bram.us/wordpress/wp-content/uploads/2026/12/retargetable-view-transitions.jpg",
+      "feed_name": "Bram.us",
+      "feed_title": "Bram.us",
+      "category": "personal blogs",
+      "feed_url": "https://www.bram.us/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.bram.us&sz=64"
     },
     {
       "id": "https://thomasrigby.com/posts/2026-w51/",
