@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-20T21:04:31.903468+00:00",
+  "updated": "2026-12-20T21:33:47.448528+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/why-windows-uses-system32-and-syswow64/",
+      "title": "Windows puts 64-bit files in System32 and 32-bit files in SysWOW64 for a reason",
+      "published": "2026-12-20T21:30:15+00:00",
+      "author": "Oluwademilade Afolabi",
+      "description": "Microsoft would rather confuse a few curious humans than upset millions of perfectly happy programs.",
+      "link": "https://www.makeuseof.com/why-windows-uses-system32-and-syswow64/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/windows-file-explorer-inside-the-windows-directory-with-the-system32-and-syswow64-folders-highlighted.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/removed-google-apps-pixel-wouldnt-uninstall-with-free-open-source-apps/",
+      "title": "I removed the Google apps my Pixel wouldn’t let me uninstall with two free, open-source apps",
+      "published": "2026-12-20T21:30:14+00:00",
+      "author": "Goran Damnjanovic",
+      "description": "Bye-bye, YouTube Music!",
+      "link": "https://www.howtogeek.com/removed-google-apps-pixel-wouldnt-uninstall-with-free-open-source-apps/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/dsc_0326.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1435717",
+      "title": "Camera Lens Changes Shape to Adjust Focus",
+      "published": "2026-12-20T21:00:56+00:00",
+      "author": "Aaron Beckendorf",
+      "description": "The human eye is a remarkable piece of optical equipment, accomplishing with two organic lenses what generally takes a camera lens four or more precision-made elements to achieve. A healthy …read more",
+      "link": "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/ikea-smart-home-list-of-devices/",
       "title": "IKEA is coming for the smart home market with prices nobody can ignore",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/windows-11-deprecated-features-i-still-use/",
-      "title": "Microsoft's deprecated features list has 5 things I still use every week",
-      "published": "2026-12-06T12:00:17+00:00",
-      "author": "Afam Onyimadu",
-      "description": "Deprecated features still work until the day an update removes them.",
-      "link": "https://www.makeuseof.com/windows-11-deprecated-features-i-still-use/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2025/08/desktop-monitor-showing-windows-wallpaper-with-some-plants.jpeg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/i-self-hosted-my-own-podcast-server-heres-why-it-beats-cloud-apps/",
-      "title": "lf-hosted my own podcast server. Here’s why it beats cloud apps.",
-      "published": "2026-12-06T12:00:16+00:00",
-      "author": "Nitisha Upadhye",
-      "description": "I moved my podcasts to Audiobookshelf on a Mac Min M4. Here’s how I set it up, what I liked, and what I gave up.",
-      "link": "https://www.howtogeek.com/i-self-hosted-my-own-podcast-server-heres-why-it-beats-cloud-apps/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/i-self-hosted-my-podcasts-with-mac-mini-1.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1432630",
-      "title": "Stop Motion and Modern 3D Printing",
-      "published": "2026-12-06T12:00:00+00:00",
-      "author": "Ian Bos",
-      "description": "Modern CGI and green screens have led most movie studios to abandon traditional filmmaking methods. However, certain mediums persist during the takeover of 3D animation, with some modern touches. Stop …read more",
-      "link": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/Inside-LAIKA-Studios-3D-Printing-Factory-4-16-screenshot.png",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
