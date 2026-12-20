@@ -1,9 +1,37 @@
 {
   "category": "World News",
-  "updated": "2026-12-20T01:04:34.482362+00:00",
+  "updated": "2026-12-20T01:33:17.834901+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o#3",
+      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "published": "2026-12-20T01:15:27+00:00",
+      "author": null,
+      "description": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ad/live/fe104e00-f492-11f1-95e4-7551c3b45a6e.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
+      "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
+      "published": "2026-12-20T01:07:41+00:00",
+      "author": "Mark Colley",
+      "description": "The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.",
+      "link": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
+      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19xp-stops-lkmv/19xp-stops-lkmv-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
       "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
@@ -31,20 +59,6 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
-      "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
-      "published": "2026-12-20T00:46:51+00:00",
-      "author": "Mark Colley",
-      "description": "The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.",
-      "link": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19xp-stops-lkmv/19xp-stops-lkmv-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/uk/a-scottish-couple-went-back-to-court-over-an-unfinished-garden-fence-and-a-neighbour-who-repeatedly-sounded-his-car-horn-and-diverted-water-into-their-garden-a-judge-has-now-attached-a-three-year-power-of-arrest/articleshow/136761853.cms",
-      "title": "Scottish couple secure three-year arrest power over neighbour's harassment and garden dispute",
-      "published": "2026-12-15T14:53:50+00:00",
-      "author": "TOI World Desk",
-      "description": "A Scottish court granted a couple protection after ruling their neighbour had harassed and intimidated them through gestures, prolonged staring, repeated car horns, and water directed into their garden. It ordered the fence completed, including its ground-level gap, within four months. Mr White was given a three-year arrest power if police suspect a breach and deem arrest necessary.",
-      "link": "https://timesofindia.indiatimes.com/world/uk/a-scottish-couple-went-back-to-court-over-an-unfinished-garden-fence-and-a-neighbour-who-repeatedly-sounded-his-car-horn-and-diverted-water-into-their-garden-a-judge-has-now-attached-a-three-year-power-of-arrest/articleshow/136761853.cms",
-      "image": "https://static.toiimg.com/photo/msid-136763301,imgsize-1642261.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }
