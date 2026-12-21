@@ -1,9 +1,37 @@
 {
   "category": "science",
-  "updated": "2026-12-21T19:03:54.597789+00:00",
+  "updated": "2026-12-21T19:33:38.229142+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cq6228l377mdo#0",
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "published": "2026-12-21T19:12:03+00:00",
+      "author": null,
+      "description": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
+      "title": "‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race",
+      "published": "2026-12-21T19:12:02+00:00",
+      "author": "Dylan Freedman",
+      "description": "Neel Nanda’s expertise is in “interpretability,” or the science of understanding A.I. behavior. He fears the technology is advancing too fast for the field to keep up.",
+      "link": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21SCI-AI-NANDA-stillpromo/21SCI-AI-NANDA-stillpromo-mediumSquareAt3X.jpg",
+      "feed_name": "NYT > Science",
+      "feed_title": "NYT > Science",
+      "category": "science",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "news717063143",
       "title": "Air pollution linked to faster biological aging in women",
@@ -159,18 +187,18 @@
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cq6228l377mdo#0",
-      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-      "published": "2026-12-21T17:47:35+00:00",
+      "id": "https://www.scientificamerican.com/article/the-ursid-meteor-shower-peaks-and-a-christmas-supermoon-dont-miss-the-last-celestial-shows-of-the-year/",
+      "title": "The Ursid meteor shower peak and a Christmas supermoon—don’t miss the last celestial shows of the year",
+      "published": "2026-12-21T18:00:00+00:00",
       "author": null,
-      "description": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
+      "description": "The moon on Thursday will be the closest it’s been to Earth on any December 24 in more than 200 years, which should make for an incredible sight",
+      "link": "https://www.scientificamerican.com/article/the-ursid-meteor-shower-peaks-and-a-christmas-supermoon-dont-miss-the-last-celestial-shows-of-the-year/",
+      "image": "https://static.scientificamerican.com/dam/asset/6a292e60-2aa5-4020-ba0f-cfb4b72ad887/Supermoon.jpg?m=1797877812.582&w=1200",
+      "feed_name": "Scientific American Content: Global",
+      "feed_title": "Scientific American Content: Global",
       "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+      "feed_url": "http://rss.sciam.com/ScientificAmerican-Global",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.scientificamerican.com&sz=64"
     },
     {
       "id": "news717061929",
@@ -213,20 +241,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
-      "title": "‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race",
-      "published": "2026-12-21T17:22:28+00:00",
-      "author": "Dylan Freedman",
-      "description": "Neel Nanda’s expertise is in “interpretability,” or the science of understanding A.I. behavior. He fears the technology is advancing too fast for the field to keep up.",
-      "link": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21SCI-AI-NANDA-hpgb/21SCI-AI-NANDA-hpgb-mediumSquareAt3X.jpg",
-      "feed_name": "NYT > Science",
-      "feed_title": "NYT > Science",
-      "category": "science",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "news717072721",
@@ -13984,20 +13998,6 @@
       "description": "Since 2024, Harm Veling has held the chair in Consumption and Healthy Lifestyles at Wageningen University & Research. Together with his research group, he investigates promising strategies for encouraging healthy and sustainable behavior. In 2026, he and Daniela Becker (Radboud University) published the \"Value and Experience-based Model of Behaviour Change\" in Health Psychology Review. The model suggests that people choose whichever of the available options they find most appealing at that part…",
       "link": "https://phys.org/news/2026-12-behavior-intention.html",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/changing-behavior-expe.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "news716214749",
-      "title": "Shifts in airflow sculpt dunes and skins in drying droplets",
-      "published": "2026-12-11T18:20:07+00:00",
-      "author": null,
-      "description": "A new study, published in Physical Review E, takes a closer look at how droplets dry up under airflow to better understand how airflow affects the distribution of particles and find ways to control that distribution.",
-      "link": "https://phys.org/news/2026-12-shifts-airflow-sculpt-dunes-skins.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/variations-in-airflow.jpg",
       "feed_name": "Phys.org - latest science and technology news stories",
       "feed_title": "Phys.org - latest science and technology news stories",
       "category": "science",
