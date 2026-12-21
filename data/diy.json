@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-21T22:33:35.926506+00:00",
+  "updated": "2026-12-21T23:04:24.737085+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/i-set-windows-firewall-to-block-every-app-heres-what-broke/",
+      "title": "I set Windows Firewall to block every app from the internet by default, and here's what broke",
+      "published": "2026-12-21T23:00:17+00:00",
+      "author": "Gregory Gibson",
+      "description": "539 blocked attempts in ten minutes of doing nothing",
+      "link": "https://www.makeuseof.com/i-set-windows-firewall-to-block-every-app-heres-what-broke/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/windows-firewall-block-outbound-apps-hero.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/netflix-movies-to-watch-this-week-december-21/",
+      "title": "4 gripping movies to watch on Netflix this week (December 21-27)",
+      "published": "2026-12-21T23:00:15+00:00",
+      "author": "T.M. Amrita",
+      "description": "Keep your watch list ready for when you need a break from holiday streaming.",
+      "link": "https://www.howtogeek.com/netflix-movies-to-watch-this-week-december-21/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/10/netflix-logo-centered-over-a-blurred-landscape-of-mountains-and-a-lake.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/new-netflix-cliff-booth-emily-paris-december-21-25/",
       "title": "6 new movies and shows arriving on Netflix to watch this week (December 21-25)",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1431308",
-      "title": "100 Years Of Public Research At CSIRO",
-      "published": "2026-12-07T15:00:36+00:00",
-      "author": "Zoe Skyforest",
-      "description": "A surprising amount of the modern world has roots in one Australian government lab. The plastic banknotes in wallets around the world and the grainy TV pictures of the first …read more",
-      "link": "https://hackaday.com/2026/12/07/100-years-of-public-research-at-csiro/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/11/CSIRO_ScienceImage_2854_CSIRO_headquarters.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/most-useful-local-llm-does-one-thing-weighs-barely-gigabyte/",
-      "title": "My most useful local LLM does only one thing and it weighs barely more than a gigabyte",
-      "published": "2026-12-07T15:00:17+00:00",
-      "author": "Yadullah Abidi",
-      "description": "Nine tiny LLMs tried to run my smart home. One didn't embarrass itself.",
-      "link": "https://www.makeuseof.com/most-useful-local-llm-does-one-thing-weighs-barely-gigabyte/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/06/home-assistant-running-on-linux-laptop-with-raspberry-pi-in-front.JPG",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
