@@ -1,15 +1,43 @@
 {
   "category": "World News",
-  "updated": "2026-12-21T11:33:39.300818+00:00",
+  "updated": "2026-12-21T12:04:10.370018+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o#0",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "published": "2026-12-21T11:55:17+00:00",
+      "author": null,
+      "description": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+      "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
+      "published": "2026-12-21T11:31:55+00:00",
+      "author": "Associated Press in Cairo",
+      "description": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres Mohamed Mounir, the Egyptian singer with a distinctive voice who for decades was one of the Arab world’s most influential performers, died Monday at age 72. The Egyptian culture ministry announced his death in a statement that described Mounir, known as the King throughout his decades-long career, as a unique artist who often blended his Nubian heritage into modern music, songs that resonated…",
+      "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo#0",
       "title": "China threatens 'measures' against US laws to restrict AI chip exports",
       "published": "2026-12-21T11:21:05+00:00",
       "author": null,
-      "description": "The bills must still pass the House and be signed by US President Donald Trump before becoming law.",
+      "description": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
       "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
       "feed_name": "BBC News - World",
@@ -115,20 +143,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o#0",
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "published": "2026-12-21T10:36:32+00:00",
-      "author": null,
-      "description": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-      "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "108569799",
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/mystery-after-28-human-remains-found-in-stolen-truck-in-california-police-contact-families-12474413#publisher=newsstand",
-      "title": "Mystery After 28 Human Remains Found In Stolen Truck In California, Police Contact Families",
-      "published": "2026-12-16T16:34:52+00:00",
-      "author": null,
-      "description": "The truck had been reported stolen a short time earlier.",
-      "link": "https://www.ndtv.com/world-news/mystery-after-28-human-remains-found-in-stolen-truck-in-california-police-contact-families-12474413#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/bs45gxoke_human-remains-in-truck_625x300_16_December_26.jpeg",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     }
   ]
 }

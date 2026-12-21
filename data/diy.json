@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-21T11:33:39.300818+00:00",
+  "updated": "2026-12-21T12:04:10.370018+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/why-a-monitor-with-usb-c-is-a-better-buy-than-a-laptop-dock/",
+      "title": "Why a monitor with USB-C is a better buy than a laptop dock",
+      "published": "2026-12-21T12:01:14+00:00",
+      "author": "Zachary Boddy",
+      "description": "A docking station might feel like the default, but a lot of monitors can pull double duty.",
+      "link": "https://www.howtogeek.com/why-a-monitor-with-usb-c-is-a-better-buy-than-a-laptop-dock/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/usb-c-monitors-versus-docks-image-01.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1439407",
+      "title": "Building the Smallest 3D-Printed Seven-Segment Display",
+      "published": "2026-12-21T12:00:24+00:00",
+      "author": "Aaron Beckendorf",
+      "description": "A seven-segment LED display is one of the simplest ways to add a numerical display to a project. Still, it has a few disadvantages, a constant power draw and limited …read more",
+      "link": "https://hackaday.com/2026/12/21/building-the-smallest-3d-printed-seven-segment-display/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/mechanical_seven_segment_display.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/dont-panic-if-graphics-card-is-running-at-pcie-11/",
+      "title": "Don't panic if GPU-Z says a graphics card is running at PCIe 1.1",
+      "published": "2026-12-21T12:00:16+00:00",
+      "author": "Shaheer Khan",
+      "description": "Modern GPUs have a power-saving quirk, causing them to drop their link speeds when sitting idle.",
+      "link": "https://www.makeuseof.com/dont-panic-if-graphics-card-is-running-at-pcie-11/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/09/hand-holding-an-amd-graphics-card.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/how-to-make-your-christmas-lights-turn-on-at-sunset-in-your-exact-town/",
       "title": "How to make your Christmas lights turn on at sunset in your exact town",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/why-your-new-pc-takes-forever-to-boot-the-first-time/",
-      "title": "The hidden reason why your new PC takes forever to boot the first time",
-      "published": "2026-12-06T16:30:15+00:00",
-      "author": "Monica J. White",
-      "description": "Your new PC isn't broken, even if its first boot makes you think it is",
-      "link": "https://www.howtogeek.com/why-your-new-pc-takes-forever-to-boot-the-first-time/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/prebuilt-pc-htg.png",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/google-maps-app-has-a-hidden-travel-feature-and-its-perfect-for-vacation-planning/",
-      "title": "Google Maps app has a hidden travel feature, and it’s perfect for vacation planning",
-      "published": "2026-12-06T16:00:16+00:00",
-      "author": "Jack Mitchell",
-      "description": "Ask Maps turns Google Maps from a navigation tool to a planning assistant, with several benefits both before and during your trip.",
-      "link": "https://www.makeuseof.com/google-maps-app-has-a-hidden-travel-feature-and-its-perfect-for-vacation-planning/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/ask-maps-planning-by-fireside.png",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/netflix-burying-what-i-want-to-watch-easy-ways-to-fix-your-recommendations/",
-      "title": "I'm tired of Netflix burying what I want to watch. 3 easy ways to fix your recommendations",
-      "published": "2026-12-06T16:00:15+00:00",
-      "author": "Dan Girolamo",
-      "description": "Take back your Netflix by customizing your experience.",
-      "link": "https://www.howtogeek.com/netflix-burying-what-i-want-to-watch-easy-ways-to-fix-your-recommendations/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/eleven-stranger-things.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
