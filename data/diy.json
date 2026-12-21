@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-21T21:04:24.780689+00:00",
+  "updated": "2026-12-21T21:34:23.640247+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/tested-3-open-source-alternatives-to-google-maps-one-worth-keeping/",
+      "title": "I put 3 open-source alternatives to Google Maps to the test, and one was worth keeping",
+      "published": "2026-12-21T21:31:16+00:00",
+      "author": "Tyler Dupont",
+      "description": "While it wasn't the most feature rich option, this map app won my heart with its simplicity.",
+      "link": "https://www.howtogeek.com/tested-3-open-source-alternatives-to-google-maps-one-worth-keeping/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/20261218_105151.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/best-windows-11-redesign-come-from-github/",
+      "title": "The best Windows 11 redesign might come from GitHub rather than Microsoft",
+      "published": "2026-12-21T21:30:18+00:00",
+      "author": "Yadullah Abidi",
+      "description": "A free GitHub project did what five years of Windows updates didn't.",
+      "link": "https://www.makeuseof.com/best-windows-11-redesign-come-from-github/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/seelen-ui-running-on-windows-11-laptop.JPG",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1459315",
+      "title": "3D Printing the FDM Version of Wax Audio Cylinders",
+      "published": "2026-12-21T21:00:20+00:00",
+      "author": "Maya Posch",
+      "description": "Before the era of flat disc shellac and vinyl records, the go-to format for audio recording and playback involved phonograph cylinders, as invented by [Thomas Edison] in the late 19th …read more",
+      "link": "https://hackaday.com/2026/12/21/3d-printing-the-fdm-version-of-wax-audio-cylinders/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/fdm_printed_phonograph_cylinder_unnecessary_automation_youtube.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/gave-claude-codes-subagents-memory-codebase/",
       "title": "I gave Claude Code's subagents a memory of my codebase",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/tried-switching-to-open-source-software-but-hit-wall-i-didnt-expect/",
-      "title": "I tried switching to open-source software for everything but hit a wall I didn’t expect",
-      "published": "2026-12-07T14:00:17+00:00",
-      "author": "Afam Onyimadu",
-      "description": "Going fully open source offers freedom, but real-life use reveals friction, upkeep, and unexpected limitations daily.",
-      "link": "https://www.makeuseof.com/tried-switching-to-open-source-software-but-hit-wall-i-didnt-expect/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/two-macbooks-synced-with-syncthing.png",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/4-hidden-s-pen-features-galaxy-ultra-owners-keep-missing/",
-      "title": "4 hidden S Pen features Galaxy Ultra owners keep missing",
-      "published": "2026-12-07T14:00:16+00:00",
-      "author": "Sanya Shah",
-      "description": "More than just a stylus",
-      "link": "https://www.howtogeek.com/4-hidden-s-pen-features-galaxy-ultra-owners-keep-missing/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2025/04/a-galaxy-z-fold-6-with-an-s-pen-in-front-of-a-garden.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/google-squoosh-image-compressor/",
-      "title": "Google built a surprisingly private alternative to online image compressors",
-      "published": "2026-12-07T13:30:17+00:00",
-      "author": "Saikat Basu",
-      "description": "Squoosh squeezes images in your browser, with no sign-up and no install",
-      "link": "https://www.makeuseof.com/google-squoosh-image-compressor/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/squoosh-app.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
