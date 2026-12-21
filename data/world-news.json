@@ -1,9 +1,65 @@
 {
   "category": "World News",
-  "updated": "2026-12-21T14:34:06.375533+00:00",
+  "updated": "2026-12-21T15:03:58.086606+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#0",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "published": "2026-12-21T14:53:39+00:00",
+      "author": null,
+      "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
+      "title": "British Man Sentenced to Life in Prison for Drugging and Raping Wife Along With Others",
+      "published": "2026-12-21T14:52:19+00:00",
+      "author": "Michael D. Shear",
+      "description": "Philip Young invited men to sexually assault his unconscious wife, Joanne Young, for over a decade. The case echoed that of Gisèle Pelicot in France.",
+      "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-uk-drug-rape-sentencing-1-qpwz/21int-uk-drug-rape-sentencing-1-qpwz-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/rest-of-world/the-15000-sniffer-dogs-helping-rangers-track-poachers-in-mozambique-tanzania-and-rwanda-and-a-professor-says-they-have-cut-poaching-by-more-than-half/articleshow/136475704.cms",
+      "title": "£15,000 sniffer dogs help African rangers cut poaching by more than half",
+      "published": "2026-12-21T14:43:33+00:00",
+      "author": "TOI World Desk",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/the-15000-sniffer-dogs-helping-rangers-track-poachers-in-mozambique-tanzania-and-rwanda-and-a-professor-says-they-have-cut-poaching-by-more-than-half/articleshow/136475704.cms",
+      "image": "https://static.toiimg.com/photo/msid-136475815,imgsize-2205370.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
+      "id": "108575254",
+      "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+      "published": "2026-12-21T14:37:49+00:00",
+      "author": null,
+      "description": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager.",
+      "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108554244-1795016014396-gettyimages-2305717102-6k4a2892_vmlaymeh.jpeg?v=1795016036&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo#0",
       "title": "China threatens measures against US laws to restrict AI chip exports",
@@ -185,20 +241,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "108575254",
-      "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-      "published": "2026-12-21T13:45:01+00:00",
-      "author": null,
-      "description": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager.",
-      "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108554244-1795016014396-gettyimages-2305717102-6k4a2892_vmlaymeh.jpeg?v=1795016036&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/washington-parents-transferred-a-property-to-their-daughter-and-son-in-law-in-2013-and-accepted-a-deed-signed-only-by-their-daughter-in-2020-appeals-judges-have-now-ruled-that-the-second-deed-was-invalid/articleshow/136923879.cms",
@@ -717,20 +759,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#0",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "published": "2026-12-21T10:22:56+00:00",
-      "author": null,
-      "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
@@ -13975,34 +14003,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "108571456",
-      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-      "published": "2026-12-16T19:15:44+00:00",
-      "author": null,
-      "description": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
-      "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108443509-1792615978403-gettyimages-2297778804-kbd25196_dzwv5av5.jpeg?v=1792616062&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html",
-      "title": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
-      "published": "2026-12-16T19:04:18+00:00",
-      "author": "Frances Robles",
-      "description": "An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.",
-      "link": "https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html",
-      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-haiti-wtk-vgbz/15int-haiti-wtk-vgbz-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     }
   ]
 }

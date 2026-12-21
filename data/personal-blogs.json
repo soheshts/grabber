@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-21T14:34:06.375533+00:00",
-  "count": 412,
+  "updated": "2026-12-21T15:03:58.086606+00:00",
+  "count": 414,
   "summary": null,
   "items": [
     {
@@ -47,6 +47,20 @@
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
     },
     {
+      "id": "https://blog.jim-nielsen.com/2026/links-links-links/",
+      "title": "A Link To Links About Links",
+      "published": "2026-12-21T19:00:00+00:00",
+      "author": null,
+      "description": "I love links. They’re building blocks of the web . I’ve written about their effect on society. How they scare big companies because of their subversive and transformative power. How The White House has used them . How we all use them . I’ve written about how I personally use them. To link to others , to link to myself , to open native apps , and to forgo in-page interactions , to be transparent , and to have fun . I’ve written about their technical details, like fragments , and hrefs . I love l…",
+      "link": "https://blog.jim-nielsen.com/2026/links-links-links/",
+      "image": "https://blog.jim-nielsen.com/og-image.png",
+      "feed_name": "Jim Nielsen’s Blog",
+      "feed_title": "Jim Nielsen’s Blog",
+      "category": "personal blogs",
+      "feed_url": "https://blog.jim-nielsen.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=blog.jim-nielsen.com&sz=64"
+    },
+    {
       "id": "http://paulitaylor.com/?p=24042",
       "title": "Why Good Ideas Don’t Always Travel",
       "published": "2026-12-21T14:22:18+00:00",
@@ -87,6 +101,20 @@
       "category": "personal blogs",
       "feed_url": "https://shkspr.mobi/blog/feed/atom/",
       "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
+    },
+    {
+      "id": "https://ronaldsvilcins.com/2026/12/21/object-position-image-subject/",
+      "title": "Use object-position to Keep the Subject in an Image Crop",
+      "published": "2026-12-21T06:00:00+00:00",
+      "author": "Ronalds Vilciņš",
+      "description": "Adjust the focal point of an object-fit image crop with object-position while keeping responsive layout and image delivery separate.",
+      "link": "https://ronaldsvilcins.com/2026/12/21/object-position-image-subject/",
+      "image": "https://ronaldsvilcins.com/og/0f13f642fdd1bab5a60911d75799b04244d251c81a30fe550d12145728e5f7e8.jpg",
+      "feed_name": "Ronalds Vilciņš",
+      "feed_title": "Ronalds Vilciņš",
+      "category": "personal blogs",
+      "feed_url": "https://ronaldsvilcins.com/atom.xml",
+      "feed_icon": "https://ronaldsvilcins.com/favicon.png"
     },
     {
       "id": "https://allthingssmitty.com/2026/12/21/hanging-holiday-lights-with-css-offset-path",
