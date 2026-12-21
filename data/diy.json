@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-21T23:04:24.737085+00:00",
+  "updated": "2026-12-21T23:34:29.706506+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/add-thread-to-home-assistant-with-esp32/",
+      "title": "I added Thread to my Home Assistant server with a $5 ESP32",
+      "published": "2026-12-21T23:30:15+00:00",
+      "author": "Adam Davidson",
+      "description": "Cheap Threads.",
+      "link": "https://www.howtogeek.com/add-thread-to-home-assistant-with-esp32/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/two-esp32-c6-zero-boards-one-running-as-a-thread-border-router-and-the-other-as-a-smart-button-with-an-led-shining-green.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/i-set-windows-firewall-to-block-every-app-heres-what-broke/",
       "title": "I set Windows Firewall to block every app from the internet by default, and here's what broke",
@@ -31,6 +45,20 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.apartmenttherapy.com/rustic-wood-floral-wallpaper-living-room-makeover-ba-37707983",
+      "title": "Wood Walls, Floral Wallpaper, and Pink Floors in This Cabin’s Living Room Work",
+      "published": "2026-12-21T23:00:00+00:00",
+      "author": "Sarah Everett",
+      "description": "There's no paint on the cabinets — but there is paint in another unexpected space. READ MORE...",
+      "link": "https://www.apartmenttherapy.com/rustic-wood-floral-wallpaper-living-room-makeover-ba-37707983?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+projects",
+      "image": "https://cdn.apartmenttherapy.info/image/upload//at/home-projects/2021-06/Amber_Wallace_before_1_tagged",
+      "feed_name": "Apartment Therapy| Saving the world, one room at a time",
+      "feed_title": "Apartment Therapy| Saving the world, one room at a time",
+      "category": "DIY",
+      "feed_url": "https://www.apartmenttherapy.com/projects.rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.apartmenttherapy.com&sz=64"
     },
     {
       "id": "https://www.makeuseof.com/new-netflix-cliff-booth-emily-paris-december-21-25/",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/microsoft-excel-linked-charts-to-powerpoint-slides-update-themselves/",
-      "title": "I linked my Excel charts to PowerPoint, and my slides now update themselves",
-      "published": "2026-12-07T15:30:16+00:00",
-      "author": "Tony Phillips",
-      "description": "Copy-pasting charts into PowerPoint is so 2015. I let one Paste Special link do it for me.",
-      "link": "https://www.howtogeek.com/microsoft-excel-linked-charts-to-powerpoint-slides-update-themselves/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/excel-powerpoint-linked-chart-hero.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/seestar-s50-pro-smart-telescope/",
-      "title": "Take your stargazing to the next level with the Seestar S50 Pro smart telescope",
-      "published": "2026-12-07T15:08:48+00:00",
-      "author": "Sponsored",
-      "description": "This article is sponsored by Seestar",
-      "link": "https://www.howtogeek.com/seestar-s50-pro-smart-telescope/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/seestar-s50-telescope-feature-image.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
