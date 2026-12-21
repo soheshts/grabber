@@ -1,9 +1,79 @@
 {
   "category": "World News",
-  "updated": "2026-12-21T22:03:51.450341+00:00",
+  "updated": "2026-12-21T22:33:35.926506+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o#0",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "published": "2026-12-21T22:31:20+00:00",
+      "author": null,
+      "description": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/science/wildlife/princess-annes-secret-mission-beyond-royal-duties-the-76-year-old-is-breeding-a-critically-endangered-horse-at-her-730-acre-estate-where-fewer-than-500-purebred-suffolk-punch-horses-remain-in-the-uk/articleshow/136915831.cms",
+      "title": "Princess Anne's secret mission beyond royal duties: Why the 76-year-old is breeding Britain's critically endangered horses at her 730-acre estate",
+      "published": "2026-12-21T22:27:00+00:00",
+      "author": "TOI Science Desk",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/science/wildlife/princess-annes-secret-mission-beyond-royal-duties-the-76-year-old-is-breeding-a-critically-endangered-horse-at-her-730-acre-estate-where-fewer-than-500-purebred-suffolk-punch-horses-remain-in-the-uk/articleshow/136915831.cms",
+      "image": "https://static.toiimg.com/photo/msid-136915873,imgsize-1440885.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html",
+      "title": "Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?",
+      "published": "2026-12-21T22:25:39+00:00",
+      "author": "Clay Risen",
+      "description": "He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.",
+      "link": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html",
+      "image": null,
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "108575799",
+      "title": "Nike ends lifetime deal with Kevin Durant",
+      "published": "2026-12-21T22:08:34+00:00",
+      "author": null,
+      "description": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+      "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108575804-1797890285749-gettyimages-2309979451-kdr_2307_knk4eblg.jpeg?v=1797890321&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "108575558",
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "published": "2026-12-21T22:08:11+00:00",
+      "author": null,
+      "description": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108565138-1796431305033-gettyimages-2307762725-1r1_9943_f2afgusk.jpeg?v=1796431357&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
     {
       "id": "108574091",
       "title": "Christmas tree indicator points to cautious consumer spending",
@@ -31,20 +101,6 @@
       "category": "World News",
       "feed_url": "https://www.theguardian.com/world/rss",
       "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
-      "id": "108575558",
-      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-      "published": "2026-12-21T21:37:21+00:00",
-      "author": null,
-      "description": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
-      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108565138-1796431305033-gettyimages-2307762725-1r1_9943_f2afgusk.jpeg?v=1796431357&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "https://www.ndtv.com/world-news/spacex-launches-16th-starship-aiming-for-1st-tower-catch-of-entire-vehicle-12496609#publisher=newsstand",
@@ -297,6 +353,20 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo#0",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "published": "2026-12-21T19:58:49+00:00",
+      "author": null,
+      "description": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "108575555",
@@ -1321,6 +1391,20 @@
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo#1",
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "published": "2026-12-21T13:26:08+00:00",
+      "author": null,
+      "description": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+      "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
       "id": "https://timesofindia.indiatimes.com/world/us/an-arizona-widow-thought-she-was-refinancing-an-overdue-loan-on-the-home-she-had-bought-for-545000-in-cash-she-faced-the-prospect-of-losing-it-until-the-state-intervened-and-the-defendants-gave-up-their-claims/articleshow/136922738.cms",
       "title": "Arizona widow saves her $545,000 home after state intervention in alleged equity-stripping scheme",
       "published": "2026-12-21T13:17:44+00:00",
@@ -1813,7 +1897,7 @@
     {
       "id": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html",
       "title": "What Came Before the Big Bang? And 10 More Cosmic Mysteries.",
-      "published": "2026-12-21T10:00:21+00:00",
+      "published": "2026-12-21T10:00:22+00:00",
       "author": "Kenneth Chang, Katrina Miller and K. R. Callaway",
       "description": "The universe is brimming with unanswered questions. Trying to solve them could reveal profound truths about the nature of reality and our place in it.",
       "link": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html",
@@ -13919,90 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o#1",
-      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-      "published": "2026-12-17T02:00:49+00:00",
-      "author": null,
-      "description": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged with two domestic violence offences in October.",
-      "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfd8/live/f978a480-c2ad-11f1-bb9a-fd58761e0615.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cqe877nn938no#2",
-      "title": "Two catchy songs, one familiar tune and a $10m dispute",
-      "published": "2026-12-17T01:51:07+00:00",
-      "author": null,
-      "description": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
-      "link": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee0b/live/a9e08420-f9bb-11f1-b462-6bbda1ac84cb.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/toilet-paper-cash-and-food-new-zealand-citizens-advised-to-prepare-for-tech-armageddon-12475628#publisher=newsstand",
-      "title": "Toilet Paper, Cash And Food: New Zealand Citizens Advised To Prepare For Tech Armageddon",
-      "published": "2026-12-17T01:43:26+00:00",
-      "author": null,
-      "description": "New Zealand government warns of cyber threats and recommends stockpiling essentials.",
-      "link": "https://www.ndtv.com/world-news/toilet-paper-cash-and-food-new-zealand-citizens-advised-to-prepare-for-tech-armageddon-12475628#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/r01l2cph6_as_625x300_17_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "108572350",
-      "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-      "published": "2026-12-17T01:39:29+00:00",
-      "author": null,
-      "description": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
-      "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108132930-1744828336921-gettyimages-2209980669-hhs_autism_114_041625.jpeg?v=1797456549&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/in-1976-gary-price-bought-272-acres-of-texas-farmland-and-later-expanded-his-ranch-by-acquiring-18-surrounding-properties-five-decades-later-his-family-has-permanently-protected-1450-acres-from-development/articleshow/136795669.cms",
-      "title": "Texas ranch family permanently protects 1,450 acres from development after five decades of expansion",
-      "published": "2026-12-17T01:31:00+00:00",
-      "author": "TOI World Desk",
-      "description": "The Price family has placed 1,450 acres of its 77 Ranch under a permanent conservation easement, prohibiting commercial and residential development while allowing the owners to retain and manage the land. Gary and Sue Price began building the ranch in 1976. Today, it restores native grass, supports rotational grazing and beef production, and hosts wildlife workshops, protecting Blackland Prairie habitat, with less than one percent of its original vegetation remaining.",
-      "link": "https://timesofindia.indiatimes.com/world/us/in-1976-gary-price-bought-272-acres-of-texas-farmland-and-later-expanded-his-ranch-by-acquiring-18-surrounding-properties-five-decades-later-his-family-has-permanently-protected-1450-acres-from-development/articleshow/136795669.cms",
-      "image": "https://static.toiimg.com/photo/msid-136797185,imgsize-92271.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/a-former-dla-piper-lawyer-said-she-was-fired-less-than-a-week-after-requesting-maternity-leave-while-six-months-pregnant-a-federal-jury-has-ruled-in-the-law-firms-favour-after-a-trial/articleshow/136782443.cms",
-      "title": "DLA Piper wins trial over pregnant lawyer’s maternity leave discrimination claim",
-      "published": "2026-12-17T01:31:00+00:00",
-      "author": "TOI World Desk",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-former-dla-piper-lawyer-said-she-was-fired-less-than-a-week-after-requesting-maternity-leave-while-six-months-pregnant-a-federal-jury-has-ruled-in-the-law-firms-favour-after-a-trial/articleshow/136782443.cms",
-      "image": "https://static.toiimg.com/photo/msid-136782712,imgsize-145306.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }
