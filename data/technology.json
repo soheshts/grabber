@@ -1,6 +1,6 @@
 {
   "category": "technology",
-  "updated": "2026-12-21T05:03:34.663738+00:00",
+  "updated": "2026-12-21T05:33:36.142369+00:00",
   "count": 1000,
   "summary": null,
   "items": [
@@ -17,6 +17,20 @@
       "category": "technology",
       "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
       "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
+    },
+    {
+      "id": "TWiT-1635-1115-864098",
+      "title": "TWiT 1115: AI Ponytail - 81 US Government Agencies Hacked via IIS Vulnerability",
+      "published": "2026-12-21T03:25:16+00:00",
+      "author": "TWiT",
+      "description": "AI's rapid evolution has left even longtime experts rethinking what's possible, as the conversation shifts from hypothetical doomsday talk to hands-on experiments, jaw-dropping agent demos, and the social friction shaping tomorrow's tech. From hacked water utilities to AI-driven security agents and supply chain chaos, this year-end episode explores how 2026's biggest tech stories are already reshaping daily life in multiple ways. 81 US agencies hit by AI hack exploiting Microsoft vulnerability…",
+      "link": "https://twit.tv/shows/this-week-in-tech/episodes/1115",
+      "image": "https://elroy.twit.tv/sites/default/files/styles/twit_slideshow_400x300/public/images/episodes/2026/12/864096/hero/TWIT1115_thumbnail.jpg",
+      "feed_name": "This Week in Tech (Audio)",
+      "feed_title": "This Week in Tech (Audio)",
+      "category": "technology",
+      "feed_url": "https://feeds.twit.tv/twit.xml",
+      "feed_icon": "https://elroy.twit.tv/sites/default/files/styles/twit_album_art_2048x2048/public/images/shows/this_week_in_tech/album_art/audio/twit_2022albumart_standard_2048.jpg"
     },
     {
       "id": "037FIfuk3sbnTKzqm4ukL1J",
@@ -13989,20 +14003,6 @@
       "category": "technology",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
-    },
-    {
-      "id": "01M9V9EMD2JFRH5TV9CTQY2V0N",
-      "title": "The Best White Elephant Gifts for Around $25",
-      "published": "2026-12-15T15:30:00+00:00",
-      "author": "Stephen Johnson",
-      "description": "Skip the gag-gift clutter with white elephant gifts that people actually want to steal.",
-      "link": "https://lifehacker.com/home/the-best-white-elephant-gifts?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01M9V9EMD2JFRH5TV9CTQY2V0N/hero-image.png",
-      "feed_name": "Lifehacker",
-      "feed_title": "Lifehacker",
-      "category": "technology",
-      "feed_url": "https://lifehacker.com/rss",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=lifehacker.com&sz=64"
     }
   ]
 }
