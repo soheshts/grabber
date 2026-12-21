@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-21T06:03:43.290407+00:00",
+  "updated": "2026-12-21T06:34:21.606231+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1459128",
+      "title": "Teardown of a TDS Water Quality Meter",
+      "published": "2026-12-21T06:00:30+00:00",
+      "author": "Maya Posch",
+      "description": "Recently [electronupdate] came across a delightfully cheap water quality meter on a popular online retailer’s website and figured that it’d make for a nice teardown and analysis video. Total Dissolved …read more",
+      "link": "https://hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/tds_water_quality_meter_electronupdate_youtube.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1459059",
       "title": "Mac Classic Spends Two Years on a Hot Canadian Roof",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/someone-built-wsl-for-macos-and-it-runs-xcode-on-windows/",
-      "title": "Someone built WSL for macOS, and it runs Xcode on Windows",
-      "published": "2026-12-06T14:06:16+00:00",
-      "author": "Hamed Paydarfar",
-      "description": "An open-source layer spins up an Intel macOS VM on Windows and surfaces Xcode windows alongside native apps.",
-      "link": "https://www.makeuseof.com/someone-built-wsl-for-macos-and-it-runs-xcode-on-windows/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/wsm-macos-on-windows-desktop.JPG",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
