@@ -1,9 +1,37 @@
 {
   "category": "World News",
-  "updated": "2026-12-21T07:04:06.765802+00:00",
+  "updated": "2026-12-21T07:33:36.834018+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o#0",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "published": "2026-12-21T07:25:04+00:00",
+      "author": null,
+      "description": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+      "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49f4/live/1d087ab0-fcd3-11f1-b416-013f5be3f990.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "108570708",
+      "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
+      "published": "2026-12-21T07:22:50+00:00",
+      "author": null,
+      "description": "From the war in Iran to electoral results around the world, here's a look back at the events that have transpired over 2026.",
+      "link": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108569854-1797210219577-gettyimages-2305542874-wh_briefing_250_112026.jpeg?v=1797210358&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/a-former-tesla-lawyer-transferred-about-2-million-in-stock-to-her-son-in-2022-then-fought-her-husband-over-a-2019-marital-agreement-wyoming-supreme-court-has-overturned-the-ruling-that-invalidated-their-deal/articleshow/136894822.cms",
       "title": "Former Tesla lawyer’s $2 million stock transfer sparks marital agreement battle",
@@ -647,20 +675,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o#0",
-      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-      "published": "2026-12-21T02:10:32+00:00",
-      "author": null,
-      "description": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
-      "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49f4/live/1d087ab0-fcd3-11f1-b416-013f5be3f990.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cq6228l377mdo#0",
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html",
-      "title": "Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’",
-      "published": "2026-12-16T12:14:46+00:00",
-      "author": "Ana Ionova",
-      "description": "Brazil’s Supreme Court vastly expanded its powers to fight online attacks by the far right and protect the nation’s democracy. Facing a crisis, it has reversed course.",
-      "link": "https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html",
-      "image": "https://static01.nyt.com/images/2026/12/16/world/16int-brazil-court/16int-brazil-court-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     }
   ]
 }
