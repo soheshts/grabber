@@ -1,9 +1,23 @@
 {
   "category": "technology",
-  "updated": "2026-12-21T01:03:51.202298+00:00",
+  "updated": "2026-12-21T01:33:36.262234+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.engadget.com/2345214/apple-unsold-products/",
+      "title": "This website sells Apple products you can't buy from Apple itself",
+      "published": "2026-12-21T01:00:00+00:00",
+      "author": "Filipe Espósito",
+      "description": "AppleUnsold resells the stands, chargers and displays you've probably seen at an Apple Store.",
+      "link": "https://www.engadget.com/2345214/apple-unsold-products/",
+      "image": "https://www.engadget.com/img/gallery/this-website-sells-apple-products-you-cant-buy-from-apple-itself/l-intro-1797000690.jpg",
+      "feed_name": "Engadget",
+      "feed_title": "Engadget - Technology News & Expert Reviews",
+      "category": "technology",
+      "feed_url": "https://www.engadget.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
+    },
     {
       "id": "https://hardware.slashdot.org/story/26/12/20/202244/the-us-senate-just-passed-sweeping-ai-chip-export-controls-setting-up-house-vote?utm_source=rss1.0mainlinkanon&utm_medium=feed",
       "title": "The US Senate Just Passed Sweeping AI Chip Export Controls, Setting Up House Vote",
@@ -13989,20 +14003,6 @@
       "category": "technology",
       "feed_url": "http://feeds.arstechnica.com/arstechnica/index",
       "feed_icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png"
-    },
-    {
-      "id": "TheNextWeb=ced61d23757911ea0213a2bed09762b4",
-      "title": "AI testing lab Irregular more than triples its valuation to $1.5bn",
-      "published": "2026-12-15T14:51:52+00:00",
-      "author": "Cristian Dina",
-      "description": "Irregular, a Tel Aviv lab that tests AI models before release, has raised a $200mn Series B led by Greenoaks, the company announced on Tuesday. Thrive Capital, Sequoia Capital, Redpoint Ventures, Swish Ventures, other funds, and angel investors also took part. Its clients include OpenAI, Anthropic, Google, and Meta. The round values Irregular at $1.5bn, […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/irregular-ai-testing-lab-200m-series-b-1-5bn-valuation",
-      "image": "https://media.thenextweb.com/2026/11/data-centre-server-racks-corridor-blue-purple-lights-render.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
     }
   ]
 }
