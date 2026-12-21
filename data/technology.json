@@ -1,9 +1,37 @@
 {
   "category": "technology",
-  "updated": "2026-12-21T10:33:46.471567+00:00",
+  "updated": "2026-12-21T11:04:24.690919+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://stratechery.com/?p=21853",
+      "title": "The 2026 Stratechery Year in Review",
+      "published": "2026-12-21T11:00:00+00:00",
+      "author": "Ben Thompson",
+      "description": "The most popular and most important posts on Stratechery in 2026.",
+      "link": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+      "image": null,
+      "feed_name": "Stratechery by Ben Thompson",
+      "feed_title": "Stratechery by Ben Thompson",
+      "category": "technology",
+      "feed_url": "http://stratechery.com/feed/",
+      "feed_icon": "https://i0.wp.com/stratechery.com/wp-content/uploads/2018/03/cropped-android-chrome-512x512-1.png?fit=32%2C32&ssl=1"
+    },
+    {
+      "id": "TheNextWeb=ab9c7e4727afffacb4a69e297b85551a",
+      "title": "Singapore sends an inspector into Megaspeed as Nvidia’s chip saga widens",
+      "published": "2026-12-21T10:45:43+00:00",
+      "author": "Ana-Maria Stanciuc",
+      "description": "Singapore has appointed an inspector to examine Megaspeed, the cloud company at the centre of the Nvidia chip-diversion scandal. Indranee Rajah, Second Minister for Finance, made the appointment on Sunday under the Companies Act, the Ministry of Finance said on Monday. The Megaspeed inspector is Nicky Tan Ng Kuang, chief executive of nTan Corporate Advisory. […] This story continues at The Next Web",
+      "link": "https://thenextweb.com/news/singapore-megaspeed-inspector-nvidia-wsj-chinese-executives",
+      "image": "https://media.thenextweb.com/2026/12/ocean-financial-centre-singapore-collyer-quay.avif",
+      "feed_name": "The Next Web",
+      "feed_title": "The Next Web",
+      "category": "technology",
+      "feed_url": "https://thenextweb.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
+    },
     {
       "id": "693e31d0-fb26-11f1-a8b9-2331ca311f74",
       "title": "The Vergecast Headphone Jack Spec-Tacular",
@@ -13975,34 +14003,6 @@
       "category": "technology",
       "feed_url": "https://www.cnet.com/rss/news/",
       "feed_icon": "https://www.cnet.com/wp-content/uploads/sites/2/cropped-favicon-480.png?w=32"
-    },
-    {
-      "id": "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/",
-      "title": "This Android 17 privacy feature protects your AI activity, but only for some users",
-      "published": "2026-12-15T16:15:00+00:00",
-      "author": "Luke James",
-      "description": "AI seal locks personal AI data in a hardware vault.",
-      "link": "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/",
-      "image": "https://www.engadget.com/img/gallery/this-android-17-privacy-feature-protects-your-ai-activity-but-only-for-some-users/l-intro-1796766540.jpg",
-      "feed_name": "Engadget",
-      "feed_title": "Engadget - Technology News & Expert Reviews",
-      "category": "technology",
-      "feed_url": "https://www.engadget.com/rss.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
-    },
-    {
-      "id": "https://www.theverge.com/?p=1056406",
-      "title": "Public’s new trading platform is built around AI",
-      "published": "2026-12-15T16:03:16+00:00",
-      "author": "Emma Roth",
-      "description": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could […]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PublicPro_Press_Image_2.png?quality=90&strip=all&crop=0,0,100,100",
-      "feed_name": "The Verge -  All Posts",
-      "feed_title": "The Verge",
-      "category": "technology",
-      "feed_url": "https://www.theverge.com/rss/index.xml",
-      "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
     }
   ]
 }
