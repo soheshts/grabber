@@ -1,7 +1,7 @@
 {
   "category": "funny",
-  "updated": "2026-12-21T13:03:54.603193+00:00",
-  "count": 831,
+  "updated": "2026-12-21T13:34:15.281281+00:00",
+  "count": 832,
   "summary": null,
   "items": [
     {
@@ -31,6 +31,20 @@
       "category": "funny",
       "feed_url": "http://syndication.thedailywtf.com/TheDailyWtf",
       "feed_icon": "https://www.google.com/s2/favicons?domain=thedailywtf.com&sz=64"
+    },
+    {
+      "id": "https://xkcd.com/3340/",
+      "title": "Landing Rockets",
+      "published": "2026-12-21T05:00:00+00:00",
+      "author": null,
+      "description": "",
+      "link": "https://xkcd.com/3340/",
+      "image": "https://imgs.xkcd.com/comics/landing_rockets.png",
+      "feed_name": "xkcd.com",
+      "feed_title": "xkcd.com",
+      "category": "funny",
+      "feed_url": "https://xkcd.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=xkcd.com&sz=64"
     },
     {
       "id": "https://cheezburger.com/47737861/pipe-in-renters-apartment-freezes-and-floods-downstairs-apartment-downstairs-neighbor-demands-500-to",

@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-21T13:03:54.603193+00:00",
-  "count": 407,
+  "updated": "2026-12-21T13:34:15.281281+00:00",
+  "count": 410,
   "summary": null,
   "items": [
     {
@@ -17,6 +17,48 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://christianheilmann.com/2026/12/22/interesting-links-december-22/",
+      "title": "Interesting links December 22 - Why does that star shine brighter?",
+      "published": "2026-12-23T10:30:00+00:00",
+      "author": "Chris Heilmann",
+      "description": "Contemporary Web Architecture Part II, Linked Web Storage, ASCII relaxation and voting out countries.",
+      "link": "https://christianheilmann.com/2026/12/22/interesting-links-december-22/",
+      "image": "https://christianheilmann.com/media/comrade-digger.jpg",
+      "feed_name": "Christian Heilmann",
+      "feed_title": "Christian Heilmann",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/chrisheilmann",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://christianheilmann.com/2026/12/21/interesting-links-december-21/",
+      "title": "Interesting links December 21 - can you tell what it is yet?",
+      "published": "2026-12-23T10:30:00+00:00",
+      "author": "Chris Heilmann",
+      "description": "AI attacks unemployment offices, Anna's Archive dead, nightly radios and knobs.",
+      "link": "https://christianheilmann.com/2026/12/21/interesting-links-december-21/",
+      "image": "https://christianheilmann.com/media/dancing-mathematician.webp",
+      "feed_name": "Christian Heilmann",
+      "feed_title": "Christian Heilmann",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/chrisheilmann",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://shkspr.mobi/blog/?p=77427",
+      "title": "Gadget Review: Cheap ZigBee Presence Detector ★★★★☆",
+      "published": "2026-12-21T12:34:42+00:00",
+      "author": "Terence Eden",
+      "description": "Technically this is the AOYAN AY-204Z - a passive infrared sensor - but you'll find this on AliExpress under a hundred different names. I got it on sale for £1.85, although it normally retails at a whopping £4. It is tiny. It connected instantly to HomeAssistant using ZHA. According to Zigbee2MQTT, there are a bunch of configurations you can set - including sensitivity and basic t…",
+      "link": "https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-presence-detector/",
+      "image": "https://shkspr.mobi/blog/wp-content/uploads/2026/11/sensor.webp",
+      "feed_name": "Terence Eden’s Blog",
+      "feed_title": "Terence Eden’s Blog",
+      "category": "personal blogs",
+      "feed_url": "https://shkspr.mobi/blog/feed/atom/",
+      "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
     },
     {
       "id": "https://allthingssmitty.com/2026/12/21/hanging-holiday-lights-with-css-offset-path",
