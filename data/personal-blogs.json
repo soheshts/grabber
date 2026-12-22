@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-22T17:04:25.296609+00:00",
-  "count": 419,
+  "updated": "2026-12-22T17:34:10.294114+00:00",
+  "count": 422,
   "summary": null,
   "items": [
     {
@@ -75,6 +75,20 @@
       "feed_icon": "https://www.google.com/s2/favicons?domain=gomakethings.com&sz=64"
     },
     {
+      "id": "https://gomakethings.com/articles/the-craft-that-we-lost/",
+      "title": "The craft that we lost",
+      "published": "2026-12-22T14:30:00+00:00",
+      "author": null,
+      "description": "There’s a lot to hate about AI, but one of the things I hate the most is how it robbed me of a career that I loved. I’m still employed as a web developer, and I still love the web (or pockets of it, anyways, or perhaps just the idea of it). But AI has robbed the profession of its craft. The stench of AI Working as a web craftsperson used to involve sharing best practices with peers.",
+      "link": "https://gomakethings.com/articles/the-craft-that-we-lost/",
+      "image": "https://gomakethings.com/img/og.png",
+      "feed_name": "Go Make Things",
+      "feed_title": "Go Make Things",
+      "category": "personal blogs",
+      "feed_url": "https://gomakethings.com/feed/index.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=gomakethings.com&sz=64"
+    },
+    {
       "id": "https://shkspr.mobi/blog/?p=77796",
       "title": "Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆",
       "published": "2026-12-22T12:34:30+00:00",
@@ -129,6 +143,34 @@
       "category": "personal blogs",
       "feed_url": "http://adactio.com/journal/rss/",
       "feed_icon": "https://adactio.com/images/amplogo.png"
+    },
+    {
+      "id": "https://heydonworks.com/article/the-details-element/",
+      "title": "The details element",
+      "published": "2026-12-22T00:00:00+00:00",
+      "author": null,
+      "description": "An unofficial guide to the HTML details element",
+      "link": "https://heydonworks.com/article/the-details-element/",
+      "image": "https://heydonworks.com/images/unofficial.png",
+      "feed_name": "HeydonWorks",
+      "feed_title": "HeydonWorks",
+      "category": "personal blogs",
+      "feed_url": "http://www.heydonworks.com/feed",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=heydonworks.com&sz=64"
+    },
+    {
+      "id": "https://www.aleksandrhovhannisyan.com/blog/introduction-to-tor/",
+      "title": "An Introduction to Tor",
+      "published": "2026-12-22T00:00:00+00:00",
+      "author": "Aleksandr Hovhannisyan (aleksandrhovhannisyan@gmail.com)",
+      "description": "Learn how the Tor protocol works, how onion services provide bidirectional anonymity, and some of the limitations of anonymity networks.",
+      "link": "https://www.aleksandrhovhannisyan.com/blog/introduction-to-tor/",
+      "image": "https://www.aleksandrhovhannisyan.com/blog/introduction-to-tor/ejW8ho7nAG-2564.png",
+      "feed_name": "Aleksandr Hovhannisyan",
+      "feed_title": "Aleksandr Hovhannisyan",
+      "category": "personal blogs",
+      "feed_url": "https://www.aleksandrhovhannisyan.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.aleksandrhovhannisyan.com&sz=64"
     },
     {
       "id": "https://www.bennadel.com/blog/4947-application-scope-persists-across-failed-coldfusion-bootstrapping.htm",
