@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-22T22:03:52.506073+00:00",
+  "updated": "2026-12-22T22:34:30.637830+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/openai-new-model-designed-cpu-core-thats-5x-faster/",
+      "title": "OpenAI's new model designed a CPU core that's 5x faster than the reference",
+      "published": "2026-12-22T22:19:03+00:00",
+      "author": "Shaheer Khan",
+      "description": "GPT-Ada built a 64-bit RISC-V CPU, and it even boots Linux",
+      "link": "https://www.makeuseof.com/openai-new-model-designed-cpu-core-thats-5x-faster/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/04/amd-ryzen-cpu.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/windows-11-2027-platform-upgrade/",
       "title": "Windows 11 could get a major platform upgrade in 2027, and 26H1 PCs are why",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/i-put-claude-code-on-an-old-android-phone-and-its-a-real-dev-box/",
-      "title": "I put Claude Code on an old Android phone, and it's a real dev box",
-      "published": "2026-12-08T14:00:16+00:00",
-      "author": "Adam Davidson",
-      "description": "Better call Claude.",
-      "link": "https://www.howtogeek.com/i-put-claude-code-on-an-old-android-phone-and-its-a-real-dev-box/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/claude-code-running-in-termux-on-a-samsung-galaxy-s8-on-a-desk.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
