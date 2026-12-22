@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-22T18:34:07.647290+00:00",
-  "count": 421,
+  "updated": "2026-12-22T19:04:16.903109+00:00",
+  "count": 422,
   "summary": null,
   "items": [
     {
@@ -87,6 +87,20 @@
       "category": "personal blogs",
       "feed_url": "https://gomakethings.com/feed/index.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=gomakethings.com&sz=64"
+    },
+    {
+      "id": "https://alex.party/posts/2026-12-22-fresh-hot-css-css-grid/",
+      "title": "Fresh Hot CSS: CSS Grid",
+      "published": "2026-12-22T13:30:00+00:00",
+      "author": null,
+      "description": "You’ve probably used display: flex to be able to easily make a grid of items, or align things within a container. While display: flex is a one-dimensional way of doing sizing for child elements, display: grid allows you to have a two-dimensional adjustment. You define a series of rows and columns that allow you to have them be sized based on the parent’s , or overlap, or whatever it is that you want. Now let’s look at a classic layout example. We have a layout that looks like this: As you can s…",
+      "link": "https://alex.party/posts/2026-12-22-fresh-hot-css-css-grid/",
+      "image": null,
+      "feed_name": "Alex.Party",
+      "feed_title": "Alex.Party",
+      "category": "personal blogs",
+      "feed_url": "https://alex.party/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=alex.party&sz=64"
     },
     {
       "id": "https://shkspr.mobi/blog/?p=77796",
