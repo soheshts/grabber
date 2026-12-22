@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-22T15:04:49.994945+00:00",
-  "count": 418,
+  "updated": "2026-12-22T15:33:39.200499+00:00",
+  "count": 419,
   "summary": null,
   "items": [
     {
@@ -45,6 +45,34 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://kilianvalkhof.com/?p=3570",
+      "title": "My 2026 HTMHell Advent calendar entry",
+      "published": "2026-12-22T14:36:44+00:00",
+      "author": "Kilian Valkhof",
+      "description": "It’s the end of 2026 already. whelp. Like previous years, I contributed to the HTMLhell advent calender. This year, I tackled text-scale. I initially struggled to understand what it solved, but really dove into it while building the text-scale testing tooling in Polypane. That helped me gain a much better understanding of how text is […] The post My 2026 HTMHell Advent calendar entry first appeared on Kilian Valkhof .",
+      "link": "https://kilianvalkhof.com/2026/css-html/my-2026-htmhell-advent-calendar-entry/",
+      "image": "https://kilianvalkhof.com/wp-content/uploads/og.jpg",
+      "feed_name": "Kilian Valkhof",
+      "feed_title": "Kilian Valkhof",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/Kilianvalkhofcom",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=kilianvalkhof.com&sz=64"
+    },
+    {
+      "id": "https://gomakethings.com/articles/how-will-you-pay-for-that/",
+      "title": "How will you pay for that?",
+      "published": "2026-12-22T14:30:00+00:00",
+      "author": null,
+      "description": "Propose any major social program, and without fail someone will ask… But how will we pay for that!? The answer is always painfully simple and easy: tax the rich. Universal healthcare? Tax the rich! Guaranteed housing? Tax the rich! Universal food programs? Tax the rich! Clothing? Tax the rich! Free higher education? Tax the rich! Green energy investments? Tax the rich! Universal Basic Income? Tax the rich! Solvable, today.",
+      "link": "https://gomakethings.com/articles/how-will-you-pay-for-that/",
+      "image": "https://gomakethings.com/img/og.png",
+      "feed_name": "Go Make Things",
+      "feed_title": "Go Make Things",
+      "category": "personal blogs",
+      "feed_url": "https://gomakethings.com/feed/index.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=gomakethings.com&sz=64"
     },
     {
       "id": "https://shkspr.mobi/blog/?p=77796",
@@ -5127,20 +5155,6 @@
       "category": "personal blogs",
       "feed_url": "https://www.raymondcamden.com/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.raymondcamden.com&sz=64"
-    },
-    {
-      "id": "https://dariuszwinkler.com/photo/0201/",
-      "title": "#0201",
-      "published": "2026-11-22T15:06:31+00:00",
-      "author": "Dariusz Winkler",
-      "description": "A curvy road between trees and a lake leading to the Mount Cook mountain.",
-      "link": "https://dariuszwinkler.com/photo/0201/",
-      "image": "https://dariuszwinkler.com/photo/0201/0201-small.webp",
-      "feed_name": "Darek Kay",
-      "feed_title": "Dariusz Winkler",
-      "category": "personal blogs",
-      "feed_url": "https://darekkay.com/atom.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=dariuszwinkler.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",

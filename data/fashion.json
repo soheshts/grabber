@@ -1,9 +1,37 @@
 {
   "category": "fashion",
-  "updated": "2026-12-22T15:04:49.994945+00:00",
+  "updated": "2026-12-22T15:33:39.200499+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://fashionista.com/2026/12/my-sunday-ski-skiwear-brand",
+      "title": "My Sunday Ski: A London-Based, Fashion-Forward Skiwear Brand",
+      "published": "2026-12-22T15:30:00+00:00",
+      "author": "Fashionista",
+      "description": "The label is \"redefining slope style through couture-inspired silhouettes and functional design.\"",
+      "link": "https://fashionista.com/2026/12/my-sunday-ski-skiwear-brand",
+      "image": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExMjg2/my-sunday-ski.jpg?profile=rss",
+      "feed_name": "Fashionista",
+      "feed_title": "Fashionista Full",
+      "category": "fashion",
+      "feed_url": "https://fashionista.com/.rss/excerpt/",
+      "feed_icon": "https://fashionista.com/site/images/apple-touch-icon.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/22/style/mall-resurgence-holiday-shopping.html",
+      "title": "Shoppers Are Returning to Malls This Holiday Season",
+      "published": "2026-12-22T15:17:18+00:00",
+      "author": "Steven Kurutz and Lauren Lancaster",
+      "description": "In scenes reminiscent of the 1980s, crowds have returned to the mall this holiday season. “I’m not a fan of buying online,” one shopper said.",
+      "link": "https://www.nytimes.com/2026/12/22/style/mall-resurgence-holiday-shopping.html",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22MALLY-CHRISTMAS-01-kvgz/22MALLY-CHRISTMAS-01-kvgz-mediumSquareAt3X.jpg",
+      "feed_name": "NYT > Style",
+      "feed_title": "NYT > Style",
+      "category": "fashion",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/FashionandStyle.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "http://www.elle.com/fashion/trend-reports/a74750115/best-skirt-pants-trend/",
       "title": "Skirt Pants Are Here to Transform Your Winter Outfits",
@@ -285,22 +313,8 @@
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
-      "id": "https://www.nytimes.com/2026/12/22/style/mall-resurgence-holiday-shopping.html",
-      "title": "Have Yourself a Mall-y Christmas",
-      "published": "2026-12-22T10:01:02+00:00",
-      "author": "Steven Kurutz and Lauren Lancaster",
-      "description": "In scenes reminiscent of the 1980s, crowds have returned to the mall this holiday season. “I’m not a fan of buying online,” one shopper said.",
-      "link": "https://www.nytimes.com/2026/12/22/style/mall-resurgence-holiday-shopping.html",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22MALLY-CHRISTMAS-01-kvgz/22MALLY-CHRISTMAS-01-kvgz-mediumSquareAt3X.jpg",
-      "feed_name": "NYT > Style",
-      "feed_title": "NYT > Style",
-      "category": "fashion",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/FashionandStyle.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
       "id": "AQAZP4SZRTcR9CWgieEtzZ",
-      "title": "5 Chic Winter Nordstrom Outfits That’ll Make Everyone Think You Hired a Secret Stylist",
+      "title": "5 Chic Winter Nordstrom Outfits That'll Make Everyone Think You Hired a Secret Stylist",
       "published": "2026-12-22T09:45:00+00:00",
       "author": "Yusra Siddiqui",
       "description": "I'll keep this between us.",
@@ -342,7 +356,7 @@
     },
     {
       "id": "na6DUXzc9Vp9UptZGLD9xH",
-      "title": "Jacquard! Dalmatian! Micro Florals! 2027’s Richest-Looking Prints Are As Follows",
+      "title": "Jacquard! Dalmatian! Micro Florals! 2027's Richest-Looking Prints Are as Follows",
       "published": "2026-12-22T09:00:00+00:00",
       "author": "Kelsey Stewart",
       "description": "New year, more expensive-looking outfits.",
@@ -13989,20 +14003,6 @@
       "category": "fashion",
       "feed_url": "https://www.elle.com/rss/fashion.xml/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.elle.com&sz=64"
-    },
-    {
-      "id": "eCdaFrPstJWmcvZ7982njm",
-      "title": "I'm a Recent Bride and a Fine Jewelry Obsessive—Consider This Your Wedding-Day Diamond Shopping Guide",
-      "published": "2026-12-02T19:24:20+00:00",
-      "author": "Ana Escalante",
-      "description": "The best of the best.",
-      "link": "https://www.whowhatwear.com/fashion/jewelry/fashion-editor-bridal-jewelry-guide",
-      "image": "https://cdn.mos.cms.futurecdn.net/fvfPSLzAzj9BjePRJMtWT9-1920-80.jpg",
-      "feed_name": "Who What Wear",
-      "feed_title": "Latest from Who What Wear",
-      "category": "fashion",
-      "feed_url": "https://www.whowhatwear.com/rss",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.whowhatwear.com&sz=64"
     }
   ]
 }
