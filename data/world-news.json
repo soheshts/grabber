@@ -1,13 +1,13 @@
 {
   "category": "World News",
-  "updated": "2026-12-22T08:03:57.586096+00:00",
+  "updated": "2026-12-22T08:33:43.633701+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
       "id": "108575934",
-      "title": "U.S. export curbs could exacerbate chip shortages, boost China’s push to build its own machines, ASML warns",
-      "published": "2026-12-22T07:57:16+00:00",
+      "title": "ASML shares fall around 3% after House passes bill tightening AI export controls",
+      "published": "2026-12-22T08:16:30+00:00",
       "author": null,
       "description": "ASML says U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
       "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
@@ -273,7 +273,7 @@
     {
       "id": "https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html",
       "title": "America’s New Grip on Cuba",
-      "published": "2026-12-22T05:52:41+00:00",
+      "published": "2026-12-22T05:52:42+00:00",
       "author": "Jack Nicas",
       "description": "The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel.",
       "link": "https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html",
@@ -1669,6 +1669,20 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po#1",
+      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+      "published": "2026-12-21T17:38:19+00:00",
+      "author": null,
+      "description": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
+      "link": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8418/live/5a0c0bf0-fd61-11f1-bba1-1dc7aaef0ea9.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/two-california-couples-bought-30-acres-together-in-1976-and-shared-an-old-farm-road-for-decades-50-years-later-appeals-judges-have-ruled-that-new-owners-can-keep-using-it-instead-of-building-a-177000-alternative/articleshow/136927664.cms",
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/ai-anxiety-moves-from-layoff-worries-to-existential-fears-12477014#publisher=newsstand",
-      "title": "AI Anxiety Moves From Layoff Worries To Existential Fears",
-      "published": "2026-12-17T08:02:12+00:00",
-      "author": null,
-      "description": "Many providers said they use well-known techniques for helping manage anxiety.",
-      "link": "https://www.ndtv.com/world-news/ai-anxiety-moves-from-layoff-worries-to-existential-fears-12477014#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/imc55dnnk_ai-generic_625x300_17_December_26.jpeg",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     }
   ]
 }
