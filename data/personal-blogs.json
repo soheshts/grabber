@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-22T19:33:44.537320+00:00",
-  "count": 422,
+  "updated": "2026-12-22T20:03:37.208994+00:00",
+  "count": 424,
   "summary": null,
   "items": [
     {
@@ -187,6 +187,20 @@
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.aleksandrhovhannisyan.com&sz=64"
     },
     {
+      "id": "https://ruuda.nl/2026/faux-active-voice",
+      "title": "Faux active voice",
+      "published": "2026-12-22T00:00:00+00:00",
+      "author": "Ruud van Asseldonk",
+      "description": "Common technical writing advice is to change passive to active voice to clarify who acts, but active voice isn’t always enough.",
+      "link": "https://ruuda.nl/2026/faux-active-voice",
+      "image": null,
+      "feed_name": "Ruud van Asseldonk",
+      "feed_title": "Ruud van Asseldonk",
+      "category": "personal blogs",
+      "feed_url": "https://ruudvanasseldonk.com/feed.xml",
+      "feed_icon": "/favicon.png"
+    },
+    {
       "id": "https://www.bennadel.com/blog/4947-application-scope-persists-across-failed-coldfusion-bootstrapping.htm",
       "title": "Application Scope Persists Across Failed ColdFusion Bootstrapping",
       "published": "2026-12-21T23:34:04+00:00",
@@ -283,6 +297,20 @@
       "category": "personal blogs",
       "feed_url": "https://paulitaylor.com/feed/",
       "feed_icon": "https://paulitaylor.com/wp-content/uploads/2020/06/cropped-living-on-the-edge-844873.jpg?w=32"
+    },
+    {
+      "id": "https://alex.party/posts/2026-12-21-fixing-astro-xslt-rendering/",
+      "title": "Fixing Astro XSLT Rendering",
+      "published": "2026-12-21T14:22:00+00:00",
+      "author": null,
+      "description": "Chrome 158 (November 17th, 2026) dropped support for rendering XSLT stylesheets. This is very sad news for those of us who have put time and energy into styling ours. However, there is a very easy solution to implement in astro. TL;DR Do the following for your astro project: 1. Install Dependencies npm install xslt-polyfill vite-plugin-static-copy 2. Edit astro.config.{js|mjs|ts} import { defineConfig } from \"astro/config\" ; import { viteStaticCopy } from \"vite-plugin-static-copy\" ; export defa…",
+      "link": "https://alex.party/posts/2026-12-21-fixing-astro-xslt-rendering/",
+      "image": "https://res.cloudinary.com/fimion/image/upload/$title_!Fixing%20Astro%20XSLT%20Rendering!/t_alex-party-social-card/v1622614411/alex.party/preview-template.png",
+      "feed_name": "Alex.Party",
+      "feed_title": "Alex.Party",
+      "category": "personal blogs",
+      "feed_url": "https://alex.party/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=alex.party&sz=64"
     },
     {
       "id": "https://www.lukew.com/ff/entry.asp?2178",
