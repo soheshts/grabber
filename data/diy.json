@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-22T11:03:59.941967+00:00",
+  "updated": "2026-12-22T11:33:50.137575+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/best-truly-free-streaming-services/",
+      "title": "These truly free streaming services have thousands of movies you can watch right now",
+      "published": "2026-12-22T11:30:16+00:00",
+      "author": "Brandon Miniman",
+      "description": "You should try these free streaming services.",
+      "link": "https://www.makeuseof.com/best-truly-free-streaming-services/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/feat1-1.jpeg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/5-things-your-google-pixel-can-do-without-installing-an-app/",
+      "title": "5 things your Google Pixel can do without installing an app",
+      "published": "2026-12-22T11:30:15+00:00",
+      "author": "Sanya Shah",
+      "description": "No extra apps, just Pixel magic",
+      "link": "https://www.howtogeek.com/5-things-your-google-pixel-can-do-without-installing-an-app/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/08/hilight-on-pixel-11-pro-fold-1.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/control-d-traffic-redirection-without-vpn/",
       "title": "NextDNS and Control D both block ads, but only one can replace part of your VPN",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/i-put-linux-on-a-used-thinkpad-and-it-beat-a-new-chromebook/",
-      "title": "I put Linux on a used ThinkPad and it beat a new Chromebook",
-      "published": "2026-12-07T17:30:16+00:00",
-      "author": "Umair Khurshid",
-      "description": "A $650 laptop should have no trouble beating a $300 laptop. Right?",
-      "link": "https://www.howtogeek.com/i-put-linux-on-a-used-thinkpad-and-it-beat-a-new-chromebook/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/lenovo-thinkpad-t14-gen-2-running-fedora-linux-while-being-held-in-one-hand.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/windows-11-fixing-file-explorer-folder-in-use-error/",
-      "title": "Microsoft is fixing one of File Explorer's most annoying problems",
-      "published": "2026-12-07T17:15:16+00:00",
-      "author": "Jefferson Mangubat",
-      "description": "Windows 11's new File Explorer update ends the \"Folder in Use\" guessing game.",
-      "link": "https://www.howtogeek.com/windows-11-fixing-file-explorer-folder-in-use-error/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/windows-file-explorer-laptop-screen-medium-icons-word-pdf.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
