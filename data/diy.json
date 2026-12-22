@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-22T20:03:37.208994+00:00",
+  "updated": "2026-12-22T20:33:28.461875+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/things-home-assistant-knows-about-your-smart-home/",
+      "title": "6 things Home Assistant knows about your smart home that you never thought to ask",
+      "published": "2026-12-22T20:30:15+00:00",
+      "author": "Adam Davidson",
+      "description": "It knows what you did last summer.",
+      "link": "https://www.howtogeek.com/things-home-assistant-knows-about-your-smart-home/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/the-network-discovery-browsers-in-the-home-assistant-app-on-an-iphone.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/133680/htg-explains-what-is-a-vpn/",
+      "title": "What is a VPN, and why would I need one?",
+      "published": "2026-12-22T20:15:15+00:00",
+      "author": "Chris Hoffman, Nick Lewis",
+      "description": "Do you need a VPN to be safe on the internet?",
+      "link": "https://www.howtogeek.com/133680/htg-explains-what-is-a-vpn/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2018/04/52638820954_b8557161ae_o.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/this-developer-gave-up-almost-everything-to-slash-the-ram-use-of-their-new-browser/",
+      "title": "This developer gave up almost everything to slash the RAM use of their new browser",
+      "published": "2026-12-22T20:04:16+00:00",
+      "author": "Tyler Cross",
+      "description": "They built it off Microsoft's existing WebView32 browser but trimmed everything down for the sake of RAM.",
+      "link": "https://www.howtogeek.com/this-developer-gave-up-almost-everything-to-slash-the-ram-use-of-their-new-browser/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2025/11/microsoft-edge-logo-over-a-sea.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/i-let-a-desktop-ai-teach-me-new-apps-and-youtube-tutorials-are-dead-to-me/",
       "title": "I let a desktop AI teach me new apps, and YouTube tutorials are dead to me",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1433041",
-      "title": "Careful Cuts Hack the SwitchBot Dashboard",
-      "published": "2026-12-08T12:00:57+00:00",
-      "author": "Tom Nardi",
-      "description": "The SwitchBot Home Dashboard is a simple and relatively affordable way to get pertinent information up on a 7.5 inch electronic paper display. But like so many gadgets these days …read more",
-      "link": "https://hackaday.com/2026/12/08/careful-cuts-hack-the-switchbot-dashboard/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/switchbot_feat2.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/best-post-quantum-vpns/",
-      "title": "4 VPNs that already use post-quantum encryption, and why you need one now",
-      "published": "2026-12-08T12:00:18+00:00",
-      "author": "Afam Onyimadu",
-      "description": "Having post-quantum protection and actually using it are two different things.",
-      "link": "https://www.makeuseof.com/best-post-quantum-vpns/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/09/mullvad-on-macos.jpeg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/this-new-office-suite-is-rethinking-libreoffice/",
-      "title": "A new open-source office suite is taking LibreOffice in a different direction",
-      "published": "2026-12-08T11:30:16+00:00",
-      "author": "Afam Onyimadu",
-      "description": "Its compatibility notes admit what still hasn't been tested yet.",
-      "link": "https://www.makeuseof.com/this-new-office-suite-is-rethinking-libreoffice/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/06/libreoffice-running-on-windows-11.JPG",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
