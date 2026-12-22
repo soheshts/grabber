@@ -1,9 +1,23 @@
 {
   "category": "space",
-  "updated": "2026-12-22T21:33:36.646063+00:00",
+  "updated": "2026-12-22T22:03:52.506073+00:00",
   "count": 608,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nasa.gov/?post_type=press-release&p=1075853",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "published": "2026-12-22T21:57:06+00:00",
+      "author": "Jessica Taveau",
+      "description": "NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7 a.m. EST on Thursday, Dec. 24, with coverage […]",
+      "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "image": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+      "feed_name": "NASA Breaking News",
+      "feed_title": "NASA",
+      "category": "space",
+      "feed_url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.nasa.gov&sz=64"
+    },
     {
       "id": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
       "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
@@ -8501,20 +8515,6 @@
       "category": "space",
       "feed_url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.nasa.gov&sz=64"
-    },
-    {
-      "id": "oaMrJVneqLBTjdZkuAYtk6",
-      "title": "Ariane 6 rocket successfully launches 36 Amazon Leo satellites into orbit after delay (video)",
-      "published": "2026-11-22T22:00:00+00:00",
-      "author": "Mike Wall",
-      "description": "Launch occurred at 6:14 a.m. ET on Tuesday (Nov. 24).",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-amazon-leo-internet-satellite-launch",
-      "image": "https://cdn.mos.cms.futurecdn.net/JkgFnZ2gfGBVBavtacHWSc-1920-80.jpg",
-      "feed_name": "Space.com",
-      "feed_title": "Latest from Space.com",
-      "category": "space",
-      "feed_url": "https://www.space.com/feeds/all",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.space.com&sz=64"
     }
   ]
 }
