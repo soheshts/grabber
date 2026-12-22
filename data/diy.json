@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-22T14:33:20.417683+00:00",
+  "updated": "2026-12-22T15:04:49.994945+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/home-assistant-installer-makes-setting-up-your-smart-home-a-lot-easier/",
+      "title": "Home Assistant Installer makes setting up your smart home a lot easier",
+      "published": "2026-12-22T14:50:13+00:00",
+      "author": "Viraj Gawde",
+      "description": "Home Assistant Installer does the hard part for you, taking the guesswork out of OS images, bootable drives, and virtual machine setup.",
+      "link": "https://www.howtogeek.com/home-assistant-installer-makes-setting-up-your-smart-home-a-lot-easier/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2025/03/the-home-assistant-logo-with-octocon-rgb-led-lights-on-the-wall-in-the-background.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/excel-third-dimension-monthly-reports-easy/",
       "title": "Excel has a third dimension, and it makes monthly reports ridiculously easy",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/most-useful-ai-phone-doesnt-need-internet/",
-      "title": "The most useful AI on my phone doesn't need an internet connection",
-      "published": "2026-12-07T20:00:16+00:00",
-      "author": "Yadullah Abidi",
-      "description": "Cloud AI knows the world. This one knows who's waiting on my reply.",
-      "link": "https://www.makeuseof.com/most-useful-ai-phone-doesnt-need-internet/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/local-ai-agent-app-running-on-pixel-9a.JPG",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
