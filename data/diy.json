@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-22T12:04:03.695733+00:00",
+  "updated": "2026-12-22T12:33:29.183618+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/rebuilding-android-auto-google-isnt-involved/",
+      "title": "Someone's rebuilding Android Auto from scratch and Google isn't involved",
+      "published": "2026-12-22T12:30:16+00:00",
+      "author": "Yadullah Abidi",
+      "description": "Google's Android Auto had one job. A free GitHub app did it without asking.",
+      "link": "https://www.makeuseof.com/rebuilding-android-auto-google-isnt-involved/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/aare-running-on-aftermarket-android-auto-headunit.JPG",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/an-old-synology-without-updates-still-makes-a-great-backup-target/",
+      "title": "Your old Synology without updates makes the perfect backup target",
+      "published": "2026-12-22T12:30:15+00:00",
+      "author": "Monica J. White",
+      "description": "Your old Synology NAS isn't useless just because updates have stopped",
+      "link": "https://www.howtogeek.com/an-old-synology-without-updates-still-makes-a-great-backup-target/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2024/03/53545619116_cdae773467_o-2.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/enterprise-wi-fi-has-a-trick-for-devices-that-refuse-to-switch-networks/",
       "title": "Enterprise Wi-Fi has a trick for devices that refuse to switch networks",
@@ -31,6 +59,20 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1459431",
+      "title": "Making a 100 year old Airplane with 21st Century Technology",
+      "published": "2026-12-22T12:00:13+00:00",
+      "author": "Fenix Guthrie",
+      "description": "The years between World War One and World War Two saw some of the greatest advances in aviation. This Golden Age of Aviation saw airships, the beginnings of commercial aviation, …read more",
+      "link": "https://hackaday.com/2026/12/22/making-a-100-year-old-airplane-with-21st-century-technology/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/wingRib.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     },
     {
       "id": "https://www.makeuseof.com/best-truly-free-streaming-services/",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/excel-sql-crunch-million-rows-rethinking-spreadsheets/",
-      "title": "I made Excel and SQL crunch a million rows, and I’m rethinking my spreadsheets",
-      "published": "2026-12-07T18:00:17+00:00",
-      "author": "Yadullah Abidi",
-      "description": "Your boss loves Excel. Your million-row CSV has other plans.",
-      "link": "https://www.makeuseof.com/excel-sql-crunch-million-rows-rethinking-spreadsheets/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/excel-and-duckdb-running-on-windows-laptop.JPG",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/i-changed-this-android-setting-to-make-public-wi-fi-safer/",
-      "title": "I changed this Android setting to make public Wi-Fi safer",
-      "published": "2026-12-07T18:00:16+00:00",
-      "author": "Sanya Shah",
-      "description": "Free Wi-Fi isn't always what it seems",
-      "link": "https://www.howtogeek.com/i-changed-this-android-setting-to-make-public-wi-fi-safer/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/10/private-dns-screen-on-a-morotola-razr-fold-1.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1431655",
-      "title": "LinuxRunner Brings Linux to Modern iPhones",
-      "published": "2026-12-07T18:00:00+00:00",
-      "author": "Bryan Cockfield",
-      "description": "As much as we would all enjoy a quality open source Linux phone whose functions work out-of-the-box without any hassle, we’re mostly stuck with various Android phones with locked bootloaders …read more",
-      "link": "https://hackaday.com/2026/12/07/linuxrunner-brings-linux-to-modern-iphones/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/linuxrunner-main.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }

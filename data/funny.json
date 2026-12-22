@@ -1,7 +1,7 @@
 {
   "category": "funny",
-  "updated": "2026-12-22T12:04:03.695733+00:00",
-  "count": 835,
+  "updated": "2026-12-22T12:33:29.183618+00:00",
+  "count": 836,
   "summary": null,
   "items": [
     {
@@ -17,6 +17,20 @@
       "category": "funny",
       "feed_url": "https://awkwardfamilyphotos.com/feed/",
       "feed_icon": "https://s3.awkwardfamilyphotos.com/wp-content/uploads/2026/10/01091651/cropped-afp-icon-1-32x32.png"
+    },
+    {
+      "id": "https://thedailywtf.com/articles/zero-purpose",
+      "title": "CodeSOD: Zero Purpose",
+      "published": "2026-12-22T06:30:00+00:00",
+      "author": "Remy Porter",
+      "description": "Gaetan ( previously ), continues to support terrible physics-oriented C++ code. You often have to ask youreslf, \"How much thought went into this code?\" And the answer is often, \"Zero. Zero thought.\" if ( quantity <= ZERO ) { if (trace_level > 0 ) { printf ( \"quantity = %g ; setting to zero\" , quantity); } quantity = std:: max (( double )ZERO,quantity); } Here, we want to ensure that the quantity gets clamped to ZERO , so we start by checking if quantity is less than ZERO , and if it is, we call…",
+      "link": "https://thedailywtf.com/articles/zero-purpose",
+      "image": "https://thedailywtf.com/images/inedo/buildmaster-icon.png",
+      "feed_name": "The Daily WTF",
+      "feed_title": "The Daily WTF",
+      "category": "funny",
+      "feed_url": "http://syndication.thedailywtf.com/TheDailyWtf",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thedailywtf.com&sz=64"
     },
     {
       "id": "https://www.penny-arcade.com/news/post/2026/12/22/speelycaptors",
@@ -935,7 +949,7 @@
       "author": "Frank",
       "description": "The post Classic Secrets appeared first on PostSecret .",
       "link": "https://postsecret.com/2026/12/19/classic-secrets-38/",
-      "image": "https://i0.wp.com/postsecret.com/wp-content/uploads/2014/08/happy.jpg?resize=526%2C342",
+      "image": "https://i0.wp.com/postsecret.com/wp-content/uploads/2014/08/happy.jpg?resize=572%2C372",
       "feed_name": "PostSecret",
       "feed_title": "PostSecret",
       "category": "funny",
