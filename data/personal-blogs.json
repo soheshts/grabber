@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-23T20:04:41.305145+00:00",
-  "count": 418,
+  "updated": "2026-12-23T20:33:45.090104+00:00",
+  "count": 420,
   "summary": null,
   "items": [
     {
@@ -17,6 +17,34 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://keithjgrant.com/posts/2026/12/introducing-argot-a-css-toolset/",
+      "title": "Introducing Argot: A Modern CSS Toolset",
+      "published": "2026-12-23T20:26:56+00:00",
+      "author": "Keith J. Grant (barkeep@keithjgrant.com)",
+      "description": "I have been having a lot of fun working on something for the past couple months, and it’s well past time I properly announce it. Introducing Argot , a CSS development toolset. It’s honestly a little hard to explain; it has a lot of loosely-connected features, several of which I’m quite proud of: A modern CSS processor A standardized vocabulary for CSS naming custom properties A color palette building toolset A pipeline for rapidly scaffolding a new CSS project As one person said on BlueSky, “ho…",
+      "link": "https://keithjgrant.com/posts/2026/12/introducing-argot-a-css-toolset/",
+      "image": "https://res.cloudinary.com/keithjgrant/image/fetch/c_scale,f_auto,w_600/https://keithjgrant.com//images/2026/coding-at-desk.jpg",
+      "feed_name": "Keith J. Grant",
+      "feed_title": "Keith J. Grant",
+      "category": "personal blogs",
+      "feed_url": "https://keithjgrant.com/posts/index.xml",
+      "feed_icon": "http://keithjgrant.com/favicon.ico"
+    },
+    {
+      "id": "https://www.bram.us/?p=37152",
+      "title": "Cranking View Transitions up to 11 (2026.06.11 @ CSS Day)",
+      "published": "2026-12-23T20:17:43+00:00",
+      "author": "Bramus!",
+      "description": "Back in June I was in Amsterdam for CSS Day 2026 , where I stepped in at the last minute to give a talk on pushing the View Transition API to its limits. While writing my recent post on interruptible View Transitions I realized I had completely forgotten to publish a write-up for this one 😅 — so here I am, finally making up for that!",
+      "link": "https://www.bram.us/2026/12/23/cranking-view-transitions-up-to-11-2026-06-11-css-day/",
+      "image": "https://www.bram.us/wordpress/wp-content/uploads/2026/12/img_6b2c26945f02c.webp",
+      "feed_name": "Bram.us",
+      "feed_title": "Bram.us",
+      "category": "personal blogs",
+      "feed_url": "https://www.bram.us/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.bram.us&sz=64"
     },
     {
       "id": "https://www.bennadel.com/blog/4948-fixing-a-vulnerability-in-my-user-lookup-logic-in-coldfusion.htm",

@@ -1,9 +1,37 @@
 {
   "category": "gaming",
-  "updated": "2026-12-23T20:04:41.305145+00:00",
+  "updated": "2026-12-23T20:33:45.090104+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.polygon.com/cairn-original-prototype/",
+      "title": "One of 2026's Best Video Games Succeeded by Ignoring What Everyone Thought It Needed",
+      "published": "2026-12-23T20:30:17+00:00",
+      "author": "Matt Patches",
+      "description": "The Game Bakers know how lucky they are to have made Cairn on their own terms.",
+      "link": "https://www.polygon.com/cairn-original-prototype/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/5_rucksack_blogpost_rappel-1-1024x576.png",
+      "feed_name": "Polygon -  All",
+      "feed_title": "Polygon.com",
+      "category": "gaming",
+      "feed_url": "https://www.polygon.com/rss/index.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.polygon.com&sz=64"
+    },
+    {
+      "id": "https://store.steampowered.com/news/300785/",
+      "title": "Team Fortress 2 Update Released",
+      "published": "2026-12-23T20:22:00+00:00",
+      "author": "Valve",
+      "description": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include: Fixed some map scripts not being able to read certain player information Updated item_type_name and pickup/drop sounds for many items (community fix from Chickenman) Updated Boreal Maelstrom Unusual effect to fix an issue with the materials Updated the Company Gift Unusual effect to fix visibility in bright areas Updated the Smokey Sombrero to fix…",
+      "link": "https://store.steampowered.com/news/300785/",
+      "image": "https://store.fastly.steamstatic.com/public/shared/images/responsive/steam_share_image.jpg",
+      "feed_name": "Steam RSS News Feed",
+      "feed_title": "Steam RSS News Feed",
+      "category": "gaming",
+      "feed_url": "https://store.steampowered.com/feeds/news.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.steampowered.com&sz=64"
+    },
     {
       "id": "https://kotaku.com/?p=2001012353",
       "title": "World Of Warcraft Just Had An Amazing Year And A Terrible One",
@@ -753,7 +781,7 @@
       "author": "Amelia Zollner",
       "description": "Mo worries",
       "link": "https://kotaku.com/2026-was-an-abysmal-year-for-cozy-gaming-2001012324",
-      "image": "https://kotaku.com/app/uploads/2026/12/year-in-review-1280x719.jpg",
+      "image": "https://kotaku.com/app/uploads/2026/12/cozy-fix-2026-1280x720.jpg",
       "feed_name": "Kotaku",
       "feed_title": "Kotaku",
       "category": "gaming",
@@ -13975,34 +14003,6 @@
       "category": "gaming",
       "feed_url": "http://feeds.ign.com/ign/all",
       "feed_icon": "https://s3.amazonaws.com/o.assets.images.ign.com/kraken/IGN-Logo-RSS.png"
-    },
-    {
-      "id": "https://kotaku.com/?p=2001009351",
-      "title": "Tales Of The Abyss Reprise Brings Back Original Scenario Writer, Composer, and Yes, Bump Of Chicken",
-      "published": "2026-12-15T18:30:00+00:00",
-      "author": "Rebekah Valentine",
-      "description": "A glass marble in a patch of sunshine",
-      "link": "https://kotaku.com/tales-of-the-abyss-reprise-brings-back-original-scenario-writer-composer-and-yes-bump-of-chicken-2001009351",
-      "image": "https://kotaku.com/app/uploads/2026/12/luke-fon-fabre-1280x720.jpg",
-      "feed_name": "Kotaku",
-      "feed_title": "Kotaku",
-      "category": "gaming",
-      "feed_url": "https://kotaku.com/rss",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=kotaku.com&sz=64"
-    },
-    {
-      "id": "https://www.polygon.com/marvel-nova-movie-potential-x-men-charcters/",
-      "title": "Director of Marvel’s Next Cosmic Adventure Teases an X-Men Connection",
-      "published": "2026-12-15T18:25:44+00:00",
-      "author": "Austin Manchester",
-      "description": "Nova director Michael Waldron gives an update on his MCU film, which is being developed alongside X-Men and other future Marvel movies.",
-      "link": "https://www.polygon.com/marvel-nova-movie-potential-x-men-charcters/",
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/sadie-sink-as-jean-grey-080726-969594efa7d0443a8c7aed356b5adc7f.jpg",
-      "feed_name": "Polygon -  All",
-      "feed_title": "Polygon.com",
-      "category": "gaming",
-      "feed_url": "https://www.polygon.com/rss/index.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.polygon.com&sz=64"
     }
   ]
 }
