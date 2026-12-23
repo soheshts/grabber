@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-23T20:33:45.090104+00:00",
-  "count": 420,
+  "updated": "2026-12-23T21:04:25.240673+00:00",
+  "count": 422,
   "summary": null,
   "items": [
     {
@@ -17,6 +17,34 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://www.bram.us/?p=37172",
+      "title": "Styling the Navigation (2026.06.12 @ CSS Day Breakout)",
+      "published": "2026-12-23T20:56:12+00:00",
+      "author": "Bramus!",
+      "description": "On Day 2 of CSS Day 2026 (Jun 12, 2026) , Noam Rosenthal and I hosted a breakout session called “Styling the Navigation” in the CSS Day breakout room. The session was a first public pitch of our work on declarative route and navigation matching in CSS — exploring things like @route , @navigation , and new link-matching pseudo-classes in the WIP css-navigation-1 spec .",
+      "link": "https://www.bram.us/2026/12/23/styling-the-navigation-2026-06-12-css-day-breakout/",
+      "image": "https://www.bram.us/wordpress/wp-content/uploads/2026/12/C0C6CA67-2E65-4BC9-8322-E08C7628C2D4_1_102_o-e1798059081972-560x298.jpeg",
+      "feed_name": "Bram.us",
+      "feed_title": "Bram.us",
+      "category": "personal blogs",
+      "feed_url": "https://www.bram.us/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.bram.us&sz=64"
+    },
+    {
+      "id": "https://www.bram.us/?p=37168",
+      "title": "Anchors Aweigh! (2026.06.13 @ CSS Cafe)",
+      "published": "2026-12-23T20:31:55+00:00",
+      "author": "Bramus!",
+      "description": "On Jun 13, 2026 — right after CSS Day — I gave a talk at the in-person CSS Cafe pop-up meetup in Amsterdam (unlike my last-minute CSS Day slot, this one was actually pre-planned 😉) . The talk was called “Anchors Aweigh!” and covered CSS Anchor Positioning.",
+      "link": "https://www.bram.us/2026/12/23/anchors-aweigh-2026-06-13-css-cafe/",
+      "image": "https://www.bram.us/wordpress/wp-content/uploads/2026/12/F7239D11-3219-4882-9892-5FE92FA0A03B_1_201_a.jpeg",
+      "feed_name": "Bram.us",
+      "feed_title": "Bram.us",
+      "category": "personal blogs",
+      "feed_url": "https://www.bram.us/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.bram.us&sz=64"
     },
     {
       "id": "https://keithjgrant.com/posts/2026/12/introducing-argot-a-css-toolset/",
