@@ -1,9 +1,37 @@
 {
   "category": "science",
-  "updated": "2026-12-23T18:33:48.782204+00:00",
+  "updated": "2026-12-23T19:04:02.200094+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "news717247923",
+      "title": "Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible",
+      "published": "2026-12-23T19:00:01+00:00",
+      "author": null,
+      "description": "Connecting quantum devices into larger networks requires interfaces linking individually controllable atoms with photons in optical fibers. In a recent study, researchers from Japan developed a quantum interface coupling more than 100 individually addressable cesium atoms to an optical nanofiber. Their approach allows selected atoms to be excited with a focused laser and their emitted photons to couple into and travel along the nanofiber, providing a foundation for scalable quantum networks and…",
+      "link": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/over-100-individually.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
+    {
+      "id": "news717169055",
+      "title": "A simpler route to polymers that change color under mechanical force",
+      "published": "2026-12-23T18:40:01+00:00",
+      "author": null,
+      "description": "Have you ever wondered whether a piece of plastic could tell you when it has been stretched, compressed or damaged? Imagine pulling a polymer and watching it change color, providing a visible record of the mechanical forces it has experienced. This is one of the possibilities offered by polymer mechanochemistry, a field that explores how mechanical forces can trigger chemical reactions.",
+      "link": "https://phys.org/news/2026-12-simpler-route-polymers-mechanical.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-simpler-route-to-pol.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
     {
       "id": "news717251026",
       "title": "NASA's Curiosity Mars rover sets record for longest-operating surface mission",
@@ -13975,34 +14003,6 @@
       "category": "science",
       "feed_url": "http://rss.sciam.com/ScientificAmerican-Global",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.scientificamerican.com&sz=64"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go#0",
-      "title": "Europe votes to develop independent astronaut programme",
-      "published": "2026-12-15T16:49:01+00:00",
-      "author": null,
-      "description": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
-      "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd9e/live/413b45f0-f8a2-11f1-bf9a-b5a2f62eb40e.jpg",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
-      "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go#2",
-      "title": "Europe votes to develop independent astronaut programme",
-      "published": "2026-12-15T16:49:01+00:00",
-      "author": null,
-      "description": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
-      "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd9e/live/413b45f0-f8a2-11f1-bf9a-b5a2f62eb40e.jpg",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
-      "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     }
   ]
 }
