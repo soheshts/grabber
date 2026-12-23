@@ -1,15 +1,71 @@
 {
   "category": "World News",
-  "updated": "2026-12-23T16:04:41.934197+00:00",
+  "updated": "2026-12-23T16:33:22.757467+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+      "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+      "published": "2026-12-23T16:14:08+00:00",
+      "author": "Aaron Boxerman",
+      "description": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
+      "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-eisenkot-us-trip-01-cqkt/23int-eisenkot-us-trip-01-cqkt-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/us/ohio-condo-owners-secured-a-300000-settlement-for-their-association-but-their-lawyers-held-back-9855-for-expenses-they-were-then-hit-with-40338-in-legal-fees-a-charge-the-states-top-court-has-now-erased/articleshow/136989419.cms",
+      "title": "Ohio Supreme Court erases $40,338 legal fee bill after condo owners secure $300,000 settlement",
+      "published": "2026-12-23T16:08:36+00:00",
+      "author": "TOI World Desk",
+      "description": "Ohio condo owners won a Supreme Court victory when justices vacated a $40,338.95 attorney-fee award. Their lawyers had withheld $9,855.34 from a $300,000 association settlement for costs. After the association sought enforcement and additional relief, the court applied its Dornette rule, limiting fee shifting to contractual terms, statutes, or bad faith. The settlement obligation and remaining dispute issues stayed intact.",
+      "link": "https://timesofindia.indiatimes.com/world/us/ohio-condo-owners-secured-a-300000-settlement-for-their-association-but-their-lawyers-held-back-9855-for-expenses-they-were-then-hit-with-40338-in-legal-fees-a-charge-the-states-top-court-has-now-erased/articleshow/136989419.cms",
+      "image": "https://static.toiimg.com/photo/msid-136990080,imgsize-1415090.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
+      "id": "108576669",
+      "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+      "published": "2026-12-23T16:05:09+00:00",
+      "author": null,
+      "description": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
+      "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108576671-1798018445221-gettyimages-2310393466-ANTHROPIC_NASDAQ_100.jpeg?v=1798018465&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "108576503",
+      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+      "published": "2026-12-23T16:04:16+00:00",
+      "author": null,
+      "description": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+      "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108575705-1797883188287-gettyimages-2311077043-jr_12620_4fd5ygjl.jpeg?v=1797883234&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o#0",
       "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
       "published": "2026-12-23T16:02:19+00:00",
       "author": null,
-      "description": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
+      "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
       "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9895/live/db09fee0-fee4-11f1-9964-5fae67907ab3.jpg",
       "feed_name": "BBC News - World",
@@ -313,20 +369,6 @@
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
-      "id": "108576669",
-      "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-      "published": "2026-12-23T14:23:44+00:00",
-      "author": null,
-      "description": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
-      "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108576671-1798018445221-gettyimages-2310393466-ANTHROPIC_NASDAQ_100.jpeg?v=1798018465&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
       "id": "https://timesofindia.indiatimes.com/world/us/trump-appoints-energy-official-jarrod-agen-as-white-house-communications-director-replacing-steven-cheung/articleshow/136986737.cms",
       "title": "Trump appoints Jarrod Agen as WH communications director, replacing Steven Cheung",
       "published": "2026-12-23T14:19:30+00:00",
@@ -445,7 +487,7 @@
       "author": null,
       "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ad/live/0e0c1990-fed1-11f1-83aa-1be806eb3ef7.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
       "feed_name": "BBC News - World",
       "feed_title": "BBC News",
       "category": "World News",
@@ -997,20 +1039,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
-      "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
-      "published": "2026-12-23T10:50:00+00:00",
-      "author": "Aaron Boxerman",
-      "description": "Prime Minister Gadi Eisenkot’s first face-to-face meeting with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
-      "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-eisenkot-us-trip-01-cqkt/23int-eisenkot-us-trip-01-cqkt-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/uk/a-500-year-old-gold-pomander-that-could-be-worth-more-than-50000-was-found-in-hampshire-field-once-used-by-henry-viii-for-hunting-by-3-metal-detectorists-in-3-pieces-lying-20-yards-apart/articleshow/136980022.cms",
@@ -2425,20 +2453,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "108576503",
-      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-      "published": "2026-12-22T22:38:03+00:00",
-      "author": null,
-      "description": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
-      "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108575705-1797883188287-gettyimages-2311077043-jr_12620_4fd5ygjl.jpeg?v=1797883234&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "https://www.ndtv.com/world-news/nvidia-ceo-jensen-huang-reiterates-call-for-us-chip-exports-12501535#publisher=newsstand",
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/uk/queen-elizabeth-ii-dined-on-its-food-charlie-chaplin-was-among-its-famous-guests-now-uks-oldest-indian-restaurant-veeraswamy-faces-eviction-after-100-years-as-king-charles-crown-estate-wins-court-battle/articleshow/136857140.cms",
-      "title": "Queen Elizabeth II dined here; now Veeraswamy faces eviction by King Charles' Crown Estate",
-      "published": "2026-12-18T15:41:50+00:00",
-      "author": "TOI World Desk",
-      "description": "After serving London diners for a century and welcoming royalty, Hollywood stars and political figures, Michelin-starred Veeraswamy must leave its Regent Street home. The restaurant lost its court battle against the Crown Estate, which plans to redevelop Victory House as offices. As King Charles’s property portfolio moves ahead, the restaurant’s owners are now searching for a new West End home.",
-      "link": "https://timesofindia.indiatimes.com/world/uk/queen-elizabeth-ii-dined-on-its-food-charlie-chaplin-was-among-its-famous-guests-now-uks-oldest-indian-restaurant-veeraswamy-faces-eviction-after-100-years-as-king-charles-crown-estate-wins-court-battle/articleshow/136857140.cms",
-      "image": "https://static.toiimg.com/photo/msid-136857221,imgsize-127981.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }
