@@ -1,9 +1,65 @@
 {
   "category": "World News",
-  "updated": "2026-12-23T13:03:49.612041+00:00",
+  "updated": "2026-12-23T13:33:53.502967+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "108576344",
+      "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+      "published": "2026-12-23T13:27:10+00:00",
+      "author": null,
+      "description": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
+      "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108576416-1797968803874-Screenshot_2026-12-22_at_24532_PM.png?v=1797968941&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+      "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+      "published": "2026-12-23T13:18:18+00:00",
+      "author": "Andrew E. Kramer",
+      "description": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+      "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-ukraine-strikes-01-cjzm/23int-ukraine-strikes-01-cjzm-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
+      "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
+      "published": "2026-12-23T13:18:17+00:00",
+      "author": "Adam Goldman and Eric Schmitt",
+      "description": "Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.",
+      "link": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-taliban-1-jvgb/23int-taliban-1-jvgb-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/rest-of-world/so-upset-virgin-australia-passenger-olivia-porter-asked-to-cover-up-during-flight-as-she-was-wearing-halterneck-top-and-bike-shorts-airline-apologizes/articleshow/136985119.cms",
+      "title": "‘So upset’: Virgin Australia passenger Olivia Porter asked to cover up during flight as she was wearing halterneck top and bike shorts; airline apologizes",
+      "published": "2026-12-23T13:10:45+00:00",
+      "author": "TOI World Desk",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/so-upset-virgin-australia-passenger-olivia-porter-asked-to-cover-up-during-flight-as-she-was-wearing-halterneck-top-and-bike-shorts-airline-apologizes/articleshow/136985119.cms",
+      "image": "https://static.toiimg.com/photo/msid-136985254,imgsize-70978.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cqgkk722013zo#0",
       "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
@@ -339,34 +395,6 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
-      "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
-      "published": "2026-12-23T11:01:04+00:00",
-      "author": "Adam Goldman and Eric Schmitt",
-      "description": "Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.",
-      "link": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-taliban-1-jvgb/23int-taliban-1-jvgb-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-      "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
-      "published": "2026-12-23T10:59:23+00:00",
-      "author": "Andrew E. Kramer",
-      "description": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
-      "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-ukraine-strikes-01-cjzm/23int-ukraine-strikes-01-cjzm-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o#0",
@@ -2098,20 +2126,6 @@
       "description": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
       "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
       "image": "https://image.cnbcfm.com/api/v1/image/108576301-1797958083262-Israel_Trump.jpg?v=1797958182&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "108576344",
-      "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
-      "published": "2026-12-22T21:20:44+00:00",
-      "author": null,
-      "description": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
-      "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108576416-1797968803874-Screenshot_2026-12-22_at_24532_PM.png?v=1797968941&w=1920&h=1080",
       "feed_name": "CNBC",
       "feed_title": "International: Top News And Analysis",
       "category": "World News",
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/china/china-confirms-3-mers-cases-in-xinjiang-what-is-mers-its-symptoms-and-causes/articleshow/136850195.cms",
-      "title": "MERS Symptoms and Prevention: China reports three cases, one death; learn spread, risks and prevention",
-      "published": "2026-12-18T12:12:56+00:00",
-      "author": "Mahima Sharma",
-      "description": "China reported three MERS cases in Urumqi, including one death, prompting stronger screening and monitoring. The virus spreads between animals and humans and was identified in Saudi Arabia and Jordan in 2012. WHO has documented infections in 27 member states, with recent reports concentrated on the Arabian Peninsula. Fever, cough and breathing problems are symptoms; no vaccine or treatment exists, so hygiene and safe food handling matter.",
-      "link": "https://timesofindia.indiatimes.com/world/china/china-confirms-3-mers-cases-in-xinjiang-what-is-mers-its-symptoms-and-causes/articleshow/136850195.cms",
-      "image": "https://static.toiimg.com/photo/msid-136851712,imgsize-121531.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }
