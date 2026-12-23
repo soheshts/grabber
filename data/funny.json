@@ -1,7 +1,7 @@
 {
   "category": "funny",
-  "updated": "2026-12-23T14:33:49.892145+00:00",
-  "count": 836,
+  "updated": "2026-12-23T15:04:04.680675+00:00",
+  "count": 837,
   "summary": null,
   "items": [
     {
@@ -129,6 +129,20 @@
       "category": "funny",
       "feed_url": "http://syndication.thedailywtf.com/TheDailyWtf",
       "feed_icon": "https://www.google.com/s2/favicons?domain=thedailywtf.com&sz=64"
+    },
+    {
+      "id": "https://xkcd.com/3341/",
+      "title": "Observatory",
+      "published": "2026-12-23T05:00:00+00:00",
+      "author": null,
+      "description": "",
+      "link": "https://xkcd.com/3341/",
+      "image": "https://imgs.xkcd.com/comics/observatory.png",
+      "feed_name": "xkcd.com",
+      "feed_title": "xkcd.com",
+      "category": "funny",
+      "feed_url": "https://xkcd.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=xkcd.com&sz=64"
     },
     {
       "id": "https://cheezburger.com/47735557/10-cat-litters-multi-cat-owners-swear-by-for-a-smell-free-home-and-the-cheapest-one-came-out-on-top",
