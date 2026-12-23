@@ -1,9 +1,37 @@
 {
   "category": "science",
-  "updated": "2026-12-23T03:34:13.836698+00:00",
+  "updated": "2026-12-23T04:04:43.592928+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o#0",
+      "title": "Severe weather threatens busy US holiday travel",
+      "published": "2026-12-23T03:45:09+00:00",
+      "author": null,
+      "description": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "news717174181",
+      "title": "Testing a net-zero energy greenhouse concept for more sustainable agriculture",
+      "published": "2026-12-23T03:40:01+00:00",
+      "author": null,
+      "description": "Having fresh fruits and vegetables on grocery shelves during winter carries a hidden energy cost. While greenhouses enable farmers to grow crops under controlled conditions throughout the year, maintaining suitable temperatures and humidity levels during extreme weather often requires large amounts of energy. In Japan, where winter heating is particularly important for greenhouse horticulture, approximately 90% of heated greenhouses still rely on burning fuel oil. This not only generates substa…",
+      "link": "https://phys.org/news/2026-12-net-energy-greenhouse-concept-sustainable.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/testing-a-net-zero-ene.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
     {
       "id": "news717173042",
       "title": "Aluminum catalyst builds unusually long chains in recyclable sulfur-containing plastics",
@@ -208,20 +236,6 @@
       "description": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
       "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c4a/live/db051d00-f87a-11f1-8602-43a0ec90194e.jpg",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
-      "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o#0",
-      "title": "Severe weather threatens busy US holiday travel",
-      "published": "2026-12-23T00:07:08+00:00",
-      "author": null,
-      "description": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-      "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg",
       "feed_name": "BBC News - Science & Environment",
       "feed_title": "BBC News",
       "category": "science",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "urn:bbc:podcast:w3ct8jth",
-      "title": "Headfirst",
-      "published": "2026-12-14T21:00:00+00:00",
-      "author": "BBC World Service",
-      "description": "The crack of a solid steel chair rings through the air as it collides with the back of a dazed man’s head. Not long ago, this was a common sight in the world of professional wrestling. It’s now widely known that the outcomes of wrestling matches are planned in advance for an audience’s entertainment, with a common criticism being that it’s ‘fake’. The concussions and head trauma performers can suffer though, are extremely real. In recent decades, a number of former professional wrestlers have b…",
-      "link": "http://www.bbc.co.uk/programmes/w3ct8jth",
-      "image": "https://ichef.bbci.co.uk/images/ic/1200x675/p0kxnch7.jpg",
-      "feed_name": "Discovery",
-      "feed_title": "Discovery",
-      "category": "science",
-      "feed_url": "https://podcasts.files.bbci.co.uk/p002w557.rss",
-      "feed_icon": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0p7r0yl.jpg"
     }
   ]
 }
