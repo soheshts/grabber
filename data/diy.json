@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-23T10:33:45.437805+00:00",
+  "updated": "2026-12-23T11:04:01.332807+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/obsolete-technologies-modern-computers-still-use/",
+      "title": "5 supposedly obsolete technologies that your computer still depend on",
+      "published": "2026-12-23T11:00:16+00:00",
+      "author": "Oluwademilade Afolabi",
+      "description": "The computer industry has an amusing definition of retirement.",
+      "link": "https://www.makeuseof.com/obsolete-technologies-modern-computers-still-use/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/04/integral-nvme-2230-ssd.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/smart-home-new-years-resolutions-2027/",
+      "title": "5 smart home new year's resolutions I'm determined to keep in 2027",
+      "published": "2026-12-23T11:00:15+00:00",
+      "author": "Adam Davidson",
+      "description": "More resolution than my 5K iMac.",
+      "link": "https://www.howtogeek.com/smart-home-new-years-resolutions-2027/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/the-number-2027-made-out-of-nfc-tags-a-home-assistant-sticker-a-jumper-cable-and-three-esp32-boards.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1458894",
       "title": "Crashing the Bird Feeder Party",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/microsoft-fixes-windows-11-aggressive-hibernation-with-faster-instant-on-resumes/",
-      "title": "Microsoft finally fixes Windows 11's aggressive laptop hibernation with up to 30% more instant-on resumes",
-      "published": "2026-12-08T16:14:18+00:00",
-      "author": "Shaheer Khan",
-      "description": "Your Windows 11 laptop was hibernating too often, and Microsoft finally admitted it.",
-      "link": "https://www.makeuseof.com/microsoft-fixes-windows-11-aggressive-hibernation-with-faster-instant-on-resumes/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/05/zenbook-a16-vs-macbook-pro-3.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/you-can-test-firefoxs-mozilla-163-beta-today-before-the-official-release/",
-      "title": "You can test Firefox's Mozilla 163 beta today, before the official release",
-      "published": "2026-12-08T16:09:35+00:00",
-      "author": "Tyler Cross",
-      "description": "The update brings multiple quality of life features, plus some security upgrades",
-      "link": "https://www.howtogeek.com/you-can-test-firefoxs-mozilla-163-beta-today-before-the-official-release/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/screenshot_70.png",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }

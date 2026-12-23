@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-23T10:33:45.437805+00:00",
+  "updated": "2026-12-23T11:04:01.332807+00:00",
   "count": 417,
   "summary": null,
   "items": [
@@ -17,6 +17,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://csswizardry.com/2026/12/web-perf-wednesday-023-test-third-party-scripts-on-real-pages/",
+      "title": "Web-Perf Wednesday 023 – Test Third-Party Scripts on Real Pages",
+      "published": "2026-12-23T12:00:00+00:00",
+      "author": null,
+      "description": "TalksMedia shows why third-party scripts need testing on the publisher pages where they run; Prebid and Safari provide practical follow-ups.",
+      "link": "https://csswizardry.com/2026/12/web-perf-wednesday-023-test-third-party-scripts-on-real-pages/",
+      "image": null,
+      "feed_name": "CSS Wizardry",
+      "feed_title": "CSS Wizardry",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/csswizardry",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=csswizardry.com&sz=64"
     },
     {
       "id": "https://christianheilmann.com/2026/12/20/interesting-links-december-20/",
@@ -5113,20 +5127,6 @@
       "category": "personal blogs",
       "feed_url": "https://shkspr.mobi/blog/feed/atom/",
       "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
-    },
-    {
-      "id": "https://dariuszwinkler.com/photo/0202/",
-      "title": "#0202",
-      "published": "2026-11-23T11:01:16+00:00",
-      "author": "Dariusz Winkler",
-      "description": "Waves hit the shore at night. They are illuminated by blue and red lights.",
-      "link": "https://dariuszwinkler.com/photo/0202/",
-      "image": "https://dariuszwinkler.com/photo/0202/0202-small.webp",
-      "feed_name": "Darek Kay",
-      "feed_title": "Dariusz Winkler",
-      "category": "personal blogs",
-      "feed_url": "https://darekkay.com/atom.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=dariuszwinkler.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
