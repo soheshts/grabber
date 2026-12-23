@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-23T06:33:44.795684+00:00",
+  "updated": "2026-12-23T07:04:43.210718+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/3-self-hosted-docker-apps-that-cut-my-monthly-money-subscriptions-to-zero/",
+      "title": "3 self-hosted Docker apps that cut my monthly money subscriptions to zero",
+      "published": "2026-12-23T07:00:15+00:00",
+      "author": "Jorge A. Aguilar",
+      "description": "3 Docker containers that replaced my paid budgeting and expense-tracking apps.",
+      "link": "https://www.howtogeek.com/3-self-hosted-docker-apps-that-cut-my-monthly-money-subscriptions-to-zero/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/firefly-iii-running-on-a-phone-that-is-on-the-table.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1459627",
       "title": "Writing to MiniDiscs From Your Browser in 2026",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/self-hosting-everything-is-bad-actually-4-things-i-put-back-in-the-cloud/",
-      "title": "Self-hosting everything is bad, actually: 4 things I put back in the cloud",
-      "published": "2026-12-08T16:00:17+00:00",
-      "author": "Patrick Campanale",
-      "description": "Some services outgrew the Pi, and some never belonged at home.",
-      "link": "https://www.howtogeek.com/self-hosting-everything-is-bad-actually-4-things-i-put-back-in-the-cloud/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/raspberry-pi-4-bare-board.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
