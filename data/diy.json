@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-23T08:33:49.662487+00:00",
+  "updated": "2026-12-23T09:03:54.172377+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1458894",
+      "title": "Crashing the Bird Feeder Party",
+      "published": "2026-12-23T09:00:31+00:00",
+      "author": "Erin Kennedy",
+      "description": "In an effort to supply birds with the most palatable selection of bird seeds, [Georg] wants to know the bird visitors to his house (translated). He adapted a 3D printed …read more",
+      "link": "https://hackaday.com/2026/12/23/crashing-the-bird-feeder-party/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/birdfeeder.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/3-self-hosted-docker-apps-that-cut-my-monthly-money-subscriptions-to-zero/",
       "title": "3 self-hosted Docker apps that cut my monthly money subscriptions to zero",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/crosssync-android-windows-clipboard-sync/",
-      "title": "This free open-source app gives Android and Windows a shared clipboard",
-      "published": "2026-12-08T16:00:18+00:00",
-      "author": "Oluwademilade Afolabi",
-      "description": "My WhatsApp chat with myself can finally retire from its second job.",
-      "link": "https://www.makeuseof.com/crosssync-android-windows-clipboard-sync/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/identical-clipboard-text-displayed-in-samsung-notes-and-windows-notepad-2.png",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
