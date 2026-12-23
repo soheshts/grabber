@@ -1,9 +1,37 @@
 {
   "category": "science",
-  "updated": "2026-12-23T18:03:37.694463+00:00",
+  "updated": "2026-12-23T18:33:48.782204+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "news717251026",
+      "title": "NASA's Curiosity Mars rover sets record for longest-operating surface mission",
+      "published": "2026-12-23T18:30:01+00:00",
+      "author": null,
+      "description": "On Wednesday, NASA's Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA's Opportunity rover operated on Mars.",
+      "link": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nasas-curiosity-rover-2.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
+    {
+      "id": "news717247561",
+      "title": "Tough, self-healing hydrogels that mimic hagfish slime could help limit flood damage",
+      "published": "2026-12-23T18:20:08+00:00",
+      "author": null,
+      "description": "Taking inspiration from the defensive mechanism used by hagfish, NTU Singapore scientists have created synthetic hydrogels that mirror the fish's slime. Synthesized from commonly used industrial chemicals, the hydrogel polymers swell within hours when immersed in seawater. They are also highly stretchable, reaching nearly 20 times their original length.",
+      "link": "https://phys.org/news/2026-12-tough-hydrogels-mimic-hagfish-slime.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-create-toug.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
     {
       "id": "news717249277",
       "title": "Uncovering how routine sonication preferentially fragments disordered proteins in proteomics",
@@ -1495,6 +1523,20 @@
       "author": "James Dinneen",
       "description": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04180-y A trend of more high-altitude clouds at night in the tropics could represent a new climate warming feedback mechanism.",
       "link": "https://www.nature.com/articles/d41586-026-04180-y",
+      "image": null,
+      "feed_name": "Nature",
+      "feed_title": "Nature",
+      "category": "science",
+      "feed_url": "https://www.nature.com/nature.rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=feeds.nature.com&sz=64"
+    },
+    {
+      "id": "https://www.nature.com/articles/s41586-026-11573-6",
+      "title": "Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
+      "published": "2026-12-23T00:00:00+00:00",
+      "author": "Zhoucheng Xu, Xiang Liu, Zhewei Zhang, Kaitao Liang, Yao Li, Yinheng Ren, Zheyu Li, Jie Xu, Shanyue Hou, Hao Tian, Xinru Xu, Han Yang, Haiyang Zhao, Jianfeng Hua, Tie Guo, Dongsheng Ren, Yu Chen, Guangcai Chang, Enbing Bi, Xiaohua Xu, Languang Lu, Aleksandra B. Djurišić, Minggao Ouyang",
+      "description": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11573-6 Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
+      "link": "https://www.nature.com/articles/s41586-026-11573-6",
       "image": null,
       "feed_name": "Nature",
       "feed_title": "Nature",
@@ -13961,48 +14003,6 @@
       "category": "science",
       "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "news716550721",
-      "title": "Thousands of wild and endangered birds found for sale in Middle East markets",
-      "published": "2026-12-15T16:40:04+00:00",
-      "author": null,
-      "description": "In markets across the Middle East, songbirds, owls, falcons and endangered eagles are sold side by side, often in poor conditions. Many likely grew their feathers hundreds or even thousands of kilometers away. A new study published in Scientific Reports documented nearly 7,000 live wild birds of at least 135 species for sale in seven Middle Eastern countries, revealing a trade that potentially affects migratory bird populations across Europe and Asia.",
-      "link": "https://phys.org/news/2026-12-thousands-wild-endangered-birds-sale.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/thousands-of-wild-and.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "news716548524",
-      "title": "Novel sequencing strategy provides new insights into the properties of plant virus RNA",
-      "published": "2026-12-15T16:40:01+00:00",
-      "author": null,
-      "description": "Researchers in the Department of Plant Viruses at the Leibniz Institute DSMZ–German Collection of Microorganisms and Cell Cultures have developed HTS-RARE, a novel sequencing strategy for determining the termini of RNA molecules in plant viruses, and have detected a previously undiscovered additional nucleotide at the 3′ end of the minus strand of viruses belonging to the genus Ilarvirus.",
-      "link": "https://phys.org/news/2026-12-sequencing-strategy-insights-properties-virus.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/novel-sequencing-strat.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "news716550257",
-      "title": "Giant virus sets new record for low mutation rate",
-      "published": "2026-12-15T16:20:05+00:00",
-      "author": null,
-      "description": "Viruses are notorious for their ability to mutate, but mutation rates vary enormously from one virus to another. These differences help shape how viruses evolve, adapt to new hosts and develop resistance to treatments. At the opposite end of the spectrum from rapidly mutating RNA viruses such as HIV and influenza A is mimivirus, one of the largest viruses known to science. Researchers at Virginia Tech and Arizona State University have discovered that it has the lowest mutation rate ever measure…",
-      "link": "https://phys.org/news/2026-12-giant-virus-mutation.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/giant-virus-sets-new-r.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
     }
   ]
 }

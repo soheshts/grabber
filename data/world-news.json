@@ -1,9 +1,65 @@
 {
   "category": "World News",
-  "updated": "2026-12-23T18:03:37.694463+00:00",
+  "updated": "2026-12-23T18:33:48.782204+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+      "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+      "published": "2026-12-23T18:28:52+00:00",
+      "author": "Andrew E. Kramer",
+      "description": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+      "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-ukraine-strikes-01-cjzm/23int-ukraine-strikes-01-cjzm-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqgkk722013zo#0",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "published": "2026-12-23T18:21:04+00:00",
+      "author": null,
+      "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "108576872",
+      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+      "published": "2026-12-23T18:14:15+00:00",
+      "author": null,
+      "description": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+      "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108527173-17939031852025-04-11t081630z_353253419_rc2zudaxjbzh_rtrmadp_0_ukraine-crisis-pokrovsk-starlink.jpeg?v=1793903207&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/2-killed-in-blast-at-chemical-plant-in-northern-china-12505982#publisher=newsstand",
+      "title": "2 Killed In Blast At Chemical Plant In Northern China",
+      "published": "2026-12-23T18:00:38+00:00",
+      "author": null,
+      "description": "Videos posted online showed a fireball lighting up the night sky",
+      "link": "https://www.ndtv.com/world-news/2-killed-in-blast-at-chemical-plant-in-northern-china-12505982#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/he0ftrdbh_china-blast_625x300_23_December_26.png?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
     {
       "id": "https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html",
       "title": "Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder",
@@ -17,20 +73,6 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "108576872",
-      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-      "published": "2026-12-23T17:56:32+00:00",
-      "author": null,
-      "description": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
-      "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108527173-17939031852025-04-11t081630z_353253419_rc2zudaxjbzh_rtrmadp_0_ukraine-crisis-pokrovsk-starlink.jpeg?v=1793903207&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "108576855",
@@ -101,6 +143,20 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/indian-woman-missing-after-she-went-scuba-diving-near-pattaya-3-days-ago-12505850#publisher=newsstand",
+      "title": "Indian Woman Missing After She Went Scuba Diving Near Pattaya 3 Days Ago",
+      "published": "2026-12-23T17:25:38+00:00",
+      "author": null,
+      "description": "Rescue divers have extended their search to more than 500 metres from the spot",
+      "link": "https://www.ndtv.com/world-news/indian-woman-missing-after-she-went-scuba-diving-near-pattaya-3-days-ago-12505850#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/dj08v3m3a_pattaya-woman_625x300_23_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
@@ -255,20 +311,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-      "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
-      "published": "2026-12-23T16:43:00+00:00",
-      "author": "Andrew E. Kramer",
-      "description": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
-      "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-ukraine-strikes-01-cjzm/23int-ukraine-strikes-01-cjzm-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/rest-of-world/singapore-woman-jailed-for-using-twin-sisters-passport-11-times-to-cross-border-caught-during-drug-related-checks/articleshow/136990456.cms",
@@ -801,20 +843,6 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqgkk722013zo#0",
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "published": "2026-12-23T13:37:26+00:00",
-      "author": null,
-      "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
@@ -4489,7 +4517,7 @@
       "title": "How a Civil War widow's 1879 safe was opened by Gerald Ford in 1976",
       "published": "2026-12-22T12:07:36+00:00",
       "author": "TOI World Desk",
-      "description": "",
+      "description": "Mrs Charles F. Deihm planned a collection in 1876 for unveiling during America's bicentennial celebrations. She displayed an iron safe in Philadelphia and gathered signatures, photographs and autographs from Americans. Congress declined acceptance, leaving the safe beneath the Capitol's East Front portico, forgotten for decades. Congress accepted it in 1974, and President Ford opened it there on 1 July 1976. The collection was displayed as the nation marked its bicentennial.",
       "link": "https://timesofindia.indiatimes.com/world/us/a-civil-war-widow-sealed-an-iron-safe-filled-with-19th-century-american-memorabilia-in-1879-asking-a-future-us-president-to-open-it-in-1976-gerald-ford-eventually-unlocked-the-century-old-collection-during-americas-bicentennial-celebrations/articleshow/136914511.cms",
       "image": "https://static.toiimg.com/photo/msid-136914661,imgsize-1522926.cms",
       "feed_name": "Times of India",
@@ -13975,34 +14003,6 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/science/wildlife/a-cheetah-at-an-ohio-zoo-gave-birth-to-two-cubs-in-june-2024-when-keepers-brought-her-a-third-from-oregon-she-began-nursing-him-as-her-own/articleshow/136849622.cms",
-      "title": "Ohio zoo cheetah adopts an Oregon cub and nurses him alongside her own two cubs",
-      "published": "2026-12-18T17:44:59+00:00",
-      "author": "TOI Science Desk",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/science/wildlife/a-cheetah-at-an-ohio-zoo-gave-birth-to-two-cubs-in-june-2024-when-keepers-brought-her-a-third-from-oregon-she-began-nursing-him-as-her-own/articleshow/136849622.cms",
-      "image": "https://static.toiimg.com/photo/msid-136849876,imgsize-1324931.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/australia/australian-engineers-turn-discarded-carpet-fibres-into-concrete-that-showed-up-to-34-less-early-age-shrinkage-cracking-in-lab-tests-a-50-metre-public-footpath-is-now-putting-the-material-to-the-test/articleshow/136749561.cms",
-      "title": "Australia tests concrete made from discarded carpet fibres in a 50 metre footpath",
-      "published": "2026-12-18T17:38:33+00:00",
-      "author": "TOI World Desk",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/australia/australian-engineers-turn-discarded-carpet-fibres-into-concrete-that-showed-up-to-34-less-early-age-shrinkage-cracking-in-lab-tests-a-50-metre-public-footpath-is-now-putting-the-material-to-the-test/articleshow/136749561.cms",
-      "image": "https://static.toiimg.com/photo/msid-136749772,imgsize-1789449.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }
