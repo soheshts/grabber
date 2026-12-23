@@ -1,9 +1,23 @@
 {
   "category": "technology",
-  "updated": "2026-12-23T23:04:02.716518+00:00",
+  "updated": "2026-12-23T23:34:15.218321+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "title": "In Memoriam: Clint Eastwood",
+      "published": "2026-12-23T23:10:59+00:00",
+      "author": "Jennifer Ouellette",
+      "description": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+      "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-500x500-1798053299.jpg",
+      "feed_name": "Ars Technica",
+      "feed_title": "Ars Technica",
+      "category": "technology",
+      "feed_url": "http://feeds.arstechnica.com/arstechnica/index",
+      "feed_icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png"
+    },
     {
       "id": "5312415",
       "title": "Today’s NYT Connections: Sports Edition Hints and Answers for Thursday, Dec. 24, #822",
@@ -13989,20 +14003,6 @@
       "category": "technology",
       "feed_url": "http://feeds.mashable.com/Mashable",
       "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-    },
-    {
-      "id": "01MA2R7G0G5WF77TPSPFWQ3WXW",
-      "title": "This Browser Extension Blocks Google's AI Overviews for Good",
-      "published": "2026-12-17T20:30:00+00:00",
-      "author": "Jake Peterson",
-      "description": "Say goodbye to AI summaries in your search results.",
-      "link": "https://lifehacker.com/tech/eff-browser-extension-blocks-google-ai-overviews?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01MA2R7G0G5WF77TPSPFWQ3WXW/hero-image.jpg",
-      "feed_name": "Lifehacker",
-      "feed_title": "Lifehacker",
-      "category": "technology",
-      "feed_url": "https://lifehacker.com/rss",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=lifehacker.com&sz=64"
     }
   ]
 }
