@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-23T12:04:45.117879+00:00",
+  "updated": "2026-12-23T12:33:50.049131+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/arke-file-explorer-alternative-windows/",
+      "title": "I thought I’d never find a better File Explorer alternative than Files but I did",
+      "published": "2026-12-23T12:30:16+00:00",
+      "author": "Pankil Shah",
+      "description": "Sorry, Files. I've moved on.",
+      "link": "https://www.makeuseof.com/arke-file-explorer-alternative-windows/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/arke-file-explorer-on-windows-laptop.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/i-replaced-my-desktop-tower-with-a-laptop-and-a-dock-and-im-not-going-back/",
+      "title": "I replaced my desktop tower with a laptop and a dock, and I'm not going back",
+      "published": "2026-12-23T12:30:15+00:00",
+      "author": "Joe Fedewa",
+      "description": "One USB-C cable turned my laptop into my full desktop setup.",
+      "link": "https://www.howtogeek.com/i-replaced-my-desktop-tower-with-a-laptop-and-a-dock-and-im-not-going-back/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/pxl_20241219_182050074-edit.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1459624",
+      "title": "A Flying Whale, Some Strings Attached",
+      "published": "2026-12-23T12:00:20+00:00",
+      "author": "Vik Olliver",
+      "description": "We expect animatronics to be machines that normally fit on the workbench, or at least beside the bench, but [uzupan] created a slick, sinuous cetacean 3.5 meters long. It’s mostly …read more",
+      "link": "https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/painted-whale.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/use-localsend-web-for-file-transfers/",
       "title": "I stopped installing LocalSend for file transfers after discovering this trick",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/wsl-lets-me-run-these-linux-tools-on-windows-without-a-dual-boot/",
-      "title": "WSL lets me run these 4 Linux tools on Windows without a dual-boot",
-      "published": "2026-12-08T17:30:16+00:00",
-      "author": "Zunaid Ali",
-      "description": "Getting the best of Linux without the headache of installing it.",
-      "link": "https://www.howtogeek.com/wsl-lets-me-run-these-linux-tools-on-windows-without-a-dual-boot/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/wsl-runnong-on-the-windows-terminal-and-displaying-the-output-of-the-whoami-command.png",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/gerbers-suspension-nxt-15-in-1-multi-tool-drops-to-3706/",
-      "title": "Gerber's Suspension-NXT 15-in-1 Multi-Tool drops to $37.06",
-      "published": "2026-12-08T17:06:36+00:00",
-      "author": "HTG Deals Desk",
-      "description": "A slim, locking multi-tool with a limited lifetime warranty",
-      "link": "https://www.howtogeek.com/gerbers-suspension-nxt-15-in-1-multi-tool-drops-to-3706/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/gerber-suspension-nxt-15-in-1-edc-multitool.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/dlss-quality-looks-better-than-native-resolution-in-many-games-and-heres-why/",
-      "title": "DLSS Quality looks better than native resolution in many games, and here's why",
-      "published": "2026-12-08T17:01:17+00:00",
-      "author": "Monica J. White",
-      "description": "It's not just your imagination.",
-      "link": "https://www.howtogeek.com/dlss-quality-looks-better-than-native-resolution-in-many-games-and-heres-why/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/a-steam-deck-lying-on-a-table-showing-the-nvidia-dlss-logo-1.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }

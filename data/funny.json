@@ -1,7 +1,7 @@
 {
   "category": "funny",
-  "updated": "2026-12-23T12:04:45.117879+00:00",
-  "count": 836,
+  "updated": "2026-12-23T12:33:50.049131+00:00",
+  "count": 837,
   "summary": null,
   "items": [
     {
@@ -17,6 +17,20 @@
       "category": "funny",
       "feed_url": "https://www.penny-arcade.com/feed",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.penny-arcade.com&sz=64"
+    },
+    {
+      "id": "https://thedailywtf.com/articles/reading-many-pages",
+      "title": "Reading Many Pages",
+      "published": "2026-12-23T06:30:00+00:00",
+      "author": "Remy Porter",
+      "description": "A long time ago (2015), in a code base sadly not far away, Sally 's predecessor, Greg, had a problem. Greg needed to get a list of entries from the database, in page-sized chunks, and display them one page at a time. That was not the problem, though. The problem was that he knew nothing about the language in use (PHP), nothing about SQL or databases, and were adamant that he wasn't going to learn anything either. This meant Greg's solution worked roughly like so: It fetched all the records from…",
+      "link": "https://thedailywtf.com/articles/reading-many-pages",
+      "image": "https://s3.amazonaws.com/remy.jetpackshark.com/remy-thumb.jpg",
+      "feed_name": "The Daily WTF",
+      "feed_title": "The Daily WTF",
+      "category": "funny",
+      "feed_url": "http://syndication.thedailywtf.com/TheDailyWtf",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thedailywtf.com&sz=64"
     },
     {
       "id": "https://cheezburger.com/47735557/10-cat-litters-multi-cat-owners-swear-by-for-a-smell-free-home-and-the-cheapest-one-came-out-on-top",
