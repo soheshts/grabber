@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-23T21:33:58.928542+00:00",
+  "updated": "2026-12-23T22:04:08.059803+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/40-million-people-still-use-this-music-player-and-i-completely-see-why/",
+      "title": "40 million people still use this music player from 30 years ago, and I completely see why",
+      "published": "2026-12-23T22:00:16+00:00",
+      "author": "Gregory Gibson",
+      "description": "My music, my algorithm, and no monthly fee",
+      "link": "https://www.makeuseof.com/40-million-people-still-use-this-music-player-and-i-completely-see-why/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/winamp-classic-hero.png",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/3-obsidian-plugins-i-overlooked-that-actually-surprised-me/",
+      "title": "3 Obsidian plugins I overlooked that actually surprised me",
+      "published": "2026-12-23T22:00:15+00:00",
+      "author": "David J. Buck",
+      "description": "It's time to roll the dice.",
+      "link": "https://www.howtogeek.com/3-obsidian-plugins-i-overlooked-that-actually-surprised-me/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/obsidian-plugins-fi.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/going-holiday-shopping-turn-on-these-samsung-galaxy-settings-before-you-step-out/",
       "title": "Going holiday shopping? Turn on these 4 Samsung Galaxy settings before you step out",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1433196",
-      "title": "Exploring the Intel 8087’s Logarithm Algorithms",
-      "published": "2026-12-09T12:16:46+00:00",
-      "author": "Maya Posch",
-      "description": "Among the instructions provided by Intel’s 8087 FPU the logarithm algorithms were probably the most daunting to implement, requiring a relatively slow approximation approach which [Ken Shirriff] deciphers in a …read more",
-      "link": "https://hackaday.com/2026/12/09/exploring-the-intel-8087s-logarithm-algorithms/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/intel_8087_logarithm_die_ken_shirriff.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/you-can-play-gta-6-on-these-samsung-tv-models-without-a-gaming-console/",
-      "title": "You can play GTA 6 on these Samsung TV models without a gaming console",
-      "published": "2026-12-09T12:04:38+00:00",
-      "author": "Hamed Paydarfar",
-      "description": "Buy GTA 6 on Xbox and stream it to compatible Samsung TVs using Game Pass or paid cloud time for console-free sessions.",
-      "link": "https://www.makeuseof.com/you-can-play-gta-6-on-these-samsung-tv-models-without-a-gaming-console/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/ps5-controller-with-gta-6-in-the-background.jpeg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
