@@ -1,6 +1,6 @@
 {
   "category": "gaming",
-  "updated": "2026-12-23T07:04:43.210718+00:00",
+  "updated": "2026-12-23T07:33:51.173259+00:00",
   "count": 1000,
   "summary": null,
   "items": [
@@ -17,6 +17,20 @@
       "category": "gaming",
       "feed_url": "http://feeds.ign.com/ign/all",
       "feed_icon": "https://s3.amazonaws.com/o.assets.images.ign.com/kraken/IGN-Logo-RSS.png"
+    },
+    {
+      "id": "https://www.escapistmagazine.com/?p=1265188",
+      "title": "Xbox CTO blames out-of-sync cloud servers for December 22 sign-in outage",
+      "published": "2026-12-23T06:13:08+00:00",
+      "author": "The Escapist Editor",
+      "description": "Xbox's online services went down for about six to seven hours on December 22, blocking sign-ins on consoles, PC, mobile and Cloud Gaming. It was the network's second big failure since July, and it came days before Christmas, when many players will be setting up new consoles. The post Xbox CTO blames out-of-sync cloud servers for December 22 sign-in outage appeared first on The Escapist .",
+      "link": "https://www.escapistmagazine.com/xbox-cto-blames-out-of-sync-cloud-servers-for-december-22-sign-in-outage/",
+      "image": null,
+      "feed_name": "Escapist Magazine",
+      "feed_title": "The Escapist",
+      "category": "gaming",
+      "feed_url": "https://www.escapistmagazine.com/v2/feed/",
+      "feed_icon": "https://www.escapistmagazine.com/wp-content/uploads/2020/04/cropped-escapist-favicon.jpg?resize=176,176"
     },
     {
       "id": "45c8a03a-a9c4-4d68-9a2d-d99699b79eb6",
@@ -13989,20 +14003,6 @@
       "category": "gaming",
       "feed_url": "http://feeds.feedburner.com/RockPaperShotgun",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.rockpapershotgun.com&sz=64"
-    },
-    {
-      "id": "https://kotaku.com/?p=2001009299",
-      "title": "Xbox’s Experimental AI Division Unveils Its First Big Project…A Faster Xbox PC App",
-      "published": "2026-12-15T12:00:00+00:00",
-      "author": "Lewis Parker",
-      "description": "Xbox Labs' debut venture isn't exactly exciting, but is almost definitely AI-assisted",
-      "link": "https://kotaku.com/xboxs-experimental-ai-division-unveils-its-first-big-project-oh-a-faster-xbox-pc-app-2001009299",
-      "image": "https://kotaku.com/app/uploads/2026/12/xbox-logo1-1280x720.jpg",
-      "feed_name": "Kotaku",
-      "feed_title": "Kotaku",
-      "category": "gaming",
-      "feed_url": "https://kotaku.com/rss",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=kotaku.com&sz=64"
     }
   ]
 }
