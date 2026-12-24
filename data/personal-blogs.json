@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-24T16:34:23.142468+00:00",
+  "updated": "2026-12-24T17:04:20.378452+00:00",
   "count": 410,
   "summary": null,
   "items": [
@@ -59,6 +59,20 @@
       "category": "personal blogs",
       "feed_url": "https://nerdy.dev/rss.xml",
       "feed_icon": "https://nerdy.dev/rss-icon.png"
+    },
+    {
+      "id": "https://mattgemmell.scot/make-it-average/",
+      "title": "Article: Make it Average",
+      "published": "2026-12-24T00:00:00+00:00",
+      "author": null,
+      "description": "I’ve found myself wondering lately what the awful proliferation of AI systems, and the resulting presumably impending glut of machine-generated slop masquerading as creative output, means for people who still understand that there’s no art without actually doing the work. From a practical perspective, genuine work must surely become drowned in imitations. I don’t think most people want synthetic art, and I think that distribution and publishing platforms will, for a while at least, require disc…",
+      "link": "https://mattgemmell.scot/make-it-average/",
+      "image": "https://mattgemmell.scot/images/favicon-800.png",
+      "feed_name": "Matt Gemmell",
+      "feed_title": "Matt Gemmell",
+      "category": "personal blogs",
+      "feed_url": "http://mattgemmell.com/atom.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=mattgemmell.scot&sz=64"
     },
     {
       "id": "https://www.bram.us/?p=37179",
@@ -5015,20 +5029,6 @@
       "category": "personal blogs",
       "feed_url": "https://www.citationneeded.news/rss/",
       "feed_icon": "https://www.citationneeded.news/favicon.png"
-    },
-    {
-      "id": "https://markboulton.co.uk/journal/faster-is-not-always-better/",
-      "title": "Faster is not always better",
-      "published": "2026-11-24T16:45:03+00:00",
-      "author": "Mark Boulton (mark@markboulton.co.uk)",
-      "description": "Making faster rubbish just gets you more rubbish. Some of the best products I’ve used over decades barely change. Some of them even reduce features or refine until the changes are so minute they are felt and not seen. Next time you fire up Claude or whatever to make a prototype, here’s an experiment. Ask it to do one thing. Just one. And not extend beyond that (AI just loooves burning tokens and using slightly different serif typefaces and shades of cream). Here’s my go to list: Black, white, b…",
-      "link": "https://markboulton.co.uk/journal/faster-is-not-always-better/",
-      "image": null,
-      "feed_name": "Mark Boulton's Journal RSS",
-      "feed_title": "Mark Boulton Journal",
-      "category": "personal blogs",
-      "feed_url": "https://markboulton.co.uk/journal/feed/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=markboulton.co.uk&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
