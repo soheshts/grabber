@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-24T18:03:57.208928+00:00",
+  "updated": "2026-12-24T18:33:48.079773+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/i-put-a-128gb-macbook-pro-strix-halo-and-rtx-spark-head-to-head-to-see-which-handles-local-ai-the-best/",
+      "title": "I put a 128GB MacBook Pro, Strix Halo, and RTX Spark head to head to see which handles local AI the best",
+      "published": "2026-12-24T18:31:16+00:00",
+      "author": "Patrick Campanale",
+      "description": "My 2023 MacBook Pro outran NVIDIA's 2026 RTX Spark at local AI, just not by as much as I expected",
+      "link": "https://www.howtogeek.com/i-put-a-128gb-macbook-pro-strix-halo-and-rtx-spark-head-to-head-to-see-which-handles-local-ai-the-best/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/macbook-pro-rtx-spark-strix-halo.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/replaced-windows-11-chromeos-flex/",
+      "title": "I replaced Windows 11 with the fastest OS I've ever used",
+      "published": "2026-12-24T18:30:16+00:00",
+      "author": "Tashreef Shareef",
+      "description": "I dismissed this OS for years. Big mistake.",
+      "link": "https://www.makeuseof.com/replaced-windows-11-chromeos-flex/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/asus-vivobook-chromeos-flex-welcome-screen-1.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/samsung-phones-built-in-feature-nas-owner-should-know/",
       "title": "Samsung phones have a built-in feature that every NAS owner should know about",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1433546",
-      "title": "Cheap LED Clock Fixed by New ESP32 Brain",
-      "published": "2026-12-10T06:00:48+00:00",
-      "author": "Donald Papp",
-      "description": "[Adrian] got his hands on a multi-color LED clock that not only looked good but was cheap. Unfortunately, looks and low cost is about all it had going for it. …read more",
-      "link": "https://hackaday.com/2026/12/09/cheap-led-clock-fixed-by-new-esp32-brain/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/Lets-make-this-cheap-Wi-Fi-clock-awesome-11-59-screenshot-banner.png",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1433498",
-      "title": "The Trials and Tribulations of Designing an ASIC in a Short Time",
-      "published": "2026-12-10T03:00:48+00:00",
-      "author": "Jenny List",
-      "description": "We all have our own fields of hardware hacking, in which we perhaps think we’ve got this, it’s something we’re quite good at. Then along comes something so next-level as …read more",
-      "link": "https://hackaday.com/2026/12/09/the-trials-and-tribulations-of-designing-an-asic-in-a-short-time/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/asic-wafer-featured.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
