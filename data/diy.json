@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-24T11:33:49.974491+00:00",
+  "updated": "2026-12-24T12:04:41.911942+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/windows-11-laptop-sleep-changes/",
+      "title": "Windows 11 is changing the way your laptop sleeps without asking you",
+      "published": "2026-12-24T12:00:16+00:00",
+      "author": "Afam Onyimadu",
+      "description": "Microsoft's own battery advice may cost you instant wakes.",
+      "link": "https://www.makeuseof.com/windows-11-laptop-sleep-changes/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/power-options-on-windows-11.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/microsoft-word-spike-second-clipboard-wish-discovered-years-earlier/",
+      "title": "Microsoft Word has a second clipboard I wish I'd discovered years ago",
+      "published": "2026-12-24T12:00:15+00:00",
+      "author": "Tony Phillips",
+      "description": "Meet Spike, Word's built-in feature that collects what you cut so you can paste the whole batch at once.",
+      "link": "https://www.howtogeek.com/microsoft-word-spike-second-clipboard-wish-discovered-years-earlier/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/microsoft-word-spike-hero-laptop-photo.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/ways-repurpose-old-smartwatch/",
       "title": "6 ways to repurpose an old smartwatch that have nothing to do with fitness",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/i-built-my-own-bambu-handy-replacement-and-now-my-3d-printers-never-touch-the-cloud/",
-      "title": "I built my own Bambu Handy replacement, and now my 3D printers never touch the cloud",
-      "published": "2026-12-09T16:00:16+00:00",
-      "author": "Patrick Campanale",
-      "description": "Bambuddy and a custom app replaced every Handy feature I actually used.",
-      "link": "https://www.howtogeek.com/i-built-my-own-bambu-handy-replacement-and-now-my-3d-printers-never-touch-the-cloud/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/layerpal-farm-view.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/space-grade-linux-foundation-launched/",
-      "title": "Linux is heading to space with a new foundation backed by NASA",
-      "published": "2026-12-09T15:52:12+00:00",
-      "author": "Jefferson Mangubat",
-      "description": "Space missions get their own Linux platform as industry giants join forces.",
-      "link": "https://www.howtogeek.com/space-grade-linux-foundation-launched/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/space_grade_linux_astronaut_patch_upscaled.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
