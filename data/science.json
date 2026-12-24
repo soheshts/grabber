@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-24T06:04:16.326455+00:00",
+  "updated": "2026-12-24T06:34:04.897121+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cr1553welkl7o#1",
+      "title": "Beavers return to valley after 500-year absence",
+      "published": "2026-12-24T06:17:34+00:00",
+      "author": null,
+      "description": "The family of beavers is making their home on a 2,500-acre estate in West Yorkshire",
+      "link": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/deb7/live/700e97e0-fe1c-11f1-8a12-ff4890b186c7.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "6b241498da3f9ce27dbb7207",
       "title": "Is luck random — or can you cultivate it? | Christian Busch (re-release)",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "e632830f-2edb-4d6a-9bfe-7a7b6ae91df1",
-      "title": "Terrestrials: The Dark",
-      "published": "2026-12-15T20:00:00+00:00",
-      "author": "WNYC Studios",
-      "description": "Why have some of history’s brightest minds believed that darkness shouldn’t exist?",
-      "link": "https://www.radiolab.org",
-      "image": null,
-      "feed_name": "Radiolab",
-      "feed_title": "Radiolab",
-      "category": "science",
-      "feed_url": "http://feeds.wnyc.org/radiolab",
-      "feed_icon": "https://image.simplecastcdn.com/images/2c9187d6-9dff-4257-bc55-469cf13afd48/60a2cfed-b8ca-460b-abb8-8ab0afb3fa8c/3000x3000/radiolab-showsquare-3000x3000.jpg?aid=rss_feed"
     }
   ]
 }
