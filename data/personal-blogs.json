@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-24T18:33:48.079773+00:00",
-  "count": 409,
+  "updated": "2026-12-24T19:03:56.721018+00:00",
+  "count": 410,
   "summary": null,
   "items": [
+    {
+      "id": "http://nolanlawson.com/?p=20005",
+      "title": "Can we “prove” a browser spec?",
+      "published": "2026-12-24T18:53:25+00:00",
+      "author": "Nolan Lawson",
+      "description": "There’s been a lot of hubbub around formal methods these days, in particular Lean as well as Rust-like mishmashes like Rattle and Blood. It makes sense: LLMs are really good at doing the tedious parts of programming, and the more tedious and formal a language is, the fewer ways the LLM can mess it…",
+      "link": "https://nolanlawson.com/2026/12/24/can-we-prove-a-browser-spec/",
+      "image": "https://nolanlawson.com/_astro/profile_17.lgRyMxhl_Z12XHH.jpeg",
+      "feed_name": "Read the Tea Leaves",
+      "feed_title": "Read the Tea Leaves",
+      "category": "personal blogs",
+      "feed_url": "https://nolanlawson.com/feed/",
+      "feed_icon": "https://nolanlawson.com/favicon.png"
+    },
     {
       "id": "https://chriskirknielsen.com/blog/yearnotes-2026/",
       "title": "Yearnotes 2026",
