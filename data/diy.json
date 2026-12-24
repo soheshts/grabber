@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-24T09:03:50.534599+00:00",
+  "updated": "2026-12-24T09:34:21.335966+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1459722",
+      "title": "Fixture Based 3D Printing for No Supports",
+      "published": "2026-12-24T09:00:07+00:00",
+      "author": "Ian Bos",
+      "description": "One of the worst elements of traditional FDM 3D printing are the supports. Of course, the best way to get rid of this issue is to design around it and …read more",
+      "link": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/Perfectly-smooth-prints-without-supports-or-glue-1-49-screenshot-1.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1459775",
       "title": "Merry Christmascene!",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1432565",
-      "title": "Reverse-Engineering Ribosomes to Answer Fundamental Questions",
-      "published": "2026-12-09T15:00:10+00:00",
-      "author": "Maya Posch",
-      "description": "If the mitochondria are the powerhouse of the cell, then the ribosomes are the factories that take in build plans to create finished materials that are essential for the health …read more",
-      "link": "https://hackaday.com/2026/12/09/reverse-engineering-ribosomes-to-answer-fundamental-questions/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/41589_2026_2405_Figa_HTML.png",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
