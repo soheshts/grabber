@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-24T19:33:50.389725+00:00",
+  "updated": "2026-12-24T20:03:39.661719+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/samsung-high-efficiency-videos-4k-storage/",
+      "title": "I changed one Samsung camera setting, and now my videos take up far less space without lowering the resolution",
+      "published": "2026-12-24T20:00:16+00:00",
+      "author": "Judy Sanhz",
+      "description": "I kept recording in 4K and still freed up space on my Galaxy. One camera toggle shrank my videos by nearly 40% without making them look any worse.",
+      "link": "https://www.makeuseof.com/samsung-high-efficiency-videos-4k-storage/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/00-samsung-hevc-featured.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/i-tested-my-iphones-measure-tool-against-a-real-tape-measure/",
+      "title": "I tested my iPhone's Measure tool against a real tape measure",
+      "published": "2026-12-24T20:00:15+00:00",
+      "author": "Adam Davidson",
+      "description": "I went to great lengths.",
+      "link": "https://www.howtogeek.com/i-tested-my-iphones-measure-tool-against-a-real-tape-measure/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/a-tape-measure-on-a-desk.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1459970",
+      "title": "3D Printer Music Just in Time for the Holidays",
+      "published": "2026-12-24T19:30:28+00:00",
+      "author": "Jeremy Geppert",
+      "description": "What better way to add some hacker flare to your holidays than some festive music from your 3D printer? [Ryan] at Mostly Automated has composed some holiday tunes and even …read more",
+      "link": "https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/google-sheets-has-a-chart-that-shows-what-averages-hide/",
       "title": "Google Sheets finally has a chart that shows what averages hide",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/cleaner-way-run-linux-vms-system-containers-proxmox/",
-      "title": "I found a cleaner way to run Linux VMs and system containers than Proxmox",
-      "published": "2026-12-10T11:30:16+00:00",
-      "author": "Yadullah Abidi",
-      "description": "Proxmox wants your whole disk. Incus just wants a package and a quiet afternoon.",
-      "link": "https://www.makeuseof.com/cleaner-way-run-linux-vms-system-containers-proxmox/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/incus-web-ui-running-on-a-windows-laptop.JPG",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/android-17-continue-on-is-the-best-feature-most-people-will-never-use/",
-      "title": "Android 17's 'Continue On' is the best feature most people will never use",
-      "published": "2026-12-10T11:30:15+00:00",
-      "author": "Joe Fedewa",
-      "description": "Android finally has an Apple Handoff clone, but it's too limited to matter.",
-      "link": "https://www.howtogeek.com/android-17-continue-on-is-the-best-feature-most-people-will-never-use/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/android-17-continue-on-phone-and-tablet.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1433627",
-      "title": "Faradaic Printer Extrudes, Electroplates",
-      "published": "2026-12-10T11:19:41+00:00",
-      "author": "Elliot Williams",
-      "description": "[Johnson Che] is working on one of the wildest 3D printers that we’ve seen. Faradaic is a custom tool-changing Voron build that runs a airbrush, an electrolyte dispenser, and an …read more",
-      "link": "https://hackaday.com/2026/12/10/faradaic-printer-extrudes-electroplates/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/single-layer.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
