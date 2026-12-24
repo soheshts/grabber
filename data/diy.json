@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-24T20:03:39.661719+00:00",
+  "updated": "2026-12-24T20:34:25.384522+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/microsoft-free-tool-ai-models-on-pc-no-internet/",
+      "title": "Microsoft has a free tool that runs AI models on my PC with no internet, and I stopped sending my questions to the cloud",
+      "published": "2026-12-24T20:30:15+00:00",
+      "author": "Yadullah Abidi",
+      "description": "Microsoft's local chatbot works offline. Its confidence works overtime.",
+      "link": "https://www.makeuseof.com/microsoft-free-tool-ai-models-on-pc-no-internet/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/foundry-local-running-on-windows-11.JPG",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/almost-anything-is-a-better-buy-for-your-homelab-than-the-raspberry-pi-5/",
+      "title": "Almost anything is a better buy for your homelab than the Raspberry Pi 5",
+      "published": "2026-12-24T20:30:14+00:00",
+      "author": "Goran Damnjanovic",
+      "description": "The most popular single-board computer hasn't been a good purchase for a while.",
+      "link": "https://www.howtogeek.com/almost-anything-is-a-better-buy-for-your-homelab-than-the-raspberry-pi-5/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/a-raspberry-pi-5-in-a-3d-printed-case-compatible-with-active-coolers-1.png",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/disable-background-apps-in-windows-11/",
+      "title": "How to disable background apps in Windows 11",
+      "published": "2026-12-24T20:16:15+00:00",
+      "author": "Shubham Kumar",
+      "description": "Disable Background Apps on your Windows device and enhance its speed and performance.",
+      "link": "https://www.howtogeek.com/disable-background-apps-in-windows-11/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2023/10/52679424740_0fce47316a_o-5.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/samsung-high-efficiency-videos-4k-storage/",
       "title": "I changed one Samsung camera setting, and now my videos take up far less space without lowering the resolution",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/vivaldi-radio-launch-2600-stations-no-ai/",
-      "title": "Vivaldi Radio streams 2,600 stations with no algorithm picking for you",
-      "published": "2026-12-10T12:12:31+00:00",
-      "author": "Anvinraj Valiyathara",
-      "description": "It's built into Vivaldi's browser, but anyone can use it",
-      "link": "https://www.makeuseof.com/vivaldi-radio-launch-2600-stations-no-ai/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2026/12/vivalid-radio-1.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/microsoft-excel-turned-into-my-personal-operating-system/",
-      "title": "I turned Excel into my personal operating system",
-      "published": "2026-12-10T12:01:15+00:00",
-      "author": "Tony Phillips",
-      "description": "Excel isn't just for accountants. It's become my go-to tool for organizing everything from bills to vacations.",
-      "link": "https://www.howtogeek.com/microsoft-excel-turned-into-my-personal-operating-system/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/excel-personal-operating-system-hero.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/windows-file-explorer-feels-stuck-in-the-past-after-trying-this-free-app/",
-      "title": "Windows File Explorer feels stuck in the past after trying this free app",
-      "published": "2026-12-10T12:00:17+00:00",
-      "author": "Oluwaseun Bamisile",
-      "description": "Dual panes, themes, and automation, all in one file manager.",
-      "link": "https://www.makeuseof.com/windows-file-explorer-feels-stuck-in-the-past-after-trying-this-free-app/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/onecommander-on-windows-laptop-1.avif",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
