@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-24T07:04:42.329516+00:00",
-  "count": 413,
+  "updated": "2026-12-24T07:34:29.073477+00:00",
+  "count": 414,
   "summary": null,
   "items": [
     {
@@ -17,6 +17,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://nerdy.dev/scroll-flips-a-prop?utm_source=rss",
+      "title": "Flop-a-Prop on Scroll",
+      "published": "2026-12-24T06:25:36+00:00",
+      "author": "atom@argyleink",
+      "description": "in view ? flop a prop && transition",
+      "link": "https://nerdy.dev/scroll-flips-a-prop?utm_source=rss",
+      "image": "https://nerdy.dev/media/scroll-flips-a-prop-paper.jpg",
+      "feed_name": "Adam Argyle",
+      "feed_title": "Adam Argyle",
+      "category": "personal blogs",
+      "feed_url": "https://nerdy.dev/rss.xml",
+      "feed_icon": "https://nerdy.dev/rss-icon.png"
     },
     {
       "id": "https://www.bram.us/?p=37179",
