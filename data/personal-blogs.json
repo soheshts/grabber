@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-24T02:03:37.140514+00:00",
-  "count": 416,
+  "updated": "2026-12-24T02:34:23.635229+00:00",
+  "count": 415,
   "summary": null,
   "items": [
     {
@@ -5099,20 +5099,6 @@
       "category": "personal blogs",
       "feed_url": "https://www.zachleat.com/web/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.zachleat.com&sz=64"
-    },
-    {
-      "id": "https://www.bennadel.com/blog/4932-using-a-dev-base-test-url-pattern-for-local-development.htm",
-      "title": "Using A \"dev.{base}.test\" URL Pattern For Local Development",
-      "published": "2026-11-24T02:08:03+00:00",
-      "author": null,
-      "description": "Ben Nadel changes to a more explicit URL scheme for local ColdFusion development. This way, his dev URLs don't collide with production; or other local sites....",
-      "link": "https://www.bennadel.com/blog/4932-using-a-dev-base-test-url-pattern-for-local-development.htm",
-      "image": "https://bennadel-cdn.com/images/blog/fallback-unfurling.jpg",
-      "feed_name": "Ben Nadel",
-      "feed_title": "Ben Nadel's Web Development and User Experience Feed @ BenNadel.com",
-      "category": "personal blogs",
-      "feed_url": "http://www.bennadel.com/index.cfm?dax=blog.rss&lst_tag_id=14,16,3,5,9,6,7,13,18,20,10,15",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.bennadel.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
