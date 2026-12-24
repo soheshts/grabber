@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-23T23:34:15.218321+00:00",
+  "updated": "2026-12-24T00:04:01.205682+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/i-wasted-gigabytes-downloading-ai-models-before-i-understood-quantization/",
+      "title": "I wasted gigabytes downloading AI models before I understood quantization",
+      "published": "2026-12-24T00:00:16+00:00",
+      "author": "Robin John",
+      "description": "Those seemingly random letters and numbers can save you gigabytes of storage.",
+      "link": "https://www.makeuseof.com/i-wasted-gigabytes-downloading-ai-models-before-i-understood-quantization/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/local-ai-model-selection.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/zorin-os-182-recognizes-430-windows-apps-finds-linux-replacement-each/",
+      "title": "Zorin OS 18.2 recognizes over 430 Windows apps, and finds a Linux replacement for each",
+      "published": "2026-12-24T00:00:15+00:00",
+      "author": "Umair Khurshid",
+      "description": "Finding the right software on Linux should have been this easy years ago!",
+      "link": "https://www.howtogeek.com/zorin-os-182-recognizes-430-windows-apps-finds-linux-replacement-each/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2025/12/desktop-computer-showing-zorinos-with-a-windows-like-menu-flanked-by-two-blurred-os-interfaces-on-each-side.png",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/i-learned-the-hard-way-that-you-can-diagnose-3d-printer-problems-by-ear/",
       "title": "I learned the hard way that you can diagnose 3D printer problems by ear",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/motherboards-keep-cutting-sata-ports-so-homelab-builds-need-an-hba-card/",
-      "title": "Motherboards keep cutting SATA ports so homelab builds need an HBA card",
-      "published": "2026-12-09T13:31:16+00:00",
-      "author": "Sydney Butler",
-      "description": "Mainstream boards trim SATA connectors, forcing creative wiring with breakout cables and SAS HBA cards for arrays.",
-      "link": "https://www.howtogeek.com/motherboards-keep-cutting-sata-ports-so-homelab-builds-need-an-hba-card/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/shutterstock_2758738725.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/use-old-android-phones-as-distributed-nas/",
-      "title": "I turned old phones into a distributed NAS and gained 2TB of local storage",
-      "published": "2026-12-09T13:01:16+00:00",
-      "author": "Pankil Shah",
-      "description": "NAS doesn't have to be expensive.",
-      "link": "https://www.makeuseof.com/use-old-android-phones-as-distributed-nas/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/old-android-phone-showing-smb-server.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
