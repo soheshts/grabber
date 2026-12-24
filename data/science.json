@@ -1,9 +1,37 @@
 {
   "category": "science",
-  "updated": "2026-12-24T12:04:41.911942+00:00",
+  "updated": "2026-12-24T12:33:25.455963+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "news717312799",
+      "title": "New annealing method enables low-loss scaling of perovskite solar modules",
+      "published": "2026-12-24T12:20:02+00:00",
+      "author": null,
+      "description": "Perovskite solar modules are an emerging photovoltaic technology that uses light-absorbing materials. The modules consist of multiple interconnected perovskite solar cells assembled into a larger device. Perovskite solar modules are considered a promising alternative to conventional solar modules because of their high power conversion efficiency (PCE) and potential for lower manufacturing costs.",
+      "link": "https://phys.org/news/2026-12-annealing-method-enables-loss-scaling.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-annealing-method-e.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo#2",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "published": "2026-12-24T12:04:53+00:00",
+      "author": null,
+      "description": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "news717308476",
       "title": "A new way to read risk signals when energy markets are in turmoil",
@@ -250,20 +278,6 @@
       "description": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
       "link": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f229/live/dbc7a030-fefd-11f1-9fa6-cf13276c3d88.jpg",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
-      "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo#2",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "published": "2026-12-23T23:54:02+00:00",
-      "author": null,
-      "description": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
       "feed_name": "BBC News - Science & Environment",
       "feed_title": "BBC News",
       "category": "science",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/15/theater/galileo-broadway-closing.html",
-      "title": "Broadway’s ‘Galileo’ Musical Will Close After Brief Run",
-      "published": "2026-12-15T21:00:14+00:00",
-      "author": "Michael Paulson",
-      "description": "The show, about the Italian scientist whose ideas landed him in trouble with the Catholic Church, will end its short run on Jan. 10.",
-      "link": "https://www.nytimes.com/2026/12/15/theater/galileo-broadway-closing.html",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/00cul-broadway-galileo-cvwz/00cul-broadway-galileo-cvwz-mediumSquareAt3X-v2.jpg",
-      "feed_name": "NYT > Science",
-      "feed_title": "NYT > Science",
-      "category": "science",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     }
   ]
 }
