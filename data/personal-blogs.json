@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-24T05:34:25.658658+00:00",
-  "count": 415,
+  "updated": "2026-12-24T06:04:16.326455+00:00",
+  "count": 413,
   "summary": null,
   "items": [
     {
@@ -5071,34 +5071,6 @@
       "category": "personal blogs",
       "feed_url": "https://shkspr.mobi/blog/feed/atom/",
       "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
-    },
-    {
-      "id": "https://ronaldsvilcins.com/2026/11/24/how-i-test-a-layout-against-real-world-content/",
-      "title": "Test responsive layouts with awkward content",
-      "published": "2026-11-24T06:00:00+00:00",
-      "author": "Ronalds Vilciņš",
-      "description": "Test responsive layouts with long titles, missing images, empty fields, translations, slow loading, keyboard navigation, and zoom before publishing.",
-      "link": "https://ronaldsvilcins.com/2026/11/24/how-i-test-a-layout-against-real-world-content/",
-      "image": "https://ronaldsvilcins.com/og/a22edb12aad66d8d893aa0ffd43da4e66360995f4aef3e8c160bd852ce959783.jpg",
-      "feed_name": "Ronalds Vilciņš",
-      "feed_title": "Ronalds Vilciņš",
-      "category": "personal blogs",
-      "feed_url": "https://ronaldsvilcins.com/atom.xml",
-      "feed_icon": "https://ronaldsvilcins.com/favicon.png"
-    },
-    {
-      "id": "https://www.zachleat.com/web/npm-audit-report/",
-      "title": "Your Tools are Hiding npm Audits from You",
-      "published": "2026-11-24T06:00:00+00:00",
-      "author": "Zach Leatherman",
-      "description": "Meaningful Audits are Important Look at these two npm audit outputs generated this morning and tell me which project is more secure: $ npm audit # uh… 521 lines of vulnerability reports truncated 78 vulnerabilities ( 7 low, 23 moderate, 46 high, 2 critical ) $ npm audit found 0 vulnerabilities Which project is more secure? The one with 0 vulnerabilities, right? Not necessarily! The former was created from a fresh create-gatsby command to make a Gatsby project. The latter was created from a fres…",
-      "link": "https://www.zachleat.com/web/npm-audit-report/",
-      "image": "https://www.zachleat.com/img/built/GdiRYhqc39-2434.avif",
-      "feed_name": "Zach Leatherman",
-      "feed_title": "Zach Leatherman",
-      "category": "personal blogs",
-      "feed_url": "https://www.zachleat.com/web/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.zachleat.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
