@@ -1,9 +1,23 @@
 {
   "category": "World News",
-  "updated": "2026-12-25T15:03:37.042888+00:00",
+  "updated": "2026-12-25T15:34:12.709281+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+      "title": "Photos: Christmas Celebrations Around the World",
+      "published": "2026-12-25T15:09:59+00:00",
+      "author": "Keith Bedford",
+      "description": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
+      "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-hlqc/25xp-christmas-in-photos-hlqc-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "https://timesofindia.indiatimes.com/science/wildlife/a-louisiana-scientist-began-tracking-a-swallow-tailed-kite-in-2023-three-years-later-the-birds-journey-between-the-us-and-brazil-is-revealing-the-migration-routes-conservationists-need-to-protect/articleshow/137008067.cms",
       "title": "Swallow-tailed Kite Route Highlights Habitat Needs: Range spans 118 square miles; forests need protection",
@@ -87,20 +101,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-      "title": "Photos: Christmas Celebrations Around the World",
-      "published": "2026-12-25T13:45:59+00:00",
-      "author": "Keith Bedford",
-      "description": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
-      "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-hlqc/25xp-christmas-in-photos-hlqc-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/a-florida-girl-was-separated-from-her-family-for-three-months-in-hospital-and-her-family-later-won-a-213-5-million-judgment-it-was-overturned-and-the-dispute-behind-netflixs-take-care-of-maya-has-been-resolved/articleshow/137003021.cms",
@@ -277,7 +277,7 @@
       "author": "Poulomi Ghosh",
       "description": "Neha Thakur, a Kansas woman, faces three felony charges after allegedly killing her brother and wounding her sister in a December 22 shooting at their Overland Park apartment. Their father was also shot; their mother was present but unharmed. Arrested at the scene, Thakur has no disclosed motive. Her brother died in hospital, her sister remained critical, and bond was set at $1 million before a December 30 preliminary hearing.",
       "link": "https://timesofindia.indiatimes.com/world/us/nri-family-tragedy-21-year-old-indian-origin-woman-neha-thakur-shoots-brother-sister-and-father-in-kansas-apartment-brother-dies/articleshow/137040650.cms",
-      "image": "https://static.toiimg.com/photo/msid-137040745,imgsize-32020.cms",
+      "image": "https://static.toiimg.com/photo/msid-137040745,imgsize-39236.cms",
       "feed_name": "Times of India",
       "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
       "category": "World News",
@@ -1363,6 +1363,20 @@
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo#0",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "published": "2026-12-25T00:22:28+00:00",
+      "author": null,
+      "description": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+      "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
       "id": "108577399",
       "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
       "published": "2026-12-25T00:22:25+00:00",
@@ -2288,6 +2302,20 @@
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo#0",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "published": "2026-12-24T15:31:12+00:00",
+      "author": null,
+      "description": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo#1",
       "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
       "published": "2026-12-24T15:31:12+00:00",
       "author": null,
@@ -13975,34 +14003,6 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
-      "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
-      "published": "2026-12-20T23:39:25+00:00",
-      "author": "Ephrat Livni",
-      "description": "There are about 30 million video gamers in Iran and prior versions of the top-selling game have been popular with Iranians, despite restrictions.",
-      "link": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
-      "image": null,
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
-      "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
-      "published": "2026-12-20T23:31:20+00:00",
-      "author": "Kat Wong",
-      "description": "Despite inquest stretching over seven years, coroner Harriet Grahame says she is ‘not in possession of evidence which could ground conclusive findings over what has occurred’ Get our breaking news email , free app or daily news podcast More than 12 years after three-year-old William Tyrrell disappeared, his family still do not have any answers as to what may have happened to him. William vanished from the house belonging to the mother of his female foster carer in Kendall on the New South Wales…",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     }
   ]
 }
