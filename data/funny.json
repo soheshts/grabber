@@ -1,7 +1,7 @@
 {
   "category": "funny",
-  "updated": "2026-12-25T06:04:40.831330+00:00",
-  "count": 830,
+  "updated": "2026-12-25T06:33:50.893775+00:00",
+  "count": 829,
   "summary": null,
   "items": [
     {
@@ -11609,20 +11609,6 @@
       "category": "funny",
       "feed_url": "https://www.penny-arcade.com/feed",
       "feed_icon": "https://www.google.com/s2/favicons?domain=dash.penny-arcade.com&sz=64"
-    },
-    {
-      "id": "https://thedailywtf.com/articles/referenceerror-hell-is-not-defined",
-      "title": "CodeSOD: ReferenceError: HELL is not defined",
-      "published": "2026-11-25T06:30:00+00:00",
-      "author": "Remy Porter",
-      "description": "David came across some Java code. This particular block needed to, based on an integer masquerading as an enumerated type, return an amount of time to sleep. It has strong opinions about what should happen when you send it an invalid value: private static int getTime ( int mode) { return switch (mode) { case 0 -> 30 * SECOND; case 1 -> 15 * SECOND; case 2 -> 10 * SECOND; case 3 -> 20 * SECOND; case 4 -> 17 * SECOND; case 5 -> 32 * SECOND; default -> // go to hell 1000000000 ; }; } Now, actually…",
-      "link": "https://thedailywtf.com/articles/referenceerror-hell-is-not-defined",
-      "image": "https://thedailywtf.com/images/inedo/proget-icon.png",
-      "feed_name": "The Daily WTF",
-      "feed_title": "The Daily WTF",
-      "category": "funny",
-      "feed_url": "http://syndication.thedailywtf.com/TheDailyWtf",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thedailywtf.com&sz=64"
     }
   ]
 }
