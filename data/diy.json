@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-25T22:03:44.697891+00:00",
+  "updated": "2026-12-25T22:34:26.729529+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/why-a-25gbe-switch-is-a-better-upgrade-than-a-wi-fi-7-router/",
+      "title": "Why a 2.5GbE switch is a better upgrade than a Wi-Fi 7 router",
+      "published": "2026-12-25T22:30:15+00:00",
+      "author": "Monica J. White",
+      "description": "Your home network is overdue for an upgrade, and your router can stay",
+      "link": "https://www.howtogeek.com/why-a-25gbe-switch-is-a-better-upgrade-than-a-wi-fi-7-router/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/10/a-rack-mounted-dell-powerconnect-5524-switch-with-connected-ethernet-cables.png",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/unpatched-router-security-flaws/",
       "title": "Most routers have security flaws their manufacturers will never fix",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/windows-11-iso-recovery-repair/",
-      "title": "Your Windows 11 ISO can fix a broken PC, and you're probably deleting it",
-      "published": "2026-12-11T12:00:16+00:00",
-      "author": "Tashreef Shareef",
-      "description": "It can repair, reinstall and upgrade your PC without deleting apps.",
-      "link": "https://www.makeuseof.com/windows-11-iso-recovery-repair/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/windows-11-iso-file-explorer-ventoy-asus-vivobook.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
