@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-25T11:33:36.677731+00:00",
+  "updated": "2026-12-25T12:04:18.442174+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1459825",
+      "title": "MASS-ively Skeumorphic Interface Makes Digital Music Fun Again",
+      "published": "2026-12-25T12:00:48+00:00",
+      "author": "Tyler August",
+      "description": "There’s been an uptick in nostalgia for physical media lately, but what do you do if you already digitized and dumped all your old CDs years ago? If you miss …read more",
+      "link": "https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/mass_feat.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/windows-has-a-free-teamviewer-alternative-you-already-have-installed/",
+      "title": "Windows has a free TeamViewer alternative you already have installed",
+      "published": "2026-12-25T12:00:16+00:00",
+      "author": "Oluwaseun Bamisile",
+      "description": "It has been there all along.",
+      "link": "https://www.makeuseof.com/windows-has-a-free-teamviewer-alternative-you-already-have-installed/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/quick-assist-opened-on-a-windows-pc.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/microsoft-word-read-aloud-best-proofreading-tool/",
+      "title": "Word's Read Aloud is the best proofreading tool I've used",
+      "published": "2026-12-25T12:00:15+00:00",
+      "author": "Tony Phillips",
+      "description": "Sometimes the best way for me to check my writing is to stop reading it myself.",
+      "link": "https://www.howtogeek.com/microsoft-word-read-aloud-best-proofreading-tool/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/laptop-microsoft-word-review-tab-read-aloud-hero.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/one-of-the-biggest-reasons-to-keep-windows-for-gaming-just-disappeared/",
       "title": "One of the biggest reasons to keep Windows for gaming just disappeared",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/android-apps-on-windows-without-wsa/",
-      "title": "Microsoft gave up on Android apps for Windows, but you don't have to",
-      "published": "2026-12-10T17:00:17+00:00",
-      "author": "Afam Onyimadu",
-      "description": "The closest replacement for WSA was already sitting inside Windows 11.",
-      "link": "https://www.makeuseof.com/android-apps-on-windows-without-wsa/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/using-bluestack-on-windows-for-android-apps.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/the-best-thing-about-an-old-laptop-homelab-server-is-its-free-built-in-ups/",
-      "title": "The best thing about an old laptop homelab server is its free built-in UPS",
-      "published": "2026-12-10T17:00:16+00:00",
-      "author": "Ismar Hrnjicevic",
-      "description": "The server that keeps going even when the power goes out.",
-      "link": "https://www.howtogeek.com/the-best-thing-about-an-old-laptop-homelab-server-is-its-free-built-in-ups/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/laptop_server.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/old-portable-hard-disk-one-job-much-more-useful/",
-      "title": "My old portable hard disk now has only one job, and it's so much more useful than storing movies",
-      "published": "2026-12-10T16:45:18+00:00",
-      "author": "Yadullah Abidi",
-      "description": "Your old HDD might be too slow for backups. Turns out it's fine for a browser.",
-      "link": "https://www.makeuseof.com/old-portable-hard-disk-one-job-much-more-useful/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/external-ssd-usb-3x2.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
