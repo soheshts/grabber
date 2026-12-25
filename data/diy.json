@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-25T05:33:42.923493+00:00",
+  "updated": "2026-12-25T06:04:40.831330+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1460126",
+      "title": "Clamshell iBook G3 Gets Display Upgrade",
+      "published": "2026-12-25T06:00:03+00:00",
+      "author": "Bryan Cockfield",
+      "description": "Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability. Unlike the “black rectangle” era we’re currently in, the 90s …read more",
+      "link": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1460103",
       "title": "Extracting Time From Broadcast TV",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/i-added-a-tiny-computer-to-my-home-server-setup-and-cut-its-power-consumption/",
-      "title": "I added a tiny computer to my home server setup and cut its power consumption",
-      "published": "2026-12-10T15:48:22+00:00",
-      "author": "Jayric Maning",
-      "description": "A cheap single board computer from my junk drawer now handles my always-on services at 1.5 watts while the main server sleeps.",
-      "link": "https://www.makeuseof.com/i-added-a-tiny-computer-to-my-home-server-setup-and-cut-its-power-consumption/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/low-wattage-server.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
