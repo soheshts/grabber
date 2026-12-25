@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-25T10:34:14.717896+00:00",
+  "updated": "2026-12-25T11:04:49.861458+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/buying-a-new-fire-tv-stick-killed-my-jellyfin-setup-until-i-found-this-app/",
+      "title": "Buying a new Fire TV Stick killed my Jellyfin setup until I found this app",
+      "published": "2026-12-25T11:00:16+00:00",
+      "author": "Bryan M. Wolfe",
+      "description": "Vega OS blocks Android apps, while an independent client can still connect newer sticks to your Jellyfin library.",
+      "link": "https://www.makeuseof.com/buying-a-new-fire-tv-stick-killed-my-jellyfin-setup-until-i-found-this-app/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/astra-fire-tv-main.png",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/more-esp32-operating-systems-try-weekend-dec-25-27/",
+      "title": "5 more ESP32 operating systems to try out this weekend (Dec 25-27)",
+      "published": "2026-12-25T11:00:15+00:00",
+      "author": "Tim Brookes",
+      "description": "Run whole operating systems natively on your microcontroller.",
+      "link": "https://www.howtogeek.com/more-esp32-operating-systems-try-weekend-dec-25-27/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/v-os-by-volos-projects-on-youtube.png",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1435596",
       "title": "Experimental Demonstration of Electron–Photon Entanglement",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/i-stopped-organizing-my-windows-files-because-my-search-tool-is-that-good/",
-      "title": "I stopped organizing my Windows files because my search tool is that good",
-      "published": "2026-12-10T16:00:16+00:00",
-      "author": "Oluwaseun Bamisile",
-      "description": "Still in beta, but already better than what Windows offer.",
-      "link": "https://www.makeuseof.com/i-stopped-organizing-my-windows-files-because-my-search-tool-is-that-good/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/09/asus-vivobook-s14-flip-displaying-file-pilot-app-with-folder-structure-and-files-2.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/i-tried-making-ubuntu-free-of-canonicals-decisions-i-dont-like/",
-      "title": "I tried making Ubuntu free of Canonical's decisions I don't like",
-      "published": "2026-12-10T16:00:15+00:00",
-      "author": "Zunaid Ali",
-      "description": "Why switch when I can make it mine.",
-      "link": "https://www.howtogeek.com/i-tried-making-ubuntu-free-of-canonicals-decisions-i-dont-like/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/10/monitor-photo-of-ubuntu-26-10-running-fastfetch-in-a-terminal-showing-linux-kernel-7-3-and-gnome-51.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
