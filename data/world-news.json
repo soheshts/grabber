@@ -1,9 +1,51 @@
 {
   "category": "World News",
-  "updated": "2026-12-25T13:03:57.638586+00:00",
+  "updated": "2026-12-25T13:34:26.737252+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html",
+      "title": "What Nepal’s Flood Survivors Need to Rebuild",
+      "published": "2026-12-25T13:23:44+00:00",
+      "author": "Anupreeta Das, Leila Medina, Rebecca Suner and Lam Yik Fei",
+      "description": "Three months after catastrophic floods hit Nepal, people are using shovels and wheelbarrows to dig mud from their homes as winter begins. Anupreeta Das, our South Asia correspondent, reports on the uncertain recovery.",
+      "link": "https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html",
+      "image": null,
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
+      "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
+      "published": "2026-12-25T13:12:57+00:00",
+      "author": "Karla Adam",
+      "description": "Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-london-xmas-qtfp/25xp-london-xmas-qtfp-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo#0",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "published": "2026-12-25T13:03:48+00:00",
+      "author": null,
+      "description": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/a-california-man-walking-his-dog-watched-a-sea-turtle-crawl-ashore-and-lay-eggs-the-first-confirmed-nest-in-san-diego-county-a-king-tide-has-already-washed-away-some-of-the-sand-but-officials-wont-move-it/articleshow/137026909.cms",
       "title": "California man spots historic sea turtle nest as king tides threaten its survival",
@@ -75,18 +117,18 @@
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo#0",
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "published": "2026-12-25T12:09:52+00:00",
+      "id": "108577286",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "published": "2026-12-25T12:00:01+00:00",
       "author": null,
-      "description": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
+      "description": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+      "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108577295-1798124049217-gettyimages-2250677978-ai_system_error_warning_cybersecurity_bot_assistant_privacy_.jpeg?v=1798124078&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
       "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
@@ -705,20 +747,6 @@
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
-      "id": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
-      "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
-      "published": "2026-12-25T05:01:32+00:00",
-      "author": "Karla Adam",
-      "description": "Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.",
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-london-xmas-qtfp/25xp-london-xmas-qtfp-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
       "id": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
       "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
       "published": "2026-12-25T05:01:28+00:00",
@@ -787,20 +815,6 @@
       "category": "World News",
       "feed_url": "https://www.theguardian.com/world/rss",
       "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
-      "id": "https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html",
-      "title": "What Nepal’s Flood Survivors Need to Rebuild",
-      "published": "2026-12-25T05:00:00+00:00",
-      "author": "Anupreeta Das, Leila Medina, Rebecca Suner and Lam Yik Fei",
-      "description": "Three months after catastrophic floods hit Nepal, people are using shovels and wheelbarrows to dig mud from their homes as winter begins. Anupreeta Das, our South Asia correspondent, reports on the uncertain recovery.",
-      "link": "https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html",
-      "image": null,
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/rest-of-world/very-difficult-48-to-72-hours-ex-diplomat-flags-border-tensions-as-sheikh-hasina-plans-dhaka-return/articleshow/137032414.cms",
@@ -13984,20 +13998,6 @@
       "description": "A Nature study found that ancient priapulids experienced whole-genome duplication, gaining an extra copy of their genetic material. Researchers analyzed genomes to follow these marine worms’ evolution. Today, priapulids burrow in seabed sediments and hunt smaller marine animals, including worms. Although duplicated genes can take on new roles, duplication does not guarantee greater diversity. Just 22 species were identified, underscoring that genetic shifts alone do not dictate evolutionary out…",
       "link": "https://timesofindia.indiatimes.com/science/wildlife/marine-worms-nicknamed-penis-worms-date-back-about-540-million-years-and-their-genomes-show-they-once-doubled-all-their-dna-an-event-often-linked-to-big-leaps-in-evolution-yet-only-22-species-exist-today/articleshow/136891613.cms",
       "image": "https://static.toiimg.com/photo/msid-136891613,imgsize-69074.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/etimes/trending/why-britain-needs-indian-immigrants-to-sustain-its-economy-american-man-asks-how-the-country-will-cope-without-migrant-workers/articleshow/136893962.cms",
-      "title": "American man explains why Britain needs Indian immigrants",
-      "published": "2026-12-20T20:20:00+00:00",
-      "author": "TOI Lifestyle Desk",
-      "description": "Benjamin Sweetwood challenges migration cuts, arguing Indian workers help sustain Britain's healthcare, pensions and economy system. His Instagram video answers posts celebrating Indian departures and asks how Britain would maintain services. NHS England figures list 79,406 Indian nationals working in June 2025, including nurses and doctors. England's fertility rate declined to 1.39 children per woman in 2025, below the replacement rate.",
-      "link": "https://timesofindia.indiatimes.com/etimes/trending/why-britain-needs-indian-immigrants-to-sustain-its-economy-american-man-asks-how-the-country-will-cope-without-migrant-workers/articleshow/136893962.cms",
-      "image": "https://static.toiimg.com/photo/msid-136894065,imgsize-351595.cms",
       "feed_name": "Times of India",
       "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
       "category": "World News",
