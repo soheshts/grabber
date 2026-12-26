@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-26T10:33:35.729367+00:00",
-  "count": 395,
+  "updated": "2026-12-26T11:04:47.867174+00:00",
+  "count": 396,
   "summary": null,
   "items": [
+    {
+      "id": "https://adactio.com/journal/22894",
+      "title": "Blocking bots",
+      "published": "2026-12-26T10:51:08+00:00",
+      "author": "jeremy@adactio.com (Jeremy Keith)",
+      "description": "I’ve written before about how the best websites are the ones suffering the most with the onslaught of bot traffic slurping everything up to feed large language models. The Session periodically gets hit by a tsunami of bots. I’ve been trying to figure out how to mitigate these attacks. I’m going to share the steps I take when I ssh into my server’s machine. In my case, it’s running Apache on Ubuntu 26. (And if any of these steps doesn’t work for you, you might need to run the command with sudo i…",
+      "link": "https://adactio.com/journal/22894",
+      "image": "https://adactio.com/images/photo-300.jpg",
+      "feed_name": "Adactio: Journal",
+      "feed_title": "Adactio: Journal",
+      "category": "personal blogs",
+      "feed_url": "http://adactio.com/journal/rss/",
+      "feed_icon": "https://adactio.com/images/amplogo.png"
+    },
     {
       "id": "https://meiert.com/blog/books-on-the-history-of-palestine/",
       "title": "18 Books to Understand the History of Palestine",
