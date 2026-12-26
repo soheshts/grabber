@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-26T20:34:26.456616+00:00",
+  "updated": "2026-12-26T21:04:21.467167+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/the-weirdest-laptops-ever-sold/",
+      "title": "The 7 weirdest laptops ever sold, ranked",
+      "published": "2026-12-26T21:00:16+00:00",
+      "author": "Brandon Miniman",
+      "description": "Some of these laptops were just insane.",
+      "link": "https://www.makeuseof.com/the-weirdest-laptops-ever-sold/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2026/12/ibm.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/windows-11-tools-from-dism-to-compactos-that-free-storage/",
+      "title": "7 Windows 11 tools, from DISM to CompactOS, that free storage",
+      "published": "2026-12-26T21:00:14+00:00",
+      "author": "Zunaid Ali",
+      "description": "Reclaim gigabytes of storage back on your computer.",
+      "link": "https://www.howtogeek.com/windows-11-tools-from-dism-to-compactos-that-free-storage/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/windows-11-fast-startup-laptop-hero.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/dual-monitor-setup-tool/",
       "title": "My dual-monitor setup feels so much better after I installed this tiny tool",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/ventoy-replaced-every-windows-and-linux-install-usb-i-own/",
-      "title": "Ventoy replaced every Windows and Linux install USB I own",
-      "published": "2026-12-11T21:00:16+00:00",
-      "author": "Nimrah Chaudhry",
-      "description": "You don't need another USB drive. You need Ventoy.",
-      "link": "https://www.howtogeek.com/ventoy-replaced-every-windows-and-linux-install-usb-i-own/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/ventoy-feature-image.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1434009",
-      "title": "The MCA Card You Always Wanted",
-      "published": "2026-12-11T21:00:12+00:00",
-      "author": "Jenny List",
-      "description": "The modern microcontroller is a miraculous component, an all-in-one computer system for relative pennies, whose power easily eclipses the desktop computers of decades ago. So much power in fact, that …read more",
-      "link": "https://hackaday.com/2026/12/11/the-mca-card-you-always-wanted/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/wondermca-featured.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
