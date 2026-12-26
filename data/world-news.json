@@ -1,9 +1,23 @@
 {
   "category": "World News",
-  "updated": "2026-12-26T23:04:46.955869+00:00",
+  "updated": "2026-12-26T23:33:42.391374+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo#0",
+      "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+      "published": "2026-12-26T23:19:31+00:00",
+      "author": null,
+      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo#0",
       "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
@@ -160,6 +174,20 @@
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o#0",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "published": "2026-12-26T20:45:16+00:00",
+      "author": null,
+      "description": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o#1",
       "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
       "published": "2026-12-26T20:45:16+00:00",
       "author": null,
@@ -13975,34 +14003,6 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
-      "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
-      "published": "2026-12-21T21:03:50+00:00",
-      "author": "Megan Specia",
-      "description": "The Gisèle Pelicot case was initially viewed by many as an aberration. But British authorities say drug-facilitated sexual offenses are more widespread than previously thought.",
-      "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-uk-drug-rape-01-wgmf/21int-uk-drug-rape-01-wgmf-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
-      "title": "America’s New Grip on Cuba",
-      "published": "2026-12-21T21:01:43+00:00",
-      "author": "Jack Nicas",
-      "description": "The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel.",
-      "link": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-theworld-cuba-depend-01-fblg-promo/22int-theworld-cuba-depend-01-fblg-promo-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     }
   ]
 }
