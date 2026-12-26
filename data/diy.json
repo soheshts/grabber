@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-26T15:03:55.150033+00:00",
+  "updated": "2026-12-26T15:34:28.481691+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/i-dont-self-host-my-password-manager/",
+      "title": "Self-hosting a password manager is one exception to my self-hosting obsession",
+      "published": "2026-12-26T15:30:16+00:00",
+      "author": "Afam Onyimadu",
+      "description": "Knowing I can leave easily is why paying doesn't bother me.",
+      "link": "https://www.makeuseof.com/i-dont-self-host-my-password-manager/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/04/vaultwarden-github-on-laptop-screen-bitwarden-background.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/i-asked-opus-56-gpt-63-astra-and-gemini-neon-to-design-a-replacement-part-from-one-photo-and-only-one-of-them-fit/",
+      "title": "I asked Opus 5.6, GPT-6.3 Astra, and Gemini Neon to design a replacement part from one photo, and only one of them fit",
+      "published": "2026-12-26T15:30:15+00:00",
+      "author": "Patrick Campanale",
+      "description": "Three AI models swore their 3D-printable battery cover would fit, and two of them were wrong",
+      "link": "https://www.howtogeek.com/i-asked-opus-56-gpt-63-astra-and-gemini-neon-to-design-a-replacement-part-from-one-photo-and-only-one-of-them-fit/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/xbox-covers-neon-opus-v2-closeup.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1460167",
+      "title": "Hiding DOOM Inside a .GIF of DOOM is Pretty Dope",
+      "published": "2026-12-26T15:00:40+00:00",
+      "author": "Tyler August",
+      "description": "Once upon a time, bestselling games fit on a floppy disk or two — now we regularly share images that’d need half a box of floppies. [ProgrammingAllar] may have been …read more",
+      "link": "https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/DopeOS-doom-running.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/neohtop-is-the-modern-take-on-htop-my-linux-desktop-needed/",
       "title": "NeoHtop is the modern take on htop my Linux desktop needed",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/these-paid-open-source-windows-apps-are-free-outside-microsoft-store/",
-      "title": "These paid open-source Windows apps are free outside of the Microsoft Store",
-      "published": "2026-12-11T17:00:17+00:00",
-      "author": "Pankil Shah",
-      "description": "Same apps, same features, but free.",
-      "link": "https://www.makeuseof.com/these-paid-open-source-windows-apps-are-free-outside-microsoft-store/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/windows-11-laptop-showing-libreoffice-on-microsoft-store.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/home-assistant-projects-totry-this-weekend-dec-11-13/",
-      "title": "3 Home Assistant projects put the magic back into music streaming this weekend (Dec 11-13)",
-      "published": "2026-12-11T17:00:16+00:00",
-      "author": "Adam Davidson",
-      "description": "Lets get physical.",
-      "link": "https://www.howtogeek.com/home-assistant-projects-totry-this-weekend-dec-11-13/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/an-r36-ultra-retro-gaming-handheld-running-the-tape-deck-software-showing-a-cassette-playing-the-governers-waltz-by-phoebe-bridgers.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/arc-shutdown-best-replacements/",
-      "title": "Arc is shutting down December 22, and these 5 browsers can replace it",
-      "published": "2026-12-11T16:46:17+00:00",
-      "author": "Brady Snyder",
-      "description": "It's finally time to move on from Arc.",
-      "link": "https://www.makeuseof.com/arc-shutdown-best-replacements/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/01/arc-browser-windows-6.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
