@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-26T16:04:45.584815+00:00",
+  "updated": "2026-12-26T16:33:33.766182+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/tablet-smart-home-dashboard/",
+      "title": "I turned my old tablet into a smart home dashboard, and it's perfect",
+      "published": "2026-12-26T16:30:17+00:00",
+      "author": "Jonathon Jachura",
+      "description": "I use my 1st-gen iPad Pro as a smart home dashboard",
+      "link": "https://www.makeuseof.com/tablet-smart-home-dashboard/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2025/10/2015-ipad-pro-with-alexa-app.jpeg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/your-old-router-could-be-working-for-a-botnet-right-now-and-your-wi-fi-would-feel-completely-normal/",
+      "title": "Your old router could be secretly renting out your internet to strangers",
+      "published": "2026-12-26T16:30:15+00:00",
+      "author": "Monica J. White",
+      "description": "Your router could be helping criminals commit fraud without slowing down your Wi-Fi",
+      "link": "https://www.howtogeek.com/your-old-router-could-be-working-for-a-botnet-right-now-and-your-wi-fi-would-feel-completely-normal/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/20261224_0526592.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/these-popular-apps-make-android-phone-feel-sluggish/",
       "title": "5 everyday apps that can make your Android phone feel sluggish",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/windows-11-wont-let-anyone-name-folder-con-name-older-than-ms-dos/",
-      "title": "Windows 11 still won't let anyone name a folder CON, and the name is older than MS-DOS",
-      "published": "2026-12-11T17:30:15+00:00",
-      "author": "Tony Phillips",
-      "description": "Three harmless letters, five decades of computing history, and a rule Windows still refuses to abandon.",
-      "link": "https://www.howtogeek.com/windows-11-wont-let-anyone-name-folder-con-name-older-than-ms-dos/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/windows-11-con-folder-error-laptop.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/microsoft-edge-web-app-install-button/",
-      "title": "Microsoft makes installing web apps easier with a new Edge feature",
-      "published": "2026-12-11T17:19:15+00:00",
-      "author": "Jefferson Mangubat",
-      "description": "Your browser's install button was hiding in a menu—not anymore.",
-      "link": "https://www.howtogeek.com/microsoft-edge-web-app-install-button/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2024/08/edge.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
