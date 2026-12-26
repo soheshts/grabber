@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-25T23:34:04.435398+00:00",
-  "count": 398,
+  "updated": "2026-12-26T00:04:09.579501+00:00",
+  "count": 396,
   "summary": null,
   "items": [
     {
@@ -4833,34 +4833,6 @@
       "category": "personal blogs",
       "feed_url": "https://darekkay.com/atom.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=dariuszwinkler.com&sz=64"
-    },
-    {
-      "id": "https://www.amitmerchant.com/what-phps-session-handler-teaches-us-about-atomicity",
-      "title": "What PHP’s Session Handler Teaches Us About Atomicity",
-      "published": "2026-11-26T00:00:00+00:00",
-      "author": "Amit Merchant",
-      "description": "There is a comforting line of reasoning that goes like this: if a process locks a file before updating it, another process cannot interfere, so the update is safe.",
-      "link": "https://www.amitmerchant.com/what-phps-session-handler-teaches-us-about-atomicity/",
-      "image": "https://www.amitmerchant.com/cdn/what-phps-session-handler-teaches-us-about-atomicity.png",
-      "feed_name": "Amit Merchant",
-      "feed_title": "Amit Merchant",
-      "category": "personal blogs",
-      "feed_url": "https://www.amitmerchant.com/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.amitmerchant.com&sz=64"
-    },
-    {
-      "id": "https://alicebartlett.co.uk/blog/weaknotes-430",
-      "title": "Week 430: Shabby",
-      "published": "2026-11-26T00:00:00+00:00",
-      "author": null,
-      "description": "These are late because I couldn’t be bothered ¯_(ツ)_/¯ I went to Bath this weekend for a spa weekend with a friend. It was incredibly wet. We had a really good dinner at Oak which I would like to eat again. I hadn’t meant to time our trip with the Christmas markets. There were too many people in Bath. And too many umbrellas. I wasn’t emotionally prepared to hear christmas music and see all the awful christmas tat people are trying to flog. We went into Antropologie and there were just so many C…",
-      "link": "https://alicebartlett.co.uk/blog/weaknotes-430",
-      "image": "https://alicebartlett.co.uk/assets/me.jpg",
-      "feed_name": "The internet place for Alice Bartlett",
-      "feed_title": "The website of Alice Bartlett",
-      "category": "personal blogs",
-      "feed_url": "http://alicebartlett.co.uk/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=alicebartlett.co.uk&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
