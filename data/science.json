@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-26T17:34:28.517819+00:00",
+  "updated": "2026-12-26T18:04:45.695995+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+      "published": "2026-12-26T17:47:54+00:00",
+      "author": null,
+      "description": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is highly likely to be correct, but no human fully understands it yet. The achievement could usher in a new era of AI-assisted mathematical discovery.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "image": "https://www.sciencedaily.com/images/1920/humanoid-ai-robot-hologram-screen-solving-physics-math-problems.webp",
+      "feed_name": "Latest Science News -- ScienceDaily",
+      "feed_title": "Latest Science News -- ScienceDaily",
+      "category": "science",
+      "feed_url": "https://www.sciencedaily.com/rss/all.xml",
+      "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
+    },
     {
       "id": "news717164821",
       "title": "People give up money for a chance at feedback that challenges their self-image, study finds",
@@ -73,6 +87,20 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
+    {
+      "id": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+      "published": "2026-12-26T13:54:53+00:00",
+      "author": null,
+      "description": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "image": "https://www.sciencedaily.com/images/1920/colon-cancer.webp",
+      "feed_name": "Latest Science News -- ScienceDaily",
+      "feed_title": "Latest Science News -- ScienceDaily",
+      "category": "science",
+      "feed_url": "https://www.sciencedaily.com/rss/all.xml",
+      "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
     },
     {
       "id": "news717070647",
@@ -13970,34 +13998,6 @@
       "description": "Scientists at the University of Lausanne (Unil) have studied how different variants of pneumococcus respond to antibiotics. Their findings reveal shared weak spots that could guide the development of treatments to make these bacteria more sensitive to existing drugs.",
       "link": "https://phys.org/news/2026-12-weak-pneumococcus-strains-antibiotics-effective.html",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2023/streptococcus-pneumoni.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "news716555281",
-      "title": "Embryos have a genetic cleanup crew, but environmental pH can disrupt its work",
-      "published": "2026-12-16T10:00:10+00:00",
-      "author": null,
-      "description": "From the moment a fertilized egg begins to divide, countless cells work together to build a healthy body. However, less is known about what happens when some of those cells develop genetic errors, which can be linked to various impairments and diseases.",
-      "link": "https://phys.org/news/2026-12-embryos-genetic-cleanup-crew-environmental.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/embryos-have-a-genetic-3.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "news716550341",
-      "title": "Chemical clue leads custom AI model to new family of superconductors",
-      "published": "2026-12-16T10:00:04+00:00",
-      "author": null,
-      "description": "After more than a century of experiments in superconductivity, physicists still have no general rule for knowing how cold any given crystal must be before electricity can flow through it without resistance—or whether the crystal will reach that state at all. Now, a machine-learning model trained on a century of experimental data, designed by researchers with the National Science Foundation AI Materials Institute (NSF AI-MI) at Cornell University, has handed chemists a target that worked.",
-      "link": "https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/chemical-clue-leads-cu.jpg",
       "feed_name": "Phys.org - latest science and technology news stories",
       "feed_title": "Phys.org - latest science and technology news stories",
       "category": "science",
