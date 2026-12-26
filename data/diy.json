@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-26T13:03:54.625205+00:00",
+  "updated": "2026-12-26T13:33:14.185694+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/samsung-tv-smart-calibration/",
+      "title": "I thought my Samsung TV looked great until I pointed my phone's camera at it",
+      "published": "2026-12-26T13:30:16+00:00",
+      "author": "Jonathon Jachura",
+      "description": "A free tool buried in SmartThings exposed a flaw I'd never noticed.",
+      "link": "https://www.makeuseof.com/samsung-tv-smart-calibration/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2025/10/55-inch-samsung-frame-tv-art-mode.jpeg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/can-you-fix-a-failed-3d-print-with-glue-and-patience-i-tried-it-so-you-dont-have-to/",
+      "title": "Can you fix a failed 3D print with glue and patience? I tried it so you don't have to",
+      "published": "2026-12-26T13:30:15+00:00",
+      "author": "Sydney Butler",
+      "description": "The same adhesive behaved differently on PLA and resin, and a failed bond can make replacement the simpler option.",
+      "link": "https://www.howtogeek.com/can-you-fix-a-failed-3d-print-with-glue-and-patience-i-tried-it-so-you-dont-have-to/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/20261224_145552.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/ryobi-tools-not-worth-buying/",
       "title": "I wouldn't buy these Ryobi tools even if they went on sale",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/home-assistant-cuts-off-remote-access-for-older-versions-heres-why/",
-      "title": "Home Assistant urges users to update immediately or lose remote access",
-      "published": "2026-12-11T15:43:16+00:00",
-      "author": "Viraj Gawde",
-      "description": "If your smart home suddenly can’t be reached remotely, this is why—and the emergency fix only takes a few minutes.",
-      "link": "https://www.howtogeek.com/home-assistant-cuts-off-remote-access-for-older-versions-heres-why/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2025/05/the-home-assistant-logo-on-a-blue-background.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/microsoft-emergency-iis-patch-attackers-stay-in/",
-      "title": "Microsoft’s emergency IIS patch won’t kick out attackers who already got in",
-      "published": "2026-12-11T15:41:48+00:00",
-      "author": "Anvinraj Valiyathara",
-      "description": "Microsoft's guidance says stolen keys can outlast the update",
-      "link": "https://www.makeuseof.com/microsoft-emergency-iis-patch-attackers-stay-in/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/windows-11-desktop-1.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
