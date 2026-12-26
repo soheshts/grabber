@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-26T12:33:38.630998+00:00",
+  "updated": "2026-12-26T13:03:54.625205+00:00",
   "count": 396,
   "summary": null,
   "items": [
+    {
+      "id": "https://shkspr.mobi/blog/?p=77582",
+      "title": "Gadget Review: Portable and Flexible 10W(?) Solar Panel ★★☆☆☆",
+      "published": "2026-12-26T12:34:14+00:00",
+      "author": "Terence Eden",
+      "description": "I love my home's solar panels. But they only work when the electricity grid is up. So how do I charge my gadgets come a disaster? Time to spend four quid at AliExpress! This is described as a 10W charger. That's… optimistic. It also says it is USB-C - that was just a lie. There's a USB-A port on the back, but it comes with an A-to-C cable. The panel is small, lightweight, and slightly f…",
+      "link": "https://shkspr.mobi/blog/2026/12/gadget-review-portable-and-flexible-10w-solar-panel/",
+      "image": "https://shkspr.mobi/blog/wp-content/uploads/2026/11/solar.avif",
+      "feed_name": "Terence Eden’s Blog",
+      "feed_title": "Terence Eden’s Blog",
+      "category": "personal blogs",
+      "feed_url": "https://shkspr.mobi/blog/feed/atom/",
+      "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
+    },
     {
       "id": "https://adactio.com/journal/22894",
       "title": "Blocking bots",
@@ -4819,20 +4833,6 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/remysharp",
       "feed_icon": "https://remysharp.com/images/avatar-125.jpg"
-    },
-    {
-      "id": "https://shkspr.mobi/blog/?p=77777",
-      "title": "OGP Image Format Support on Major Sites and Apps",
-      "published": "2026-11-26T12:34:04+00:00",
-      "author": "Terence Eden",
-      "description": "I've built a quick tool to see which image formats are supported on sites that allow Open Graph Protocol link previews. As I've whinged about before, Facebook have all-but abandoned their efforts to standardise OGP. Which leads to a situation where a bunch of sites all have conflicting requirements on what they'll show. There's no easy way to find out which sites support which image formats, so…",
-      "link": "https://shkspr.mobi/blog/2026/11/ogp-image-format-support-on-major-sites-and-apps/",
-      "image": "https://shkspr.mobi/blog/wp-content/themes/edent-wordpress-theme/info/okgo.php?ID=77777&HTTP_REFERER=Atom",
-      "feed_name": "Terence Eden’s Blog",
-      "feed_title": "Terence Eden’s Blog",
-      "category": "personal blogs",
-      "feed_url": "https://shkspr.mobi/blog/feed/atom/",
-      "feed_icon": "https://shkspr.mobi/blog/wp-content/uploads/2023/07/cropped-avatar-32x32.jpeg"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
