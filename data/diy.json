@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-26T19:33:29.648864+00:00",
+  "updated": "2026-12-26T20:03:58.610969+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/backed-up-1tb-data-under-210gb-kopia/",
+      "title": "I backed up 1TB of data under 210GB with Kopia",
+      "published": "2026-12-26T20:00:16+00:00",
+      "author": "Yadullah Abidi",
+      "description": "I backed up 1.19 TB. Kopia stored 207 GB.",
+      "link": "https://www.makeuseof.com/backed-up-1tb-data-under-210gb-kopia/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/m2-ssd-linux-lsblk-hero.png",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/i-switched-from-gboard-to-heliboard-on-my-android-for-a-week-and-typing-without-cloud-tracking-actually-feels-better/",
+      "title": "I switched from Gboard to HeliBoard on Android for a week, and typing without cloud tracking actually feels better",
+      "published": "2026-12-26T20:00:15+00:00",
+      "author": "Jorge A. Aguilar",
+      "description": "I typed a week on an offline keyboard with no cloud tracking, and HeliBoard felt better than I expected.",
+      "link": "https://www.howtogeek.com/i-switched-from-gboard-to-heliboard-on-my-android-for-a-week-and-typing-without-cloud-tracking-actually-feels-better/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/a-phone-with-heliboard-showing-a-github-message.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/frank-herbert-consentiency-dune-sci-fi/",
       "title": "Frank Herbert wrote another sci-fi universe that's arguably stranger than Dune",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/kindle-users-can-claim-can-claim-these-nine-genre-picks-before-midnight/",
-      "title": "Kindle users can claim these free mystery, horror and thrillers books before midnight",
-      "published": "2026-12-11T20:04:09+00:00",
-      "author": "Sara Heritage",
-      "description": "You don't have long to claim!",
-      "link": "https://www.makeuseof.com/kindle-users-can-claim-can-claim-these-nine-genre-picks-before-midnight/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/07/kindle-paperwhite-in-hand.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/i-upgraded-to-wi-fi-7-but-my-laptop-ignored-the-best-part/",
-      "title": "I upgraded to Wi-Fi 7, but my laptop ignored the best part",
-      "published": "2026-12-11T20:00:17+00:00",
-      "author": "Gavin Phillips",
-      "description": "Wi-Fi 7 worked fine, but my laptop wouldn't play ball.",
-      "link": "https://www.makeuseof.com/i-upgraded-to-wi-fi-7-but-my-laptop-ignored-the-best-part/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/09/tp-link-deco-be65-wifi-7-router-on-table-with-laptop.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
