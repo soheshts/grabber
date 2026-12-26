@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-26T18:04:45.695995+00:00",
+  "updated": "2026-12-26T18:34:28.471406+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/offline-tricks-send-messages-without-wi-fi/",
+      "title": "Your Wi-Fi went out, but these 3 offline tricks still get messages through",
+      "published": "2026-12-26T18:31:16+00:00",
+      "author": "Judy Sanhz",
+      "description": "One is already on your phone, and the other two are free. Set those up today, andyou'll' have a way to reach a friend nearby even with no cell signal.",
+      "link": "https://www.makeuseof.com/offline-tricks-send-messages-without-wi-fi/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/09/tp-link-deco-be65-wifi-7-router-on-table-with-laptop-front-view.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/after-testing-rustdesk-i-turned-my-attention-to-hoptodesk/",
+      "title": "After testing RustDesk, I turned my attention to HopToDesk",
+      "published": "2026-12-26T18:31:15+00:00",
+      "author": "Nimrah Chaudhry",
+      "description": "Remote access works better when Wayland cooperates.",
+      "link": "https://www.howtogeek.com/after-testing-rustdesk-i-turned-my-attention-to-hoptodesk/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/hoptodesk-feature-image_4080x2720.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/acer-predator-atlas-8-review/",
       "title": "The Acer Predator Atlas 8 is a powerful but pricey Windows gaming handheld",
@@ -31,6 +59,20 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1460099",
+      "title": "Excuse Me While I Boot My Font",
+      "published": "2026-12-26T18:00:07+00:00",
+      "author": "Al Williams",
+      "description": "Want a portable Unix-like OS? You could download Shellvetica, which, as the name suggests, is only a font. As you might expect, there are some limitations. You can’t type Enter, …read more",
+      "link": "https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/fontsh.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     },
     {
       "id": "https://www.makeuseof.com/lm-studio-has-a-feature-every-local-ai-beginner-should-know-about/",
@@ -160,7 +202,7 @@
     },
     {
       "id": "https://www.howtogeek.com/microsoft-killed-off-the-zune-years-ago-but-im-still-using-mine/",
-      "title": "Microsoft killed off the Zune years ago, but I'm using mine again",
+      "title": "I replaced my smartphone with a 19-year-old Microsoft Zune for music, and I'm not going back",
       "published": "2026-12-26T16:00:15+00:00",
       "author": "Stephen Radochia",
       "description": "The Zune is still fantastic in 2026",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/automated-garage-door-close-itself-home-assistant-avoided-mistakes/",
-      "title": "I automated my garage door to close itself with Home Assistant (and avoided these mistakes)",
-      "published": "2026-12-11T19:30:15+00:00",
-      "author": "Tim Brookes",
-      "description": "Notifications are easy to miss.",
-      "link": "https://www.howtogeek.com/automated-garage-door-close-itself-home-assistant-avoided-mistakes/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2025/11/a-garage-door-opener-microcontroller.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/epilogues-new-tool-turns-retro-nintendo-cartridges-into-a-diy-playground/",
-      "title": "Epilogue's new tool turns retro Nintendo cartridges into a DIY playground",
-      "published": "2026-12-11T19:12:16+00:00",
-      "author": "Tyler Cross",
-      "description": "Now, you can build your own tools to transform your favorite old Nintendo games",
-      "link": "https://www.howtogeek.com/epilogues-new-tool-turns-retro-nintendo-cartridges-into-a-diy-playground/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/game-boy-advance-with-games.avif",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/underrated-prime-video-movies-to-watch-this-weekend-december-11/",
-      "title": "4 underrated Prime Video movies to watch this weekend (December 11-13)",
-      "published": "2026-12-11T19:00:15+00:00",
-      "author": "Tyler Dupont",
-      "description": "Look beyond the popular choices and revisit these excellent modern classics.",
-      "link": "https://www.howtogeek.com/underrated-prime-video-movies-to-watch-this-weekend-december-11/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/prime-video-movies-graphic-with-a-popcorn-bucket-drink-cup-and-glowing-theater-sign.avif",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
