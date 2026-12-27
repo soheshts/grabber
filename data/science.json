@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-27T06:33:47.909975+00:00",
+  "updated": "2026-12-27T07:04:43.722008+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo#0",
+      "title": "Can putting away digital screens make for a happier life?",
+      "published": "2026-12-27T06:38:24+00:00",
+      "author": null,
+      "description": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
+      "link": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d28/live/78c0ad80-fbbd-11f1-9370-d5018922a27d.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
       "title": "10 Ways Science Is Under Siege",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
-      "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
-      "published": "2026-12-16T11:12:40+00:00",
-      "author": null,
-      "description": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could help scientists turn bacteria’s own need to feed against them.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
-      "image": "https://www.sciencedaily.com/images/1920/bacteria-self-destruct-antibiotic.webp",
-      "feed_name": "Latest Science News -- ScienceDaily",
-      "feed_title": "Latest Science News -- ScienceDaily",
-      "category": "science",
-      "feed_url": "https://www.sciencedaily.com/rss/all.xml",
-      "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
     }
   ]
 }
