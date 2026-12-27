@@ -1,9 +1,37 @@
 {
   "category": "technology",
-  "updated": "2026-12-27T08:33:34.993773+00:00",
+  "updated": "2026-12-27T09:04:05.622243+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://it.slashdot.org/story/26/12/27/0626242/debian-anacron-backdoor-discovered-in-recent-security-audit?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "title": "Debian Anacron Backdoor Discovered In Recent Security Audit",
+      "published": "2026-12-27T08:52:00+00:00",
+      "author": "EditorDavid",
+      "description": "BleepingComputer reports: Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. The backdoor, tracked as CVE-2026-159651, affects Anacron versions 2.3-46 through 2.3-53, which were distributed through Debian's unstable, testing, and experimental branches. Debian's current stable release, Debian 13 (Trixie), ships with version 2.3-43, which was released…",
+      "link": "https://it.slashdot.org/story/26/12/27/0626242/debian-anacron-backdoor-discovered-in-recent-security-audit?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+      "feed_name": "Slashdot",
+      "feed_title": "Slashdot",
+      "category": "technology",
+      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
+    },
+    {
+      "id": "https://readwrite.com/?p=708288",
+      "title": "Bragg Gaming leaves Nasdaq for OTCQB as Q3 revenue drops 23% and chair backs note deal",
+      "published": "2026-12-27T08:28:25+00:00",
+      "author": "ReadWrite Editor",
+      "description": "Bragg Gaming Group's shares last traded on Nasdaq on December 23 and moved to the OTCQB under the symbol BRGGF a day later. The iGaming supplier to regulated US online casino operators also plans to end its SEC reporting, which will leave US investors with less visibility into a company whose revenue is falling. The post Bragg Gaming leaves Nasdaq for OTCQB as Q3 revenue drops 23% and chair backs note deal appeared first on ReadWrite .",
+      "link": "https://readwrite.com/bragg-gaming-leaves-nasdaq-for-otcqb-as-q3-revenue-drops-23-and-chair-backs-note-deal/",
+      "image": "https://readwrite.com/wp-content/uploads/2026/12/toronto-stock-exchange-900x600.jpg",
+      "feed_name": "ReadWrite",
+      "feed_title": "ReadWrite",
+      "category": "technology",
+      "feed_url": "https://readwrite.com/feed/",
+      "feed_icon": "https://readwrite.com/wp-content/uploads/2024/10/cropped-readwrite-favicon-32x32.png"
+    },
     {
       "id": "https://yro.slashdot.org/story/26/12/27/0438205/how-flock-pushed-its-cameras-to-40-of-americas-law-enforcement-agencies?utm_source=rss1.0mainlinkanon&utm_medium=feed",
       "title": "How Flock Pushed Its Cameras To 40% of America's Law Enforcement Agencies",
@@ -13975,34 +14003,6 @@
       "category": "technology",
       "feed_url": "https://www.engadget.com/rss.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
-    },
-    {
-      "id": "5297640",
-      "title": "The Commodore Callback 8020 Lets Me Use a Flip Phone Without Giving Up Much",
-      "published": "2026-12-19T13:00:10+00:00",
-      "author": "Jason Cockerham",
-      "description": "While this flip phone can run nearly any Android app, the nostalgic T9 keyboard actually helped me use this phone less.",
-      "link": "https://www.cnet.com/tech/mobile/commodore-callback-8020-hands-on/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Home-screen.jpg",
-      "feed_name": "CNET News",
-      "feed_title": "News – CNET",
-      "category": "technology",
-      "feed_url": "https://www.cnet.com/rss/news/",
-      "feed_icon": "https://www.cnet.com/wp-content/uploads/sites/2/cropped-favicon-480.png?w=32"
-    },
-    {
-      "id": "5303568",
-      "title": "Getting Someone GTA 6 on PS5 for Christmas? Make Sure They Do This 1 Fix First",
-      "published": "2026-12-19T13:00:09+00:00",
-      "author": "Oscar Gonzalez",
-      "description": "GTA 6 is pushing PS5 consoles to the limit, and a little console prep could save a gamer’s Christmas morning.",
-      "link": "https://www.cnet.com/tech/gaming/gta-6-ps5-essential-fix-before-playing/",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GTA-6-Lucia-gun-cash-duffel.jpg",
-      "feed_name": "CNET News",
-      "feed_title": "News – CNET",
-      "category": "technology",
-      "feed_url": "https://www.cnet.com/rss/news/",
-      "feed_icon": "https://www.cnet.com/wp-content/uploads/sites/2/cropped-favicon-480.png?w=32"
     }
   ]
 }
