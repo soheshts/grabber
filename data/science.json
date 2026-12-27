@@ -1,13 +1,27 @@
 {
   "category": "science",
-  "updated": "2026-12-27T13:33:42.861387+00:00",
+  "updated": "2026-12-27T14:03:59.271409+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko#0",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "published": "2026-12-27T13:34:38+00:00",
+      "author": null,
+      "description": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
       "id": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
       "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
-      "published": "2026-12-27T13:25:19+00:00",
+      "published": "2026-12-27T13:25:20+00:00",
       "author": "Eric Boodman and Adam Sella",
       "description": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.",
       "link": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
-      "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
-      "published": "2026-12-16T12:15:43+00:00",
-      "author": null,
-      "description": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising ingredient in their ink: lead. The Herculaneum scrolls were transformed into brittle, carbonized objects by the intense volcanic heat, making many impossible to physically open without destroying them.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
-      "image": "https://www.sciencedaily.com/images/1920/carbonized-papyrus-scroll.webp",
-      "feed_name": "Latest Science News -- ScienceDaily",
-      "feed_title": "Latest Science News -- ScienceDaily",
-      "category": "science",
-      "feed_url": "https://www.sciencedaily.com/rss/all.xml",
-      "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
     }
   ]
 }
