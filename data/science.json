@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-27T11:33:46.664962+00:00",
+  "updated": "2026-12-27T12:03:45.403768+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "6b1b11a71eefe0241eda7d89",
+      "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+      "published": "2026-12-27T11:30:00+00:00",
+      "author": "George Musser",
+      "description": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
+      "link": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+      "image": "https://media.wired.com/photos/6b21d326fbfc5301003c99b7/master/pass/Qualia-Muon-Fusion-cr.Oleg-Borodin-Lede.jpg",
+      "feed_name": "Science Latest",
+      "feed_title": "Science Latest",
+      "category": "science",
+      "feed_url": "https://www.wired.com/feed/category/science/latest/rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64"
+    },
     {
       "id": "6b11edb5dc208911efd0f2ec",
       "title": "Climate Change Is Coming for Your Cup of Coffee",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://www.sciencedaily.com/rss/all.xml",
       "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
-    },
-    {
-      "id": "news716550215",
-      "title": "A crystal-based nuclear clock exhibits sustained 30-hour operation",
-      "published": "2026-12-16T12:00:11+00:00",
-      "author": null,
-      "description": "In recent decades, many physicists have been working on more precise clocks for various applications, ranging from ordinary timekeeping to tests of fundamental physics. Conventional atomic clocks track time using electromagnetic oscillations, whose frequency is stabilized against an atomic transition involving electrons.",
-      "link": "https://phys.org/news/2026-12-crystal-based-nuclear-clock-sustained.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-crystal-based-nuclea.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
     }
   ]
 }
