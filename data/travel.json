@@ -1,9 +1,23 @@
 {
   "category": "travel",
-  "updated": "2026-12-27T10:03:31.239096+00:00",
-  "count": 187,
+  "updated": "2026-12-27T10:34:29.090337+00:00",
+  "count": 188,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html",
+      "title": "Days of Rain and Snow Predicted for California",
+      "published": "2026-12-27T10:01:58+00:00",
+      "author": "Amy Graff",
+      "description": "The additional precipitation this week follows back-to-back storms.",
+      "link": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26wea-calif-rain-czjk/26wea-calif-rain-czjk-mediumSquareAt3X.jpg",
+      "feed_name": "NYT > Travel",
+      "feed_title": "NYT > Travel",
+      "category": "travel",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Travel.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html",
       "title": "Kilauea Eruption, Running for 2 Years, Dazzles Lava Lovers",
