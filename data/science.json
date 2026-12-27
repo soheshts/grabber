@@ -1,6 +1,6 @@
 {
   "category": "science",
-  "updated": "2026-12-27T12:03:45.403768+00:00",
+  "updated": "2026-12-27T12:33:44.178540+00:00",
   "count": 1000,
   "summary": null,
   "items": [
@@ -17,6 +17,20 @@
       "category": "science",
       "feed_url": "https://www.wired.com/feed/category/science/latest/rss",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.wired.com&sz=64"
+    },
+    {
+      "id": "https://www.scientificamerican.com/article/how-anthropic-project-glasswing-used-ai-to-uncover-security-flaws/",
+      "title": "How Anthropic’s Project Glasswing used AI to uncover security flaws",
+      "published": "2026-12-27T11:00:00+00:00",
+      "author": null,
+      "description": "With Project Glasswing, Anthropic turned AI’s newfound prowess at hacking into a powerful tool for cybersecurity",
+      "link": "https://www.scientificamerican.com/article/how-anthropic-project-glasswing-used-ai-to-uncover-security-flaws/",
+      "image": "https://static.scientificamerican.com/dam/asset/edd57870-07ce-4233-9c09-96d370560820/ASCII-bug.jpeg?m=1797976184.434&w=1200",
+      "feed_name": "Scientific American Content: Global",
+      "feed_title": "Scientific American Content: Global",
+      "category": "science",
+      "feed_url": "http://rss.sciam.com/ScientificAmerican-Global",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.scientificamerican.com&sz=64"
     },
     {
       "id": "6b11edb5dc208911efd0f2ec",
@@ -13984,20 +13998,6 @@
       "description": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising ingredient in their ink: lead. The Herculaneum scrolls were transformed into brittle, carbonized objects by the intense volcanic heat, making many impossible to physically open without destroying them.",
       "link": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
       "image": "https://www.sciencedaily.com/images/1920/carbonized-papyrus-scroll.webp",
-      "feed_name": "Latest Science News -- ScienceDaily",
-      "feed_title": "Latest Science News -- ScienceDaily",
-      "category": "science",
-      "feed_url": "https://www.sciencedaily.com/rss/all.xml",
-      "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
-    },
-    {
-      "id": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
-      "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
-      "published": "2026-12-16T12:03:20+00:00",
-      "author": null,
-      "description": "NASA’s Hubble Space Telescope has captured a glittering sea of stars near the heart of the Milky Way, preparing the way for Roman’s search for hidden planets and black holes. Combining data from both telescopes could reveal some of the deepest secrets of our galaxy.",
-      "link": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
-      "image": "https://www.sciencedaily.com/images/1920/hubble-galactic-bulge.webp",
       "feed_name": "Latest Science News -- ScienceDaily",
       "feed_title": "Latest Science News -- ScienceDaily",
       "category": "science",

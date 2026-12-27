@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-27T12:03:45.403768+00:00",
+  "updated": "2026-12-27T12:33:44.178540+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/claude-code-tokens-disappearing-before-started-coding/",
+      "title": "I asked Claude Code for a one-word reply and it sent 62,000 tokens before I'd even started coding, so I took my setup apart to find out why",
+      "published": "2026-12-27T12:30:16+00:00",
+      "author": "Yadullah Abidi",
+      "description": "I typed one word to Claude Code. It read a small novel first.",
+      "link": "https://www.makeuseof.com/claude-code-tokens-disappearing-before-started-coding/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/e-paper-display-showing-claude-code-usage-with-claude-mascot.JPG",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/windows-11-may-have-encrypted-your-ssd-without-asking-but-theres-a-fix/",
+      "title": "Windows 11 may have encrypted your SSD without asking, but there's a fix",
+      "published": "2026-12-27T12:30:15+00:00",
+      "author": "Monica J. White",
+      "description": "Find your recovery key before Windows asks for it.",
+      "link": "https://www.howtogeek.com/windows-11-may-have-encrypted-your-ssd-without-asking-but-theres-a-fix/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/ssd_drive.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1460240",
+      "title": "Overbuilding a Tape Dispenser with Hand Tools",
+      "published": "2026-12-27T12:00:20+00:00",
+      "author": "Fenix Guthrie",
+      "description": "Of all the many kinds of tape in a hacker’s tool bag, duck tape remains the most versatile. We all have a repair or two bodged together with duck tape …read more",
+      "link": "https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/tapeDespensorFeat.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/open-source-windows-11-clone/",
       "title": "An open-source Windows 11 clone is in the works, and you can boot it today",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/monitor-settings-i-wouldnt-leave-at-their-factory-defaults/",
-      "title": "6 monitor settings I wouldn't leave at their factory defaults",
-      "published": "2026-12-12T12:30:15+00:00",
-      "author": "Ismar Hrnjicevic",
-      "description": "You paid good money for your monitor, so you might as well get your money's worth.",
-      "link": "https://www.howtogeek.com/monitor-settings-i-wouldnt-leave-at-their-factory-defaults/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/monitor_menu_result.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/i-built-a-virtual-home-network-to-find-out-what-could-go-wrong/",
-      "title": "I built a virtual copy of my home network to find out what could go wrong",
-      "published": "2026-12-12T12:00:16+00:00",
-      "author": "Gregory Gibson",
-      "description": "A living, breathing network for me to break",
-      "link": "https://www.makeuseof.com/i-built-a-virtual-home-network-to-find-out-what-could-go-wrong/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/filius-ii-home-network.png",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/microsoft-excel-built-file-index-file-explorer-wasnt-enough/",
-      "title": "I built my own file index in Excel because File Explorer wasn't enough",
-      "published": "2026-12-12T12:00:15+00:00",
-      "author": "Tony Phillips",
-      "description": "I gave Excel a job it was never designed for: keeping tabs on my 253,716 files.",
-      "link": "https://www.howtogeek.com/microsoft-excel-built-file-index-file-explorer-wasnt-enough/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/excel-file-index-laptop-hero.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
