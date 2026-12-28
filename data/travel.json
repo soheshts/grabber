@@ -1,9 +1,23 @@
 {
   "category": "travel",
-  "updated": "2026-12-28T15:33:52.948140+00:00",
+  "updated": "2026-12-28T16:04:26.473860+00:00",
   "count": 191,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html",
+      "title": "Days of Rain and Snow Predicted for California",
+      "published": "2026-12-28T15:56:49+00:00",
+      "author": "Amy Graff",
+      "description": "The additional precipitation this week follows back-to-back storms.",
+      "link": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26wea-calif-rain-czjk/26wea-calif-rain-czjk-mediumSquareAt3X.jpg",
+      "feed_name": "NYT > Travel",
+      "feed_title": "NYT > Travel",
+      "category": "travel",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Travel.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "https://www.atlasobscura.com/places/four-tree-island",
       "title": "Four Tree Island in Portsmouth, New Hampshire",
@@ -59,20 +73,6 @@
       "category": "travel",
       "feed_url": "https://www.theguardian.com/uk/travel/rss",
       "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html",
-      "title": "Days of Rain and Snow Predicted for California",
-      "published": "2026-12-27T10:01:58+00:00",
-      "author": "Amy Graff",
-      "description": "The additional precipitation this week follows back-to-back storms.",
-      "link": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26wea-calif-rain-czjk/26wea-calif-rain-czjk-mediumSquareAt3X.jpg",
-      "feed_name": "NYT > Travel",
-      "feed_title": "NYT > Travel",
-      "category": "travel",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Travel.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html",
