@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-28T10:03:57.748093+00:00",
+  "updated": "2026-12-28T10:34:07.643138+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/someone-got-ray-tracing-running-on-an-unmodified-1988-sega-genesis/",
+      "title": "Someone got ray tracing running on an unmodified 1988 Sega Genesis",
+      "published": "2026-12-28T10:12:52+00:00",
+      "author": "Sara Heritage",
+      "description": "The demo fits in 256K without extra chips, relying on cached lighting, lookup tables and other careful compromises.",
+      "link": "https://www.makeuseof.com/someone-got-ray-tracing-running-on-an-unmodified-1988-sega-genesis/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2026/12/ray-tracing-on-a-sega-genesis-explained-5-30-screenshot.png",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1460710",
       "title": "Reverse-Engineering an Ultra-Optimized Panel Voltage Meter",
@@ -13984,20 +13998,6 @@
       "description": "If they fry one, it's a $5 lesson.",
       "link": "https://www.howtogeek.com/a-5-esp32-is-the-best-tech-gift-for-a-young-tinkerer/",
       "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/esp32-s3-board-in-hand.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/trigger-home-assistant-actions-computer-keyboard-shortcuts/",
-      "title": "How I trigger Home Assistant actions with computer keyboard shortcuts",
-      "published": "2026-12-12T23:30:14+00:00",
-      "author": "Tim Brookes",
-      "description": "A better use for the Caps Lock key.",
-      "link": "https://www.howtogeek.com/trigger-home-assistant-actions-computer-keyboard-shortcuts/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/caps-lock-and-m-keyboard-shortcut-on-a-nuphy-air75-mechanical-keyboard-for-mac.jpg",
       "feed_name": "How-To Geek",
       "feed_title": "How-To Geek",
       "category": "DIY",
