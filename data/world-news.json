@@ -1,9 +1,107 @@
 {
   "category": "World News",
-  "updated": "2026-12-28T08:04:23.039912+00:00",
+  "updated": "2026-12-28T08:33:17.935402+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
+      "published": "2026-12-28T08:31:25+00:00",
+      "author": "The New York Times",
+      "description": "The president said American forces had destroyed a military facility and naval shipyard in Havana and warned of further attacks if Cuba retaliated. The extent of the damage was not immediately clear.",
+      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-header-port-cbwh-promo/28cuba-live-header-port-cbwh-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+      "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+      "published": "2026-12-28T08:31:13+00:00",
+      "author": "Lily Kuo",
+      "description": "President Trump had referred to Taiwan as “China” as he warned that a bill that tightened controls on the sale of advanced A.I. chips to China would be dangerous.",
+      "link": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-taiwan-trump-cmhv/28int-taiwan-trump-cmhv-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo#0",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "published": "2026-12-28T08:29:23+00:00",
+      "author": null,
+      "description": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
+      "title": "Here’s the latest.",
+      "published": "2026-12-28T08:25:08+00:00",
+      "author": "James C. McKinley Jr.",
+      "description": "",
+      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
+      "image": null,
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html",
+      "title": "Key Moments in Trump’s Pressure Campaign Against Cuba",
+      "published": "2026-12-28T08:22:46+00:00",
+      "author": "Ishani Desai",
+      "description": "Over the last year, President Trump and his aides have made no secret of their desire to see a change of government in Cuba.",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-cuba-live-timeline-us-pressure-kqbg/22int-cuba-live-timeline-us-pressure-kqbg-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+      "title": "Will Serbia’s New Government Take On Russia?",
+      "published": "2026-12-28T08:12:28+00:00",
+      "author": "Andrew Higgins",
+      "description": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+      "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+      "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-serbia-blast-1-fjhc/27int-serbia-blast-1-fjhc-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "108577579",
+      "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+      "published": "2026-12-28T08:06:21+00:00",
+      "author": null,
+      "description": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+      "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108571358-1797372561234-gettyimages-2310069596-0d6a4177_g0nl3bbh.jpeg?v=1797372882&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
     {
       "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile",
       "title": "Trump officials have been pressuring Cuba’s leaders to go into exile.",
@@ -17,20 +115,6 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "108577579",
-      "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-      "published": "2026-12-28T07:49:31+00:00",
-      "author": null,
-      "description": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
-      "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108571358-1797372561234-gettyimages-2310069596-0d6a4177_g0nl3bbh.jpeg?v=1797372882&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/the-us-takeover-of-cubas-economy-has-been-underway-for-months",
@@ -59,20 +143,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
-      "title": "Here’s the latest.",
-      "published": "2026-12-28T07:32:07+00:00",
-      "author": "James C. McKinley Jr.",
-      "description": "",
-      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
-      "image": null,
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/europe/a-german-man-spent-7-years-walking-portugals-coastline-and-islands-picking-up-litter-and-collected-about-1-6-tons-of-plastic-and-roughly-1-1-million-cigarette-butts-along-the-way/articleshow/137075686.cms",
@@ -159,6 +229,20 @@
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go#1",
+      "title": "Japan executes man who stabbed 19 people in a care home",
+      "published": "2026-12-28T07:15:27+00:00",
+      "author": null,
+      "description": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0355/live/ddbfed10-0287-11f2-a653-03741b38f2e3.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
       "id": "https://timesofindia.indiatimes.com/world/us/elon-musk-says-he-and-his-brother-have-financially-supported-their-father-since-the-1990s-after-he-ran-out-of-money-the-assistance-came-with-one-condition-his-father-should-not-engage-in-bad-things-a-condition-his-father-violated/articleshow/137100705.cms",
       "title": "Elon Musk reveals the condition his father broke after decades of support",
       "published": "2026-12-28T07:10:05+00:00",
@@ -185,20 +269,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo#0",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "published": "2026-12-28T07:07:03+00:00",
-      "author": null,
-      "description": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://www.ndtv.com/world-news/sam-altmans-openai-planning-retail-stores-to-sell-its-mystery-ai-device-what-we-know-12520293#publisher=newsstand",
@@ -955,20 +1025,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-      "title": "Will Serbia’s New Government Take On Russia?",
-      "published": "2026-12-27T21:30:22+00:00",
-      "author": "Andrew Higgins",
-      "description": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
-      "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-      "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-serbia-blast-1-fjhc/27int-serbia-blast-1-fjhc-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/a-west-virginia-man-agreed-to-pay-the-mortgage-on-his-former-wifes-home-when-their-23-year-marriage-ended-in-2022-a-medical-diagnosis-led-him-to-seek-relief-but-appeals-judges-have-upheld-his-obligation/articleshow/137075749.cms",
@@ -13947,62 +14003,6 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o#1",
-      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-      "published": "2026-12-22T18:05:19+00:00",
-      "author": null,
-      "description": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-      "link": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0379/live/7e70a9b0-fe1f-11f1-8a12-ff4890b186c7.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o#0",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "published": "2026-12-22T17:58:06+00:00",
-      "author": null,
-      "description": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-      "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/science/wildlife/baby-sea-turtles-tested-16-years-apart-showed-similar-navigation-responses-despite-earths-magnetic-field-shifting-400-km-researchers-reveal-how-florida-hatchlings-respond-to-a-changing-magnetic-map-of-the-atlantic/articleshow/136948402.cms",
-      "title": "Sea turtle hatchlings navigate despite a 400 km shift in Earth's magnetic field",
-      "published": "2026-12-22T17:52:52+00:00",
-      "author": "TOI Science Desk",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/science/wildlife/baby-sea-turtles-tested-16-years-apart-showed-similar-navigation-responses-despite-earths-magnetic-field-shifting-400-km-researchers-reveal-how-florida-hatchlings-respond-to-a-changing-magnetic-map-of-the-atlantic/articleshow/136948402.cms",
-      "image": "https://static.toiimg.com/photo/msid-136948491,imgsize-1549852.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/science/wildlife/australian-researchers-made-over-10500-trapping-attempts-across-queensland-but-found-just-one-rare-native-mouse-raising-concerns-over-its-future/articleshow/136947201.cms",
-      "title": "Australian researchers find just one rare native mouse after 10,500 trap attempts",
-      "published": "2026-12-22T17:52:46+00:00",
-      "author": "TOI Science Desk",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/science/wildlife/australian-researchers-made-over-10500-trapping-attempts-across-queensland-but-found-just-one-rare-native-mouse-raising-concerns-over-its-future/articleshow/136947201.cms",
-      "image": "https://static.toiimg.com/photo/msid-136947415,imgsize-1659823.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }
