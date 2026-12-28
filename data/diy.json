@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-28T12:04:46.454041+00:00",
+  "updated": "2026-12-28T12:33:40.650277+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/stopped-re-downloading-100gb-games-storing-them-on-laptop-drives/",
+      "title": "I stopped re-downloading 100GB games and started storing them on $15 laptop drives",
+      "published": "2026-12-28T12:31:15+00:00",
+      "author": "Sydney Butler",
+      "description": "A $25 USB dock turns surplus 2.5-inch drives into swappable game libraries, with 5Gbps plenty for older disks.",
+      "link": "https://www.howtogeek.com/stopped-re-downloading-100gb-games-storing-them-on-laptop-drives/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/cleaned.webp",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/i-turned-my-old-android-tablet-into-a-wireless-android-auto-screen/",
+      "title": "I turned an old Android tablet into a wireless Android Auto screen, and it gave my old Ford a modern dashboard",
+      "published": "2026-12-28T12:30:16+00:00",
+      "author": "Rob LeFebvre",
+      "description": "My 2010 Escape got a 10-inch Android Auto screen from a spare tablet.",
+      "link": "https://www.makeuseof.com/i-turned-my-old-android-tablet-into-a-wireless-android-auto-screen/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/android-auto-on-tablet.png",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1460609",
+      "title": "The Cube Collective Is Listening",
+      "published": "2026-12-28T12:00:44+00:00",
+      "author": "Vik Olliver",
+      "description": "A cube with a complex, glowing surface, sits in the corner of the room. Listening, thinking, patiently analysing. It powers up its mmWave radar, detects a human – and turns …read more",
+      "link": "https://hackaday.com/2026/12/28/the-cube-collective-is-listening/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/voice-cube-red-1.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/i-added-jellyfin-to-my-roku-and-the-cheapest-streaming-box-became-the-only-one-i-need/",
       "title": "My cheap Roku streaming stick now plays our entire Jellyfin library, including home videos, photos, movies, and music",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/how-i-use-home-assistant-control-iphone-mac-notification-trick/",
-      "title": "How I use Home Assistant to control my iPhone and Mac with a notification trick",
-      "published": "2026-12-13T11:00:14+00:00",
-      "author": "Tim Brookes",
-      "description": "Set Focus modes and much more.",
-      "link": "https://www.howtogeek.com/how-i-use-home-assistant-control-iphone-mac-notification-trick/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/home-assistant-notification-on-an-iphone.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1432696",
-      "title": "Reviving a Mini Laptop with a Custom SSD",
-      "published": "2026-12-13T09:00:18+00:00",
-      "author": "Aaron Beckendorf",
-      "description": "The Sony Vaio P-series mini laptops were impressive computers for their time: lightweight, small enough to fit in a pocket, with a high-resolution display and a sturdier build than most …read more",
-      "link": "https://hackaday.com/2026/12/13/reviving-a-mini-laptop-with-a-custom-ssd/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/custom_SSD.png",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1434276",
-      "title": "Solid State Pump can Pump Air and Some Iron",
-      "published": "2026-12-13T06:00:39+00:00",
-      "author": "Ian Bos",
-      "description": "Compressors for workshops, aquariums, and everyday refrigeration are things we are very familiar with and use for a variety of tasks. However, they all share certain traits: loud, inefficient, but …read more",
-      "link": "https://hackaday.com/2026/12/12/solid-state-pump-can-pump-air-and-some-iron/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/A-Pump-With-No-Moving-Parts-10-53-screenshot.png",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
