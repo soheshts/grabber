@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-28T16:04:26.473860+00:00",
+  "updated": "2026-12-28T16:34:33.308370+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "news717674314",
+      "title": "A lipid in the cell membrane speeds up a receptor that helps quiet nerve cells",
+      "published": "2026-12-28T16:20:04+00:00",
+      "author": null,
+      "description": "The brain needs brakes as well as accelerators. GABA, a major inhibitory chemical messenger, helps keep nerve cell activity in check. Researchers from the University of Osaka and their collaborators have discovered that a membrane lipid helps a type of GABAA receptor respond rapidly to GABA. The study involved Ehime University, Kindai University and Heinrich Heine University Düsseldorf and was published in Nature Communications.",
+      "link": "https://phys.org/news/2026-12-lipid-cell-membrane-receptor-quiet.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/comparison-of-chloride.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
     {
       "id": "news717674306",
       "title": "Researchers identify protein switch in early human embryonic development",
@@ -17,6 +31,20 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
+    {
+      "id": "6b2416b3da3f9ce27dbb720b",
+      "title": "Is AI turning us all into the same person? | Sandra Matz (re-release)",
+      "published": "2026-12-28T16:00:00+00:00",
+      "author": "TED",
+      "description": "When you need to make a decision, you might turn to AI for advice. But what happens when you let algorithms decide more and more things for you? Computational social scientist Sandra Matz reveals how AI models limit what you see, discover and try, subtly flattening what makes you unique. Hear her tips for how to use AI to fuel your curiosity and expand your world instead. (This episode originally aired in August 2026.) Hosted on Acast. See acast.com/privacy for more information.",
+      "link": "http://go.ted.com/sandramatz",
+      "image": null,
+      "feed_name": "TED Talks Daily (SD video)",
+      "feed_title": "TED Talks Daily",
+      "category": "science",
+      "feed_url": "https://pa.tedcdn.com/feeds/talks.rss",
+      "feed_icon": "https://assets.pippa.io/shows/67587e77c705e441797aff96/show-cover.png"
     },
     {
       "id": "news717314433",
@@ -13975,34 +14003,6 @@
       "category": "science",
       "feed_url": "http://rss.sciam.com/ScientificAmerican-Global",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.scientificamerican.com&sz=64"
-    },
-    {
-      "id": "news716639281",
-      "title": "RNA robot gains chemical armor and new design rules",
-      "published": "2026-12-16T16:20:04+00:00",
-      "author": null,
-      "description": "RNA nanorobots can perform complex functions, but they are usually highly unstable in the body—not least because enzymes in the blood cut them into pieces. Now, researchers at Aarhus University have built a new version of the nanorobots with a form of chemical armor that keeps them stable for hours. The protection changes both RNA's shape and function—and requires new design rules.",
-      "link": "https://phys.org/news/2026-12-rna-robot-gains-chemical-armor.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/rna-robot-gains-chemic-1.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko#2",
-      "title": "Galaxy discovery casts light on how stars form",
-      "published": "2026-12-16T16:10:04+00:00",
-      "author": null,
-      "description": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions.",
-      "link": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d948/live/5f4d0f40-f958-11f1-b36e-f5b06db2f034.jpg",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
-      "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     }
   ]
 }
