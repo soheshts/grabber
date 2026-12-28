@@ -1,17 +1,73 @@
 {
   "category": "World News",
-  "updated": "2026-12-28T20:04:23.765607+00:00",
+  "updated": "2026-12-28T20:33:52.450174+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
       "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
       "title": "Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack",
-      "published": "2026-12-28T20:00:10+00:00",
+      "published": "2026-12-28T20:28:35+00:00",
       "author": "The New York Times",
       "description": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty.",
       "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
       "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-promo2p-wqhb/28int-cuba-live-promo2p-wqhb-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo#3",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "published": "2026-12-28T20:28:25+00:00",
+      "author": null,
+      "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/us/bangladeshi-man-charged-with-anal-rape-arrested-by-ice-in-new-york-he-surprises-officers-saying-he-works-for-nypd-/articleshow/137121504.cms",
+      "title": "Bangladeshi man charged with anal rape arrested by ICE in New York. He surprises officers saying he works for NYPD",
+      "published": "2026-12-28T20:15:09+00:00",
+      "author": "TOI World Desk",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/world/us/bangladeshi-man-charged-with-anal-rape-arrested-by-ice-in-new-york-he-surprises-officers-saying-he-works-for-nypd-/articleshow/137121504.cms",
+      "image": "https://static.toiimg.com/photo/msid-137121535,imgsize-19500.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
+      "id": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+      "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+      "published": "2026-12-28T20:02:43+00:00",
+      "author": "Sarah Basford Canales",
+      "description": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba? Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after the US president, Donald Trump, celebrated “precision strikes” on Havana to “eliminate” the country’s drone and missile program. Federal politicians warned about the dangers of Australia’…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
+      "title": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
+      "published": "2026-12-28T20:01:08+00:00",
+      "author": "Maria Abi-Habib",
+      "description": "After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat.",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
+      "image": "https://static01.nyt.com/images/2026/12/28/world/28int-cuba-live-retaliation-0001/28int-cuba-live-retaliation-0001-mediumSquareAt3X.jpg",
       "feed_name": "NYT",
       "feed_title": "NYT > World News",
       "category": "World News",
@@ -59,6 +115,20 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+      "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+      "published": "2026-12-28T19:50:09+00:00",
+      "author": "Ariana Baio",
+      "description": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? US attacks Cuba - live updates Donald Trump defended strikes on Cuba by claiming it had posed a “direct threat” to the US as he declared “all options” to be on the table. In a press conference at his Mar-a-Lago resort in Florida on Monday morning, the US president warned his officials were only prepared to talk to the regime in…",
+      "link": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/bernie-sanders-what-do-they-know-that-we-dont-know-post-goes-viral-as-he-questions-why-sam-altman-is-preparing-for-doomsday-spending-22-5-million-upgrading-his-16-million-california-ranch/articleshow/137121188.cms",
@@ -173,6 +243,20 @@
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
+      "id": "https://www.ndtv.com/world-news/donald-trump-lashes-out-emmanuel-macron-over-cuba-strikes-12523728#publisher=newsstand",
+      "title": "\"Focus On French Revolution\": Trump Lashes Out Macron Over Cuba Strikes",
+      "published": "2026-12-28T19:08:42+00:00",
+      "author": null,
+      "description": "President Donald Trump on Monday told his French counterpart Emmanuel Macron to focus on France rather than criticize US actions on Cuba, hours after US military strikes targeting the island.",
+      "link": "https://www.ndtv.com/world-news/donald-trump-lashes-out-emmanuel-macron-over-cuba-strikes-12523728#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/mlr5qpmpd_donald-trump_625x300_25_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
       "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html",
       "title": "Cubans Report Strikes Targeted Industrial Site and Container Terminal",
       "published": "2026-12-28T18:58:09+00:00",
@@ -213,6 +297,20 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/61-new-polymarket-accounts-bet-on-us-striking-cuba-before-attack-report-12523692#publisher=newsstand",
+      "title": "61 New Polymarket Accounts Bet On US Striking Cuba Before Attack: Report",
+      "published": "2026-12-28T18:45:30+00:00",
+      "author": null,
+      "description": "One account was created less than two hours before the strike",
+      "link": "https://www.ndtv.com/world-news/61-new-polymarket-accounts-bet-on-us-striking-cuba-before-attack-report-12523692#publisher=newsstand",
+      "image": "https://i.ndtvimg.com/i/2016-01/cuba-flag_650x400_61452251488.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "https://www.ndtv.com/world-news/us-cuba-tensions-live-updates-us-president-donald-trump-launches-strike-on-cuba-trump-claims-missile-programme-destroyed-12520615#publisher=newsstand",
@@ -593,20 +691,6 @@
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
-      "id": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
-      "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-      "published": "2026-12-28T16:52:09+00:00",
-      "author": "Ariana Baio",
-      "description": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? US attacks Cuba - live updates Donald Trump defended strikes on Cuba by claiming it had posed a “direct threat” to the US as he declared “all options” to be on the table. In a press conference at his Mar-a-Lago resort in Florida on Monday morning, the US president warned his officials were only prepared to talk to the regime in…",
-      "link": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
       "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html",
       "title": "Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say",
       "published": "2026-12-28T16:36:54+00:00",
@@ -619,20 +703,6 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo#3",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "published": "2026-12-28T16:36:02+00:00",
-      "author": null,
-      "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html",
@@ -1277,20 +1347,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-      "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
-      "published": "2026-12-28T12:18:18+00:00",
-      "author": "Sarah Basford Canales",
-      "description": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba? Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after US president Donald Trump celebrated “precision strikes” on Havana to “eliminate” the country’s drone and missile program. Federal politicians warned about the dangers of Australia’s US a…",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     },
     {
       "id": "https://www.bbc.co.uk/news/videos/c6evvem420gro#2",
@@ -13947,62 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c8755641ylxeo#1",
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "published": "2026-12-23T10:18:51+00:00",
-      "author": null,
-      "description": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-      "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/uk/uk-grooming-gangs-forced-children-to-undergo-abortions-dig-their-graves-report/articleshow/136977530.cms",
-      "title": "UK grooming gangs forced children to undergo abortions, dig their graves: Report",
-      "published": "2026-12-23T10:11:02+00:00",
-      "author": "Rajeev Singh",
-      "description": "At a UK inquiry, Jayne Senior described how children in Rotherham suffered sexual abuse and violence. She said children in care homes were raped, tortured, threatened and forced to undergo abortions. Senior accused South Yorkshire Police and Rotherham Council of ignoring exploitation reports. She said race concerns overshadowed warnings, while victims were labelled “child prostitutes”. The inquiry will review cases in several UK areas and investigate why reviews failed.",
-      "link": "https://timesofindia.indiatimes.com/world/uk/uk-grooming-gangs-forced-children-to-undergo-abortions-dig-their-graves-report/articleshow/136977530.cms",
-      "image": "https://static.toiimg.com/photo/msid-136978639,imgsize-73694.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/a-man-paid-just-1-for-an-old-copy-of-the-velveteen-rabbit-at-a-chicago-estate-sale-he-later-discovered-it-was-a-first-edition-and-sold-it-for-750/articleshow/136977039.cms",
-      "title": "Man buys $1 copy of The Velveteen Rabbit, sells rare edition for $750",
-      "published": "2026-12-23T10:08:40+00:00",
-      "author": "TOI World Desk",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-man-paid-just-1-for-an-old-copy-of-the-velveteen-rabbit-at-a-chicago-estate-sale-he-later-discovered-it-was-a-first-edition-and-sold-it-for-750/articleshow/136977039.cms",
-      "image": "https://static.toiimg.com/photo/msid-136978558,imgsize-81716.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/23/world/europe/that-name-brand-jewelry-under-the-christmas-tree-might-be-pawnshop-gold.html",
-      "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
-      "published": "2026-12-23T10:02:09+00:00",
-      "author": "Rebecca R. Ruiz",
-      "description": "An industry watchdog has strong rules on paper. But customers have no way of knowing where gold, even from the priciest brands, really originates.",
-      "link": "https://www.nytimes.com/2026/12/23/world/europe/that-name-brand-jewelry-under-the-christmas-tree-might-be-pawnshop-gold.html",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/00intgold-jewelry-jzlt/00intgold-jewelry-jzlt-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     }
   ]
 }
