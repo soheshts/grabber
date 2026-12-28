@@ -1,9 +1,23 @@
 {
   "category": "technology",
-  "updated": "2026-12-28T18:33:42.384589+00:00",
+  "updated": "2026-12-28T19:04:10.465902+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "TheNextWeb=e5fb4c8a0221ae2e50d3efdbc5a991c3",
+      "title": "AWS details its Codex-powered OpenAI agents, free during preview",
+      "published": "2026-12-28T18:34:28+00:00",
+      "author": "Ana Maria Constantin",
+      "description": "AWS has published a detailed guide to Amazon Bedrock Managed Agents for OpenAI, which runs OpenAI’s Codex harness on Bedrock. It is in preview in select Regions with no separate fee; customers pay for model inference and AWS resources. OpenAI and Amazon launched it in limited preview at DevDay in September. AWS has explained how […] This story continues at The Next Web",
+      "link": "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview",
+      "image": "https://media.thenextweb.com/2026/11/aws-office-sign-houston-glass-building.avif",
+      "feed_name": "The Next Web",
+      "feed_title": "The Next Web",
+      "category": "technology",
+      "feed_url": "https://thenextweb.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
+    },
     {
       "id": "TheNextWeb=90f95032fef2709fdedd4fabc6e2e03e",
       "title": "Meta gets a legal warning in Germany over its Muse AI agent’s terms",
@@ -13989,20 +14003,6 @@
       "category": "technology",
       "feed_url": "https://www.engadget.com/rss.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
-    },
-    {
-      "id": "https://apple.slashdot.org/story/26/12/20/2334241/ios-begins-hiding-googles-invisible-watermark-in-ai-edited-photos?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "title": "IOS Begins Hiding Google's Invisible Watermark In AI-edited Photos",
-      "published": "2026-12-20T23:36:00+00:00",
-      "author": "EditorDavid",
-      "description": "Three weeks ago Apple quietly started tagging some AI-edited photos, Engadget reports: While iOS is hiding invisible SynthID watermarks in some images, Apple is pretty straightforward about it on its support page. Most iPhone owners don't spend their days reading Apple support pages, though, so if this is your first time using Apple's AI image tools, you probably had no idea until now. The SynthID watermark started with iOS 27.2 [released October 26] and applies to images created or edited with…",
-      "link": "https://apple.slashdot.org/story/26/12/20/2334241/ios-begins-hiding-googles-invisible-watermark-in-ai-edited-photos?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-      "feed_name": "Slashdot",
-      "feed_title": "Slashdot",
-      "category": "technology",
-      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
     }
   ]
 }
