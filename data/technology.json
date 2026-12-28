@@ -1,9 +1,37 @@
 {
   "category": "technology",
-  "updated": "2026-12-28T00:33:45.471999+00:00",
+  "updated": "2026-12-28T01:04:20.937237+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://tech.slashdot.org/story/26/12/28/0054211/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "title": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+      "published": "2026-12-28T00:57:00+00:00",
+      "author": "EditorDavid",
+      "description": "Today Google announced it's adding new guardrails to Gemini as a result of \"extensive discussions with defenders and engagement with the U.S. government,\" reports TechCrunch: Google said it's taking steps to prevent its latest Gemini AI models from being used to \"break widely used cryptographic schemes\"... That includes updating the company's generative AI policy to \"make it even more explicit that using our models to reduce the security of widely used cryptography is prohibited.\" But the compa…",
+      "link": "https://tech.slashdot.org/story/26/12/28/0054211/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+      "feed_name": "Slashdot",
+      "feed_title": "Slashdot",
+      "category": "technology",
+      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
+    },
+    {
+      "id": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/",
+      "title": "5 creative ways to use iOS Shortcuts on your iPhone",
+      "published": "2026-12-28T00:30:00+00:00",
+      "author": "Filipe Espósito",
+      "description": "The Shortcuts app on iPhone is powerful but can be overwhelming. Try these practical workflows to put it to good use.",
+      "link": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/",
+      "image": "https://www.engadget.com/img/gallery/5-creative-ways-to-use-ios-shortcuts-on-your-iphone/l-intro-1796830636.jpg",
+      "feed_name": "Engadget",
+      "feed_title": "Engadget - Technology News & Expert Reviews",
+      "category": "technology",
+      "feed_url": "https://www.engadget.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
+    },
     {
       "id": "https://www.engadget.com/2352447/best-small-ereaders/",
       "title": "The best small ereaders that aren't a Kindle",
@@ -13975,34 +14003,6 @@
       "category": "technology",
       "feed_url": "https://www.engadget.com/rss.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
-    },
-    {
-      "id": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/",
-      "title": "How big is Tesla's Supercharger network (and can any EV use it)?",
-      "published": "2026-12-19T23:30:00+00:00",
-      "author": "Alec Hively",
-      "description": "Capable of adding up to 200 miles of range in as little as 15 minutes, Tesla's Superchargers are everywhere. Can any EV use them? It's complicated.",
-      "link": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/",
-      "image": "https://www.engadget.com/img/gallery/how-big-is-teslas-supercharger-network-and-can-any-ev-use-it/l-intro-1796916459.jpg",
-      "feed_name": "Engadget",
-      "feed_title": "Engadget - Technology News & Expert Reviews",
-      "category": "technology",
-      "feed_url": "https://www.engadget.com/rss.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
-    },
-    {
-      "id": "yt:video:SXblRuEs_FI",
-      "title": "How To Swap Phones with iPhone Handoff",
-      "published": "2026-12-19T23:16:41+00:00",
-      "author": "CNET",
-      "description": "If you’re fortunate to have two types of iPhones and feel like switching it up, iPhone Handoff makes it easy to swap between them. Here’s how it works. #iphone #iphonehandoff #apple #iphoneduo #onemorething",
-      "link": "https://www.youtube.com/shorts/SXblRuEs_FI",
-      "image": "https://i4.ytimg.com/vi/SXblRuEs_FI/hqdefault.jpg",
-      "feed_name": "CNET",
-      "feed_title": "CNET",
-      "category": "technology",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?user=CNETTV",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=64"
     }
   ]
 }
