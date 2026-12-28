@@ -1,13 +1,27 @@
 {
   "category": "World News",
-  "updated": "2026-12-28T21:04:21.919586+00:00",
+  "updated": "2026-12-28T21:34:11.459062+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
+      "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
+      "published": "2026-12-28T21:29:53+00:00",
+      "author": "Edward Wong",
+      "description": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.",
+      "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-trump-taiwan-tlqj/28dc-trump-taiwan-tlqj-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
       "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
       "title": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
-      "published": "2026-12-28T20:59:35+00:00",
+      "published": "2026-12-28T21:28:22+00:00",
       "author": "The New York Times",
       "description": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
       "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
@@ -19,9 +33,37 @@
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
+      "id": "108576276",
+      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "published": "2026-12-28T21:20:46+00:00",
+      "author": null,
+      "description": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
+      "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108313841-1780065358471-gettyimages-2260500263-img_8603.jpeg?v=1780065387&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+      "published": "2026-12-28T21:19:24+00:00",
+      "author": "Sam Jones, David Smith in Washington and Julian Borger in London",
+      "description": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba, signalling a possible push to topple the island’s communist government despite furious global criticism of the US president’s latest unilateral military action. Although Trump had claimed that the “precision strike” , launched in the early hours of M…",
+      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
+    },
+    {
       "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html",
       "title": "Unclear What Comes Next For Cuba’s Leaders",
-      "published": "2026-12-28T20:59:34+00:00",
+      "published": "2026-12-28T21:02:41+00:00",
       "author": "David C. Adams",
       "description": "After Nicolás Maduro was ousted as president of Venezuela in January, U.S. officials predicted that Cuba’s Communist leaders would soon follow. They are hanging on.",
       "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html",
@@ -31,6 +73,34 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/us/a-texas-museum-had-a-painting-on-its-wall-for-decades-that-was-thought-to-be-a-copy-by-john-constable-tests-pointed-to-the-artist-himself-and-it-sold-for-225000-in-june/articleshow/137114908.cms",
+      "title": "A John Constable painting sells for $225,000 after tests confirm authenticity",
+      "published": "2026-12-28T21:00:00+00:00",
+      "author": "World Desk",
+      "description": "For decades, a Texas museum displayed the painting as a copy; experts have now authenticated it as an original by John Constable. They identified it as a study for The Cornfield, his 1826 landscape at London's National Gallery. Pigment, paint-layer and compositional tests support the attribution and indicate two periods of work. Heritage Auctions sold it in June 2026 for $225,000, benefiting the museum's development fund.",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-texas-museum-had-a-painting-on-its-wall-for-decades-that-was-thought-to-be-a-copy-by-john-constable-tests-pointed-to-the-artist-himself-and-it-sold-for-225000-in-june/articleshow/137114908.cms",
+      "image": "https://static.toiimg.com/photo/msid-137115143,imgsize-1260659.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
+      "id": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+      "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
+      "published": "2026-12-28T20:59:25+00:00",
+      "author": "Guardian staff",
+      "description": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic violence murder after the body of a 92-year-old man was allegedly found in a freezer in the state’s south. NSW police said they were called to a home in Cooma at about 6.30pm on Sunday for a welfare check. Continue reading...",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     },
     {
       "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
@@ -63,7 +133,7 @@
     {
       "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
       "title": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
-      "published": "2026-12-28T20:51:05+00:00",
+      "published": "2026-12-28T20:51:06+00:00",
       "author": "Maria Abi-Habib",
       "description": "After U.S. attacks on Havana, Cuba’s aging military leaves it with few ways to strike back, while former U.S. officials question whether the drones cited by President Trump pose a meaningful threat.",
       "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
@@ -131,6 +201,20 @@
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
+      "id": "https://www.ndtv.com/world-news/vladimir-putin-confirms-russian-missile-crossed-into-finland-last-week-12523825#publisher=newsstand",
+      "title": "Putin Confirms Russian Missile Crossed Into Finland Last Week",
+      "published": "2026-12-28T20:20:33+00:00",
+      "author": null,
+      "description": "Vladimir Putin on Monday confirmed that a Russian cruise missile crossed into Finland last week.",
+      "link": "https://www.ndtv.com/world-news/vladimir-putin-confirms-russian-missile-crossed-into-finland-last-week-12523825#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/e9bntq7sf_vladimir-putin_625x300_15_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
       "id": "https://timesofindia.indiatimes.com/world/us/bangladeshi-man-charged-with-anal-rape-arrested-by-ice-in-new-york-he-surprises-officers-saying-he-works-for-nypd-/articleshow/137121504.cms",
       "title": "Bangladeshi man charged with anal rape arrested by ICE in New York. He surprises officers saying he works for NYPD",
       "published": "2026-12-28T20:15:09+00:00",
@@ -159,23 +243,9 @@
       "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     },
     {
-      "id": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-      "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
-      "published": "2026-12-28T19:57:29+00:00",
-      "author": "Edward Wong",
-      "description": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.",
-      "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-trump-taiwan-tlqj/28dc-trump-taiwan-tlqj-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
       "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
       "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
-      "published": "2026-12-28T19:55:37+00:00",
+      "published": "2026-12-28T19:55:38+00:00",
       "author": "Gianluca Mezzofiore, Eric Schmitt, Malachy Browne, Cassandra Vinograd and Agnes Chang",
       "description": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.",
       "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
@@ -297,20 +367,6 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "108576276",
-      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-      "published": "2026-12-28T19:13:57+00:00",
-      "author": null,
-      "description": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
-      "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108313841-1780065358471-gettyimages-2260500263-img_8603.jpeg?v=1780065387&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "https://www.ndtv.com/world-news/donald-trump-lashes-out-emmanuel-macron-over-cuba-strikes-12523728#publisher=newsstand",
@@ -521,20 +577,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-      "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
-      "published": "2026-12-28T17:40:38+00:00",
-      "author": "Sam Jones, David Smith in Washington and Julian Borger in London",
-      "description": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba, signalling a possible push to topple the island’s communist government despite furious global criticism of the US president’s latest unilateral military action. Although Trump had claimed that the “precision strike” , launched in the early hours of M…",
-      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/trump-cuba-strike-everyone-wants-to-know-if-jd-vanc-who-was-in-ohio-and-not-at-mar-a-lago-backed-overnight-strikes-trump-says-i-dont-want-to-talk-about-that/articleshow/137118775.cms",
@@ -13961,48 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/isnt-being-alive-in-india-better-than-immigration-attorney-asks-what-the-price-of-the-american-dream-is-for-h-1b-visa-holders/articleshow/136980238.cms",
-      "title": "'Isn't being alive in India better than...': Immigration attorney asks what the price of the American Dream is for H-1B visa holders",
-      "published": "2026-12-23T10:53:30+00:00",
-      "author": "Poulomi Ghosh",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/us/isnt-being-alive-in-india-better-than-immigration-attorney-asks-what-the-price-of-the-american-dream-is-for-h-1b-visa-holders/articleshow/136980238.cms",
-      "image": "https://static.toiimg.com/photo/msid-136980319,imgsize-77651.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/debbie-reynolds-donated-a-paddlewheel-yacht-to-a-florida-maritime-museum-in-2012-nearly-ten-years-after-the-hollywood-actress-died-the-restored-78-foot-vessel-is-going-up-for-auction-with-a-50000-opening-bid/articleshow/136978316.cms",
-      "title": "Debbie Reynolds’ restored 78-foot yacht goes up for auction with $50,000 bid starting price",
-      "published": "2026-12-23T10:53:00+00:00",
-      "author": "TOI World Desk",
-      "description": "Debbie Reynolds’s restored 78-foot paddlewheel yacht, now called Samuel Floyd, is heading to auction through a Florida maritime museum. Donated in 2012, the 1983 vessel was restored and maintained by the Apalachicola Maritime Museum. It has a steel hull, guest cabins, crew quarters and room for twelve. Bidding begins January 14 at $50,000, with a deposit required; proceeds will support the museum’s work, and upkeep passes to the buyer.",
-      "link": "https://timesofindia.indiatimes.com/world/us/debbie-reynolds-donated-a-paddlewheel-yacht-to-a-florida-maritime-museum-in-2012-nearly-ten-years-after-the-hollywood-actress-died-the-restored-78-foot-vessel-is-going-up-for-auction-with-a-50000-opening-bid/articleshow/136978316.cms",
-      "image": "https://static.toiimg.com/photo/msid-136978584,imgsize-97090.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/uk/king-charles-was-not-always-at-ease-with-maths-a-school-exercise-book-he-filled-with-algebra-at15-at-gordonstoun-covered-in-his-teachers-corrections-has-resurfaced-after-being-preserved-by-the-teachers-family-for-60-years-and-is-now-going-up-for-auction/articleshow/136977421.cms",
-      "title": "King Charles’ 60-year-old school maths notebook goes up for auction",
-      "published": "2026-12-23T10:51:00+00:00",
-      "author": "TOI World Desk",
-      "description": "Charles’s 1963 Gordonstoun mathematics notebook is due to be auctioned in London, estimated at £2,000–£3,000. Teacher Davis preserved its algebra, diagrams, pencil corrections and comments on Charles’s work. After failing mathematics O-level in 1965, Charles later passed and earned separate qualifications in history and French. The sale also includes Davis’s class register and school photographs; Charles later credited Gordonstoun with building self-control, despite a difficult start.",
-      "link": "https://timesofindia.indiatimes.com/world/uk/king-charles-was-not-always-at-ease-with-maths-a-school-exercise-book-he-filled-with-algebra-at15-at-gordonstoun-covered-in-his-teachers-corrections-has-resurfaced-after-being-preserved-by-the-teachers-family-for-60-years-and-is-now-going-up-for-auction/articleshow/136977421.cms",
-      "image": "https://static.toiimg.com/photo/msid-136977541,imgsize-74060.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }
