@@ -1,9 +1,37 @@
 {
   "category": "technology",
-  "updated": "2026-12-28T21:34:11.459062+00:00",
+  "updated": "2026-12-28T22:03:29.337462+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "01K6182WX6ZDMX6P1Y4STAJQJ2",
+      "title": "Lifehacker Deals Live Blog: The Best Tech Sales, All in One Place",
+      "published": "2026-12-28T21:36:34+00:00",
+      "author": "Daniel Oropeza",
+      "description": "Keep up with all of the best deals that Lifehacker publishes, including laptops, speakers, TVs, security cameras, and more.",
+      "link": "https://lifehacker.com/lifehacker-deals-live-blog?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01K6182WX6ZDMX6P1Y4STAJQJ2/hero-image.jpg",
+      "feed_name": "Lifehacker",
+      "feed_title": "Lifehacker",
+      "category": "technology",
+      "feed_url": "https://lifehacker.com/rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=lifehacker.com&sz=64"
+    },
+    {
+      "id": "1850866758",
+      "title": "The Best Sales on Headphones and Earbuds Right Now",
+      "published": "2026-12-28T21:30:00+00:00",
+      "author": "Daniel Oropeza",
+      "description": "Find great prices on headphones and earbuds from Bose, Sony, Soundcore, and more.",
+      "link": "https://lifehacker.com/best-deals-on-earbuds-and-headphones-right-now?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01HF2HFA1NX2ZENNBGHJ79AMPW/hero-image.png",
+      "feed_name": "Lifehacker",
+      "feed_title": "Lifehacker",
+      "category": "technology",
+      "feed_url": "https://lifehacker.com/rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=lifehacker.com&sz=64"
+    },
     {
       "id": "01MAZ7589TN5YYA53S0RH97ADN",
       "title": "This 65-Inch Sony Bravia TV Is on Sale for Just Under $1,000 Right Now",
@@ -8952,10 +8980,10 @@
     },
     {
       "id": "yt:video:7f-miLqgOF8",
-      "title": "SpaceX Pulls Off Historic Double Catch as Starship Flight 16 Returns From Orbit",
+      "title": "Watch Starship Flight 16 Land Back at Starbase: Humanity Has a Fully Reusable Rocket",
       "published": "2026-12-23T07:21:36+00:00",
       "author": "CNET",
-      "description": "SpaceX made history on December 22, 2026, completing the first-ever full recovery of an orbital rocket. After launching from Pad 2 at Starbase, Texas, on December 21 and catching the Super Heavy booster minutes after liftoff, Starship's upper stage completed 14 orbits around Earth and deployed 24 Starlink satellites before It reentered the atmosphere and landed back on the launch tower's \"chopstick\" arms achieving a milestone double catch on the final Starship test flight of the year. Read more…",
+      "description": "SpaceX made history on Dec. 22, 2026, completing the first-ever full recovery of an orbital rocket. After launching from Pad 2 at Starbase, Texas, on Dec. 21 and catching the Super Heavy booster minutes after liftoff, Starship's upper stage completed 14 orbits around Earth and deployed 24 Starlink satellites. It reentered the atmosphere and landed back on the launch tower's \"chopstick\" arms, achieving a milestone double catch on the final Starship test flight of the year. Read more about SpaceX…",
       "link": "https://www.youtube.com/watch?v=7f-miLqgOF8",
       "image": "https://i4.ytimg.com/vi/7f-miLqgOF8/hqdefault.jpg",
       "feed_name": "CNET",
@@ -12017,20 +12045,6 @@
       "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
     },
     {
-      "id": "01K6182WX6ZDMX6P1Y4STAJQJ2",
-      "title": "Lifehacker Deals Live Blog: The Best Tech Sales, All in One Place",
-      "published": "2026-12-21T20:30:52+00:00",
-      "author": "Daniel Oropeza",
-      "description": "Keep up with all of the best deals that Lifehacker publishes, including laptops, speakers, TVs, security cameras, and more.",
-      "link": "https://lifehacker.com/lifehacker-deals-live-blog?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01K6182WX6ZDMX6P1Y4STAJQJ2/hero-image.jpg",
-      "feed_name": "Lifehacker",
-      "feed_title": "Lifehacker",
-      "category": "technology",
-      "feed_url": "https://lifehacker.com/rss",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=lifehacker.com&sz=64"
-    },
-    {
       "id": "01MAAPFGWQVJBXBR5ST5WGPFT0",
       "title": "10 Shows Like 'Frisco King' You Should Watch Next",
       "published": "2026-12-21T20:30:28+00:00",
@@ -13989,20 +14003,6 @@
       "category": "technology",
       "feed_url": "https://thenextweb.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "https://tech.slashdot.org/story/26/12/21/0510250/xorg-is-alive-and-just-released-its-first-major-x-server-update-in-five-years?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "title": "X.Org Is Alive and Just Released Its First Major X Server Update in Five Years",
-      "published": "2026-12-21T08:45:00+00:00",
-      "author": "EditorDavid",
-      "description": "X.Org Server 26.1 has been released, reports the blog Linuxiac, \"marking the first major update to the traditional X11 display server in over five years.\" Announced by Alan Coopersmith, the new release covers all remaining non-Xwayland X servers, including Xorg, Xephyr, Xnest, Xvfb, Xwin for Windows, and XQuartz for macOS. Xwayland 26.1.0 was released separately earlier today. While much of the Linux desktop ecosystem has shifted toward Wayland over the past five years, this release shows that…",
-      "link": "https://tech.slashdot.org/story/26/12/21/0510250/xorg-is-alive-and-just-released-its-first-major-x-server-update-in-five-years?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-      "feed_name": "Slashdot",
-      "feed_title": "Slashdot",
-      "category": "technology",
-      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
     }
   ]
 }

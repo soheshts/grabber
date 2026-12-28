@@ -1,9 +1,23 @@
 {
   "category": "travel",
-  "updated": "2026-12-28T21:34:11.459062+00:00",
+  "updated": "2026-12-28T22:03:29.337462+00:00",
   "count": 193,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html",
+      "title": "Days of Rain and Snow Predicted for California",
+      "published": "2026-12-28T21:32:25+00:00",
+      "author": "Amy Graff",
+      "description": "The additional precipitation this week follows back-to-back storms.",
+      "link": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26wea-calif-rain-czjk/26wea-calif-rain-czjk-mediumSquareAt3X.jpg",
+      "feed_name": "NYT > Travel",
+      "feed_title": "NYT > Travel",
+      "category": "travel",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Travel.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html",
       "title": "Kilauea Eruption, Running for 2 Years, Dazzles Lava Lovers",
@@ -47,20 +61,6 @@
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.atlasobscura.com&sz=64"
     },
     {
-      "id": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html",
-      "title": "Days of Rain and Snow Predicted for California",
-      "published": "2026-12-28T15:56:49+00:00",
-      "author": "Amy Graff",
-      "description": "The additional precipitation this week follows back-to-back storms.",
-      "link": "https://www.nytimes.com/2026/12/27/weather/rain-snow-california.html",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26wea-calif-rain-czjk/26wea-calif-rain-czjk-mediumSquareAt3X.jpg",
-      "feed_name": "NYT > Travel",
-      "feed_title": "NYT > Travel",
-      "category": "travel",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Travel.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
       "id": "https://www.atlasobscura.com/places/four-tree-island",
       "title": "Four Tree Island in Portsmouth, New Hampshire",
       "published": "2026-12-28T15:00:00+00:00",
@@ -91,7 +91,7 @@
     {
       "id": "https://www.nytimes.com/2026/12/28/travel/womens-sports-events-2027.html",
       "title": "6 Can’t-Miss 2027 Women’s Sports Events",
-      "published": "2026-12-28T10:00:16+00:00",
+      "published": "2026-12-28T10:00:17+00:00",
       "author": "Stef Ferrari",
       "description": "Whether it’s watching soccer in Brazil or softball in Australia, fans of women’s elite athletics have their pick of high-stakes competitions in alluring destinations.",
       "link": "https://www.nytimes.com/2026/12/28/travel/womens-sports-events-2027.html",
