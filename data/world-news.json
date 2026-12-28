@@ -1,13 +1,13 @@
 {
   "category": "World News",
-  "updated": "2026-12-28T09:04:48.602982+00:00",
+  "updated": "2026-12-28T09:34:05.756816+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
       "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
       "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
-      "published": "2026-12-28T09:02:29+00:00",
+      "published": "2026-12-28T09:32:25+00:00",
       "author": "The New York Times",
       "description": "The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation.",
       "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
@@ -17,6 +17,62 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo#3",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "published": "2026-12-28T09:26:40+00:00",
+      "author": null,
+      "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "108577579",
+      "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+      "published": "2026-12-28T09:22:37+00:00",
+      "author": null,
+      "description": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
+      "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108571358-1797372561234-gettyimages-2310069596-0d6a4177_g0nl3bbh.jpeg?v=1797372882&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+      "published": "2026-12-28T09:07:05+00:00",
+      "author": "Petra Stock and Australian Associated Press",
+      "description": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Get our breaking news email , free app or daily news podcast Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense heat, with Melbourne forecast to hit 40C, ahead of a stormy New Year’s Eve for Sydney and Brisbane. Concern over the extreme conditions forced the Beyond the Valley music festival…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/us/cuba-secretly-stockpiling-weapons-why-donald-trump-ordered-military-strikes/articleshow/137103124.cms",
+      "title": "Cuba secretly stockpiling weapons? Why Donald Trump ordered military strikes",
+      "published": "2026-12-28T09:03:20+00:00",
+      "author": "Karan Manral",
+      "description": "President Donald Trump announced US forces struck a Havana shipyard, alleging it housed attack drones. He said the operation had succeeded and warned Havana, while US officials describeed Cuba as a threat to Anerica's security.",
+      "link": "https://timesofindia.indiatimes.com/world/us/cuba-secretly-stockpiling-weapons-why-donald-trump-ordered-military-strikes/articleshow/137103124.cms",
+      "image": "https://static.toiimg.com/photo/msid-137103403,imgsize-105781.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
       "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
@@ -143,20 +199,6 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "108577579",
-      "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-      "published": "2026-12-28T08:06:21+00:00",
-      "author": null,
-      "description": "Trump said a military facility in Cuba was used to build attack drones that could threaten the U.S., and warned of a more severe response if Cuba made offensive moves.",
-      "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108571358-1797372561234-gettyimages-2310069596-0d6a4177_g0nl3bbh.jpeg?v=1797372882&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "https://www.ndtv.com/world-news/trump-to-let-china-chip-curbs-become-law-risking-trade-truce-12520760#publisher=newsstand",
@@ -549,20 +591,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
-      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
-      "published": "2026-12-28T06:14:26+00:00",
-      "author": "Petra Stock and Australian Associated Press",
-      "description": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Get our breaking news email , free app or daily news podcast Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense heat, with Melbourne forecast to hit 40C, ahead of a stormy New Year’s Eve for Sydney and Brisbane. Concern over the extreme conditions forced the Beyond the Valley music festival…",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     },
     {
       "id": "https://www.ndtv.com/world-news/armed-man-arrested-from-petrapole-in-bengal-hours-before-sheikh-hasinas-bangladesh-homecoming-12520248#publisher=newsstand",
@@ -13975,34 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
-      "title": "Small Solar Hits a Big Roadblock",
-      "published": "2026-12-22T18:46:37+00:00",
-      "author": "Claire Brown",
-      "description": "New York’s governor vetoed a plug-in solar bill, a misleading video from Howard Lutnick, the commerce secretary, and more climate news.",
-      "link": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22cli-newsletter-plug-in-solar-01-cjmz/22cli-newsletter-plug-in-solar-01-cjmz-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "108576248",
-      "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-      "published": "2026-12-22T18:44:50+00:00",
-      "author": null,
-      "description": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
-      "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108338115-17846637852026-07-21t195519z_548093411_rc2jimarbak1_rtrmadp_0_usa-budget-congress.jpeg?v=1784663880&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     }
   ]
 }

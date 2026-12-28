@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-28T09:04:48.602982+00:00",
+  "updated": "2026-12-28T09:34:05.756816+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1460710",
+      "title": "Reverse-Engineering an Ultra-Optimized Panel Voltage Meter",
+      "published": "2026-12-28T09:00:35+00:00",
+      "author": "Maya Posch",
+      "description": "Although panel voltage meters do not seem like such an exciting component in general, the round, 22 mm voltage display that [Big Clive] had recently in for a teardown and …read more",
+      "link": "https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/optimised_panel_voltage_meter_schematic_big_clive_youtube.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1460713",
       "title": "Floptini: USB Floppy Controller on a Pico 2",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/ive-tested-8-android-phones-one-setting-i-change/",
-      "title": "I've tested 8 Android phones, and there's one setting I change on every one",
-      "published": "2026-12-12T23:00:16+00:00",
-      "author": "Rob LeFebvre",
-      "description": "Every new phone feels a little sluggish until I change one setting Android hides in Developer options.",
-      "link": "https://www.makeuseof.com/ive-tested-8-android-phones-one-setting-i-change/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/pixel-9-z-fold-8-galaxy-s26-fe-and-oneplus-open-on-desk.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
