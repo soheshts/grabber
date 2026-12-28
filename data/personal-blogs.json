@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-28T14:04:09.721684+00:00",
-  "count": 404,
+  "updated": "2026-12-28T14:33:38.860663+00:00",
+  "count": 405,
   "summary": null,
   "items": [
+    {
+      "id": "https://geoffgraham.me/?p=5005",
+      "title": "46",
+      "published": "2026-12-28T14:26:39+00:00",
+      "author": "<span class='p-author h-card'>Geoff Graham</span>",
+      "description": "I have nothing to say about it, and that’s a great thing. I could use the moment to recount the past year, what I learned, what was difficult, what I hope for the coming year… all that. Instead, I’d rather be here, in the present, neither looking back nor predicting a future I can’t control. […]",
+      "link": "https://geoffgraham.me/46-2/",
+      "image": null,
+      "feed_name": "Geoff Graham",
+      "feed_title": "Geoff Graham",
+      "category": "personal blogs",
+      "feed_url": "https://geoffgraham.wpengine.com/feed/",
+      "feed_icon": "https://geoffgraham.me/wp-content/uploads/logo.svg"
+    },
     {
       "id": "https://shkspr.mobi/blog/?p=79225",
       "title": "Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪",
@@ -59,6 +73,20 @@
       "category": "personal blogs",
       "feed_url": "https://www.amitmerchant.com/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.amitmerchant.com&sz=64"
+    },
+    {
+      "id": "https://9elements.com/blog/agentic-engineering-make-it-work-for-you/",
+      "title": "Agentic Engineering - Make It Work for You",
+      "published": "2026-12-28T00:00:00+00:00",
+      "author": "Philipp Doll",
+      "description": "Nobody has figured it out yetIt seems like every day either a new model or tool is released and hyped up as something that will finally solve software development. It's hard to keep up with all the latest trends, be it loops, graphs, T3 Code or PI,...",
+      "link": "https://9elements.com/blog/agentic-engineering-make-it-work-for-you/",
+      "image": "https://www.datocms-assets.com/138996/1798462965-agentic-engineering-21x9.webp?fit=crop&fp-x=0.43&fp-y=0.39&w=2000&h=857",
+      "feed_name": "9elements Blog",
+      "feed_title": "The 9elements Blog",
+      "category": "personal blogs",
+      "feed_url": "https://9elements.com/blog/rss.xml",
+      "feed_icon": "https://9elements.com/assets/images/meta/icon-180.png"
     },
     {
       "id": "https://daverupert.com/2026/12/vibe-check-44/",
@@ -4931,20 +4959,6 @@
       "category": "personal blogs",
       "feed_url": "https://meiert.com/en/feed/",
       "feed_icon": "https://meiert.com/media/social.png"
-    },
-    {
-      "id": "https://www.baldurbjarnason.com/2026/poverty-of-software/",
-      "title": "The Poverty of Software",
-      "published": "2026-11-28T14:12:00+00:00",
-      "author": "Baldur Bjarnason",
-      "description": "One of my major frustrations with the modern software environment is how little we have of actually useful and productive software, outside a few highly specific niches. We have had an overabundance of Software-as-a-Service “offerings” which usually do little more than wrap a shitty, generic UI around a poorly-thought-out data model We’ve also seen a steady deterioration in our preexisting “actually productive” software. WordPress is a mess. Word is now a messy, unreliable cloud-local hybrid. L…",
-      "link": "https://www.baldurbjarnason.com/2026/poverty-of-software/",
-      "image": "https://www.baldurbjarnason.com/img/MNcePeKQCB-1697.jpeg",
-      "feed_name": "Baldur Bjarnason's Notes on the Web",
-      "feed_title": "Baldur Bjarnason's Notes on the Web",
-      "category": "personal blogs",
-      "feed_url": "https://feedpress.me/baldurbjarnason",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.baldurbjarnason.com&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
