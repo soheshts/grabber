@@ -1,13 +1,27 @@
 {
   "category": "World News",
-  "updated": "2026-12-28T11:04:06.899878+00:00",
+  "updated": "2026-12-28T11:34:21.061259+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
+      "published": "2026-12-28T11:20:24+00:00",
+      "author": "The New York Times",
+      "description": "The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation.",
+      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-header-port-cbwh-promo/28cuba-live-header-port-cbwh-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
       "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
       "title": "What to Know About the U.S. Military Strike on Cuba",
-      "published": "2026-12-28T10:52:24+00:00",
+      "published": "2026-12-28T11:16:44+00:00",
       "author": "Claire Moses",
       "description": "American officials had said in recent days that they were ramping up plans for military or covert strikes on the island.",
       "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
@@ -17,6 +31,48 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
+      "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+      "published": "2026-12-28T11:09:04+00:00",
+      "author": "Andrew Roth Global affairs correspondent",
+      "description": "Havana has signalled it will defy the US as Trump’s language lays the groundwork for a broader intervention US attacks Cuba – latest updates Donald Trump is ready for a war with Cuba, saying the US is “locked and loaded” after strikes on the Port of Havana that marked the most direct attack on the island’s communist government since John F Kennedy backed the failed Bay of Pigs invasion of 1961. And despite voters’ anger over the US war in Iran and ensuing economic fallout, the Trump administrat…",
+      "link": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
+    },
+    {
+      "id": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+      "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+      "published": "2026-12-28T11:06:54+00:00",
+      "author": "Sarah Basford Canales",
+      "description": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after US president Donald Trump celebrated “precision strikes” on Havana to “eliminate” the country’s drone and missile program. Federal politicians warned about the dangers of Australia’s US alliance with Greens leader, David Shoebridge, describing the…",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm755z9y31plo#0",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "published": "2026-12-28T10:58:53+00:00",
+      "author": null,
+      "description": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "108577579",
@@ -31,20 +87,6 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-      "title": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
-      "published": "2026-12-28T10:51:31+00:00",
-      "author": "The New York Times",
-      "description": "The president said the attack targeted Cuba’s drone and missile program and warned of further strikes if Cuba retaliated. Mr. Trump told The New York Times that ground troops were not involved in the operation.",
-      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-header-port-cbwh-promo/28cuba-live-header-port-cbwh-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
@@ -289,7 +331,7 @@
       "title": "Extreme snowfall kills at least nine in Kashmir region",
       "published": "2026-12-28T09:36:50+00:00",
       "author": "Brendan Wood and Jodie Woodcock for MetDesk",
-      "description": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption People in parts of both Japan and Kashmir have experienced extreme snowfall in recent days, causing widespread disruption and, in the latter region, a number of deaths. Kashmir’s exceptional snowfall was caused by a western disturbance – a storm that begins in the Mediterranean before sweeping rain into the Indian subcontinent. Continue reading...",
+      "description": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption People in parts of Japan and Kashmir have experienced extreme snowfall in recent days, causing widespread disruption and, in the latter region, a number of deaths. Kashmir’s exceptional snowfall was caused by a western disturbance – a storm that begins in the Mediterranean before sweeping rain into the Indian subcontinent. Continue reading...",
       "link": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
       "image": null,
       "feed_name": "The Guardian",
@@ -13961,48 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/science/wildlife/old-tales-say-storks-bring-babies-and-barn-owls-bring-death-a-study-in-poland-found-a-grain-of-truth-in-both-beliefs-but-the-landscape-may-explain-why/articleshow/136950010.cms",
-      "title": "Polish study sheds light on old myths linking storks to birth and owls to death",
-      "published": "2026-12-22T22:15:00+00:00",
-      "author": "TOI Science Desk",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/science/wildlife/old-tales-say-storks-bring-babies-and-barn-owls-bring-death-a-study-in-poland-found-a-grain-of-truth-in-both-beliefs-but-the-landscape-may-explain-why/articleshow/136950010.cms",
-      "image": "https://static.toiimg.com/photo/msid-136950212,imgsize-1467960.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno#0",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "published": "2026-12-22T21:32:03+00:00",
-      "author": null,
-      "description": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/uk/a-london-couple-ignored-a-court-order-to-fix-a-500-gutter-that-sent-rainwater-into-their-neighbours-home-and-now-face-about-60000-in-fines-and-costs-with-the-neighbours-seeking-to-force-a-sale-of-their-1-3m-house/articleshow/136917990.cms",
-      "title": "Neighbours Consider Home Sale: Couple face £61,500 debt; £1.3m home at risk",
-      "published": "2026-12-22T21:30:00+00:00",
-      "author": "TOI World Desk",
-      "description": "A south London couple accumulated about £61,500 in liabilities after ignoring a court order to replace gutters estimated to cost £500. The dispute followed a 2021 loft conversion that disrupted drainage and flooded a neighbour’s home. After missing the deadline, they admitted contempt and faced fines and costs. Their neighbours may seek a charging order against the couple’s £1.3 million home to recover the debt.",
-      "link": "https://timesofindia.indiatimes.com/world/uk/a-london-couple-ignored-a-court-order-to-fix-a-500-gutter-that-sent-rainwater-into-their-neighbours-home-and-now-face-about-60000-in-fines-and-costs-with-the-neighbours-seeking-to-force-a-sale-of-their-1-3m-house/articleshow/136917990.cms",
-      "image": "https://static.toiimg.com/photo/msid-136918041,imgsize-1101278.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }
