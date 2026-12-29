@@ -1,13 +1,13 @@
 {
   "category": "World News",
-  "updated": "2026-12-29T07:34:14.327798+00:00",
+  "updated": "2026-12-29T08:03:37.714584+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
       "id": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
       "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
-      "published": "2026-12-29T07:32:48+00:00",
+      "published": "2026-12-29T07:41:30+00:00",
       "author": "The New York Times",
       "description": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
       "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
@@ -17,6 +17,34 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
+      "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
+      "published": "2026-12-29T07:33:26+00:00",
+      "author": "Annie Correal",
+      "description": "On Monday, several right-wing American allies — joining left-wing critics — expressed concern over U.S. military action in Havana.",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-latin-america-qbfv/28int-cuba-live-latin-america-qbfv-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "title": "Out-of-control bushfires rage in Victoria and SA as Melbourne bakes through hottest Boxing Day Test",
+      "published": "2026-12-29T07:27:41+00:00",
+      "author": "Petra Stock and Australian Associated Press",
+      "description": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Out-of-control bushfires are burning in Victoria and South Australia as temperatures climb above 40C, with damaging winds over 100km/h, while the two states battle catastrophic fire conditions. Victorian authorities have issued “watch and act” warnings to people in Drumborg and West Sinclair, Kiata east, Gerang Gerang and Kiata…",
+      "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/uk/an-english-sailing-club-dropped-a-handheld-radio-in-the-river-tyne-in-august-and-gave-up-on-it-four-months-later-a-man-found-it-under-seaweed-in-norway-and-it-still-worked/articleshow/137131449.cms",
@@ -45,20 +73,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
-      "title": "Out-of-control bushfires rage in Victoria and SA as Melbourne bakes through hottest Boxing Day Test",
-      "published": "2026-12-29T07:13:04+00:00",
-      "author": "Petra Stock and Australian Associated Press",
-      "description": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Out-of-control bushfires are burning in Victoria and South Australia as temperatures climb above 40C, with damaging winds over 100km/h, while the two states battle catastrophic fire conditions. Victorian authorities have issued “watch and act” warnings to people in Drumborg and West Sinclair, Kiata east, Gerang Gerang and Kiata…",
-      "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     },
     {
       "id": "https://www.ndtv.com/opinion/bangladeshs-2-3-billion-china-gamble-and-why-its-so-confused-about-its-enemies-12525028#publisher=newsstand",
@@ -1263,20 +1277,6 @@
       "category": "World News",
       "feed_url": "https://www.theguardian.com/world/rss",
       "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
-      "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
-      "published": "2026-12-28T22:24:22+00:00",
-      "author": "Annie Correal",
-      "description": "On Monday, several right-wing American allies — joining left-wing critics — expressed concern over U.S. military action in Havana.",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-latin-america-qbfv/28int-cuba-live-latin-america-qbfv-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
