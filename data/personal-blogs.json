@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-29T06:34:28.981757+00:00",
+  "updated": "2026-12-29T07:03:35.182171+00:00",
   "count": 407,
   "summary": null,
   "items": [
@@ -17,6 +17,20 @@
       "category": "personal blogs",
       "feed_url": "https://www.swyx.io/rss.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=swyx.io&sz=64"
+    },
+    {
+      "id": "https://www.amitmerchant.com/new-http-method-for-the-queries-get-couldnt-handle",
+      "title": "A New HTTP Method for the Queries GET Couldn’t Handle",
+      "published": "2026-12-29T00:00:00+00:00",
+      "author": "Amit Merchant",
+      "description": "We’ve all probably built an API endpoint that accepts a bunch of filters through query parameters.",
+      "link": "https://www.amitmerchant.com/new-http-method-for-the-queries-get-couldnt-handle/",
+      "image": "https://www.amitmerchant.com/cdn/new-http-method-for-the-queries-get-couldnt-handle.png",
+      "feed_name": "Amit Merchant",
+      "feed_title": "Amit Merchant",
+      "category": "personal blogs",
+      "feed_url": "https://www.amitmerchant.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.amitmerchant.com&sz=64"
     },
     {
       "id": "https://zeldman.com/?p=21717",
@@ -4973,20 +4987,6 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
-    },
-    {
-      "id": "http://elizabethtai.com/?p=22112",
-      "title": "Using AI to break down my essays into ‘atomic notes’",
-      "published": "2026-11-29T07:01:09+00:00",
-      "author": "Elizabeth Tai",
-      "description": "I've struggled to adopt Luhmann’s atomic-note method because I've always naturally clarified ideas through essays. But what if I use AI to extract recurring atomic ideas?",
-      "link": "https://elizabethtai.com/2026/11/29/using-ai-to-break-down-my-essays-into-atomic-notes/",
-      "image": "https://elizabethtai.com/wp-content/uploads/2026/11/pexels-photo-6550462.jpeg",
-      "feed_name": "Elizabeth Tai",
-      "feed_title": "Elizabeth Tai",
-      "category": "personal blogs",
-      "feed_url": "https://elizabethtai.com/feed/",
-      "feed_icon": "https://elizabethtai.com/wp-content/uploads/2023/02/cropped-site-flavicon.png?w=32"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
