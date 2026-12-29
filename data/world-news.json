@@ -1,9 +1,79 @@
 {
   "category": "World News",
-  "updated": "2026-12-29T17:04:43.660715+00:00",
+  "updated": "2026-12-29T17:33:46.806488+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+      "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
+      "published": "2026-12-29T17:31:01+00:00",
+      "author": "The New York Times",
+      "description": "Britain’s prime minister said his nation “can’t support” the strikes but did not directly criticize the United States. The U.N. Security Council was holding an emergency session to discuss the U.S. attack in Havana.",
+      "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/29int-cuba-live-promolaunch/28vid-cuba-reax-cov2-qbpj-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
+      "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+      "published": "2026-12-29T17:31:00+00:00",
+      "author": "James Paton",
+      "description": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
+      "link": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/29int-cuba-live-shipping/11int-Cuba-WTK-thml-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
+      "title": "Here’s the latest.",
+      "published": "2026-12-29T17:20:37+00:00",
+      "author": "Annie Correal and Cassandra Vinograd",
+      "description": "President Trump faces criticism of the U.S. strikes on Cuba both from world leaders — including right-wing allies in Latin America.",
+      "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
+      "image": null,
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "108578083",
+      "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+      "published": "2026-12-29T17:20:25+00:00",
+      "author": null,
+      "description": "Treasury yields rose Tuesday as investors awaited the release of the Federal Reserve's December meeting minutes on Wednesday.",
+      "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108578084-1798535415527-gettyimages-2311013032-AFP_E3J88EQ.jpeg?v=1798535425&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o#0",
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "published": "2026-12-29T17:09:57+00:00",
+      "author": null,
+      "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2e2/live/d4828c10-03a1-11f2-9391-51c9875fea60.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "https://timesofindia.indiatimes.com/world/europe/now-lets-end-russia-ukraine-war-trump-announces-1400-prisoner-swap-during-new-year-ceasefire/articleshow/137146707.cms",
       "title": "‘Now, let’s end Russia-Ukraine war’: Trump announces 1,400 prisoner swap during New Year ceasefire",
@@ -17,20 +87,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-      "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
-      "published": "2026-12-29T16:52:54+00:00",
-      "author": "The New York Times",
-      "description": "Britain’s prime minister said his nation “can’t support” the strikes but did not directly criticize the United States. The U.N. Security Council was holding an emergency session to discuss the U.S. attack in Havana.",
-      "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/29int-cuba-live-promolaunch/28vid-cuba-reax-cov2-qbpj-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
@@ -257,20 +313,6 @@
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
-      "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
-      "title": "Here’s the latest.",
-      "published": "2026-12-29T15:09:39+00:00",
-      "author": "Annie Correal and Cassandra Vinograd",
-      "description": "President Trump faces criticism of the U.S. strikes on Cuba both from world leaders — including right-wing allies in Latin America.",
-      "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
-      "image": null,
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
       "id": "https://timesofindia.indiatimes.com/world/us/a-los-angeles-landlord-sent-eviction-notices-to-558-tenants-in-2023-ahead-of-a-fire-safety-renovation-estimated-at-over-300-million-appeal-judges-have-upheld-the-tenants-win-and-423065-in-legal-fees/articleshow/137144655.cms",
       "title": "Los Angeles landlord loses 558-tenant eviction case and is ordered to pay $423,065 in legal fees",
       "published": "2026-12-29T15:07:44+00:00",
@@ -311,20 +353,6 @@
       "category": "World News",
       "feed_url": "https://www.theguardian.com/world/rss",
       "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
-      "id": "108578083",
-      "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-      "published": "2026-12-29T14:52:04+00:00",
-      "author": null,
-      "description": "Treasury yields rose Tuesday as investors awaited the release of the Federal Reserve's December meeting minutes on Wednesday.",
-      "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108578084-1798535415527-gettyimages-2311013032-AFP_E3J88EQ.jpeg?v=1798535425&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "https://www.ndtv.com/world-news/googles-full-statement-after-gemini-ai-code-stolen-during-christmas-breach-12527201#publisher=newsstand",
@@ -469,11 +497,11 @@
     {
       "id": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
       "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
-      "published": "2026-12-29T13:35:22+00:00",
+      "published": "2026-12-29T13:35:23+00:00",
       "author": "The New York Times",
       "description": "Global temperatures kept rising, but so did electric vehicle sales, and an endangered antelope made a big comeback.",
       "link": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29cli-hope-01-jfgb/29cli-hope-01-jfgb-mediumSquareAt3X.jpg",
+      "image": "https://static01.nyt.com/images/2026/12/29/climate/29cli-hope-new/29cli-hope-new-mediumSquareAt3X.jpg",
       "feed_name": "NYT",
       "feed_title": "NYT > World News",
       "category": "World News",
@@ -2218,6 +2246,20 @@
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko#0",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "published": "2026-12-29T00:02:30+00:00",
+      "author": null,
+      "description": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko#1",
       "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
       "published": "2026-12-29T00:02:30+00:00",
       "author": null,
@@ -13961,48 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o#0",
-      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-      "published": "2026-12-24T04:06:39+00:00",
-      "author": null,
-      "description": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a281/live/d1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/south-korea-students-protest-against-chief-justice-jo-hee-de-removal-lee-jae-myung-12505037#publisher=newsstand",
-      "title": "'Show Them Why We Are Angry': South Korea Students Protest Against Chief Justice's Removal",
-      "published": "2026-12-24T03:49:00+00:00",
-      "author": null,
-      "description": "After his impeachment, Jo called the effort \"unjust\".",
-      "link": "https://www.ndtv.com/world-news/south-korea-students-protest-against-chief-justice-jo-hee-de-removal-lee-jae-myung-12505037#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/p5rv459ah_south-korea_625x300_24_December_26.jpeg",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.theguardian.com/australia-news/2026/dec/24/two-indigenous-people-died-in-custody-on-same-day-western-australia-ntwnfb",
-      "title": "Two Indigenous people die in custody on the same day in Western Australia",
-      "published": "2026-12-24T03:43:01+00:00",
-      "author": "Kat Wong",
-      "description": "The deaths of a woman in a Perth prison and a man in police custody come as Australia recorded its highest number of Indigenous deaths in custody since 1979 • Warning: this article contains references to Indigenous Australians who have died Get our breaking news email , free app or daily news podcast Two Indigenous people have died in custody on the same day in Western Australia, as advocates warn the state government that the grim statistics will only worsen unless they change the trajectory o…",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/24/two-indigenous-people-died-in-custody-on-same-day-western-australia-ntwnfb",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     }
   ]
 }
