@@ -1,13 +1,41 @@
 {
   "category": "World News",
-  "updated": "2026-12-29T13:34:10.545905+00:00",
+  "updated": "2026-12-29T14:04:34.630762+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
+      "title": "Hezbollah Has New Arms Smugglers. Here’s How We Met Them.",
+      "published": "2026-12-29T13:56:48+00:00",
+      "author": "Christina Goldbaum",
+      "description": "We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.",
+      "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-hezbollah-rebuilding-dispatch-bchw/29int-hezbollah-rebuilding-dispatch-bchw-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo#0",
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "published": "2026-12-29T13:52:30+00:00",
+      "author": null,
+      "description": "One survivor was recovered after the plane came down on Monday, authorities say.",
+      "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
       "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
       "title": "Live Updates: World Leaders Weigh Response to Cuba Attack as U.N. Prepares to Meet",
-      "published": "2026-12-29T13:22:40+00:00",
+      "published": "2026-12-29T13:38:54+00:00",
       "author": "The New York Times",
       "description": "U.S. allies tempered criticism of the Trump administration’s strike even as they questioned its rationale. The U.N. Security Council planned an emergency session on Tuesday to discuss the attack.",
       "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
@@ -17,6 +45,48 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
+      "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
+      "published": "2026-12-29T13:35:22+00:00",
+      "author": "The New York Times",
+      "description": "Global temperatures kept rising, but so did electric vehicle sales, and an endangered antelope made a big comeback.",
+      "link": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29cli-hope-01-jfgb/29cli-hope-01-jfgb-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
+      "title": "US allies’ response to Cuba attack is divided, and wary of causing diplomatic offence",
+      "published": "2026-12-29T13:28:39+00:00",
+      "author": "Patrick Wintour Diplomatic editor",
+      "description": "Countries unwilling to condemn strikes as a breach of international law, while making general statements over need to uphold it US attack on Cuba – latest updates Faced by what has been widely described by international lawyers as a self-evident act of unlawful aggression by the US against Cuba, the response of America’s allies again failed the credibility test, appearing divided, evasive, inconsistent and flatfooted. There were nuances in the responses, revealing something of national politica…",
+      "link": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/botswana-president-sparks-online-debate-by-taking-annual-leave-abroad-12526795#publisher=newsstand",
+      "title": "Botswana President Sparks Online Debate By Taking Annual Leave Abroad",
+      "published": "2026-12-29T13:26:30+00:00",
+      "author": null,
+      "description": "Botswana's President goes on private visits abroad during official annual leave period.",
+      "link": "https://www.ndtv.com/world-news/botswana-president-sparks-online-debate-by-taking-annual-leave-abroad-12526795#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/v7nb2s3yw_as_625x300_29_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
@@ -31,6 +101,20 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/rest-of-world/kill-me-if-they-try-to-capture-me-alive-former-cuban-prez-tells-family-not-to-let-us-take-him-alive-report/articleshow/137141282.cms",
+      "title": "'Kill me if captured': Former Cuban president Raul Castro's order to family",
+      "published": "2026-12-29T13:18:13+00:00",
+      "author": "Prisha Patnaik",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/kill-me-if-they-try-to-capture-me-alive-former-cuban-prez-tells-family-not-to-let-us-take-him-alive-report/articleshow/137141282.cms",
+      "image": "https://static.toiimg.com/photo/msid-137141839,imgsize-147568.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
       "id": "108577739",
@@ -131,6 +215,20 @@
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
+      "id": "https://www.ndtv.com/world-news/ex-cuba-president-raul-castro-instructs-family-to-kill-him-if-us-tries-to-capture-him-12526510#publisher=newsstand",
+      "title": "Ex-Cuba President Raul Castro Instructs Family To Kill Him If US Tries To Capture Him",
+      "published": "2026-12-29T12:56:17+00:00",
+      "author": null,
+      "description": "Fidel Castro and Raul Castro were the central architects of the Cuban Revolution",
+      "link": "https://www.ndtv.com/world-news/ex-cuba-president-raul-castro-instructs-family-to-kill-him-if-us-tries-to-capture-him-12526510#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/83grrvale_raul-castro-afp_625x300_29_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
       "id": "https://timesofindia.indiatimes.com/sports/football/top-stories/please-the-big-leaders-stop-the-wars-cristiano-ronaldo-pleads-for-global-peace-in-2027-amid-us-strikes-on-cuba/articleshow/137139551.cms",
       "title": "'Stop the wars': Cristiano Ronaldo makes peace plea hours after US Cuba strikes",
       "published": "2026-12-29T12:54:12+00:00",
@@ -187,20 +285,6 @@
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
-      "id": "https://www.ndtv.com/world-news/ex-cuba-president-raul-castro-instructs-family-to-kill-him-if-us-tries-to-capture-him-12526510#publisher=newsstand",
-      "title": "Ex-Cuba President Raul Castro Instructs Family To Kill Him If US Tries To Capture Him",
-      "published": "2026-12-29T12:36:31+00:00",
-      "author": null,
-      "description": "Fidel Castro and Raul Castro were the central architects of the Cuban Revolution",
-      "link": "https://www.ndtv.com/world-news/ex-cuba-president-raul-castro-instructs-family-to-kill-him-if-us-tries-to-capture-him-12526510#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/83grrvale_raul-castro-afp_625x300_29_December_26.jpg?im=FitAndFill,algorithm=dnn,width=270,height=300",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
       "id": "https://timesofindia.indiatimes.com/world/us/a-texas-man-gave-two-weeks-notice-in-2020-moved-to-nebraska-and-later-found-a-500000-judgment-against-him-during-a-background-check-appeals-judges-have-now-set-it-aside-and-sent-the-dispute-back-to-court/articleshow/137140417.cms",
       "title": "Texas man discovers $500,000 judgment after moving to Nebraska, appeals court overturns ruling",
       "published": "2026-12-29T12:34:10+00:00",
@@ -255,20 +339,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
-      "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
-      "published": "2026-12-29T12:15:29+00:00",
-      "author": "The New York Times",
-      "description": "Global temperatures kept rising, but so did electric vehicle sales, and an endangered antelope made a big comeback.",
-      "link": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29cli-hope-01-jfgb/29cli-hope-01-jfgb-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
@@ -613,7 +683,7 @@
       "author": "Polina Ivanova",
       "description": "As Russia pummels Ukraine, Kyiv has fought back by striking transport links to the occupied Crimean Peninsula, destabilizing its residents.",
       "link": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00int-crimea-1-tkzg/00int-crimea-1-tkzg-mediumSquareAt3X.jpg",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00int-crimea-1-tkzg/00int-crimea-1-tkzg-mediumSquareAt3X-v2.jpg",
       "feed_name": "NYT",
       "feed_title": "NYT > World News",
       "category": "World News",
@@ -773,20 +843,6 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo#0",
-      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "published": "2026-12-29T09:13:04+00:00",
-      "author": null,
-      "description": "One survivor was recovered after the plane came down on Monday, authorities say.",
-      "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://www.ndtv.com/world-news/poison-pills-and-cold-cream-when-us-tried-to-kill-fidel-castro-using-his-ex-12525254#publisher=newsstand",
@@ -1279,13 +1335,13 @@
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
-      "id": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
-      "title": "Inside Our Search for Hezbollah’s New Arms Smugglers and Recruits",
-      "published": "2026-12-29T05:01:05+00:00",
-      "author": "Christina Goldbaum",
-      "description": "We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.",
-      "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-hezbollah-rebuilding-dispatch-bchw/29int-hezbollah-rebuilding-dispatch-bchw-mediumSquareAt3X.jpg",
+      "id": "https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html",
+      "title": "2026 Was a Year of Gold-Fueled Chaos",
+      "published": "2026-12-29T05:01:22+00:00",
+      "author": "Justin Scheck and Abdi Latif Dahir",
+      "description": "Around the world, the authorities struggled to contain the fallout from an out-of-control gold rush. Years of high prices have had unexpected, deadly consequences.",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/00int-gold-2026-promo/00int-gold-2026-promo-mediumSquareAt3X.jpg",
       "feed_name": "NYT",
       "feed_title": "NYT > World News",
       "category": "World News",
@@ -2271,6 +2327,20 @@
       "category": "World News",
       "feed_url": "https://www.theguardian.com/world/rss",
       "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o#2",
+      "title": "How we got here: 7 moments that explain US-Cuba relations",
+      "published": "2026-12-28T19:52:02+00:00",
+      "author": null,
+      "description": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.",
+      "link": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/abf9/live/32196750-02f7-11f2-83aa-1be806eb3ef7.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
@@ -13933,76 +14003,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/us-military-used-thousands-of-animals-in-1946-atomic-bomb-tests-at-bikini-atoll-one-pig-survived-a-sinking-warship-underwent-years-of-medical-observation-and-eventually-became-a-national-zoo-resident/articleshow/136983562.cms",
-      "title": "The pig that survived 1946 atomic bomb tests and became a National Zoo resident",
-      "published": "2026-12-24T00:23:00+00:00",
-      "author": "TOI World Desk",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/us/us-military-used-thousands-of-animals-in-1946-atomic-bomb-tests-at-bikini-atoll-one-pig-survived-a-sinking-warship-underwent-years-of-medical-observation-and-eventually-became-a-national-zoo-resident/articleshow/136983562.cms",
-      "image": "https://static.toiimg.com/photo/msid-136983781,imgsize-1511693.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/rest-of-world/new-zealand-farming-company-won-right-to-add-a-gate-on-neighbours-tree-lined-driveway-and-remove-a-native-tree-court-awarded-15000-in-damages/articleshow/136982960.cms",
-      "title": "New Zealand farming firm wins right to install gate and receives $15,000 damages",
-      "published": "2026-12-24T00:20:00+00:00",
-      "author": "TOI World Desk",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/new-zealand-farming-company-won-right-to-add-a-gate-on-neighbours-tree-lined-driveway-and-remove-a-native-tree-court-awarded-15000-in-damages/articleshow/136982960.cms",
-      "image": "https://static.toiimg.com/photo/msid-136983248,imgsize-277110.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "108575960",
-      "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-      "published": "2026-12-23T23:58:09+00:00",
-      "author": null,
-      "description": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
-      "link": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108576569-1797984878018-gettyimages-1808156686-Faisalapp1.jpeg?v=1797984894&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-12506334#publisher=newsstand",
-      "title": "US, China Agree To Extend Their Trade Truce For 6 Months",
-      "published": "2026-12-23T23:35:47+00:00",
-      "author": null,
-      "description": "The US and China will extend their trade truce by six months until July 10, 2027.",
-      "link": "https://www.ndtv.com/world-news/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-12506334#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-05/iv6k6r6_xi-trump-afp_625x300_16_May_26.jpeg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/r-o-de-janeiro-to-introduce-tourist-tax-in-2027-12506360#publisher=newsstand",
-      "title": "Brazil's Rio de Janeiro To Introduce Tourist Tax In 2027",
-      "published": "2026-12-23T23:31:45+00:00",
-      "author": null,
-      "description": "Foreign tourists will be required to pay 20 reais for each night of their stay.",
-      "link": "https://www.ndtv.com/world-news/r-o-de-janeiro-to-introduce-tourist-tax-in-2027-12506360#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/f0xt9xzd9_rio-de-janeiro-tourists_625x300_24_December_26.jpeg",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     }
   ]
 }
