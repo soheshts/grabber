@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-29T09:03:59.449786+00:00",
+  "updated": "2026-12-29T09:34:28.343951+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1461089",
+      "title": "Windows on ARM? Try ’98 on Apple Silicon",
+      "published": "2026-12-29T09:00:47+00:00",
+      "author": "Tyler August",
+      "description": "Windows hasn’t always been totally stuck on x86 — both Windows CE and NT for Workstations were ported to several different architectures– but Windows 98 absolutely was. [Andreas Horvath] decided …read more",
+      "link": "https://hackaday.com/2026/12/29/windows-on-arm-try-98-on-apple-silicon/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/neo98-windows98-on-arm-feat.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/free-tool-windows-11-windows-xp-era-hardware/",
       "title": "This free tool lets you run Windows 11 on Windows XP-era hardware",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/google-pixel-hilight-finally-getting-useful/",
-      "title": "Google's most questionable Pixel 11 Pro feature is finally getting useful",
-      "published": "2026-12-14T11:30:16+00:00",
-      "author": "Brady Snyder",
-      "description": "HiLight is slowly becoming more than a gimmick.",
-      "link": "https://www.makeuseof.com/google-pixel-hilight-finally-getting-useful/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/08/pixel-11-pro-xl-hilight.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
