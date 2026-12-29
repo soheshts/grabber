@@ -1,9 +1,37 @@
 {
   "category": "technology",
-  "updated": "2026-12-29T11:04:01.173114+00:00",
+  "updated": "2026-12-29T11:34:36.497287+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.theverge.com/?p=1063167",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "published": "2026-12-29T11:11:29+00:00",
+      "author": "Jess Weatherbed",
+      "description": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "feed_name": "The Verge -  All Posts",
+      "feed_title": "The Verge",
+      "category": "technology",
+      "feed_url": "https://www.theverge.com/rss/index.xml",
+      "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
+    },
+    {
+      "id": "https://yro.slashdot.org/story/26/12/29/0033236/playstations-updated-privacy-policy-allows-ai-training-with-no-apparent-opt-out?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "title": "PlayStation's Updated Privacy Policy Allows AI Training With No Apparent Opt-Out",
+      "published": "2026-12-29T11:00:00+00:00",
+      "author": "BeauHD",
+      "description": "Sony has updated its PlayStation privacy policy to allow it to train AI models on players' personal information without offering a dedicated opt-out. \"The rules took effect in late September, yet many users were only emailed nearly three months later,\" notes Notebookcheck. To make matters worse, the policy leaves out which data it may use for training and states that continuing to use PlayStation services counts as accepting the updated terms. From the report: Those changes also merge PlayStati…",
+      "link": "https://yro.slashdot.org/story/26/12/29/0033236/playstations-updated-privacy-policy-allows-ai-training-with-no-apparent-opt-out?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+      "feed_name": "Slashdot",
+      "feed_title": "Slashdot",
+      "category": "technology",
+      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
+    },
     {
       "id": "5320747",
       "title": "Today’s NYT Wordle Hints, Answer and Help for Tuesday, Dec. 29, #2019",
@@ -13975,34 +14003,6 @@
       "category": "technology",
       "feed_url": "https://www.youtube.com/feeds/videos.xml?user=TheVerge",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=64"
-    },
-    {
-      "id": "TheNextWeb=c544ede2e4d6799b5febaedeb2663734",
-      "title": "One Daytona account gave researchers root on servers running AI agents",
-      "published": "2026-12-21T13:00:13+00:00",
-      "author": "Ana Maria Constantin",
-      "description": "Security researchers at CodeAnt AI say one paying account on Daytona was enough to take root control of its production servers. Daytona runs sandboxes where AI companies execute their agents’ code. The exploit chain, which CodeAnt calls SyncJack, reached seven shared servers and one with eight Nvidia H100 chips. CodeAnt, a Y Combinator-backed security company, […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/daytona-sandbox-exploit-syncjack-sysbox-root-codeant",
-      "image": "https://media.thenextweb.com/2026/12/server-racks-network-cables-green-lights-dark.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "https://www.engadget.com/2349669/my-kingdom-for-better-big-tech-criticism-in-hollywood/",
-      "title": "My kingdom for better Big Tech criticism in Hollywood",
-      "published": "2026-12-21T13:00:00+00:00",
-      "author": "Devindra Hardawar",
-      "description": "Let's learn from the failure of The Social Reckoning.",
-      "link": "https://www.engadget.com/2349669/my-kingdom-for-better-big-tech-criticism-in-hollywood/",
-      "image": "https://www.engadget.com/img/gallery/my-kingdom-for-better-big-tech-criticism-in-hollywood/l-intro-1797534003.jpg",
-      "feed_name": "Engadget",
-      "feed_title": "Engadget - Technology News & Expert Reviews",
-      "category": "technology",
-      "feed_url": "https://www.engadget.com/rss.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
     }
   ]
 }

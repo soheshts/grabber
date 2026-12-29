@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-29T11:04:01.173114+00:00",
+  "updated": "2026-12-29T11:34:36.497287+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/i-replaced-google-play-books-with-readest/",
+      "title": "I replaced Google Play Books with a free open-source reader, and my books finally sync everywhere without Google",
+      "published": "2026-12-29T11:30:21+00:00",
+      "author": "Brandon Miniman",
+      "description": "This open-source reading app syncs across all of your devices",
+      "link": "https://www.makeuseof.com/i-replaced-google-play-books-with-readest/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/feat2.jpeg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/gboards-rambler-made-voice-typing-on-pixel-good-enough-to-replace-typing/",
+      "title": "Gboard's Rambler made voice typing on my Pixel good enough to replace typing",
+      "published": "2026-12-29T11:30:20+00:00",
+      "author": "Cory Gunther",
+      "description": "Messy voice typing turned into perfection.",
+      "link": "https://www.howtogeek.com/gboards-rambler-made-voice-typing-on-pixel-good-enough-to-replace-typing/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/rambler-replacing-typing-on-pixel.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/why-yaml-is-still-my-favorite-way-to-make-home-assistant-automations/",
       "title": "Why YAML is still my favorite way to make Home Assistant automations",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/pixel-storage-management-tweaks/",
-      "title": "My 128GB Pixel would be out of space without these tweaks",
-      "published": "2026-12-14T12:30:16+00:00",
-      "author": "Pankil Shah",
-      "description": "I made 128GB feel like plenty.",
-      "link": "https://www.makeuseof.com/pixel-storage-management-tweaks/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/storage-page-of-the-google-pixel-8.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1434513",
-      "title": "Cheap Hotplate Gets Brain Transplant, New Enclosure",
-      "published": "2026-12-14T12:00:58+00:00",
-      "author": "Tom Nardi",
-      "description": "There’s no shortage of cheap hot plates on Amazon and AliExpress, and for the price, they’re handy enough tools to have around for basic reflowing tasks or to quickly strip …read more",
-      "link": "https://hackaday.com/2026/12/14/cheap-hotplate-gets-brain-transplant-new-enclosure/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/hotplate_feat.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
