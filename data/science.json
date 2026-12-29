@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-29T01:33:43.268032+00:00",
+  "updated": "2026-12-29T02:24:47.918424+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "news717681955",
+      "title": "AI models boost early warning of grasshopper plagues",
+      "published": "2026-12-29T02:20:01+00:00",
+      "author": null,
+      "description": "Researchers have developed two new machine-learning frameworks that integrate grasshopper developmental mechanisms to improve outbreak prediction accuracy and practical usability, addressing key limitations of existing early-warning models.",
+      "link": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ai-models-boost-early.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
     {
       "id": "news717682056",
       "title": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
-      "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
-      "published": "2026-12-16T19:53:37+00:00",
-      "author": "Rebecca Robbins and Gina Kolata",
-      "description": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients.",
-      "link": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
-      "image": "https://static01.nyt.com/images/2026/10/19/multimedia/SCI-CANCER-TEST-HFO-stillpromo/SCI-CANCER-TEST-HFO-stillpromo-mediumSquareAt3X.jpg",
-      "feed_name": "NYT > Science",
-      "feed_title": "NYT > Science",
-      "category": "science",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     }
   ]
 }
