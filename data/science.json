@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-29T19:04:48.424151+00:00",
+  "updated": "2026-12-29T19:33:46.510353+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.scientificamerican.com/article/this-algorithm-can-detect-underground-nuclear-testing/",
+      "title": "This algorithm can detect underground nuclear testing",
+      "published": "2026-12-29T19:00:00+00:00",
+      "author": null,
+      "description": "The fast Fourier transform, developed to detect nuclear testing in the 1960s, is used today for image and sound compression. You’re using it right now",
+      "link": "https://www.scientificamerican.com/article/this-algorithm-can-detect-underground-nuclear-testing/",
+      "image": "https://static.scientificamerican.com/dam/asset/b3e5f340-9669-49f5-867c-6dd07f49de37/fourier-algorithm.jpg?m=1797964262.521&w=1200",
+      "feed_name": "Scientific American Content: Global",
+      "feed_title": "Scientific American Content: Global",
+      "category": "science",
+      "feed_url": "http://rss.sciam.com/ScientificAmerican-Global",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.scientificamerican.com&sz=64"
+    },
     {
       "id": "news717756761",
       "title": "Historic breakthrough: 40 years ago, telescopes in Sweden and the US proved that Earth's tectonic plates are moving",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.nature.com/articles/d41586-026-04134-4",
-      "title": "Gene-editing animal study retracted following death of child",
-      "published": "2026-12-17T00:00:00+00:00",
-      "author": "Rachel Fieldhouse",
-      "description": "Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04134-4 The researchers failed to mention that they had given the therapy to a girl in China, who subsequently died.",
-      "link": "https://www.nature.com/articles/d41586-026-04134-4",
-      "image": null,
-      "feed_name": "Nature",
-      "feed_title": "Nature",
-      "category": "science",
-      "feed_url": "https://www.nature.com/nature.rss",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=feeds.nature.com&sz=64"
     }
   ]
 }
