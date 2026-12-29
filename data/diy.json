@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-29T10:34:38.659634+00:00",
+  "updated": "2026-12-29T11:04:01.173114+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/why-yaml-is-still-my-favorite-way-to-make-home-assistant-automations/",
+      "title": "Why YAML is still my favorite way to make Home Assistant automations",
+      "published": "2026-12-29T11:00:20+00:00",
+      "author": "Umair Khurshid",
+      "description": "Your smart home could become much easier to maintain with a little extra effort upfront!",
+      "link": "https://www.howtogeek.com/why-yaml-is-still-my-favorite-way-to-make-home-assistant-automations/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/01/home-assistant-c-a-f-e-automation-flowchart-editor-integration.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/i-found-a-better-use-for-nvidias-frame-generation-outside-gaming/",
+      "title": "I found a better use for Nvidia's frame generation outside gaming",
+      "published": "2026-12-29T11:00:20+00:00",
+      "author": "Suman Biswas",
+      "description": "Video Frame Generation offers a new way to enjoy old movies, for better or for worse.",
+      "link": "https://www.makeuseof.com/i-found-a-better-use-for-nvidias-frame-generation-outside-gaming/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/04/nvidia-overlay.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1461089",
       "title": "Windows on ARM? Try ’98 on Apple Silicon",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/how-your-phone-clock-keeps-time/",
-      "title": "Your phone's clock is doing more work than you think",
-      "published": "2026-12-14T12:00:16+00:00",
-      "author": "Oluwademilade Afolabi",
-      "description": "I messed with the time on my phone and discovered just how many apps have trust issues.",
-      "link": "https://www.makeuseof.com/how-your-phone-clock-keeps-time/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/09/clock-1.jpeg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/6-default-android-battery-and-charging-settings-i-change-on-every-new-phone/",
-      "title": "6 default Android battery and charging settings I change on every new phone",
-      "published": "2026-12-14T12:00:15+00:00",
-      "author": "Namerah Saud Fatmi",
-      "description": "I change these six default Android settings to prioritize battery life and fast charging on my new phones.",
-      "link": "https://www.howtogeek.com/6-default-android-battery-and-charging-settings-i-change-on-every-new-phone/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/10/android-battery-settings-2.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
