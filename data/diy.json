@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-29T16:03:47.238425+00:00",
+  "updated": "2026-12-29T16:33:54.951495+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/exfat-is-the-wrong-format-for-a-backup-drive/",
+      "title": "exFAT is the wrong format for a backup drive",
+      "published": "2026-12-29T16:30:23+00:00",
+      "author": "Monica J. White",
+      "description": "The one feature exFAT is missing makes it a poor choice for backups",
+      "link": "https://www.howtogeek.com/exfat-is-the-wrong-format-for-a-backup-drive/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/orico-p5-air-and-sandisk-extreme-ssd.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/this-new-project-locks-ai-hackers-in-an-endless-labyrinth/",
+      "title": "This new project locks AI hackers in an endless labyrinth",
+      "published": "2026-12-29T16:28:08+00:00",
+      "author": "Tyler Cross",
+      "description": "Trapman is built to confuse and trick AI systems into following an endless rabbit hole",
+      "link": "https://www.howtogeek.com/this-new-project-locks-ai-hackers-in-an-endless-labyrinth/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/trapman.png",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/google-inactive-account-manager-digital-legacy/",
       "title": "There's a surprisingly important Google setting you'll never live to see in action",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/i-stopped-using-incognito-mode-for-privacy-after-learning-about-fingerprinting/",
-      "title": "I stopped using \"Incognito Mode\" for privacy after learning about fingerprinting",
-      "published": "2026-12-14T17:45:16+00:00",
-      "author": "Gavin Phillips",
-      "description": "It's just not doing what you think it is.",
-      "link": "https://www.makeuseof.com/i-stopped-using-incognito-mode-for-privacy-after-learning-about-fingerprinting/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2025/12/eff-online-tracker-incognito-mode.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/samsungs-first-ever-rollable-phone-the-z-flex-could-finally-end-foldable-screen-creases/",
-      "title": "Samsung’s moving past foldable phones with a new “rollable” phone",
-      "published": "2026-12-14T17:34:29+00:00",
-      "author": "Shaheer Khan",
-      "description": "Samsung has been spotted filing multiple trademarks for a \"Z Flex.\"",
-      "link": "https://www.makeuseof.com/samsungs-first-ever-rollable-phone-the-z-flex-could-finally-end-foldable-screen-creases/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/09/samsung-galaxy-z-fold-8-ultra-sitting-on-a-stool.png",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
