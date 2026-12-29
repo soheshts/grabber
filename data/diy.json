@@ -1,6 +1,6 @@
 {
   "category": "DIY",
-  "updated": "2026-12-29T00:03:56.225350+00:00",
+  "updated": "2026-12-29T00:33:37.205137+00:00",
   "count": 1000,
   "summary": null,
   "items": [
@@ -17,6 +17,20 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1461039",
+      "title": "40c3: Liberating Distance Measurement on the ESP32-C3",
+      "published": "2026-12-29T00:00:01+00:00",
+      "author": "Elliot Williams",
+      "description": "The 40th Chaos Communication Congress (40c3) is on, and interesting talks are starting to roll in. On day one, [Daniel von Kirschten] and [maxdos] dropped their work on the closed-source …read more",
+      "link": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/40c3-2680-eng-deu-fra-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3-hd-mp4-shot0004.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     },
     {
       "id": "https://www.howtogeek.com/ways-i-use-my-android-phone-as-the-perfect-home-assistant-companion/",
@@ -13984,20 +13998,6 @@
       "description": "Video calls and meetings have become commonplace these days for many of us. But unless you’re the one leading the discussion or presenting something, your visual representation is usually limited …read more",
       "link": "https://hackaday.com/2026/12/14/rp2040-fills-in-for-webcam/",
       "image": "https://hackaday.com/wp-content/uploads/2026/12/jellycam_feat.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1434494",
-      "title": "ESP32 Helps Keep IKEA Air Quality Monitor on Track",
-      "published": "2026-12-14T06:00:11+00:00",
-      "author": "Tom Nardi",
-      "description": "The IKEA ALPSTUGA is an affordable environmental monitor that can detect the current temperature, humidity, and carbon dioxide levels in the room. It can even count particles in the air, …read more",
-      "link": "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/alpstuga_feat.jpg",
       "feed_name": "Blog – Hackaday",
       "feed_title": "Blog – Hackaday",
       "category": "DIY",
