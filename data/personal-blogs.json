@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-30T11:03:58.666071+00:00",
-  "count": 410,
+  "updated": "2026-12-30T11:34:33.654382+00:00",
+  "count": 413,
   "summary": null,
   "items": [
     {
@@ -33,6 +33,20 @@
       "feed_icon": "https://www.google.com/s2/favicons?domain=csswizardry.com&sz=64"
     },
     {
+      "id": "https://thomasrigby.com/posts/my-year-in-music-2026/",
+      "title": "My Year in Music: 2026",
+      "published": "2026-12-30T11:26:48+00:00",
+      "author": "Thomas Rigby (rss@thomasrigby.com)",
+      "description": "Sharing my musical round-up for the year, as is tradition…",
+      "link": "https://thomasrigby.com/posts/my-year-in-music-2026/",
+      "image": "https://thomasrigby.com/images/CQ3VyhAHha-600.png",
+      "feed_name": "Thomas Rigby",
+      "feed_title": "Thomas Rigby",
+      "category": "personal blogs",
+      "feed_url": "https://thomasrigby.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thomasrigby.com&sz=64"
+    },
+    {
       "id": "https://www.amitmerchant.com/modernizing-legacy-php-applications",
       "title": "Modernizing Legacy PHP Applications",
       "published": "2026-12-30T00:00:00+00:00",
@@ -59,6 +73,34 @@
       "category": "personal blogs",
       "feed_url": "https://hamatti.org/feed/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hamatti.org&sz=64"
+    },
+    {
+      "id": "https://zander.wtf/blog/2026-12-30-crate/",
+      "title": "Crate, a Spotify player for my own music",
+      "published": "2026-12-30T00:00:00+00:00",
+      "author": "Zander Martineau",
+      "description": "Crate is a Spotify player for Mac, iPhone and iPad that only shows the music I saved, and stops when the album ends.",
+      "link": "https://zander.wtf/blog/2026-12-30-crate/",
+      "image": "https://zander.wtf/opengraph/2026-12-30-crate/og.png",
+      "feed_name": "Hi! I'm Zander, I make websites",
+      "feed_title": "Hi! I'm Zander, I make web things",
+      "category": "personal blogs",
+      "feed_url": "https://zander.wtf/blog.rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=zander.wtf&sz=64"
+    },
+    {
+      "id": "https://zander.wtf/blog/short-game/",
+      "title": "Short Game: how a putting toy became a daily golf game",
+      "published": "2026-12-30T00:00:00+00:00",
+      "author": "Zander Martineau",
+      "description": "How a small 3D putting game on four famous courses turned into Short Game, a daily pitch-and-putt on the real greens of 51 courses.",
+      "link": "https://zander.wtf/blog/short-game/",
+      "image": "https://zander.wtf/opengraph/short-game/og.png",
+      "feed_name": "Hi! I'm Zander, I make websites",
+      "feed_title": "Hi! I'm Zander, I make web things",
+      "category": "personal blogs",
+      "feed_url": "https://zander.wtf/blog.rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=zander.wtf&sz=64"
     },
     {
       "id": "http://nolanlawson.com/?p=20006",
