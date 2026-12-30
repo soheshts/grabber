@@ -1,13 +1,27 @@
 {
   "category": "World News",
-  "updated": "2026-12-30T02:04:30.821428+00:00",
+  "updated": "2026-12-30T02:34:09.267763+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o#0",
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "published": "2026-12-30T02:28:36+00:00",
+      "author": null,
+      "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
       "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
       "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
-      "published": "2026-12-30T01:58:31+00:00",
+      "published": "2026-12-30T02:28:21+00:00",
       "author": "The New York Times",
       "description": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.",
       "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
@@ -17,6 +31,48 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
+      "title": "He Was Injured in the Cuba Strike. He’s Feeling Better Now",
+      "published": "2026-12-30T02:12:43+00:00",
+      "author": "James Wagner",
+      "description": "The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and hospitalized for a day.",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-injured-man1-qgmk/29int-cuba-live-injured-man1-qgmk-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo#0",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "published": "2026-12-30T02:07:18+00:00",
+      "author": null,
+      "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o#1",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "published": "2026-12-30T02:07:07+00:00",
+      "author": null,
+      "description": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "108578025",
@@ -96,20 +152,6 @@
       "description": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
       "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo#0",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "published": "2026-12-30T01:21:01+00:00",
-      "author": null,
-      "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03a3/live/b2378730-03ee-11f2-a4df-bd3d9194950a.jpg",
       "feed_name": "BBC News - World",
       "feed_title": "BBC News",
       "category": "World News",
@@ -283,20 +325,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o#0",
-      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-      "published": "2026-12-29T23:46:29+00:00",
-      "author": null,
-      "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://www.ndtv.com/world-news/north-korea-stole-record-7-billion-in-crypto-in-2026-claims-south-korea-12528345#publisher=newsstand",
@@ -595,7 +623,7 @@
     {
       "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
       "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
-      "published": "2026-12-29T21:17:53+00:00",
+      "published": "2026-12-29T21:17:54+00:00",
       "author": "Frances Robles",
       "description": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
       "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
@@ -1140,20 +1168,6 @@
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o#0",
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "published": "2026-12-29T17:54:00+00:00",
-      "author": null,
-      "description": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o#1",
       "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
       "published": "2026-12-29T17:54:00+00:00",
       "author": null,
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/indian-origin-man-gurpreet-singhs-death-sentence-upheld-by-ohio-supreme-court-convicted-of-killing-wife-3-family-members-in-2019-will-he-face-the-death-penalty-despite-ohios-pause-on-executions-since-2018/articleshow/137017850.cms",
-      "title": "Indian-origin man Gurpreet Singh's death sentence upheld by Ohio Supreme Court; convicted of killing wife, 3 family members in 2019. Will he face the death penalty despite Ohio's pause on executions since 2018?",
-      "published": "2026-12-24T13:43:02+00:00",
-      "author": "Poulomi Ghosh",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/us/indian-origin-man-gurpreet-singhs-death-sentence-upheld-by-ohio-supreme-court-convicted-of-killing-wife-3-family-members-in-2019-will-he-face-the-death-penalty-despite-ohios-pause-on-executions-since-2018/articleshow/137017850.cms",
-      "image": "https://static.toiimg.com/photo/msid-137017937,imgsize-48970.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }
