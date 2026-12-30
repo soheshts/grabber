@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-30T21:34:28.296456+00:00",
+  "updated": "2026-12-30T22:03:50.062233+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/the-developers-behind-scrcpy-made-another-ridiculously-useful-android-tool/",
+      "title": "The developers behind scrcpy made another ridiculously useful Android tool",
+      "published": "2026-12-30T22:00:20+00:00",
+      "author": "Sagar Naresh",
+      "description": "Shares the internet from your laptop to your phone",
+      "link": "https://www.makeuseof.com/the-developers-behind-scrcpy-made-another-ridiculously-useful-android-tool/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/01/usb-debugging-warning-on-samsung-galaxy-z-flip-6-android-1.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/i-ditched-paid-ai-image-upscalers-for-repixel-a-free-open-source-app-that-runs-on-my-gpu/",
+      "title": "I ditched paid AI image upscalers for RePixel, a free, open-source app that runs on my GPU",
+      "published": "2026-12-30T22:00:20+00:00",
+      "author": "Ismar Hrnjicevic",
+      "description": "Nostalgia looks way better in high resolution.",
+      "link": "https://www.howtogeek.com/i-ditched-paid-ai-image-upscalers-for-repixel-a-free-open-source-app-that-runs-on-my-gpu/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/repixel-1b674aa130ac3fd27c77105ae61ca1c9.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/5-usb-c-specs-you-need-to-know-when-buying-a-cable/",
       "title": "5 USB-C specs you need to know when buying a cable",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1435089",
-      "title": "Take a Sip Coaster Gently Reminds You to Hydrate",
-      "published": "2026-12-16T06:00:42+00:00",
-      "author": "Donald Papp",
-      "description": "One of the fun things about great hardware and components being available is the ability to solve specific problems for oneself, while building something enjoyable in the process. In that …read more",
-      "link": "https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/T.A.S.C.-Take-A-Sip-Coaster-0-40-screenshot-banner.png",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1435068",
-      "title": "RNGesus Takes The Wheel In A Surprising Number of Papers",
-      "published": "2026-12-16T03:00:59+00:00",
-      "author": "Tyler August",
-      "description": "The vast majority of random number generators, or RNGs, are not truly random– whatever version of rand() you’re calling, it’s guaranteed you’re going to get a pseudorandom output with a …read more",
-      "link": "https://hackaday.com/2026/12/15/rngesus-takes-the-wheel-in-a-surprising-number-of-papers/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-15-at-17-19-37-Hundreds-of-papers-report-randomly-generated-numbers-as-data-·-Blacklight.png",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
