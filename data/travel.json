@@ -1,9 +1,37 @@
 {
   "category": "travel",
-  "updated": "2026-12-30T09:33:42.283443+00:00",
-  "count": 195,
+  "updated": "2026-12-30T10:03:57.231644+00:00",
+  "count": 196,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2026/12/30/t-magazine/rachel-scott-travel.html",
+      "title": "Where the Fashion Designer Rachel Scott Goes to Unwind",
+      "published": "2026-12-30T10:02:18+00:00",
+      "author": "Roxanne Fequiere",
+      "description": "In a 2026 filled with work trips, the Proenza Schouler creative director escaped to Grenada and Jamaica.",
+      "link": "https://www.nytimes.com/2026/12/30/t-magazine/rachel-scott-travel.html",
+      "image": null,
+      "feed_name": "NYT > Travel",
+      "feed_title": "NYT > Travel",
+      "category": "travel",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Travel.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/30/travel/freud-in-rome-and-orvieto.html",
+      "title": "Following the Footsteps of Freud in Rome",
+      "published": "2026-12-30T10:00:15+00:00",
+      "author": "David Laskin and Marta Giaccone",
+      "description": "The father of psychoanalysis traveled to the Italian capital and nearby Orvieto repeatedly in the early-20th century. The author, also a frequent visitor, decided to find out why.",
+      "link": "https://www.nytimes.com/2026/12/30/travel/freud-in-rome-and-orvieto.html",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30trav-freud-rome-02-jwvg/30trav-freud-rome-02-jwvg-mediumSquareAt3X.jpg",
+      "feed_name": "NYT > Travel",
+      "feed_title": "NYT > Travel",
+      "category": "travel",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Travel.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "https://www.theguardian.com/travel/2026/dec/30/anglesey-coastal-walk-holy-island-wales-hiking",
       "title": "Anglesey in miniature: a two-day winter walk around Holy Island",
@@ -2719,20 +2747,6 @@
       "category": "travel",
       "feed_url": "https://www.atlasobscura.com/feeds/latest",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.atlasobscura.com&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/11/30/travel/bunk-beds-hotels-cruises.html",
-      "title": "In Hotels and on Cruise Ships, Bunk Beds May Be the Cheaper Option",
-      "published": "2026-11-30T10:02:35+00:00",
-      "author": "Elaine Glusac",
-      "description": "Bunk beds aren’t just in hostels. Lately, they can be found in resorts, urban boutique inns and even adults-only cruise ships.",
-      "link": "https://www.nytimes.com/2026/11/30/travel/bunk-beds-hotels-cruises.html",
-      "image": "https://static01.nyt.com/images/2026/11/19/travel/TRAV-FRUGAL-BUNKBEDS1-03/TRAV-FRUGAL-BUNKBEDS1-03-mediumSquareAt3X-v2.jpg",
-      "feed_name": "NYT > Travel",
-      "feed_title": "NYT > Travel",
-      "category": "travel",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Travel.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     }
   ]
 }
