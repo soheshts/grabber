@@ -1,9 +1,37 @@
 {
   "category": "technology",
-  "updated": "2026-12-30T20:34:23.573776+00:00",
+  "updated": "2026-12-30T21:03:55.381746+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "http://relay.fm/clockwise/688",
+      "title": "688: I Like My Friends",
+      "published": "2026-12-30T20:31:00+00:00",
+      "author": "Dan Moren and Mikah Dean Sargent",
+      "description": "Our most exciting and disappointing tech products of the year, our greatest tech successes of 2026, whether we'd let our AI agent talk to our friends' AI agents, and the fresh and exciting technology we saw over the last twelve months.",
+      "link": "http://relay.fm/clockwise/688",
+      "image": "https://files.relay.fm/uploads/broadcast/social_image/12/clockwise_twitter_image.png",
+      "feed_name": "Clockwise",
+      "feed_title": "Clockwise",
+      "category": "technology",
+      "feed_url": "https://www.relay.fm/clockwise/feed",
+      "feed_icon": "http://files.relay.fm/uploads/broadcast/image/12/clockwise_artwork_1e33b51f-4999-4c52-9662-a92d62ce0aea.png"
+    },
+    {
+      "id": "01K6182WX6ZDMX6P1Y4STAJQJ2",
+      "title": "Lifehacker Deals Live Blog: The Best Tech Sales, All in One Place",
+      "published": "2026-12-30T20:27:34+00:00",
+      "author": "Daniel Oropeza",
+      "description": "Keep up with all of the best deals that Lifehacker publishes, including laptops, speakers, TVs, security cameras, and more.",
+      "link": "https://lifehacker.com/lifehacker-deals-live-blog?utm_medium=RSS",
+      "image": "https://lifehacker.com/imagery/articles/01K6182WX6ZDMX6P1Y4STAJQJ2/hero-image.jpg",
+      "feed_name": "Lifehacker",
+      "feed_title": "Lifehacker",
+      "category": "technology",
+      "feed_url": "https://lifehacker.com/rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=lifehacker.com&sz=64"
+    },
     {
       "id": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/",
       "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
@@ -31,6 +59,20 @@
       "category": "technology",
       "feed_url": "http://feeds.arstechnica.com/arstechnica/index",
       "feed_icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png"
+    },
+    {
+      "id": "01WYk6GiqJQf6p0UcqidYLT",
+      "title": "Elon Musk, Sam Altman, and Mark Zuckerberg are headed to Congress over AI regulation",
+      "published": "2026-12-30T20:09:10+00:00",
+      "author": null,
+      "description": "Elon Musk, Sam Altman, Mark Zuckerberg, Dario Amodei, and Sundar Pichai will testify before Congress on Feb. 9 as Democrats push for AI regulation.",
+      "link": "https://mashable.com/tech/elon-musk-sam-altman-zuckerberg-congress-ai-regulation-hearing",
+      "image": "https://helios-i.mashable.com/imagery/articles/01WYk6GiqJQf6p0UcqidYLT/hero-image.jpg",
+      "feed_name": "Mashable",
+      "feed_title": "Mashable",
+      "category": "technology",
+      "feed_url": "http://feeds.mashable.com/Mashable",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
     },
     {
       "id": "TheNextWeb=a51ae9378d5a4dbab7ebe0fe2736fd6b",
@@ -73,6 +115,20 @@
       "category": "technology",
       "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
       "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
+    },
+    {
+      "id": "01pb5gqUWWRgDXDmtti97Gh",
+      "title": "The Best of CES 2027 Awards are coming, and were judging. Heres how to enter.",
+      "published": "2026-12-30T19:56:59+00:00",
+      "author": null,
+      "description": "The Best of CES Awards 2027 nominations are open, recognising the top products and services on the show floor. Here's how to enter.",
+      "link": "https://mashable.com/tech/best-of-ces-2027-awards-entry-requirements-how-to",
+      "image": "https://helios-i.mashable.com/imagery/articles/01pb5gqUWWRgDXDmtti97Gh/hero-image.png",
+      "feed_name": "Mashable",
+      "feed_title": "Mashable",
+      "category": "technology",
+      "feed_url": "http://feeds.mashable.com/Mashable",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
     },
     {
       "id": "TheNextWeb=b0ab277f4394c09486f226822b1ef4f4",
@@ -1585,20 +1641,6 @@
       "category": "technology",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
-    },
-    {
-      "id": "01K6182WX6ZDMX6P1Y4STAJQJ2",
-      "title": "Lifehacker Deals Live Blog: The Best Tech Sales, All in One Place",
-      "published": "2026-12-29T22:29:57+00:00",
-      "author": "Daniel Oropeza",
-      "description": "Keep up with all of the best deals that Lifehacker publishes, including laptops, speakers, TVs, security cameras, and more.",
-      "link": "https://lifehacker.com/lifehacker-deals-live-blog?utm_medium=RSS",
-      "image": "https://lifehacker.com/imagery/articles/01K6182WX6ZDMX6P1Y4STAJQJ2/hero-image.jpg",
-      "feed_name": "Lifehacker",
-      "feed_title": "Lifehacker",
-      "category": "technology",
-      "feed_url": "https://lifehacker.com/rss",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=lifehacker.com&sz=64"
     },
     {
       "id": "5322458",
@@ -13956,48 +13998,6 @@
       "description": "Find out when to catch the peak of the December 2026 supermoon and what it's called.",
       "link": "https://mashable.com/science/december-full-moon-2026-cold-moon-supermoon",
       "image": "https://helios-i.mashable.com/imagery/articles/077nELLJfWJyRqUHMjjznnC/hero-image.jpg",
-      "feed_name": "Mashable",
-      "feed_title": "Mashable",
-      "category": "technology",
-      "feed_url": "http://feeds.mashable.com/Mashable",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-    },
-    {
-      "id": "https://www.engadget.com/2347693/brands-owned-by-gn-store-nord/",
-      "title": "These 4 major tech brands are all owned by the same Danish company",
-      "published": "2026-12-22T16:15:00+00:00",
-      "author": "Christine Persaud",
-      "description": "rom work headsets to gaming gear, a surprising number of familiar names trace back to a single parent that most people have probably never heard of before.",
-      "link": "https://www.engadget.com/2347693/brands-owned-by-gn-store-nord/",
-      "image": "https://www.engadget.com/img/gallery/these-4-major-tech-brands-are-all-owned-by-the-same-danish-company/l-intro-1797426609.jpg",
-      "feed_name": "Engadget",
-      "feed_title": "Engadget - Technology News & Expert Reviews",
-      "category": "technology",
-      "feed_url": "https://www.engadget.com/rss.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
-    },
-    {
-      "id": "TheNextWeb=07a59a253bf5949ff7280d711bd883a8",
-      "title": "Claude projects can now message each other in a new beta",
-      "published": "2026-12-22T16:02:55+00:00",
-      "author": "Ana Maria Constantin",
-      "description": "Anthropic has added a beta feature that lets Claude in one project message Claude in another of the user’s projects, on Pro, Max and Ultra plans. Claude asks permission the first time, with “Allow once” and “Always allow” options, and messaging can be turned off per project. Projects, redesigned this autumn, run several threads at […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/anthropic-claude-projects-message-each-other-beta",
-      "image": "https://media.thenextweb.com/2026/12/website-launch-project-chat-newsletter-reply.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "06lMwz5PZnMr6qOhCUTzGuT",
-      "title": "Xbox Live outage update: When it will end, what Microsoft is saying",
-      "published": "2026-12-22T16:02:52+00:00",
-      "author": null,
-      "description": "Xbox Live is experiencing a major outage on Dec. 22, leaving players unable to sign in or access games. Here's the latest from Microsoft.",
-      "link": "https://mashable.com/tech/xbox-live-down-outage-december-22-2026",
-      "image": "https://helios-i.mashable.com/imagery/articles/06lMwz5PZnMr6qOhCUTzGuT/hero-image.jpg",
       "feed_name": "Mashable",
       "feed_title": "Mashable",
       "category": "technology",

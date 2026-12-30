@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-30T20:34:23.573776+00:00",
+  "updated": "2026-12-30T21:03:55.381746+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/windows-hidden-control-panel-cpl-files-explained/",
+      "title": "Windows has an entire collection of settings panels hiding inside individual files",
+      "published": "2026-12-30T21:00:21+00:00",
+      "author": "Oluwademilade Afolabi",
+      "description": "I found 18 little reasons to appreciate Microsoft's reluctance to abandon its past.",
+      "link": "https://www.makeuseof.com/windows-hidden-control-panel-cpl-files-explained/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/windows-11-file-explorer-displaying-cpl-files-in-the-system32-folder.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/i-finally-left-x11-behind-and-fully-embraced-wayland/",
+      "title": "I finally left X11 behind and fully embraced Wayland",
+      "published": "2026-12-30T21:00:20+00:00",
+      "author": "Haroon Javed",
+      "description": "I'm ready to move forward.",
+      "link": "https://www.howtogeek.com/i-finally-left-x11-behind-and-fully-embraced-wayland/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/lenovo-thinkpad-t480-running-a-linux-desktop-with-a-terminal-open.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/samsung-could-give-the-galaxy-s28-ultra-a-200mp-zoom-camera/",
+      "title": "Samsung could give the Galaxy S28 Ultra a 200MP zoom camera",
+      "published": "2026-12-30T21:00:07+00:00",
+      "author": "Sara Heritage",
+      "description": "If Samsung uses the camera, it could be its biggest zoom upgrade in years.",
+      "link": "https://www.makeuseof.com/samsung-could-give-the-galaxy-s28-ultra-a-200mp-zoom-camera/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/08-samsung-galaxy-settings-1fb29638070dc7ea45056c8c881bc15f.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/home-assistant-projects-to-try-this-weekend-jan-1-3/",
       "title": "3 Home Assistant projects to kick-start your new year this weekend (Jan 1-3)",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/award-winning-movies-to-watch-this-week-november-14/",
-      "title": "3 award-winning movies to watch this week (November 14-20)",
-      "published": "2026-12-15T23:00:15+00:00",
-      "author": "Tyler Dupont",
-      "description": "Revisit some excellent show-stoppers.",
-      "link": "https://www.howtogeek.com/award-winning-movies-to-watch-this-week-november-14/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/denzel-washington-flight.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/award-winning-movies-to-watch-this-week-december-14/",
-      "title": "3 award-winning movies to watch this week (December 14-20)",
-      "published": "2026-12-15T23:00:15+00:00",
-      "author": "Tyler Dupont",
-      "description": "Revisit some excellent show-stoppers.",
-      "link": "https://www.howtogeek.com/award-winning-movies-to-watch-this-week-december-14/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/denzel-washington-flight.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/amd-confirms-widespread-gpu-security-flaw-some-users-left-without-fix/",
-      "title": "AMD confirms widespread GPU security flaw, and some users are being left without a security fix",
-      "published": "2026-12-15T22:12:26+00:00",
-      "author": "Shaheer Khan",
-      "description": "AMD leaves 36 security vulnerabilities for RDNA 1 and RDNA 2 GPUs unattended.",
-      "link": "https://www.makeuseof.com/amd-confirms-widespread-gpu-security-flaw-some-users-left-without-fix/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/09/hand-holding-an-amd-graphics-card.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
