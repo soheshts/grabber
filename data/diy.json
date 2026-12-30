@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-30T14:33:50.364228+00:00",
+  "updated": "2026-12-30T15:03:44.201853+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/home-assistant-workarounds-you-dont-need-anymore/",
+      "title": "4 Home Assistant workarounds you don’t need anymore",
+      "published": "2026-12-30T15:00:20+00:00",
+      "author": "Adam Davidson",
+      "description": "Going native.",
+      "link": "https://www.howtogeek.com/home-assistant-workarounds-you-dont-need-anymore/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/timers-in-a-home-assistant-dashboard-on-an-iphone-d1a96a7eee7dd6c9979798f46dfd2245.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/miss-windows-phone-you-can-now-run-it-on-android-without-the-rooting-hassle/",
+      "title": "Miss Windows Phone? You can now run it on Android without the rooting hassle",
+      "published": "2026-12-30T14:53:20+00:00",
+      "author": "Viraj Gawde",
+      "description": "Diehard Lumia fans get a reason to relive the Live Tile days with this simple and easy unofficial project.",
+      "link": "https://www.howtogeek.com/miss-windows-phone-you-can-now-run-it-on-android-without-the-rooting-hassle/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2022/08/c924d239.png",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/stop-buying-pcie-50-ssds-for-your-gaming-pc/",
       "title": "Stop buying PCIe 5.0 SSDs for your gaming PC",
@@ -129,6 +157,20 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.apartmenttherapy.com/renter-friendly-moody-nyc-office-makeover-ba-37708576",
+      "title": "This “Ralph Lauren-Inspired Library Office” Was Once Just a Living Room",
+      "published": "2026-12-30T13:00:00+00:00",
+      "author": "LJ Smelker",
+      "description": "”The office didn’t exist before,” Alana Resnick says. When she and her boyfriend, Miles Ronbeck, found their Upper East Side apartment, it had a very long living space. And while they originally were looking for an apartment with two bedrooms (to convert one into a dedicated office), they fell in love with the natural light and the ample square footage. READ MORE...",
+      "link": "https://www.apartmenttherapy.com/renter-friendly-moody-nyc-office-makeover-ba-37708576?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+projects",
+      "image": "https://cdn.apartmenttherapy.info/image/upload//at/house%20tours/2026/june/alana-r/before-after/alana-r-office-before-tag",
+      "feed_name": "Apartment Therapy| Saving the world, one room at a time",
+      "feed_title": "Apartment Therapy| Saving the world, one room at a time",
+      "category": "DIY",
+      "feed_url": "https://www.apartmenttherapy.com/projects.rss",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.apartmenttherapy.com&sz=64"
     },
     {
       "id": "https://www.makeuseof.com/i-wasnt-getting-the-most-out-of-my-second-monitor-until-i-changed-these-settings/",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/debian-14-forky-hits-its-first-freeze-in-march-heres-what-it-means-for-you/",
-      "title": "Debian 14 Forky hits its first freeze in March: Here's what it means for you",
-      "published": "2026-12-15T15:52:18+00:00",
-      "author": "Tyler Cross",
-      "description": "The time to fix up your Debian 14 packages is running out",
-      "link": "https://www.howtogeek.com/debian-14-forky-hits-its-first-freeze-in-march-heres-what-it-means-for-you/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/debian-1-1.webp",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/i-tried-ollama-llamacpp-and-vllm-but-lm-studio-is-the-only-one-that-made-local-ai-click/",
-      "title": "I tried Ollama, llama.cpp, and vLLM, but LM Studio is the only one that made local AI click",
-      "published": "2026-12-15T15:31:16+00:00",
-      "author": "Patrick Campanale",
-      "description": "I'll gladly give up a little speed for an app I actually understand.",
-      "link": "https://www.howtogeek.com/i-tried-ollama-llamacpp-and-vllm-but-lm-studio-is-the-only-one-that-made-local-ai-click/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/lm-studio-qwen4-model-search.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/trusted-proton-vpn-free-plan/",
-      "title": "Proton VPN’s free plan is the only free VPN I’d trust",
-      "published": "2026-12-15T15:30:16+00:00",
-      "author": "Afam Onyimadu",
-      "description": "Check who owns your free VPN before you check its speed",
-      "link": "https://www.makeuseof.com/trusted-proton-vpn-free-plan/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/02/using-a-vpn-on-a-macbook.png",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
