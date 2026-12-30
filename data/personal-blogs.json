@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-30T13:04:42.782612+00:00",
-  "count": 412,
+  "updated": "2026-12-30T13:33:20.781277+00:00",
+  "count": 413,
   "summary": null,
   "items": [
     {
@@ -115,6 +115,20 @@
       "category": "personal blogs",
       "feed_url": "https://zander.wtf/blog.rss.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=zander.wtf&sz=64"
+    },
+    {
+      "id": "https://heydonworks.com/article/the-dfn-element/",
+      "title": "The dfn element",
+      "published": "2026-12-30T00:00:00+00:00",
+      "author": null,
+      "description": "An unofficial guide to the HTML dfn element",
+      "link": "https://heydonworks.com/article/the-dfn-element/",
+      "image": "https://heydonworks.com/images/unofficial.png",
+      "feed_name": "HeydonWorks",
+      "feed_title": "HeydonWorks",
+      "category": "personal blogs",
+      "feed_url": "http://www.heydonworks.com/feed",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=heydonworks.com&sz=64"
     },
     {
       "id": "http://nolanlawson.com/?p=20006",
