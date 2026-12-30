@@ -1,9 +1,37 @@
 {
   "category": "science",
-  "updated": "2026-12-29T23:34:28.902401+00:00",
+  "updated": "2026-12-30T00:04:31.891084+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o#0",
+      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+      "published": "2026-12-29T23:46:29+00:00",
+      "author": null,
+      "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "news717755174",
+      "title": "New AI method turns rock scans into 3D models with less manual work",
+      "published": "2026-12-29T23:40:04+00:00",
+      "author": null,
+      "description": "Scientists from Skoltech—a VEB.RF Group institution—have taught a neural network to build comprehensive three-dimensional digital models of rock cores for a section of rock comparable in size to a well's diameter. The team used unsupervised learning: Costly expert data labeling, which was previously mandatory, is now needed only at the final step and only for a small amount of data. Compared with a fully supervised counterpart, the new approach cut the error in estimating rock permeability by a…",
+      "link": "https://phys.org/news/2026-12-ai-method-scans-3d-manual.html",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/neural-network-builds.jpg",
+      "feed_name": "Phys.org - latest science and technology news stories",
+      "feed_title": "Phys.org - latest science and technology news stories",
+      "category": "science",
+      "feed_url": "https://phys.org/rss-feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
     {
       "id": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
       "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
@@ -45,20 +73,6 @@
       "category": "science",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o#0",
-      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-      "published": "2026-12-29T22:06:58+00:00",
-      "author": null,
-      "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
-      "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "news717755634",
@@ -13984,20 +13998,6 @@
       "description": "A new study has revealed how the motor protein Myo9b restricts its own RhoA-inactivating activity. The C-terminal helical domain (HD) of one Myo9b molecule inserts into the catalytic pocket of a neighboring molecule to form an asymmetric dimer, which blocks RhoA from binding. This insertion creates a spatial blockade that prevents RhoA from binding and keeps Myo9b-RhoGAP in an autoinhibited state.",
       "link": "https://phys.org/news/2026-12-scientists-reveal-myo9b-autoinhibition-rhoa.html",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-reveal-how-21.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "news716643114",
-      "title": "Prison assaults and self-harm fall on wings run by specially trained and recruited officers",
-      "published": "2026-12-17T01:00:01+00:00",
-      "author": null,
-      "description": "Prisoners on wings run by teams of officers given special training were more than a third less likely to commit an assault and almost half as likely to self-harm, a major trial in two of England's most challenging prisons has found.",
-      "link": "https://phys.org/news/2026-12-prison-assaults-fall-wings-specially.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/prison-1.jpg",
       "feed_name": "Phys.org - latest science and technology news stories",
       "feed_title": "Phys.org - latest science and technology news stories",
       "category": "science",
