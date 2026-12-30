@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-30T12:33:52.141988+00:00",
+  "updated": "2026-12-30T13:04:42.782612+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/changes-that-made-the-linux-desktop-better-in-2026/",
+      "title": "5 changes that made the Linux desktop better in 2026",
+      "published": "2026-12-30T13:00:20+00:00",
+      "author": "Haroon Javed",
+      "description": "If you wrote off desktop Linux before, it's worth another look.",
+      "link": "https://www.howtogeek.com/changes-that-made-the-linux-desktop-better-in-2026/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/windows-11-vm-running-in-virt-manager-on-an-ultrawide-monitor-with-a-linux-desktop-host.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/lower-mesh-wifi-transmit-power/",
+      "title": "My mesh Wi-Fi got more reliable when I made it weaker",
+      "published": "2026-12-30T13:00:20+00:00",
+      "author": "Tashreef Shareef",
+      "description": "Full power is why your phone won't switch nodes.",
+      "link": "https://www.makeuseof.com/lower-mesh-wifi-transmit-power/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2024/10/tp-link-deco-mesh-router-beside-wi-fi-repeater.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/i-wasnt-getting-the-most-out-of-my-second-monitor-until-i-changed-these-settings/",
       "title": "I wasn't getting the most out of my second monitor until I changed these settings",
@@ -90,7 +118,7 @@
     },
     {
       "id": "https://www.makeuseof.com/downloaded-my-entire-chatgpt-history-turned-it-into-a-personal-wrapped/",
-      "title": "I downloaded my entire ChatGPT history and turned it into a personal Wrapped",
+      "title": "I downloaded my entire ChatGPT history and turned it into a personal Wrapped with Claude Code, and it remembered things that I didn't",
       "published": "2026-12-30T11:30:21+00:00",
       "author": "Mahnoor Faisal",
       "description": "Two minutes and 44 seconds of evidence against me",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://abeautifulmess.com/feed",
       "feed_icon": "https://abeautifulmess.com/wp-content/uploads/2016/12/cropped-ABM-Favicon-60x60.jpg"
-    },
-    {
-      "id": "https://www.howtogeek.com/tweaks-that-made-tiny-xteink-x3-ereader-better-for-long-books/",
-      "title": "5 tweaks that made my tiny Xteink X3 eReader far better for long books",
-      "published": "2026-12-15T13:31:16+00:00",
-      "author": "Adam Davidson",
-      "description": "A long story short.",
-      "link": "https://www.howtogeek.com/tweaks-that-made-tiny-xteink-x3-ereader-better-for-long-books/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/an-xteink-x3-eredaer-lying-on-top-of-a-copy-of-in-search-of-lost-time-by-marcel-proust.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/tools-vs-powertoys/",
-      "title": "This free Windows app is taking on PowerToys without Microsoft's resources",
-      "published": "2026-12-15T13:30:16+00:00",
-      "author": "Judy Sanhz",
-      "description": "A free app by one developer kept my clipboard through a restart and found a file by its contents when PowerToys couldn't. Installing it is the catch.",
-      "link": "https://www.makeuseof.com/tools-vs-powertoys/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/00-tools3000-featured.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
