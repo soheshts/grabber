@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-30T00:33:59.609865+00:00",
+  "updated": "2026-12-30T01:04:43.908674+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/5-free-open-source-apps-every-new-windows-pc-needs-first/",
+      "title": "5 free, open-source apps every new Windows PC needs first",
+      "published": "2026-12-30T01:00:19+00:00",
+      "author": "Nitisha Upadhye",
+      "description": "Before I set up anything else on a new Windows laptop, I install these five free, open-source apps. Here's why each one earns its spot.",
+      "link": "https://www.howtogeek.com/5-free-open-source-apps-every-new-windows-pc-needs-first/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/hp-omnibook-3-held-one-hand.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/apps-still-stop-me-from-leaving-windows-11-for-linux/",
       "title": "4 apps still stop me from leaving Windows 11 for Linux",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1434772",
-      "title": "Graphics on a 16×2 LCD",
-      "published": "2026-12-15T09:00:50+00:00",
-      "author": "Tom Nardi",
-      "description": "The 16×2 character LCD, complete with I2C “backpack” that lets you control it with just two pins on your microcontroller of choice, is a staple of modern hobby electronics. The …read more",
-      "link": "https://hackaday.com/2026/12/15/graphics-on-a-16x2-lcd/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/16x2graphics_feat.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
