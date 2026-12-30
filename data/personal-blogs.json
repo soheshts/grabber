@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-30T18:34:27.886925+00:00",
+  "updated": "2026-12-30T19:03:47.062587+00:00",
   "count": 415,
   "summary": null,
   "items": [
@@ -185,6 +185,20 @@
       "category": "personal blogs",
       "feed_url": "http://www.heydonworks.com/feed",
       "feed_icon": "https://www.google.com/s2/favicons?domain=heydonworks.com&sz=64"
+    },
+    {
+      "id": "https://mattgemmell.scot/tidying-up/",
+      "title": "Article: Tidying Up",
+      "published": "2026-12-30T00:00:00+00:00",
+      "author": null,
+      "description": "I’ve made a few long-overdue changes to this site’s content and structure. Some of this is a response to the proliferation of AI theft machines , but mostly it’s to simplify things for myself, and make it clearer to readers what I’ve published. Firstly, I’ve removed the entire archive of mini-stories; I see no reason to willingly contribute to the destruction of my own line of work by offering up fodder for imitation and duplication. Relatedly, when the 6th anniversary of the first story arrive…",
+      "link": "https://mattgemmell.scot/tidying-up/",
+      "image": "https://mattgemmell.scot/images/favicon-800.png",
+      "feed_name": "Matt Gemmell",
+      "feed_title": "Matt Gemmell",
+      "category": "personal blogs",
+      "feed_url": "http://mattgemmell.com/atom.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=mattgemmell.scot&sz=64"
     },
     {
       "id": "http://nolanlawson.com/?p=20006",
@@ -5085,20 +5099,6 @@
       "category": "personal blogs",
       "feed_url": "https://blakewatson.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=blakewatson.com&sz=64"
-    },
-    {
-      "id": "https://blog.jim-nielsen.com/2026/lil-blog-updates/",
-      "title": "Little Blog Updates",
-      "published": "2026-11-30T19:00:00+00:00",
-      "author": null,
-      "description": "Made some tweaks to the ole’ blog. I know this is navel gazing, so I’ll try to keep it at a minimum. No More “Menu” Page In my effort to build a site with lots of little HTML pages , I used to have separate pages for lots of little things: /menu/ for listing all the pages on my blog, plus controls to manage theming. /subscribe/ for links to all the ways you can subscribe. /search/ for, you guessed it, search. But I kept finding myself thinking, “I can put all this stuff on the homepage.” So tha…",
-      "link": "https://blog.jim-nielsen.com/2026/lil-blog-updates/",
-      "image": "https://cdn.jim-nielsen.com/blog/2026/blog-homepage-iterations.png",
-      "feed_name": "Jim Nielsen’s Blog",
-      "feed_title": "Jim Nielsen’s Blog",
-      "category": "personal blogs",
-      "feed_url": "https://blog.jim-nielsen.com/feed.xml",
-      "feed_icon": "https://blog.jim-nielsen.com/icon-512.png"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
