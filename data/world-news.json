@@ -1,9 +1,79 @@
 {
   "category": "World News",
-  "updated": "2026-12-30T05:04:03.007953+00:00",
+  "updated": "2026-12-30T05:33:48.883667+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+      "title": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
+      "published": "2026-12-30T05:12:18+00:00",
+      "author": "The New York Times",
+      "description": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.",
+      "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-promo8p-qzlm/29int-cuba-live-promo8p-qzlm-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo#0",
+      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "published": "2026-12-30T05:08:30+00:00",
+      "author": null,
+      "description": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cme33450xl04o#0",
+      "title": "Adoption rights campaigner Philomena Lee dies",
+      "published": "2026-12-30T05:07:00+00:00",
+      "author": null,
+      "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1592/live/30b478e0-03e3-11f2-980a-3786c72e5a8a.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
+      "title": "He Was Injured in the Cuba Strike. He’s Feeling Better Now",
+      "published": "2026-12-30T05:05:34+00:00",
+      "author": "James Wagner",
+      "description": "The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and was hospitalized for a day.",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-injured-man1-qgmk/29int-cuba-live-injured-man1-qgmk-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+      "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+      "published": "2026-12-30T05:01:05+00:00",
+      "author": "Maria Abi-Habib",
+      "description": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
+      "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-military-03-mtcw/29int-cuba-military-03-mtcw-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "108578051",
       "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
@@ -65,7 +135,7 @@
       "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
       "published": "2026-12-30T04:36:50+00:00",
       "author": "Petra Stock and Achol Arok",
-      "description": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday Get our breaking news email , free app or daily news podcast Residents along Australia’s east coast are bracing for severe storms, driven by hot and humid air, that is providing “ample energy needed for thunderstorms”. A cool change arrived in Sydney’s CBD about midday on Wednesday after temperatures had soared into the 30s. In far northern New South Wales, temperatures topped 40C, while…",
+      "description": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday Get our Change by Degrees email , free app or daily news podcast Residents along Australia’s east coast are bracing for severe storms, driven by hot and humid air, that is providing “ample energy needed for thunderstorms”. A cool change arrived in Sydney’s CBD about midday on Wednesday after temperatures had soared into the 30s. In far northern New South Wales, temperatures topped 40C, wh…",
       "link": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
       "image": null,
       "feed_name": "The Guardian",
@@ -173,20 +243,6 @@
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
-      "id": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-      "title": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
-      "published": "2026-12-30T03:57:27+00:00",
-      "author": "The New York Times",
-      "description": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country. President Trump is hosting Latin American leaders for dinner at his South Florida club.",
-      "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-promo8p-qzlm/29int-cuba-live-promo8p-qzlm-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
       "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
       "title": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
       "published": "2026-12-30T03:55:36+00:00",
@@ -241,20 +297,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
-      "title": "He Was Injured in the Cuba Strike. He’s Feeling Better Now",
-      "published": "2026-12-30T03:15:13+00:00",
-      "author": "James Wagner",
-      "description": "The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and hospitalized for a day.",
-      "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-injured-man1-qgmk/29int-cuba-live-injured-man1-qgmk-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.ndtv.com/world-news/israeli-intel-warned-trump-about-iran-cuba-drone-threat-last-year-report-12528250#publisher=newsstand",
@@ -467,20 +509,6 @@
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo#0",
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "published": "2026-12-30T01:21:28+00:00",
-      "author": null,
-      "description": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
       "id": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
       "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
       "published": "2026-12-30T01:13:03+00:00",
@@ -521,20 +549,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cme33450xl04o#0",
-      "title": "Adoption rights campaigner Philomena Lee dies aged 93",
-      "published": "2026-12-30T00:47:02+00:00",
-      "author": null,
-      "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
-      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1592/live/30b478e0-03e3-11f2-980a-3786c72e5a8a.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/canada/a-canadian-family-bought-35-acres-on-an-island-in-1964-that-can-be-reached-only-by-boat-the-lodge-owner-on-the-mainland-disputed-their-right-to-park-and-launch-there-but-a-judge-found-the-answer-in-a-1952-deed/articleshow/137108890.cms",
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/a-70-year-old-wildlife-rehabilitator-nearly-shut-down-her-centre-when-it-had-just-300-ellen-kalish-kept-ravensbeard-alive-after-the-rockefeller-christmas-tree-owl-brought-her-rescue-work-national-attention/articleshow/136968866.cms",
-      "title": "Owl Rescue Revives Wildlife Centre: Rocky drew donations; support helped sustain Ravensbeard",
-      "published": "2026-12-24T15:27:50+00:00",
-      "author": "TOI World Desk",
-      "description": "In 2000, Ellen Kalish founded Ravensbeard Wildlife Center in New York to treat and rehabilitate animals. In November 2020, workers discovered an owl among branches of Manhattan’s Rockefeller Center tree. Kalish helped Rocky regain strength before releasing him in a wooded area. News of the rescue attracted donations and public attention, easing the center’s financial troubles, inspiring a children’s book, and advancing plans for a rehabilitation and education property.",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-70-year-old-wildlife-rehabilitator-nearly-shut-down-her-centre-when-it-had-just-300-ellen-kalish-kept-ravensbeard-alive-after-the-rockefeller-christmas-tree-owl-brought-her-rescue-work-national-attention/articleshow/136968866.cms",
-      "image": "https://static.toiimg.com/photo/msid-136968913,imgsize-1044400.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }
