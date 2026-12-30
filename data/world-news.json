@@ -1,9 +1,37 @@
 {
   "category": "World News",
-  "updated": "2026-12-30T23:04:00.676441+00:00",
+  "updated": "2026-12-30T23:33:34.524854+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+      "title": "Trump Blocks Somalis From Sending Money Home?",
+      "published": "2026-12-30T23:24:58+00:00",
+      "author": "Hussein Mohamed and Brian O. Otieno",
+      "description": "President Trump announced plans to ban U.S. cash transfers to Somalia, arguing without evidence that the money benefited terrorists.",
+      "link": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-somalia-1-zckg/30int-somalia-1-zckg-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "108578983",
+      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "published": "2026-12-30T23:13:14+00:00",
+      "author": null,
+      "description": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+      "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108578984-1798607737621-gettyimages-1248119718-kaluthotage-notitle230312_npPtS.jpeg?v=1798607754&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/a-washington-dc-restaurant-manager-asked-for-two-extra-weeks-of-maternity-leave-in-2024-and-was-allegedly-fired-her-employer-has-now-agreed-to-a-60000-settlement-following-a-federal-discrimination-lawsuit/articleshow/137136092.cms",
       "title": "DC Restaurant Agrees to $60,000 Settlement After Manager's Maternity Leave Discrimination Lawsuit",
@@ -73,20 +101,6 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
-      "title": "Trump Threatens to Ban U.S. Remittances to Somalia",
-      "published": "2026-12-30T21:42:08+00:00",
-      "author": "Hussein Mohamed and Brian O. Otieno",
-      "description": "President Trump announced plans to ban U.S. remittances to Somalia, arguing without evidence that the money benefited terrorists and threatening a vital source of cash for millions.",
-      "link": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-somalia-1-zckg/30int-somalia-1-zckg-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.ndtv.com/world-news/new-year-ceasefire-between-russia-and-ukraine-begins-12532622#publisher=newsstand",
@@ -13989,20 +14003,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno#0",
-      "title": "China warns of global economic chaos over US chip law",
-      "published": "2026-12-25T14:01:20+00:00",
-      "author": null,
-      "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     }
   ]
 }
