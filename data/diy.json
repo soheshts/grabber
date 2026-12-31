@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-31T06:03:44.951051+00:00",
+  "updated": "2026-12-31T06:33:30.958406+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1461392",
+      "title": "Unboxing and Booting an Untouched, Nearly-Unknown PC From 1983",
+      "published": "2026-12-31T06:00:55+00:00",
+      "author": "Donald Papp",
+      "description": "[Tech Tangents] has a real treat: a close look at the DOT personal computer by Computer Devices, Inc (CDI), including unboxing and booting up a completely unused one from 1983, …read more",
+      "link": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/Widescreen-CRT-PC-Portable-Computer-Devices-Dot-from-1983-43-59-screenshot-banner.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1461555&preview=true&preview_id=1461555",
       "title": "FLOSS Weekly Episode 887: The Fractured Whiteboard",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1435070",
-      "title": "A Modern Alternative to RTL-SDR",
-      "published": "2026-12-16T12:00:27+00:00",
-      "author": "Jenny List",
-      "description": "Some time over a decade and a half ago it was discovered that a digital TV chipset using an RTL2832U demodulator could be persuaded to act as software-defined radio (SDR) …read more",
-      "link": "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/sdr-ch32-featured.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
