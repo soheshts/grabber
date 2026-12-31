@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-31T00:34:18.361729+00:00",
+  "updated": "2026-12-31T01:04:46.711005+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/why-every-3d-printer-owner-needs-a-second-build-plate/",
+      "title": "Why every 3D printer owner needs a second build plate",
+      "published": "2026-12-31T01:00:20+00:00",
+      "author": "Sydney Butler",
+      "description": "A spare surface can keep a printer working while a cooled plate waits for a stubborn, support-heavy model to come free.",
+      "link": "https://www.howtogeek.com/why-every-3d-printer-owner-needs-a-second-build-plate/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/01/a7302959.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1461264",
       "title": "FPGA Tetris Does It All Without a CPU",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/elementary-os-8-is-the-most-polished-linux-desktop-ive-used/",
-      "title": "elementary OS 8 is the most polished Linux desktop I've used",
-      "published": "2026-12-16T12:00:15+00:00",
-      "author": "Umair Khurshid",
-      "description": "One of the most underrated Linux distros deserves another look!",
-      "link": "https://www.howtogeek.com/elementary-os-8-is-the-most-polished-linux-desktop-ive-used/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/laptop-displaying-the-elementary-os-8-pantheon-desktop.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
