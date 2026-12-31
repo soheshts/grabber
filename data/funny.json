@@ -1,7 +1,7 @@
 {
   "category": "funny",
-  "updated": "2026-12-31T02:04:49.317543+00:00",
-  "count": 805,
+  "updated": "2026-12-31T02:34:27.615768+00:00",
+  "count": 806,
   "summary": null,
   "items": [
     {
@@ -367,6 +367,20 @@
       "category": "funny",
       "feed_url": "http://syndication.thedailywtf.com/TheDailyWtf",
       "feed_icon": "https://www.google.com/s2/favicons?domain=thedailywtf.com&sz=64"
+    },
+    {
+      "id": "https://xkcd.com/3344/",
+      "title": "Full Control",
+      "published": "2026-12-30T05:00:00+00:00",
+      "author": null,
+      "description": "",
+      "link": "https://xkcd.com/3344/",
+      "image": "https://imgs.xkcd.com/comics/full_control.png",
+      "feed_name": "xkcd.com",
+      "feed_title": "xkcd.com",
+      "category": "funny",
+      "feed_url": "https://xkcd.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=xkcd.com&sz=64"
     },
     {
       "id": "https://cheezburger.com/47780101/french-couple-cant-leave-two-sick-kittens-behind-on-the-streets-of-tunisia-so-they-nurse-them-back",
