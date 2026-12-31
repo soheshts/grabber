@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-31T03:04:37.080027+00:00",
+  "updated": "2026-12-31T03:33:29.919172+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1461555&preview=true&preview_id=1461555",
+      "title": "FLOSS Weekly Episode 887: The Fractured Whiteboard",
+      "published": "2026-12-31T03:00:45+00:00",
+      "author": "Jonathan Bennett",
+      "description": "This week Jonathan chats with Lukas Niessen about ArchUnitTS, ArchUnitPython, and what unit testing does for a codebase. And why is a security company developing a set of Unit Testing …read more",
+      "link": "https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/",
+      "image": "https://hackaday.com/wp-content/uploads/2021/06/Pipewire.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/why-every-3d-printer-owner-needs-a-second-build-plate/",
       "title": "Why every 3D printer owner needs a second build plate",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/mobaxterm-all-in-one-server-tool-windows/",
-      "title": "I kept installing separate server tools until I realized one Windows app had all of them",
-      "published": "2026-12-16T12:00:16+00:00",
-      "author": "Tashreef Shareef",
-      "description": "One app replaced PuTTY, FileZilla, and every other server tool on my PC.",
-      "link": "https://www.makeuseof.com/mobaxterm-all-in-one-server-tool-windows/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/mobaxterm-personal-edition-asus-vivobook.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
