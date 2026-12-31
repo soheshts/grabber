@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-31T00:04:02.661739+00:00",
+  "updated": "2026-12-31T00:34:18.361729+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1461264",
+      "title": "FPGA Tetris Does It All Without a CPU",
+      "published": "2026-12-31T00:00:21+00:00",
+      "author": "Donald Papp",
+      "description": "Most video games exist as code running on some sort of processor, but the original Pong was implemented entirely in hardwired digital logic. [Dilshan]’s Tetris on a field-programmable gate array …read more",
+      "link": "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/fpgatetris-720p-banner.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/flatpak-already-beat-snap-on-linux-desktop-ubuntu-is-the-last-to-admit-it/",
       "title": "Flatpak already beat Snap on the Linux desktop, and Ubuntu is the last to admit it",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/old-phone-most-versatile-accessory-desk/",
-      "title": "My old phone is now the most versatile accessory on my PC desk",
-      "published": "2026-12-16T11:30:16+00:00",
-      "author": "Yadullah Abidi",
-      "description": "A free app turned my drawer phone into the smartest thing on my desk.",
-      "link": "https://www.makeuseof.com/old-phone-most-versatile-accessory-desk/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/phonebox-home-page-side-view.JPG",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
