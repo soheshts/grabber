@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-31T12:33:49.066470+00:00",
+  "updated": "2026-12-31T13:04:43.919095+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/chrome-saved-passwords-easy-to-read/",
+      "title": "I stopped letting Chrome save my logins after seeing how easy they are to read",
+      "published": "2026-12-31T13:00:21+00:00",
+      "author": "Digvijay Kumar",
+      "description": "Chrome made reading my saved passwords too easy.",
+      "link": "https://www.makeuseof.com/chrome-saved-passwords-easy-to-read/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/09/smartphone-showing-populated-bitwarden-vault-with-saved-logins.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/windows-11-still-installs-to-drive-c-reason-older-than-windows/",
+      "title": "Windows 11 still installs to drive C, and the reason is older than Windows",
+      "published": "2026-12-31T13:00:20+00:00",
+      "author": "Tony Phillips",
+      "description": "Floppy disks disappeared years ago, but they left Windows with an alphabetical hangover that's proving hard to shake.",
+      "link": "https://www.howtogeek.com/windows-11-still-installs-to-drive-c-reason-older-than-windows/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/windows-11-laptop-c-drive-hero-943a2a34b0fc4f7dbe049da84e45c2fa.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/nginx-proxy-manager-is-great-but-homelab-runs-better-on-3-line-caddyfile/",
       "title": "Nginx Proxy Manager is great, but my homelab runs better on a 3-line Caddyfile",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/need-a-desktop-that-wont-swallow-your-desk-acemagics-k5-mini-pc-is-35-off-on-amazon/",
-      "title": "Need a desktop that won't swallow your desk? ACEMAGIC's K5 Mini PC is 30% off on Amazon",
-      "published": "2026-12-16T15:24:15+00:00",
-      "author": "HTG Deals Desk",
-      "description": "Run up to three 4K displays from a light blue mini PC",
-      "link": "https://www.howtogeek.com/need-a-desktop-that-wont-swallow-your-desk-acemagics-k5-mini-pc-is-35-off-on-amazon/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/acemagic-k5-mini-pc-44.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1434721",
-      "title": "USB-C Joins The Military",
-      "published": "2026-12-16T15:00:24+00:00",
-      "author": "Zoe Skyforest",
-      "description": "USB-C has won many fans since it arrived on the scene just over a decade ago. It’s sturdier and less failure-prone than micro-USB Type-B, can support high speed transfers, and …read more",
-      "link": "https://hackaday.com/2026/12/16/usb-c-joins-the-military/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/USBCmilitary.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
