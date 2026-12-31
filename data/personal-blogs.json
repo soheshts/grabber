@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-31T05:33:40.317192+00:00",
+  "updated": "2026-12-31T06:03:44.951051+00:00",
   "count": 408,
   "summary": null,
   "items": [
@@ -255,6 +255,20 @@
       "category": "personal blogs",
       "feed_url": "http://mattgemmell.com/atom.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=mattgemmell.scot&sz=64"
+    },
+    {
+      "id": "https://melanie-richards.com/blog/2026-highlights/",
+      "title": "2026 Highlights",
+      "published": "2026-12-30T00:00:00+00:00",
+      "author": "Melanie Richards (mr@melanie-richards.com)",
+      "description": "Note: this is my highlight reel. Every life has its share of challenges, and we are all living through “interesting times” together. Work 2026 was a weird year to be a person, and a very weird time to be working in tech. That I returned from parental leave earlier this year seems incorrect. Surely there must’ve been several years packed into this window of time! I’m grateful that I still get to help people make inspiring things on the web. I grieve the web we lost, and I’m frustrated by the los…",
+      "link": "https://melanie-richards.com/blog/2026-highlights/",
+      "image": "https://melanie-richards.com/assets/images/content/melanierichards-webflow-w-s.webp",
+      "feed_name": "Melanie Richards",
+      "feed_title": "Melanie Richards",
+      "category": "personal blogs",
+      "feed_url": "https://melanie-richards.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=melanie-richards.com&sz=64"
     },
     {
       "id": "http://nolanlawson.com/?p=20006",
@@ -4987,20 +5001,6 @@
       "category": "personal blogs",
       "feed_url": "https://thomasrigby.com/feed.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=thomasrigby.com&sz=64"
-    },
-    {
-      "id": "https://ronaldsvilcins.com/2026/12/01/container-queries-reusable-card/",
-      "title": "Container Queries for a Card Used in Two Different Layouts",
-      "published": "2026-12-01T06:00:00+00:00",
-      "author": "Ronalds Vilciņš",
-      "description": "Let a reusable card respond to its available space with a named size container and a simple stacked fallback.",
-      "link": "https://ronaldsvilcins.com/2026/12/01/container-queries-reusable-card/",
-      "image": "https://ronaldsvilcins.com/og/83ce7637cc2a66788d0f9a396e8a37eb62e5fcdef25af4680c7736e1255bdd35.jpg",
-      "feed_name": "Ronalds Vilciņš",
-      "feed_title": "Ronalds Vilciņš",
-      "category": "personal blogs",
-      "feed_url": "https://ronaldsvilcins.com/atom.xml",
-      "feed_icon": "https://ronaldsvilcins.com/favicon.png"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
