@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-31T15:04:47.262243+00:00",
+  "updated": "2026-12-31T15:33:55.009449+00:00",
   "count": 404,
   "summary": null,
   "items": [
@@ -87,6 +87,20 @@
       "category": "personal blogs",
       "feed_url": "https://hugogiraudel.com/rss/index.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=kittygiraudel.com&sz=64"
+    },
+    {
+      "id": "my-2026",
+      "title": "My 2026 [blog]",
+      "published": "2026-12-31T00:00:00+00:00",
+      "author": "remy@remysharp.com (Remy Sharp)",
+      "description": "Now on my 19th edition of \"My 20xx\" post where I do attempt a bit of reflection to record what I got up to and on the odd occasion try to make a plan for the next year (read: fail to make a plan for the next year).",
+      "link": "https://remysharp.com/2026/12/31/my-2026",
+      "image": "https://remysharp.com/images/2026-woodwork-projects.avif",
+      "feed_name": "Remy Sharp",
+      "feed_title": "remy sharp's b:log",
+      "category": "personal blogs",
+      "feed_url": "http://feeds.feedburner.com/remysharp",
+      "feed_icon": "https://remysharp.com/images/avatar-125.jpg"
     },
     {
       "id": "https://nerdy.dev/argyle-arcade?utm_source=rss",
@@ -4931,20 +4945,6 @@
       "category": "personal blogs",
       "feed_url": "http://www.bennadel.com/index.cfm?dax=blog.rss&lst_tag_id=14,16,3,5,9,6,7,13,18,20,10,15",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.bennadel.com&sz=64"
-    },
-    {
-      "id": "https://blog.almaer.com/?p=2662",
-      "title": "Open Source May Be More Important Than Ever",
-      "published": "2026-12-01T15:28:58+00:00",
-      "author": "Dion Almaer",
-      "description": "Why morphing software in real time depends on open code, shared abstractions, and living forks TL;DR Abstractions (still) beat from-scratch AI: Clean primitives, tests, and open licenses keep AI sharp and let you morph tools mid-flow instead of waiting on annual releases. Daily loops and “diaries” scale signal: Checking out frameworks locally (like @expo’s Exact), […]",
-      "link": "https://blog.almaer.com/open-source-may-be-more-important-than-ever/",
-      "image": null,
-      "feed_name": "Dion Almaer",
-      "feed_title": "Dion Almaer",
-      "category": "personal blogs",
-      "feed_url": "https://blog.almaer.com/feed/",
-      "feed_icon": "https://i0.wp.com/blog.almaer.com/wp-content/uploads/2019/03/cropped-dion-twitter-profile-2.jpeg?fit=32%2C32&ssl=1"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
