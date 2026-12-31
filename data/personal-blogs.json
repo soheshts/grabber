@@ -1,9 +1,37 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-31T17:03:55.372430+00:00",
-  "count": 406,
+  "updated": "2026-12-31T17:34:14.510435+00:00",
+  "count": 409,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.raymondcamden.com/2026/12/31/end-of-line",
+      "title": "end of line",
+      "published": "2026-12-31T18:00:00+00:00",
+      "author": "Raymond Camden",
+      "description": "Let me begin by apologizing for the overly dramatic title of this post. I'm not closing the blog or anything like that. I wanted to do a quick wrap up of 2026 and those three words immediately popped into my head. I also clearly read them in the voice of the MCP from Tron. Here's a little clip from that movie: Play Video The late great David Warner played Dillinger (the man in the scene) and voiced the MCP. He had so many great roles, including that of the villain in \"Time Bandits\", which I jus…",
+      "link": "https://www.raymondcamden.com/2026/12/31/end-of-line",
+      "image": "https://static.raymondcamden.com/images/2026/12/evil.jpg",
+      "feed_name": "Raymond Camden",
+      "feed_title": "Raymond Camden",
+      "category": "personal blogs",
+      "feed_url": "https://www.raymondcamden.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.raymondcamden.com&sz=64"
+    },
+    {
+      "id": "6b3689392689e302b95a50ad",
+      "title": "Lessons learned from another year of burning tokens",
+      "published": "2026-12-31T17:16:52+00:00",
+      "author": "Mariusz Cieśla",
+      "description": "Summing up 2026 in changes in tools, processes, and moving back to the code.",
+      "link": "https://writing.mariusz.cc/lessons-learned-from-another-year-of-burning-tokens/",
+      "image": "https://images.unsplash.com/photo-1745674684539-d90293d659a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGxsbXxlbnwwfHx8fDE3OTg3MzY4NDR8MA&ixlib=rb-4.1.0&q=80&w=2000",
+      "feed_name": "Mariusz Ciesla",
+      "feed_title": "Mariusz Cieśla • Product Designer • Berlin, Germany",
+      "category": "personal blogs",
+      "feed_url": "https://writing.mariusz.cc/rss/",
+      "feed_icon": "https://writing.mariusz.cc/favicon.png"
+    },
     {
       "id": "https://shkspr.mobi/blog/?p=79380",
       "title": "Upgrading an old TV to Bluetooth with the ES-BT30 ★★★★☆",
@@ -117,6 +145,20 @@
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.amitmerchant.com&sz=64"
     },
     {
+      "id": "https://esmevane.com/blog/i-love-you-buddy/",
+      "title": "I Love You, Buddy - In Memoriam",
+      "published": "2026-12-31T00:00:00+00:00",
+      "author": null,
+      "description": "At the cusp of 2027, to hell with this entire last decade",
+      "link": "https://esmevane.com/blog/i-love-you-buddy/",
+      "image": "https://esmevane.com/blog/i-love-you-buddy.png",
+      "feed_name": "esmevane.com",
+      "feed_title": "esmevane.com",
+      "category": "personal blogs",
+      "feed_url": "https://esmevane.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=esmevane.com&sz=64"
+    },
+    {
       "id": "https://nerdy.dev/argyle-arcade?utm_source=rss",
       "title": "Argyle Arcade",
       "published": "2026-12-30T23:08:24+00:00",
@@ -135,7 +177,7 @@
       "title": "A Threat",
       "published": "2026-12-30T23:00:00+00:00",
       "author": null,
-      "description": "Me and my family are in danger. *",
+      "description": "My family and I are in danger. *",
       "link": "https://meiert.com/blog/a-threat/",
       "image": "https://d3rdtowr0c5lpf.cloudfront.net/media/social.png",
       "feed_name": "Blog (Web Development, Mostly) · Jens Oliver Meiert",
