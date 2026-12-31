@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2026-12-31T09:04:01.084608+00:00",
+  "updated": "2026-12-31T09:34:04.358712+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1461564",
+      "title": "The Morris Worm Source Code Surfaces",
+      "published": "2026-12-31T09:00:12+00:00",
+      "author": "Al Williams",
+      "description": "These days, a malicious piece of software isn’t earth-shattering news. But in 1988, [Robert Morris] made big news. His self-replicating “worm” was made for less-than-nefarious purposes. It was to measure …read more",
+      "link": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/worm.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1461392",
       "title": "Unboxing and Booting an Untouched, Nearly-Unknown PC From 1983",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/wi-fi-adapter-settings-i-change-in-device-manager-on-every-new-pc/",
-      "title": "4 Wi-Fi adapter settings I change in Device Manager on every new PC",
-      "published": "2026-12-16T12:30:15+00:00",
-      "author": "Monica J. White",
-      "description": "Your Wi-Fi adapter has hidden settings that could improve your connection",
-      "link": "https://www.howtogeek.com/wi-fi-adapter-settings-i-change-in-device-manager-on-every-new-pc/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/09/a-windows-11-laptop-screen-displays-multiple-open-utility-windows-including-task-scheduler-device-manager-and-command-prompt.png",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
