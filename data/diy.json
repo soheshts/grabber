@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-31T21:04:37.986855+00:00",
+  "updated": "2026-12-31T21:34:26.791530+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/i-moved-my-2fa-codes-to-an-old-android-phone-that-stays-offline-with-aegis/",
+      "title": "I moved my 2FA codes to an old Android phone that stays offline with Aegis",
+      "published": "2026-12-31T21:31:20+00:00",
+      "author": "Ismar Hrnjicevic",
+      "description": "My old phone finally has a real purpose.",
+      "link": "https://www.howtogeek.com/i-moved-my-2fa-codes-to-an-old-android-phone-that-stays-offline-with-aegis/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/login_splash-153b8443cc7e7ee4e271c2579c737334.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/make-android-look-like-eink/",
+      "title": "Kindle prices jumped 73%, so I made my phone read like one for free",
+      "published": "2026-12-31T21:30:20+00:00",
+      "author": "Brandon Miniman",
+      "description": "Change these settings to make your old Android's screen look like e-paper.",
+      "link": "https://www.makeuseof.com/make-android-look-like-eink/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/feat3-2.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1461121",
+      "title": "Hey Claude, Make This Abandoned Hardware Useful Again",
+      "published": "2026-12-31T21:00:40+00:00",
+      "author": "Donald Papp",
+      "description": "It’s nice to see tools actually being put to a productive use, like AIs helping make old, abandoned IoT hardware run again. [Joe Rice-Jones] rounds up a bunch of examples …read more",
+      "link": "https://hackaday.com/2026/12/31/hey-claude-make-this-abandoned-hardware-useful-again/",
+      "image": "https://hackaday.com/wp-content/uploads/2023/03/AIcoding.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/placing-your-phone-near-your-laptop-can-turn-off-the-screen/",
       "title": "I found a bizarre way to make my laptop's screen go black using my phone",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/best-new-windows-11-features-this-year/",
-      "title": "2026 brought some welcome changes to Windows 11, and these are my favorites",
-      "published": "2026-12-17T12:01:16+00:00",
-      "author": "Pankil Shah",
-      "description": "Don't miss out on these Windows upgrades.",
-      "link": "https://www.makeuseof.com/best-new-windows-11-features-this-year/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2026/07/dell-xps-16-11.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/windows-11-apps-are-dangerously-out-of-date-open-source-app-will-fix-that/",
-      "title": "Your Windows 11 apps are dangerously out of date — this free, open-source app will fix that",
-      "published": "2026-12-17T12:01:15+00:00",
-      "author": "Dibakar Ghosh",
-      "description": "UniGetUI found 200+ pending updates on my Windows 11 PC, including apps that hadn't received security updates in more than two years.",
-      "link": "https://www.howtogeek.com/windows-11-apps-are-dangerously-out-of-date-open-source-app-will-fix-that/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/corner-view-of-a-unigetui-open-in-a-windows-11-pc-system.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1435485",
-      "title": "Random Bits From Nuclear Decay Made Publicly Available",
-      "published": "2026-12-17T12:00:50+00:00",
-      "author": "Zoe Skyforest",
-      "description": "There are plenty of ways to get pseudo-random numbers out of your computer. If you want something truly random, though, you probably want to go ahead and rely on some …read more",
-      "link": "https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
