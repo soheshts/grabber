@@ -1,9 +1,23 @@
 {
   "category": "technology",
-  "updated": "2026-12-31T12:04:44.843758+00:00",
+  "updated": "2026-12-31T12:33:49.066470+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+      "title": "The best cars Ars Technica drove in 2026",
+      "published": "2026-12-31T12:00:03+00:00",
+      "author": "Jonathan M. Gitlin",
+      "description": "Here are the vehicles that pushed our buttons this year—in a good way.",
+      "link": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ars-best-cars-2026-500x500.jpg",
+      "feed_name": "Ars Technica",
+      "feed_title": "Ars Technica",
+      "category": "technology",
+      "feed_url": "http://feeds.arstechnica.com/arstechnica/index",
+      "feed_icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png"
+    },
     {
       "id": "https://www.theverge.com/?p=1057753",
       "title": "2026’s biggest power play",
@@ -31,6 +45,20 @@
       "category": "technology",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
+    },
+    {
+      "id": "https://tech.slashdot.org/story/26/12/31/0154249/ladybird-brings-its-from-scratch-browser-engine-to-windows?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "title": "Ladybird Brings Its From-Scratch Browser Engine to Windows",
+      "published": "2026-12-31T12:00:00+00:00",
+      "author": "BeauHD",
+      "description": "The nonprofit Ladybird Browser Initiative has released its first Windows alpha, just over five weeks after debuting builds for macOS and Linux. SiliconANGLE reports: Built natively for Windows, the new version runs the same independent browser engine, written from scratch, that powers the macOS and Linux builds. Rendering is handled through Microsoft's Direct3D graphics interface. Also included are video decoding on the graphics processing unit, sandboxing of web content and integration with Wi…",
+      "link": "https://tech.slashdot.org/story/26/12/31/0154249/ladybird-brings-its-from-scratch-browser-engine-to-windows?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
+      "feed_name": "Slashdot",
+      "feed_title": "Slashdot",
+      "category": "technology",
+      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
     },
     {
       "id": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
@@ -13975,34 +14003,6 @@
       "category": "technology",
       "feed_url": "https://www.engadget.com/rss.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
-    },
-    {
-      "id": "TheNextWeb=7822ee63111b816bf49e259b842b4ff7",
-      "title": "Shanghai’s AetherQuist raises about $14M seed for AI data-link chips",
-      "published": "2026-12-22T20:56:38+00:00",
-      "author": "Ana-Maria Stanciuc",
-      "description": "AetherQuist, a Shanghai startup, has raised nearly ¥100M (about $14M) in seed funding, investor Jiuhe Venture Capital said. It designs separate I/O chips that move data between AI processors over copper or optical links, using VCSEL lasers placed near the chip package. The money goes into product development, engineering tests and hiring. AetherQuist, a Shanghai […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/aetherquist-seed-100m-yuan-ai-optical-electrical-io-chips",
-      "image": "https://media.thenextweb.com/2026/10/ai-chip-render-light-blue-background.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-      "published": "2026-12-22T20:54:28+00:00",
-      "author": "Jeremy Hsu",
-      "description": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
-      "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-500x500.jpg",
-      "feed_name": "Ars Technica",
-      "feed_title": "Ars Technica",
-      "category": "technology",
-      "feed_url": "http://feeds.arstechnica.com/arstechnica/index",
-      "feed_icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png"
     }
   ]
 }

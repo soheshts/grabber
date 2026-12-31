@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2026-12-31T12:04:44.843758+00:00",
+  "updated": "2026-12-31T12:33:49.066470+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/nginx-proxy-manager-is-great-but-homelab-runs-better-on-3-line-caddyfile/",
+      "title": "Nginx Proxy Manager is great, but my homelab runs better on a 3-line Caddyfile",
+      "published": "2026-12-31T12:30:20+00:00",
+      "author": "Umair Khurshid",
+      "description": "A few lines of configuration can save you a surprising amount of work in your homelab!",
+      "link": "https://www.howtogeek.com/nginx-proxy-manager-is-great-but-homelab-runs-better-on-3-line-caddyfile/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/04/a-lenovo-rd440-rack-mount-server-mounted-to-a-27u-rack-in-a-homelab.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/i-figured-out-why-ssd-crawls-during-big-transfers-the-fix-is-simple/",
+      "title": "I figured out why my SSD crawls during big transfers — the fix is simple",
+      "published": "2026-12-31T12:30:20+00:00",
+      "author": "Shaheer Khan",
+      "description": "Big file transfers slow down on SSDs for one reason, and the reason boils down to the SLC cache.",
+      "link": "https://www.makeuseof.com/i-figured-out-why-ssd-crawls-during-big-transfers-the-fix-is-simple/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/09/m2-ssd-installed-in-motherboard_upscayl_2x_upscayl-standard-4x.png",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/windows-task-scheduler-hidden-automation-tool/",
       "title": "Windows has had a built-in automation tool since 1998, and most people never open it",
@@ -31,6 +59,20 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1461367",
+      "title": "Found on a CD: The Source For Microsoft Windows 3.1",
+      "published": "2026-12-31T12:00:01+00:00",
+      "author": "Jenny List",
+      "description": "Over Christmas, the source code for Microsoft Windows 3.1 was put up as a torrent on archive.org by a user called [cysjunk]. It’s purported to be the version shipped with …read more",
+      "link": "https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/win31-leak-featured.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     },
     {
       "id": "https://www.howtogeek.com/google-made-the-pixel-8-pro-too-good-to-replace/",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/libernovo-ergonomic-chairs-holiday-deals-2026/",
-      "title": "Upgrade your everyday comfort with LiberNovo's holiday ergonomic chair deals",
-      "published": "2026-12-16T14:33:20+00:00",
-      "author": "Sponsored",
-      "description": "This article is sponsored by LiberNovo",
-      "link": "https://www.howtogeek.com/libernovo-ergonomic-chairs-holiday-deals-2026/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/libernovo-holiday-sale-2026-feature.png",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/thousands-of-dollars-in-wireless-earbuds-later-im-using-a-19-wired-pair/",
-      "title": "Thousands of dollars in wireless earbuds later, I'm using a $19 wired pair",
-      "published": "2026-12-16T14:30:16+00:00",
-      "author": "Mahnoor Faisal",
-      "description": "I've come full circle, albeit considerably poorer",
-      "link": "https://www.makeuseof.com/thousands-of-dollars-in-wireless-earbuds-later-im-using-a-19-wired-pair/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/apple-wired-earpods-on-an-iphone-seen-from-above-in-pink-light-beside-a-logitech-keypad.jpeg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/i-pointed-my-pixel-11-pro-at-the-night-sky-and-i-wasnt-prepared-for-what-it-captured/",
-      "title": "I pointed my Pixel 11 Pro at the night sky, and I wasn’t prepared for what it captured",
-      "published": "2026-12-16T14:00:15+00:00",
-      "author": "Stephen Radochia",
-      "description": "There's plenty to see up there",
-      "link": "https://www.howtogeek.com/i-pointed-my-pixel-11-pro-at-the-night-sky-and-i-wasnt-prepared-for-what-it-captured/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/google-pixel-11-pro-white-lights.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }

@@ -1,9 +1,23 @@
 {
   "category": "travel",
-  "updated": "2026-12-31T12:04:44.843758+00:00",
+  "updated": "2026-12-31T12:33:49.066470+00:00",
   "count": 202,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+      "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
+      "published": "2026-12-31T12:00:50+00:00",
+      "author": "Yan Zhuang",
+      "description": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.",
+      "link": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30xp-airlines/30xp-airlines-mediumSquareAt3X.jpg",
+      "feed_name": "NYT > Travel",
+      "feed_title": "NYT > Travel",
+      "category": "travel",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Travel.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "https://www.theguardian.com/travel/2026/dec/31/berlin-moabit-neighbourhood-tour-river-island",
       "title": "Berlin’s low-key river island: a tour of Moabit, the central neighbourhood surrounded by water",
@@ -2817,20 +2831,6 @@
       "category": "travel",
       "feed_url": "https://www.nomadicmatt.com/travel-blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.nomadicmatt.com&sz=64"
-    },
-    {
-      "id": "https://www.theguardian.com/travel/2026/dec/01/share-a-tip-on-a-great-uk-winter-walk",
-      "title": "Share a tip on a great UK winter walk",
-      "published": "2026-12-01T12:15:53+00:00",
-      "author": "Guardian community team",
-      "description": "Tell us about your favourite hikes over the festive season – the best tip wins £200 towards a Coolstays break There’s no better antidote to the overconsumption of the festive season than a bracing stroll. We’d love to hear about your favourite winter walks, whether it’s a gentle amble along the beach to blow away the cobwebs or a bracing hike across the hills. And if it involves a cosy pub or cafe where you can refuel and warm up, so much the better! The best tip of the week, chosen by Tom Hall…",
-      "link": "https://www.theguardian.com/travel/2026/dec/01/share-a-tip-on-a-great-uk-winter-walk",
-      "image": null,
-      "feed_name": "Travel | The Guardian",
-      "feed_title": "Travel | The Guardian",
-      "category": "travel",
-      "feed_url": "https://www.theguardian.com/uk/travel/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     }
   ]
 }
