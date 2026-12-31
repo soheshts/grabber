@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2026-12-31T16:03:46.400429+00:00",
+  "updated": "2026-12-31T16:34:01.212218+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmx22y85enewo#1",
+      "title": "Wildcats breed in England for first time in a century",
+      "published": "2026-12-31T16:24:32+00:00",
+      "author": null,
+      "description": "The critically endangered species has been spotted after being released in Somerset in 2025.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/472a/live/67b84890-0536-11f2-99bc-6bc8f8b395ce.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "news717835339",
       "title": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
@@ -17,6 +31,20 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
+    },
+    {
+      "id": "6b241f2e4a4890356c910f51",
+      "title": "How I set myself free | Keke Palmer (re-release)",
+      "published": "2026-12-31T16:00:00+00:00",
+      "author": "TED",
+      "description": "Multihyphenate entertainer Keke Palmer has mastered the art of performing — on stage and off. But she realized the skills that carried her family out of poverty might be the very thing keeping her trapped. In this powerful talk, she unpacks the hidden cost of hyper-functioning and what it really means to stop acting and start living. (This episode originally aired in May 2026.) Hosted on Acast. See acast.com/privacy for more information.",
+      "link": "http://go.ted.com/kekepalmer",
+      "image": null,
+      "feed_name": "TED Talks Daily (SD video)",
+      "feed_title": "TED Talks Daily",
+      "category": "science",
+      "feed_url": "https://pa.tedcdn.com/feeds/talks.rss",
+      "feed_icon": "https://assets.pippa.io/shows/67587e77c705e441797aff96/show-cover.png"
     },
     {
       "id": "https://sciencebasedmedicine.org/?p=126927",
@@ -13975,34 +14003,6 @@
       "category": "science",
       "feed_url": "http://rss.sciam.com/ScientificAmerican-Global",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.scientificamerican.com&sz=64"
-    },
-    {
-      "id": "news716732608",
-      "title": "No methane paradox in rivers",
-      "published": "2026-12-17T18:40:11+00:00",
-      "author": null,
-      "description": "Can microalgae produce enough methane (CH₄) in the oxygenated waters of rivers to account for their emissions of this powerful greenhouse gas? Nearly 1,700 measurements taken across Europe and Africa, from a stream in the Ardennes to the Congo River, show that, on the contrary, this production accounts for only a small fraction of the methane emitted by rivers. The findings are published in Inland Waters.",
-      "link": "https://phys.org/news/2026-12-methane-paradox-rivers.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/rivers.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "news716729041",
-      "title": "Could the rise of weight-loss medications also have an environmental upside?",
-      "published": "2026-12-17T18:40:08+00:00",
-      "author": null,
-      "description": "New research from the University of Oxford suggests that the growing use of GLP-1 weight-loss medications could have wider implications for the environment and food system. The study, published in Nature Food, explores how widespread use of GLP-1 medication could affect what people eat, food waste, household spending and greenhouse gas emissions.",
-      "link": "https://phys.org/news/2026-12-weight-loss-medications-environmental-upside.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/could-the-rise-of-weig-1.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
     }
   ]
 }
