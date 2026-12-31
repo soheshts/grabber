@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-31T15:33:55.009449+00:00",
-  "count": 404,
+  "updated": "2026-12-31T16:03:46.400429+00:00",
+  "count": 406,
   "summary": null,
   "items": [
     {
@@ -103,6 +103,20 @@
       "feed_icon": "https://remysharp.com/images/avatar-125.jpg"
     },
     {
+      "id": "https://www.amitmerchant.com/good-boys-also-goes-to-bangkok",
+      "title": "Good boy goes to Bangkok",
+      "published": "2026-12-31T00:00:00+00:00",
+      "author": "Amit Merchant",
+      "description": "Contrary to the popular song Bang Bang Bangkok, “Good boys goes to heaven, bad boys goes to Bangkok” is not quite true. Good boys also goes to Bangkok. And I was one of them. Cause why should bad boys have all the fun?",
+      "link": "https://www.amitmerchant.com/good-boys-also-goes-to-bangkok/",
+      "image": "https://www.amitmerchant.com/cdn/good-boys-also-goes-to-bangkok.png",
+      "feed_name": "Amit Merchant",
+      "feed_title": "Amit Merchant",
+      "category": "personal blogs",
+      "feed_url": "https://www.amitmerchant.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.amitmerchant.com&sz=64"
+    },
+    {
       "id": "https://nerdy.dev/argyle-arcade?utm_source=rss",
       "title": "Argyle Arcade",
       "published": "2026-12-30T23:08:24+00:00",
@@ -115,6 +129,20 @@
       "category": "personal blogs",
       "feed_url": "https://nerdy.dev/rss.xml",
       "feed_icon": "https://nerdy.dev/rss-icon.png"
+    },
+    {
+      "id": "https://meiert.com/blog/a-threat/",
+      "title": "A Threat",
+      "published": "2026-12-30T23:00:00+00:00",
+      "author": null,
+      "description": "Me and my family are in danger. *",
+      "link": "https://meiert.com/blog/a-threat/",
+      "image": "https://d3rdtowr0c5lpf.cloudfront.net/media/social.png",
+      "feed_name": "Blog (Web Development, Mostly) · Jens Oliver Meiert",
+      "feed_title": "Jens Oliver Meiert · Code Optimization, Digital Defense, Models of Reality",
+      "category": "personal blogs",
+      "feed_url": "https://meiert.com/en/feed/",
+      "feed_icon": "https://meiert.com/media/social.png"
     },
     {
       "id": "https://thomasrigby.com/posts/my-year-in-lists-2026/",

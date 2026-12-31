@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2026-12-31T15:33:55.009449+00:00",
+  "updated": "2026-12-31T16:03:46.400429+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/hbo-max-documentaries-to-watch-january-1/",
+      "title": "3 brilliant HBO Max documentaries to watch this weekend (January 1-3)",
+      "published": "2026-12-31T16:00:20+00:00",
+      "author": "Dan Girolamo",
+      "description": "Steven Spielberg, Anthony Bourdain, and the Bee Gees are the subjects this weekend.",
+      "link": "https://www.howtogeek.com/hbo-max-documentaries-to-watch-january-1/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/07/hbo-max-logo-on-a-dark-teal-abstract-background.png",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/microsoft-finally-gave-the-windows-run-dialog-a-proper-upgrade/",
+      "title": "Microsoft finally gave the Windows Run dialog a proper upgrade",
+      "published": "2026-12-31T16:00:20+00:00",
+      "author": "Oluwaseun Bamisile",
+      "description": "Win + R just got its first real makeover in about 30 years.",
+      "link": "https://www.makeuseof.com/microsoft-finally-gave-the-windows-run-dialog-a-proper-upgrade/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/new-windows-11-run-dialog.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/nsa-just-named-which-cryptographic-systems-are-at-risk-from-ai-heres-what-they-are/",
+      "title": "The NSA just named which cryptographic systems are at risk from AI: Here's what they are",
+      "published": "2026-12-31T15:33:20+00:00",
+      "author": "Tyler Cross",
+      "description": "The US government is still urging everyone to switch to post-quantum encryption.",
+      "link": "https://www.howtogeek.com/nsa-just-named-which-cryptographic-systems-are-at-risk-from-ai-heres-what-they-are/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/2026/12/screenshot_97-1c28981f37114df427db3fc7ed69a773.png",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/chatgpt-is-the-steam-winter-sale-companion-i-didnt-know-i-needed/",
       "title": "ChatGPT is the Steam Winter Sale companion I didn’t know I needed",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/why-usb-hubs-still-have-usb-2-ports/",
-      "title": "There's a good reason expensive USB hubs still have USB 2.0 ports",
-      "published": "2026-12-16T18:00:16+00:00",
-      "author": "Oluwademilade Afolabi",
-      "description": "Your wireless mouse and your external SSD might be terrible desk neighbors.",
-      "link": "https://www.makeuseof.com/why-usb-hubs-still-have-usb-2-ports/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/01/android-phone-laptop-accessory-11.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/4-samsung-modes-and-routines-that-can-actually-save-battery/",
-      "title": "4 Samsung Modes and Routines that can actually save battery",
-      "published": "2026-12-16T18:00:15+00:00",
-      "author": "Sanya Shah",
-      "description": "Because battery anxiety is real",
-      "link": "https://www.howtogeek.com/4-samsung-modes-and-routines-that-can-actually-save-battery/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/01/samsung-modes-and-routines.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1434854",
-      "title": "Cyberdeck Hides Inside Polly Pocket",
-      "published": "2026-12-16T18:00:00+00:00",
-      "author": "Bryan Cockfield",
-      "description": "The Polly Pocket line of toys has been a staple for young children since the 1980s, with a focus on small size and portability, as the name suggests. In many …read more",
-      "link": "https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/polly-pocket-main.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }
