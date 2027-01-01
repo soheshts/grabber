@@ -1,9 +1,51 @@
 {
   "category": "World News",
-  "updated": "2027-01-01T13:03:53.146762+00:00",
+  "updated": "2027-01-01T13:34:26.267211+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+      "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+      "published": "2027-01-01T13:16:33+00:00",
+      "author": "Adam Rasgon and Abu Bakr Bashir",
+      "description": "The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o#0",
+      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+      "published": "2027-01-01T13:10:09+00:00",
+      "author": null,
+      "description": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/rest-of-world/an-indian-origin-man-in-auckland-helped-provide-free-meals-to-500000-people-during-the-pandemic-and-opened-a-gurdwara-for-vaccinations-ranvir-singh-lali-has-been-named-in-new-zealands-new-year-honours/articleshow/137225325.cms",
+      "title": "Ranvir Singh Lali honoured in New Zealand after pandemic food and vaccination efforts",
+      "published": "2027-01-01T13:03:24+00:00",
+      "author": "TOI World Desk",
+      "description": "From organising pandemic food support to strengthening Sikh community life, Ranvir Singh Lali’s service has earned him appointment as a Member of the New Zealand Order of Merit. Programmes he helped lead fed 500,000 people, and a gurdwara became a vaccination hub. He founded Takanini Gurdwara and Sports Complex, backed cultural and sporting events, advocated for elders, and represented Sikh communities in Auckland cohesion discussions.",
+      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/an-indian-origin-man-in-auckland-helped-provide-free-meals-to-500000-people-during-the-pandemic-and-opened-a-gurdwara-for-vaccinations-ranvir-singh-lali-has-been-named-in-new-zealands-new-year-honours/articleshow/137225325.cms",
+      "image": "https://static.toiimg.com/photo/msid-137225390,imgsize-1169059.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
     {
       "id": "https://timesofindia.indiatimes.com/world/uk/an-indian-origin-man-arrived-in-britain-in-1966-with-400-bought-the-company-where-he-worked-and-built-a-group-employing-over-3000-people-philanthropist-nat-puri-has-died-at-the-age-of-87/articleshow/137225076.cms",
       "title": "Nat Puri dies at 87 after turning £400 arrival in Britain into a 3,000-strong business group",
@@ -17,6 +59,20 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/in-new-year-wish-to-pm-narendra-modi-bangladesh-pm-tarique-rahman-seeks-reset-in-ties-with-india-12538580#publisher=newsstand",
+      "title": "In New Year Wish To PM Modi, Bangladesh PM Seeks Reset In Ties With India",
+      "published": "2027-01-01T12:41:17+00:00",
+      "author": null,
+      "description": "On Thursday, Tarique Rahman sent New Year gifts to Modi and the heads of government of five other South Asian Association for Regional Cooperation (SAARC) countries - Pakistan, the Maldives, Nepal, Bhutan and Sri Lanka.",
+      "link": "https://www.ndtv.com/world-news/in-new-year-wish-to-pm-narendra-modi-bangladesh-pm-tarique-rahman-seeks-reset-in-ties-with-india-12538580#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2027-01/m6qt6amni_tarique-rahman-pm-modi_625x300_01_January_27.jpeg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/pakistan/newborn-allegedly-bitten-to-death-by-rats-at-pakistan-hospital-probe-ordered/articleshow/137223913.cms",
@@ -13947,62 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/middle-east/israel-launches-fresh-strikes-on-lebanon-after-killing-hezbollah-military-commander/articleshow/137086044.cms",
-      "title": "Israel launches fresh strikes on Lebanon after killing Hezbollah military commander",
-      "published": "2026-12-27T16:07:03+00:00",
-      "author": "Ayush Pandey",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/middle-east/israel-launches-fresh-strikes-on-lebanon-after-killing-hezbollah-military-commander/articleshow/137086044.cms",
-      "image": "https://static.toiimg.com/photo/msid-137086151,imgsize-104198.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/an-illinois-village-voted-to-bring-44-52-acres-inside-its-limits-against-a-landowners-wishes-the-land-had-two-gaps-in-its-border-beside-railway-lines-and-the-states-top-court-has-now-ruled-that-the-vote-has-no-effect/articleshow/137086084.cms",
-      "title": "Illinois Supreme Court strikes down village's forced annexation of 44.52 acres over railway gaps",
-      "published": "2026-12-27T16:03:15+00:00",
-      "author": "TOI World Desk",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/us/an-illinois-village-voted-to-bring-44-52-acres-inside-its-limits-against-a-landowners-wishes-the-land-had-two-gaps-in-its-border-beside-railway-lines-and-the-states-top-court-has-now-ruled-that-the-vote-has-no-effect/articleshow/137086084.cms",
-      "image": "https://static.toiimg.com/photo/msid-137086126,imgsize-146041.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/jd-vance-trolled-for-reviving-donald-trumps-13-year-old-focus-focus-focus-message-you-used-to-hate-him-in-2013-and-voted-for-obama-social-media-users-remind-vp/articleshow/137085962.cms",
-      "title": "JD Vance trolled for reviving Donald Trump's 13-year-old 'focus focus focus' message. You used to hate him in 2013 and voted for Obama, social media users remind VP",
-      "published": "2026-12-27T15:55:18+00:00",
-      "author": "TOI World Desk",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/us/jd-vance-trolled-for-reviving-donald-trumps-13-year-old-focus-focus-focus-message-you-used-to-hate-him-in-2013-and-voted-for-obama-social-media-users-remind-vp/articleshow/137085962.cms",
-      "image": "https://static.toiimg.com/photo/msid-137085983,imgsize-51358.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/a-montana-mother-died-in-2014-leaving-an-estate-for-five-children-with-it-still-open-11-years-later-a-judge-removed-the-two-in-charge-without-warning-and-the-states-top-court-has-now-reversed-that-decision/articleshow/137085867.cms",
-      "title": "Montana Supreme Court reverses removal of siblings from mother's estate after 11-year delay",
-      "published": "2026-12-27T15:53:54+00:00",
-      "author": "TOI World Desk",
-      "description": "The Montana Supreme Court reinstated Randy Laedeke and Darla Prenn as representatives of their mother's probate estate, reversing their removal because they lacked advance notice. The siblings had managed the estate since 2017, while proceedings remained open for more than eight years. The justices found no emergency justified a special administrator and returned the case to another judge, noting removal remains possible through proper procedures.",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-montana-mother-died-in-2014-leaving-an-estate-for-five-children-with-it-still-open-11-years-later-a-judge-removed-the-two-in-charge-without-warning-and-the-states-top-court-has-now-reversed-that-decision/articleshow/137085867.cms",
-      "image": "https://static.toiimg.com/photo/msid-137085990,imgsize-1569341.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }
