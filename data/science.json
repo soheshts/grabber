@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2027-01-01T15:33:39.611410+00:00",
+  "updated": "2027-01-01T16:04:42.324518+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo#0",
+      "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+      "published": "2027-01-01T15:42:07+00:00",
+      "author": null,
+      "description": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o#0",
       "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
@@ -199,20 +213,6 @@
       "category": "science",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo#0",
-      "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
-      "published": "2027-01-01T09:03:55+00:00",
-      "author": null,
-      "description": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
-      "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
-      "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://sciencebasedmedicine.org/?p=126855",
