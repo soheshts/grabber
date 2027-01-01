@@ -1,9 +1,23 @@
 {
   "category": "fashion",
-  "updated": "2027-01-01T13:34:26.267211+00:00",
+  "updated": "2027-01-01T14:03:47.584988+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "http://www.elle.com/fashion/shopping/a74805170/white-warren-cashmere-travel-wrap-review/",
+      "title": "The Cashmere Travel Wrap I Never Fly Without",
+      "published": "2027-01-01T14:00:00+00:00",
+      "author": null,
+      "description": "It makes every trip a little cozier.",
+      "link": "https://www.elle.com/fashion/shopping/a74805170/white-warren-cashmere-travel-wrap-review/",
+      "image": "https://hips.hearstapps.com/hmg-prod/images/0717ceb2-4415-4ede-b33a-3a6a9a0b266e.jpeg?crop=1xw:0.377xh;0xw,0.228xh&resize=1200:*",
+      "feed_name": "Fashion - ELLE",
+      "feed_title": "Fashion - ELLE",
+      "category": "fashion",
+      "feed_url": "https://www.elle.com/rss/fashion.xml/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.elle.com&sz=64"
+    },
     {
       "id": "http://www.elle.com/fashion/a74733017/louis-vuitton-artycapucines-keith-haring/",
       "title": "Louis Vuitton Brings Keith Haring’s Art From the Gallery Wall to Your Wardrobe",
@@ -13989,20 +14003,6 @@
       "category": "fashion",
       "feed_url": "https://fashionista.com/.rss/excerpt/",
       "feed_icon": "https://fashionista.com/site/images/apple-touch-icon.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/10/style/met-gala-dress-code-theme-chairs.html",
-      "title": "Met Gala Dress Code and Co-Chairs Announced for 2027",
-      "published": "2026-12-10T16:15:44+00:00",
-      "author": "Alisha Haridasani Gupta",
-      "description": "Audra McDonald, Jacob Elordi and Margot Robbie are among the celebrities heading up the event in May.",
-      "link": "https://www.nytimes.com/2026/12/10/style/met-gala-dress-code-theme-chairs.html",
-      "image": "https://static01.nyt.com/images/2026/12/10/fashion/10ST-METGALA/10ST-METGALA-mediumSquareAt3X.png",
-      "feed_name": "NYT > Style",
-      "feed_title": "NYT > Style",
-      "category": "fashion",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/FashionandStyle.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     }
   ]
 }
