@@ -1,9 +1,79 @@
 {
   "category": "World News",
-  "updated": "2027-01-01T19:03:56.847069+00:00",
+  "updated": "2027-01-01T19:33:35.490103+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+      "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+      "published": "2027-01-01T19:19:33+00:00",
+      "author": "Ian Austen",
+      "description": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
+      "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+      "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01int-canada-carney-tariffs-lvtk/01int-canada-carney-tariffs-lvtk-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+      "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+      "published": "2027-01-01T19:13:58+00:00",
+      "author": "Megan Specia",
+      "description": "Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.",
+      "link": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+      "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-UK-SMOKING-BAN-WTK-kvmj/01int-UK-SMOKING-BAN-WTK-kvmj-mediumSquareAt3X-v2.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o#1",
+      "title": "Truck explosion in New York City injures eight people",
+      "published": "2027-01-01T19:12:43+00:00",
+      "author": null,
+      "description": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
+      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o#0",
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "published": "2027-01-01T19:10:11+00:00",
+      "author": null,
+      "description": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/rest-of-world/indian-nurse-neeraj-dattas-murder-in-canada-accused-michael-lavergne-was-identified-as-a-significant-threat-had-a-long-criminal-history/articleshow/137233134.cms",
+      "title": "Indian nurse Neeraj Datta's murder in Canada: Accused Michael Lavergne was identified as a 'significant threat', had a long criminal history",
+      "published": "2027-01-01T19:07:02+00:00",
+      "author": "Poulomi Ghosh",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/indian-nurse-neeraj-dattas-murder-in-canada-accused-michael-lavergne-was-identified-as-a-significant-threat-had-a-long-criminal-history/articleshow/137233134.cms",
+      "image": "https://static.toiimg.com/photo/msid-137233194,imgsize-94996.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
     {
       "id": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
       "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
@@ -129,20 +199,6 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o#1",
-      "title": "Truck explosion in New York City injures at least three",
-      "published": "2027-01-01T17:52:19+00:00",
-      "author": null,
-      "description": "The blast happened in the East Village nighbourhood at midday and could be heard blocks away.",
-      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/he-is-considering-another-dust-off-donald-trump-discusses-iran-with-israel-pm-eisenkot-amid-fresh-strike-speculation/articleshow/137231448.cms",
@@ -483,7 +539,7 @@
     {
       "id": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
       "title": "London offers ‘message of togetherness’ as world welcomes in new year",
-      "published": "2027-01-01T14:59:02+00:00",
+      "published": "2027-01-01T14:59:01+00:00",
       "author": "Ben Quinn Political correspondent",
       "description": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an apparent riposte to critics of the city including Donald Trump. “London is for everyone. Come and see for yourself,” said a voiceover from Khan, whose office is spending £7m on a campaign to challenge disinformation about…",
       "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
@@ -1375,20 +1431,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
-      "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
-      "published": "2027-01-01T05:01:05+00:00",
-      "author": "Megan Specia",
-      "description": "Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.",
-      "link": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
-      "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-UK-SMOKING-BAN-WTK-kvmj/01int-UK-SMOKING-BAN-WTK-kvmj-mediumSquareAt3X-v2.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "108575341",
@@ -13961,48 +14003,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/meet-akul-kumar-the-indian-origin-boston-school-student-who-started-building-a-research-tool-during-his-winter-break-in-india-a-year-later-it-has-crossed-43000-downloads-and-is-used-at-over-35-universities/articleshow/137075179.cms",
-      "title": "From Noida to Boston: Indian-origin student builds research tool with 43,000 downloads",
-      "published": "2026-12-27T22:25:00+00:00",
-      "author": "TOI World Desk",
-      "description": "Indian-origin Boston student Akul Kumar developed RINet, a mathematical tool for protein research, during his winter break in India. The platform has crossed 43,000 downloads and is used at more than 35 universities. He now hopes to explore its applications in agricultural research, particularly protein-based pesticides.",
-      "link": "https://timesofindia.indiatimes.com/world/us/meet-akul-kumar-the-indian-origin-boston-school-student-who-started-building-a-research-tool-during-his-winter-break-in-india-a-year-later-it-has-crossed-43000-downloads-and-is-used-at-over-35-universities/articleshow/137075179.cms",
-      "image": "https://static.toiimg.com/photo/msid-137075451,imgsize-141858.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro#0",
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "published": "2026-12-27T21:55:31+00:00",
-      "author": null,
-      "description": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-      "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-      "published": "2026-12-27T21:47:29+00:00",
-      "author": "Edward Helmore",
-      "description": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox Donald Trump reportedly cast Cuba ’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during which the president also said: “We have a chance to free Cuba.” Reporting from Tel Aviv, Trey Yingst, the Fox correspondent, said that the US president alleged, during a 20-minute conversation, that Cuba is building more dr…",
-      "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-      "image": null,
-      "feed_name": "The Guardian",
-      "feed_title": "World news | The Guardian",
-      "category": "World News",
-      "feed_url": "https://www.theguardian.com/world/rss",
-      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     }
   ]
 }
