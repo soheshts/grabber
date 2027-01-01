@@ -1,9 +1,51 @@
 {
   "category": "World News",
-  "updated": "2027-01-01T20:04:00.177157+00:00",
+  "updated": "2027-01-01T20:33:40.957179+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+      "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+      "published": "2027-01-01T20:25:15+00:00",
+      "author": "Showkat Nanda and Jeremy W. Peters",
+      "description": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
+      "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-india-avalanche-4-kbfm/01int-india-avalanche-4-kbfm-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+      "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+      "published": "2027-01-01T20:11:27+00:00",
+      "author": "Yeganeh Torbati",
+      "description": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Iran-talks-lwgj/01Iran-talks-lwgj-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o#0",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "published": "2027-01-01T20:09:27+00:00",
+      "author": null,
+      "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
       "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
@@ -17,6 +59,34 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/nri/us-canada-news/do-you-think-we-are-beggars-telugu-producer-naga-vamsi-faces-nri-backlash-after-saying-telugus-in-the-us-take-home-leftover-food-from-house-parties/articleshow/137233565.cms",
+      "title": "'Do you think we are beggars?': Telugu producer Naga Vamsi faces NRI backlash after saying Telugus in the US take home leftover food from house parties",
+      "published": "2027-01-01T19:59:34+00:00",
+      "author": "TOI World Desk",
+      "description": "",
+      "link": "https://timesofindia.indiatimes.com/nri/us-canada-news/do-you-think-we-are-beggars-telugu-producer-naga-vamsi-faces-nri-backlash-after-saying-telugus-in-the-us-take-home-leftover-food-from-house-parties/articleshow/137233565.cms",
+      "image": "https://static.toiimg.com/photo/msid-137233594,imgsize-35356.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cre339210x1ko#1",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "published": "2027-01-01T19:52:32+00:00",
+      "author": null,
+      "description": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+      "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d297/live/04098230-05dd-11f2-8a05-a59d269f810f.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/a-north-carolina-man-lent-his-late-wifes-elderly-aunt-and-uncle-134748-and-took-the-aunts-share-of-150-acres-as-security-he-later-said-they-owed-over-three-times-as-much-and-judges-have-now-ordered-a-new-trial/articleshow/137233447.cms",
@@ -173,20 +243,6 @@
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
-      "id": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
-      "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
-      "published": "2027-01-01T18:37:27+00:00",
-      "author": "Showkat Nanda and Jeremy W. Peters",
-      "description": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
-      "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
-      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-india-avalanche-4-kbfm/01int-india-avalanche-4-kbfm-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
       "id": "https://timesofindia.indiatimes.com/world/us/a-wisconsin-couple-stopped-paying-their-mortgage-in-2009-and-the-bank-was-so-slow-over-the-foreclosure-that-a-judge-cut-its-legal-fees-to-1-it-later-sought-502323-and-judges-have-now-upheld-about-368000/articleshow/137170502.cms",
       "title": "Wisconsin Bank's $502,323 Foreclosure Fee Claim Cut to $1, Then Raised to $368,000 by Judges",
       "published": "2027-01-01T18:28:00+00:00",
@@ -255,20 +311,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-      "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-      "published": "2027-01-01T18:14:21+00:00",
-      "author": "Yeganeh Torbati",
-      "description": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
-      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Iran-talks-lwgj/01Iran-talks-lwgj-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/he-is-considering-another-dust-off-donald-trump-discusses-iran-with-israel-pm-eisenkot-amid-fresh-strike-speculation/articleshow/137231448.cms",
@@ -465,20 +507,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o#0",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "published": "2027-01-01T16:22:45+00:00",
-      "author": null,
-      "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/uk/an-indian-origin-man-once-worked-at-a-dentists-clinic-in-india-before-becoming-a-chef-ajay-kumars-glasgow-restaurant-was-named-scotlands-aa-restaurant-of-the-year-and-he-has-now-been-named-for-an-mbe/articleshow/137228691.cms",
@@ -13970,34 +13998,6 @@
       "description": "A West Virginia couple borrowed $121,157.88 at 11.25% interest to buy a mobile home but made only one payment before facing financial difficulties. They accused the lender of using unrealistic household expenses while assessing their ability to repay. A federal judge has allowed this claim to proceed after experts presented conflicting assessments. The court rejected several other allegations but found that the mobile home could not be included as security for the primary mortgage loan under We…",
       "link": "https://timesofindia.indiatimes.com/world/us/a-west-virginia-couple-took-a-121157-88-loan-at-11-25-interest-to-buy-a-mobile-home-and-made-just-one-payment-before-facing-financial-hardship-a-federal-judge-has-allowed-their-lending-standards-claim-to-proceed/articleshow/137077755.cms",
       "image": "https://static.toiimg.com/photo/msid-137078212,imgsize-174010.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/australia/australian-buyers-paid-deposits-on-486912-blocks-of-land-and-waited-the-developer-asked-a-court-to-cancel-their-contracts-then-sold-the-whole-site-for-7-5-million-without-telling-them-and-a-judge-has-refused/articleshow/137077839.cms",
-      "title": "Australian land buyers paid deposits, then developer sold $7.5 million site without telling them; court rejects bid to cancel contracts",
-      "published": "2026-12-27T23:29:00+00:00",
-      "author": "TOI World Desk",
-      "description": "Two purchasers paid deposits for Austral lots, but delays kept their contracts from being registered. After poultry-farm issues stalled council approval, the developer asked the court to cancel the agreements. It later sold the site to Allcap without informing them, making delivery impossible. Justice Pike declined cancellation, citing project efforts and unanswered enquiries. The buyers kept their contracts, but recovered only deposits and interest, with no evidence of losses.",
-      "link": "https://timesofindia.indiatimes.com/world/australia/australian-buyers-paid-deposits-on-486912-blocks-of-land-and-waited-the-developer-asked-a-court-to-cancel-their-contracts-then-sold-the-whole-site-for-7-5-million-without-telling-them-and-a-judge-has-refused/articleshow/137077839.cms",
-      "image": "https://static.toiimg.com/photo/msid-137077899,imgsize-167351.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/rest-of-world/a-man-paid-1-for-a-dusty-secondhand-album-at-a-garage-sale-in-new-zealand-and-found-inside-an-unknown-photo-of-the-last-captive-tasmanian-tiger-and-experts-now-say-it-could-sell-for-up-to-12000/articleshow/137070937.cms",
-      "title": "Photograph Authentication: Specialist confirms rare thylacine image; auction could fetch A$12,000 in 2027",
-      "published": "2026-12-27T23:27:00+00:00",
-      "author": "TOI World Desk",
-      "description": "A New Zealand buyer discovered a photograph in an album purchased at a sale in 2018. Specialist Gareth Linnard identified it as the last captive thylacine at Hobart’s Beaumaris Zoo. Its flank stripes support the identification, though the image’s 1932 date remains unverified without the album. The photograph may be auctioned in 2027, with an estimate of A$8,000–A$12,000, depending on interest.",
-      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/a-man-paid-1-for-a-dusty-secondhand-album-at-a-garage-sale-in-new-zealand-and-found-inside-an-unknown-photo-of-the-last-captive-tasmanian-tiger-and-experts-now-say-it-could-sell-for-up-to-12000/articleshow/137070937.cms",
-      "image": "https://static.toiimg.com/photo/msid-137070943,imgsize-741246.cms",
       "feed_name": "Times of India",
       "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
       "category": "World News",

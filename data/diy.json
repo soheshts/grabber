@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2027-01-01T20:04:00.177157+00:00",
+  "updated": "2027-01-01T20:33:40.957179+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/windows-btrfs-driver/",
+      "title": "Windows can use one of Linux's best file systems with a free driver",
+      "published": "2027-01-01T20:30:20+00:00",
+      "author": "Afam Onyimadu",
+      "description": "This free driver works, but I'd limit what it can access.",
+      "link": "https://www.makeuseof.com/windows-btrfs-driver/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/using-winbtrfs-on-windows-11-and-linux.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/dropped-vs-code-for-sublime-text-neovintageous-finally-feels-like-vim/",
+      "title": "I dropped VS Code for Sublime Text, and NeoVintageous finally feels like real Vim",
+      "published": "2027-01-01T20:30:19+00:00",
+      "author": "Jorge A. Aguilar",
+      "description": "Why I ditched VSCodeVim for Sublime Text and its NeoVintageous Vim mode.",
+      "link": "https://www.howtogeek.com/dropped-vs-code-for-sublime-text-neovintageous-finally-feels-like-vim/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/monitor-showing-visual-studio-code-and-sublime-text-side-by-side-with-python-code.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/this-secret-samsung-galaxy-camera-toggle-fixes-shutter-lag-instantly/",
       "title": "I fixed my Galaxy phone's shutter lag with this free Samsung app",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/i-let-claude-audit-my-smart-home-security/",
-      "title": "I let Claude audit my smart home security, and it found that one stolen laptop could unlock my entire house",
-      "published": "2026-12-17T23:30:15+00:00",
-      "author": "Adam Davidson",
-      "description": "The biggest vulnerability turns out to be me.",
-      "link": "https://www.howtogeek.com/i-let-claude-audit-my-smart-home-security/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/claude-code-on-a-macbook-asks-for-permission-to-scan-a-home-network-next-to-an-echo-show-on-a-wooden-desk.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/nvidia-reflex-2-is-the-only-upgrade-my-rtx-4060-pc-needed/",
-      "title": "Nvidia Reflex 2 is the only upgrade my old RTX 4060 PC needed",
-      "published": "2026-12-17T23:00:16+00:00",
-      "author": "Suman Biswas",
-      "description": "No more input lag.",
-      "link": "https://www.makeuseof.com/nvidia-reflex-2-is-the-only-upgrade-my-rtx-4060-pc-needed/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/05/pc-couchplay-controller.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
