@@ -1,9 +1,37 @@
 {
   "category": "World News",
-  "updated": "2027-01-01T18:33:43.818292+00:00",
+  "updated": "2027-01-01T19:03:56.847069+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+      "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+      "published": "2027-01-01T18:40:55+00:00",
+      "author": "Abdi Latif Dahir",
+      "description": "The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-Lebanon-protests-kbmc/01int-Lebanon-protests-kbmc-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+      "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+      "published": "2027-01-01T18:37:27+00:00",
+      "author": "Showkat Nanda and Jeremy W. Peters",
+      "description": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
+      "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-india-avalanche-4-kbfm/01int-india-avalanche-4-kbfm-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/a-wisconsin-couple-stopped-paying-their-mortgage-in-2009-and-the-bank-was-so-slow-over-the-foreclosure-that-a-judge-cut-its-legal-fees-to-1-it-later-sought-502323-and-judges-have-now-upheld-about-368000/articleshow/137170502.cms",
       "title": "Wisconsin Bank's $502,323 Foreclosure Fee Claim Cut to $1, Then Raised to $368,000 by Judges",
@@ -33,6 +61,48 @@
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
+      "id": "https://www.ndtv.com/world-news/absolute-lie-iran-rejects-us-claim-that-it-gave-military-aid-to-cuba-12539886#publisher=newsstand",
+      "title": "'Absolute Lie': Iran Rejects US Claim That It Gave Military Aid To Cuba",
+      "published": "2027-01-01T18:25:12+00:00",
+      "author": null,
+      "description": "On Monday the US carried out an airstrike on a naval shipyard in Havana",
+      "link": "https://www.ndtv.com/world-news/absolute-lie-iran-rejects-us-claim-that-it-gave-military-aid-to-cuba-12539886#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/mxddav2ae_us-strikes-cuba-cctv_625x300_30_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo#0",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "published": "2027-01-01T18:18:02+00:00",
+      "author": null,
+      "description": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/donald-trump-says-iran-is-misbehaving-but-no-imminent-strikes-planned-against-it-12539867#publisher=newsstand",
+      "title": "Trump Says Iran Is \"Misbehaving\" But No \"Imminent\" Strikes Planned Against It",
+      "published": "2027-01-01T18:16:15+00:00",
+      "author": null,
+      "description": "Trump has repeatedly said he could resume strikes on Iran",
+      "link": "https://www.ndtv.com/world-news/donald-trump-says-iran-is-misbehaving-but-no-imminent-strikes-planned-against-it-12539867#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2024-11/6v4uurv_donald-trump_625x300_12_November_24.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
       "id": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
       "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
       "published": "2027-01-01T18:14:21+00:00",
@@ -59,6 +129,20 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o#1",
+      "title": "Truck explosion in New York City injures at least three",
+      "published": "2027-01-01T17:52:19+00:00",
+      "author": null,
+      "description": "The blast happened in the East Village nighbourhood at midday and could be heard blocks away.",
+      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/he-is-considering-another-dust-off-donald-trump-discusses-iran-with-israel-pm-eisenkot-amid-fresh-strike-speculation/articleshow/137231448.cms",
@@ -145,6 +229,20 @@
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
+      "id": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko#0",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "published": "2027-01-01T17:12:38+00:00",
+      "author": null,
+      "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
       "id": "https://www.ndtv.com/world-news/elon-musk-ends-2026-with-953-2-billion-fortune-bigger-than-argentinas-gdp-12539719#publisher=newsstand",
       "title": "Elon Musk Ends 2026 With $953.2 Billion Fortune: 'Bigger Than Argentina's GDP'",
       "published": "2027-01-01T17:01:25+00:00",
@@ -185,20 +283,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
-      "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
-      "published": "2027-01-01T16:39:28+00:00",
-      "author": "Abdi Latif Dahir",
-      "description": "The Lebanese army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
-      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
-      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-Lebanon-protests-kbmc/01int-Lebanon-protests-kbmc-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o#1",
@@ -269,20 +353,6 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
-      "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
-      "published": "2027-01-01T16:06:53+00:00",
-      "author": "Showkat Nanda and Jeremy W. Peters",
-      "description": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
-      "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
-      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-india-avalanche-4-kbfm/01int-india-avalanche-4-kbfm-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/uk/an-indian-origin-man-once-worked-at-a-dentists-clinic-in-india-before-becoming-a-chef-ajay-kumars-glasgow-restaurant-was-named-scotlands-aa-restaurant-of-the-year-and-he-has-now-been-named-for-an-mbe/articleshow/137228691.cms",
@@ -1434,6 +1504,20 @@
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cxr556j571y1o#0",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "published": "2027-01-01T04:10:27+00:00",
+      "author": null,
+      "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cxr556j571y1o#1",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "published": "2027-01-01T04:10:27+00:00",
       "author": null,
@@ -13919,90 +14003,6 @@
       "category": "World News",
       "feed_url": "https://www.theguardian.com/world/rss",
       "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/air-raid-drills-rocket-launchers-how-cuba-is-preparing-for-us-invasion-12519135#publisher=newsstand",
-      "title": "Air-Raid Drills, Rocket Launchers: How Cuba Is Preparing For Invasion By US",
-      "published": "2026-12-27T21:31:35+00:00",
-      "author": null,
-      "description": "Guantanamo has long been known for its anti-American sentiment",
-      "link": "https://www.ndtv.com/world-news/air-raid-drills-rocket-launchers-how-cuba-is-preparing-for-us-invasion-12519135#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/ymwrk7hbl_cuba-military_625x300_18_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/a-west-virginia-man-agreed-to-pay-the-mortgage-on-his-former-wifes-home-when-their-23-year-marriage-ended-in-2022-a-medical-diagnosis-led-him-to-seek-relief-but-appeals-judges-have-upheld-his-obligation/articleshow/137075749.cms",
-      "title": "West Virginia man must keep paying ex-wife's mortgage after diagnosis; appeals court upholds order",
-      "published": "2026-12-27T21:28:00+00:00",
-      "author": "TOI World Desk",
-      "description": "A West Virginia appeals court upheld James Swafford’s obligation to keep paying his former wife’s mortgage. After a diagnosis led him to take leave, he sought to revise their arrangement. But the court said their settlement was a binding contract, and financial hardship alone was not a legal basis to alter property distribution. Prior rulings likewise reject second thoughts about voluntary agreements, so his petition was dismissed.",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-west-virginia-man-agreed-to-pay-the-mortgage-on-his-former-wifes-home-when-their-23-year-marriage-ended-in-2022-a-medical-diagnosis-led-him-to-seek-relief-but-appeals-judges-have-upheld-his-obligation/articleshow/137075749.cms",
-      "image": "https://static.toiimg.com/photo/msid-137075819,imgsize-1408134.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/canada/a-saskatchewan-couple-paid-c2-2-million-for-a-house-then-learned-it-was-more-than-a-metre-too-tall-the-city-had-inspected-it-11-times-without-flagging-it-and-two-new-appeals-could-still-cost-them-the-building/articleshow/137070851.cms",
-      "title": "Two Appeals Challenge Home Approval: Board faces challenges to ruling; completion remains uncertain",
-      "published": "2026-12-27T21:27:00+00:00",
-      "author": "TOI World Desk",
-      "description": "A Saskatoon couple’s 4,140-square-foot home remains at the centre of a zoning dispute after appeals challenged a variance allowing it to exceed neighbourhood height limits. Eleven city inspections during construction missed the violation. The owners fixed two other infractions and later secured a revised variance after an earlier appeal failed. A resident and the Nutana Community Association have appealed, and the Saskatchewan Municipal Board has yet to schedule hearings.",
-      "link": "https://timesofindia.indiatimes.com/world/canada/a-saskatchewan-couple-paid-c2-2-million-for-a-house-then-learned-it-was-more-than-a-metre-too-tall-the-city-had-inspected-it-11-times-without-flagging-it-and-two-new-appeals-could-still-cost-them-the-building/articleshow/137070851.cms",
-      "image": "https://static.toiimg.com/photo/msid-137070857,imgsize-1410565.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/michigan-meat-market-found-with-107-decomposing-deer-worth-21400-carcasses-deemed-unfit-for-human-consumption-and-facility-ordered-to-stop-processing-animals/articleshow/137091293.cms",
-      "title": "107 decomposing deer worth $21,400 seized at Michigan meat market as unfit for consumption",
-      "published": "2026-12-27T21:13:37+00:00",
-      "author": "TOI World Desk",
-      "description": "More than 100 decomposing deer were discovered at Buried Stone Farm, a meat processing facility in Michigan’s Upper Peninsula, prompting state authorities to seize the carcasses and order the business to stop accepting and processing deer. The owners have blamed unusually warm temperatures and a high volume of incoming animals, saying they are working to address the violations.",
-      "link": "https://timesofindia.indiatimes.com/world/us/michigan-meat-market-found-with-107-decomposing-deer-worth-21400-carcasses-deemed-unfit-for-human-consumption-and-facility-ordered-to-stop-processing-animals/articleshow/137091293.cms",
-      "image": "https://static.toiimg.com/photo/msid-137091309,imgsize-96821.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
-      "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
-      "published": "2026-12-27T21:06:46+00:00",
-      "author": "Lynsey Chutel",
-      "description": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.",
-      "link": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
-      "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-cameroon-crush-bkjq/27int-cameroon-crush-bkjq-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/canada/a-canadian-landlord-thanked-tenants-who-texted-that-they-were-leaving-early-and-took-half-a-months-rent-judges-have-upheld-a-ruling-that-this-started-a-15-day-deposit-deadline-and-missing-it-meant-paying-back-double/articleshow/137074998.cms",
-      "title": "Canadian landlord ordered to repay double deposit after missing 15-day deadline",
-      "published": "2026-12-27T20:29:00+00:00",
-      "author": "TOI World Desk",
-      "description": "A Prince Edward Island landlord missed the deadline to return or claim tenants’ deposit after accepting their June mid-month departure and half-month rent. She failed to take action within 15 days of the tenancy ending. The commission permitted deductions for counter damage and painting, but ordered her to pay the tenants C$2,462.04. The Court of Appeal dismissed her appeal, finding neither legal error nor evidence supporting her bias claim.",
-      "link": "https://timesofindia.indiatimes.com/world/canada/a-canadian-landlord-thanked-tenants-who-texted-that-they-were-leaving-early-and-took-half-a-months-rent-judges-have-upheld-a-ruling-that-this-started-a-15-day-deposit-deadline-and-missing-it-meant-paying-back-double/articleshow/137074998.cms",
-      "image": "https://static.toiimg.com/photo/msid-137075062,imgsize-1814351.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }

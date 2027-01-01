@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2027-01-01T18:33:43.818292+00:00",
+  "updated": "2027-01-01T19:03:56.847069+00:00",
   "count": 409,
   "summary": null,
   "items": [
@@ -87,6 +87,20 @@
       "category": "personal blogs",
       "feed_url": "https://nerdy.dev/rss.xml",
       "feed_icon": "https://nerdy.dev/rss-icon.png"
+    },
+    {
+      "id": "https://mikeaparicio.com/posts/2027-01-01-2026/",
+      "title": "2026",
+      "published": "2027-01-01T00:00:00+00:00",
+      "author": "Mike Aparicio",
+      "description": "Back in April, in my much-delayed 2025 recap , I wrote \"I'm hoping when I write the next one of these it will be under better circumstances.\" Well, dear reader, I regret to inform you that circumstances are considerably worse. Just a month after writing that, my marriage suddenly imploded. I ended up filing for divorce and I've been taking care of my two sons by myself ever since. In July I found myself unemployed for the first time in over 20 years. I had survived countless layoffs during my c…",
+      "link": "https://mikeaparicio.com/posts/2027-01-01-2026/",
+      "image": "https://mikeaparicio.com/assets/images/_0cVvrvdcY-300.jpeg",
+      "feed_name": "Mike Aparicio",
+      "feed_title": "Mike Aparicio",
+      "category": "personal blogs",
+      "feed_url": "https://mikeaparicio.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=mikeaparicio.com&sz=64"
     },
     {
       "id": "https://meiert.com/blog/re-2026/",
@@ -5001,20 +5015,6 @@
       "category": "personal blogs",
       "feed_url": "https://chriscoyier.net/feed/",
       "feed_icon": "https://i0.wp.com/chriscoyier.net/wp-content/uploads/2021/07/IsUISvAq_400x400.jpg?fit=32%2C32&quality=89&ssl=1"
-    },
-    {
-      "id": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/",
-      "title": "A(I)rt-Directed Blog Posts",
-      "published": "2026-12-02T19:00:00+00:00",
-      "author": null,
-      "description": "Remember art-directed blog posts ? The idea is to create a bespoke design for each post unique to its contents. Here’s an example from Jason Santa Maria’s site . I remember briefly trying this. (Sorry, I don’t have any links to share that are still alive; bad for you, probably saving face for me.) In trying, I learned a personal lesson I articulated years later in my post “Things Learned Blogging” : this is precisely why I avoid “art directed” blog posts […] For me, anything that gets in the wa…",
-      "link": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts/",
-      "image": "https://cdn.jim-nielsen.com/blog/2026/art-direction/art-directed-post-example.png",
-      "feed_name": "Jim Nielsen’s Blog",
-      "feed_title": "Jim Nielsen’s Blog",
-      "category": "personal blogs",
-      "feed_url": "https://blog.jim-nielsen.com/feed.xml",
-      "feed_icon": "https://blog.jim-nielsen.com/icon-512.png"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
