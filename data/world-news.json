@@ -1,9 +1,23 @@
 {
   "category": "World News",
-  "updated": "2027-01-01T00:03:45.263803+00:00",
+  "updated": "2027-01-01T00:33:39.619642+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+      "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+      "published": "2027-01-01T00:21:33+00:00",
+      "author": "Ian Austen",
+      "description": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
+      "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+      "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cxr556j571y1o#0",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -17,6 +31,20 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/global-new-year-celebrations-kick-off-as-new-zealand-rings-in-2027-12534930#publisher=newsstand",
+      "title": "New Year 2027 Celebrations Across Globe Blend Tradition And Fireworks",
+      "published": "2026-12-31T23:44:31+00:00",
+      "author": null,
+      "description": "Auckland in New Zealand became the first major city in the world to welcome 2027",
+      "link": "https://www.ndtv.com/world-news/global-new-year-celebrations-kick-off-as-new-zealand-rings-in-2027-12534930#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/stw2hrhp4_new-zealand_625x300_31_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
@@ -73,20 +101,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-      "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-      "published": "2026-12-31T23:25:46+00:00",
-      "author": "Ian Austen",
-      "description": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
-      "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-      "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/uk/an-afghan-refugee-girl-watched-her-qualified-engineer-mother-struggle-to-find-work-in-britain-and-turned-that-experience-into-a-language-learning-start-up-that-raised-over-1-5-million/articleshow/137192849.cms",
@@ -955,20 +969,6 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/global-new-year-celebrations-kick-off-as-new-zealand-rings-in-2027-12534930#publisher=newsstand",
-      "title": "Global New Year Celebrations Kick Off As New Zealand Rings In 2027",
-      "published": "2026-12-31T15:07:29+00:00",
-      "author": null,
-      "description": "Auckland in New Zealand became the first major city in the world to welcome 2027",
-      "link": "https://www.ndtv.com/world-news/global-new-year-celebrations-kick-off-as-new-zealand-rings-in-2027-12534930#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/stw2hrhp4_new-zealand_625x300_31_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "https://www.ndtv.com/world-news/russia-ukraine-swap-350-prisoners-of-war-each-in-latest-exchange-12535811#publisher=newsstand",

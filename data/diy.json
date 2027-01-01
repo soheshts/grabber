@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2027-01-01T00:03:45.263803+00:00",
+  "updated": "2027-01-01T00:33:39.619642+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1461484",
+      "title": "A Look Inside the ESP32-S3’s Multi-Die Package",
+      "published": "2027-01-01T00:00:51+00:00",
+      "author": "Maya Posch",
+      "description": "With Espressif’s ESP32-S3 MCU being one of the most cost-effective ways to add significant processing power as well as Wi-Fi and Bluetooth LE functionality to a project, it’s little wonder …read more",
+      "link": "https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/esp32-s3_no_can_electronupdate_youtube.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/system-informer-free-open-source-task-manager-windows-11-should-ship-with/",
       "title": "System Informer is the free, open-source Task Manager Windows 11 should ship with",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://abeautifulmess.com/feed",
       "feed_icon": "https://abeautifulmess.com/wp-content/uploads/2016/12/cropped-ABM-Favicon-60x60.jpg"
-    },
-    {
-      "id": "https://www.makeuseof.com/arc-browser-closing-down-remove-data/",
-      "title": "I loved Arc but it's officially time to get everything out of it",
-      "published": "2026-12-17T13:30:16+00:00",
-      "author": "Afam Onyimadu",
-      "description": "Before trusting any new browser, check how you'd leave it.",
-      "link": "https://www.makeuseof.com/arc-browser-closing-down-remove-data/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/installing-the-arc-browser.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
