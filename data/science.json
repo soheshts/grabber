@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2027-01-01T22:33:41.933309+00:00",
+  "updated": "2027-01-01T23:03:59.114798+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+      "title": "How A.I. Coaxes Us to Turn Our Brains Off",
+      "published": "2027-01-01T22:47:56+00:00",
+      "author": "Nicholas Carr",
+      "description": "The alarming consequences of offloading our cognitive tasks to machines.",
+      "link": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+      "image": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-mediumSquareAt3X.jpg",
+      "feed_name": "NYT > Science",
+      "feed_title": "NYT > Science",
+      "category": "science",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o#0",
       "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
@@ -264,20 +278,6 @@
       "description": "Congress stopped short of approving any major changes to the Federal Emergency Management Agency. But it did take steps to help disaster survivors access help.",
       "link": "https://www.nytimes.com/2027/01/01/climate/disaster-aid-applications-fema.html",
       "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01cli-disaster-aid-flbp/01cli-disaster-aid-flbp-mediumSquareAt3X.jpg",
-      "feed_name": "NYT > Science",
-      "feed_title": "NYT > Science",
-      "category": "science",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
-      "title": "How A.I. Coaxes Us to Turn Our Brains Off",
-      "published": "2027-01-01T10:00:25+00:00",
-      "author": "Nicholas Carr",
-      "description": "The alarming consequences of offloading our cognitive tasks to machines.",
-      "link": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
-      "image": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-mediumSquareAt3X.jpg",
       "feed_name": "NYT > Science",
       "feed_title": "NYT > Science",
       "category": "science",

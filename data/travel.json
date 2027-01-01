@@ -1,9 +1,23 @@
 {
   "category": "travel",
-  "updated": "2027-01-01T22:33:41.933309+00:00",
-  "count": 194,
+  "updated": "2027-01-01T23:03:59.114798+00:00",
+  "count": 195,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+      "title": "JetBlue Plane Lands With Collapsed Nose Gear at Florida Airport",
+      "published": "2027-01-01T22:55:44+00:00",
+      "author": "Johnny Diaz",
+      "description": "Passengers were evacuated from the aircraft after it came to rest at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
+      "link": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+      "image": null,
+      "feed_name": "NYT > Travel",
+      "feed_title": "NYT > Travel",
+      "category": "travel",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Travel.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "https://www.nytimes.com/2026/12/25/travel/alps-skiing-climate-change.html",
       "title": "As the Alps Get Warmer, Resorts Build New Lifts to Keep Skiing Alive",

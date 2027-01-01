@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2027-01-01T22:33:41.933309+00:00",
+  "updated": "2027-01-01T23:03:59.114798+00:00",
   "count": 409,
   "summary": null,
   "items": [
+    {
+      "id": "https://gfscott.com/blog/books-2026/",
+      "title": "The books I read in 2026",
+      "published": "2027-01-01T18:00:00+00:00",
+      "author": "Graham F. Scott",
+      "description": "Not a very long list this year but I’m choosing not to care because trying to minimax your cultural consumption feels like philistine stuff. Still, something to mind. Against Identity: The Wisdom of Escaping the Self , by Alexander Douglas Death to Order: A Modern History of Assassination , by Simon Ball How to Pronounce Knife , by Souvankham Thammavongsa Hyperpolitics , by Anton Jäger I Deliver Parcels in Beijing , by Hu Anyan, translated by Jack Hargreaves Minor Black Figures , by Brandon Tay…",
+      "link": "https://gfscott.com/blog/books-2026/",
+      "image": null,
+      "feed_name": "Graham F. Scott: Blog",
+      "feed_title": "Graham F. Scott: Blog",
+      "category": "personal blogs",
+      "feed_url": "https://gfscott.com/blog/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=gfscott.com&sz=64"
+    },
     {
       "id": "https://rachelandrew.co.uk/?p=4107",
       "title": "2026 in review",
@@ -5001,20 +5015,6 @@
       "category": "personal blogs",
       "feed_url": "https://www.mikestreety.co.uk/rss",
       "feed_icon": "https://www.mikestreety.co.uk/assets/img/favicon-512.png"
-    },
-    {
-      "id": "https://meiert.com/blog/optimization-measures-40/",
-      "title": "Website Optimization Measures, Part XL",
-      "published": "2026-12-02T23:00:00+00:00",
-      "author": null,
-      "description": "From website versioning to viewport metadata to indexing matters to dark mode to testing to GitHub workflows to CDN settings to WOFF to redirects.",
-      "link": "https://meiert.com/blog/optimization-measures-40/",
-      "image": "https://d3rdtowr0c5lpf.cloudfront.net/media/social.png",
-      "feed_name": "Blog (Web Development, Mostly) · Jens Oliver Meiert",
-      "feed_title": "Jens Oliver Meiert · Code Optimization, Digital Defense, Models of Reality",
-      "category": "personal blogs",
-      "feed_url": "https://meiert.com/en/feed/",
-      "feed_icon": "https://meiert.com/media/social.png"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
