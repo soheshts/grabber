@@ -1,9 +1,37 @@
 {
   "category": "science",
-  "updated": "2027-01-01T08:03:29.697359+00:00",
+  "updated": "2027-01-01T08:33:19.677580+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo#0",
+      "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+      "published": "2027-01-01T08:26:42+00:00",
+      "author": null,
+      "description": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://sciencebasedmedicine.org/?p=126855",
+      "title": "Science Based Satire: With 0 Cases of Measles This Entire Year, RFK’s Haters Owe Him an Apology",
+      "published": "2027-01-01T08:01:00+00:00",
+      "author": "Jonathan Howard",
+      "description": "1-1-2027 12:01 AM The post Science Based Satire: With 0 Cases of Measles This Entire Year, RFK’s Haters Owe Him an Apology first appeared on Science-Based Medicine .",
+      "link": "https://sciencebasedmedicine.org/science-based-satire-with-0-cases-of-measles-this-entire-year-rfks-haters-owe-him-an-apology/?utm_source=rss&utm_medium=rss&utm_campaign=science-based-satire-with-0-cases-of-measles-this-entire-year-rfks-haters-owe-him-an-apology",
+      "image": "https://sciencebasedmedicine.org/wp-content/uploads/2026/12/image-12-480x480.png",
+      "feed_name": "Science-Based Medicine",
+      "feed_title": "Science-Based Medicine",
+      "category": "science",
+      "feed_url": "https://sciencebasedmedicine.org/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=sciencebasedmedicine.org&sz=64"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cw0778394981o#0",
       "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
@@ -129,20 +157,6 @@
       "category": "science",
       "feed_url": "https://pa.tedcdn.com/feeds/talks.rss",
       "feed_icon": "https://assets.pippa.io/shows/67587e77c705e441797aff96/show-cover.png"
-    },
-    {
-      "id": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo#0",
-      "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
-      "published": "2027-01-01T06:56:01+00:00",
-      "author": null,
-      "description": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
-      "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
-      "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o#0",
@@ -13984,20 +13998,6 @@
       "description": "Researchers from the ARC Center of Excellence for Transformative Meta-Optical Systems (TMOS) at the Australian National University (ANU) have developed a highly sensitive infrared detector using an array of nanowires, opening new possibilities for low-light imaging, night vision and optical communications.",
       "link": "https://phys.org/news/2026-12-tiny-nanowires-pave-ultrasensitive-infrared.html",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/tiny-nanowires-pave-th.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "news716735419",
-      "title": "Parliamentary involvement raises public backing for international organization decisions",
-      "published": "2026-12-17T20:40:01+00:00",
-      "author": null,
-      "description": "With the rise of parties ranging from the right wing to the far right, international organizations (IOs) such as the EU and NATO are facing increasingly strong headwinds. International parliamentary institutions, or IPIs for short, were established as a means of increasing public acceptance of international organizations. Did that work?",
-      "link": "https://phys.org/news/2026-12-parliamentary-involvement-international-decisions.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/parliament.jpg",
       "feed_name": "Phys.org - latest science and technology news stories",
       "feed_title": "Phys.org - latest science and technology news stories",
       "category": "science",
