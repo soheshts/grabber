@@ -1,13 +1,13 @@
 {
   "category": "World News",
-  "updated": "2027-01-01T14:03:47.584988+00:00",
+  "updated": "2027-01-01T14:34:26.125547+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
       "id": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
       "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
-      "published": "2027-01-01T13:39:48+00:00",
+      "published": "2027-01-01T14:23:49+00:00",
       "author": "Adam Rasgon and Abu Bakr Bashir",
       "description": "The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
       "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
@@ -17,6 +17,48 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+      "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+      "published": "2027-01-01T14:22:17+00:00",
+      "author": "Maria Varenikova",
+      "description": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
+      "link": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00int-ukraine-manicurists-02-fgkb/00int-ukraine-manicurists-02-fgkb-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+      "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+      "published": "2027-01-01T14:16:10+00:00",
+      "author": "Yeganeh Torbati",
+      "description": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Iran-talks-lwgj/01Iran-talks-lwgj-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/us-cuba-conflict-cubans-would-rather-die-fighting-than-yield-to-the-us-officials-say-12539078#publisher=newsstand",
+      "title": "Cubans \"Would Rather Die Fighting\" Than Yield To The US, Officials Say",
+      "published": "2027-01-01T13:58:34+00:00",
+      "author": null,
+      "description": "Trump ordered airstrikes that struck a military shipyard in Havana on Monday.",
+      "link": "https://www.ndtv.com/world-news/us-cuba-conflict-cubans-would-rather-die-fighting-than-yield-to-the-us-officials-say-12539078#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2027-01/a2udjd64e_us-cuba-conflict_625x300_01_January_27.jpeg",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/illegal-entry-into-the-us-invalid-drivers-license-fatal-road-crash-and-then-release-from-jail-indian-origin-truck-driver-amritpal-singh-accused-of-fatal-oregon-hit-and-run-arrested-by-ice/articleshow/137225898.cms",
@@ -73,6 +115,20 @@
       "category": "World News",
       "feed_url": "https://www.theguardian.com/world/rss",
       "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
+    },
+    {
+      "id": "https://www.ndtv.com/feature/hit-by-inflation-japan-replaces-toys-with-vegetables-toilet-paper-in-claw-machines-12538952#publisher=newsstand",
+      "title": "Hit By Inflation, Japan Replaces Toys With Vegetables, Toilet Paper In Claw Machines",
+      "published": "2027-01-01T13:15:44+00:00",
+      "author": null,
+      "description": "Claw machines in Japan have shifted from toys to essentials to help consumers amid rising costs.",
+      "link": "https://www.ndtv.com/feature/hit-by-inflation-japan-replaces-toys-with-vegetables-toilet-paper-in-claw-machines-12538952#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2027-01/llm77x898_as_625x300_01_January_27.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o#0",
@@ -299,20 +355,6 @@
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     },
     {
-      "id": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-      "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-      "published": "2027-01-01T11:31:28+00:00",
-      "author": "Yeganeh Torbati",
-      "description": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
-      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Iran-talks-lwgj/01Iran-talks-lwgj-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
       "id": "https://timesofindia.indiatimes.com/world/uk/a-61-year-old-scottish-mother-in-poor-health-faces-losing-the-council-house-she-has-rented-for-30-years-because-of-her-sons-drug-conviction-a-sheriff-had-let-her-stay-but-an-appeal-court-has-sided-with-the-council/articleshow/137176801.cms",
       "title": "Scottish mother, 61, faces eviction after son's drug conviction, appea court rules",
       "published": "2027-01-01T11:31:00+00:00",
@@ -387,7 +429,7 @@
       "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
       "published": "2027-01-01T10:41:37+00:00",
       "author": null,
-      "description": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+      "description": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
       "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg",
       "feed_name": "BBC News - World",
@@ -481,12 +523,12 @@
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
-      "id": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html",
+      "id": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
       "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
-      "published": "2027-01-01T10:02:05+00:00",
+      "published": "2027-01-01T10:02:06+00:00",
       "author": "Annie Correal",
       "description": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
-      "link": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html",
+      "link": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
       "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-cuba-mood-01-pqkb/01int-cuba-mood-01-pqkb-mediumSquareAt3X.jpg",
       "feed_name": "NYT",
       "feed_title": "NYT > World News",
@@ -495,13 +537,13 @@
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
-      "id": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
-      "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
-      "published": "2027-01-01T10:00:39+00:00",
-      "author": "Maria Varenikova",
-      "description": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
-      "link": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00int-ukraine-manicurists-02-fgkb/00int-ukraine-manicurists-02-fgkb-mediumSquareAt3X.jpg",
+      "id": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html",
+      "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+      "published": "2027-01-01T10:02:05+00:00",
+      "author": "Annie Correal",
+      "description": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
+      "link": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html",
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-cuba-mood-01-pqkb/01int-cuba-mood-01-pqkb-mediumSquareAt3X.jpg",
       "feed_name": "NYT",
       "feed_title": "NYT > World News",
       "category": "World News",
@@ -13961,48 +14003,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo#2",
-      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-      "published": "2026-12-27T16:40:24+00:00",
-      "author": null,
-      "description": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
-      "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/more-marylanders-are-moving-to-pennsylvania-for-cheaper-homes-lower-taxes-and-more-space-the-state-lost-5600-residents-to-its-neighbour-in-2024-raising-concerns-over-tax-revenue-and-local-businesses/articleshow/137086635.cms",
-      "title": "Maryland loses 5,600 residents to Pennsylvania as families seek cheaper homes and lower taxes",
-      "published": "2026-12-27T16:39:42+00:00",
-      "author": "TOI World Desk",
-      "description": "Maryland is seeing more residents move to Pennsylvania as families look for affordable homes, lower taxes and more space. In 2024, the state recorded a net migration loss of approximately 5,600 people to its neighbour. While some households say the move has improved their finances, economists warn that population decline could affect tax collections and local businesses.",
-      "link": "https://timesofindia.indiatimes.com/world/us/more-marylanders-are-moving-to-pennsylvania-for-cheaper-homes-lower-taxes-and-more-space-the-state-lost-5600-residents-to-its-neighbour-in-2024-raising-concerns-over-tax-revenue-and-local-businesses/articleshow/137086635.cms",
-      "image": "https://static.toiimg.com/photo/msid-137086693,imgsize-137139.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/over-50-chinese-payment-companies-targeted-by-ai-driven-cyber-attacks-12518848#publisher=newsstand",
-      "title": "Over 50 Chinese Payment Companies Targeted By AI-Driven Cyber Attacks: Report",
-      "published": "2026-12-27T16:38:59+00:00",
-      "author": null,
-      "description": "The attackers exploited weaknesses in companies' internal management systems",
-      "link": "https://www.ndtv.com/world-news/over-50-chinese-payment-companies-targeted-by-ai-driven-cyber-attacks-12518848#publisher=newsstand",
-      "image": "https://i.ndtvimg.com/i/2017-09/cyber-crime-generic-istock_650x400_81504427706.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     }
   ]
 }

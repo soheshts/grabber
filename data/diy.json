@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2027-01-01T14:03:47.584988+00:00",
+  "updated": "2027-01-01T14:34:26.125547+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/5-google-maps-features-i-wish-id-set-up-sooner/",
+      "title": "5 Google Maps features I wish I’d set up sooner",
+      "published": "2027-01-01T14:30:20+00:00",
+      "author": "T.M. Amrita",
+      "description": "Navigate seamlessly with these tweaks.",
+      "link": "https://www.howtogeek.com/5-google-maps-features-i-wish-id-set-up-sooner/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/256765.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/home-network-speed-test/",
+      "title": "There's a better way to test your home network than running Speedtest",
+      "published": "2027-01-01T14:30:20+00:00",
+      "author": "Jonathon Jachura",
+      "description": "Two Mac minis and a free utility showed me where my missing megabits were going.",
+      "link": "https://www.makeuseof.com/home-network-speed-test/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/two-mac-minis-running-iperf3-over-wifi-898a9aa0350cf1c865f36489ed19ac6e.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/i-tested-4-weird-phone-photography-tricks-that-actually-work/",
       "title": "I tested 4 weird phone photography tricks that actually work",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/reduce-winter-energy-bills-with-thermal-camera/",
-      "title": "I’m counting on this gadget to keep my winter energy bills in check",
-      "published": "2026-12-17T17:30:16+00:00",
-      "author": "Pankil Shah",
-      "description": "I stopped paying to heat the street.",
-      "link": "https://www.makeuseof.com/reduce-winter-energy-bills-with-thermal-camera/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/thermal-master-thor-004-in-hand.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/tested-ubuntu-2610-fedora-45-linux-mint-on-same-laptop-1-came-out-on-top/",
-      "title": "I tested Ubuntu 26.10, Fedora 45, and Linux Mint on the same laptop, and 1 clearly came out on top",
-      "published": "2026-12-17T17:30:15+00:00",
-      "author": "Umair Khurshid",
-      "description": "A few simple benchmarks show how these Linux distros stack up in everyday use!",
-      "link": "https://www.howtogeek.com/tested-ubuntu-2610-fedora-45-linux-mint-on-same-laptop-1-came-out-on-top/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/01/laptop-displaying-ubuntu-desktop-flanked-by-fedora-and-linux-mint-screens-with-a-smiling-tux-penguin.png",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
