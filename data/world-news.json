@@ -1,9 +1,37 @@
 {
   "category": "World News",
-  "updated": "2027-01-01T15:04:39.558116+00:00",
+  "updated": "2027-01-01T15:33:39.611410+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o#0",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "published": "2027-01-01T15:21:46+00:00",
+      "author": null,
+      "description": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d90/live/c634cef0-05f6-11f2-b462-6bbda1ac84cb.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+      "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+      "published": "2027-01-01T14:59:02+00:00",
+      "author": "Ben Quinn Political correspondent",
+      "description": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an apparent riposte to critics of the city including Donald Trump. “London is for everyone. Come and see for yourself,” said a voiceover from Khan, whose office is spending £7m on a campaign to challenge disinformation about…",
+      "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
+    },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/a-georgia-widow-was-offered-1-million-for-her-husbands-half-of-a-business-but-only-if-she-gave-up-any-other-claims-against-his-partner-judges-have-now-ruled-that-the-offer-may-not-count-and-revived-her-case/articleshow/137166277.cms",
       "title": "Georgia Widow's $1 Million Business Buyout Dispute Revived After Appeals Court Questions Partner's Offer",
@@ -59,6 +87,20 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/ayatollah-ali-khamenei-had-a-plan-for-his-own-assassination-it-was-called-code-110-12539145#publisher=newsstand",
+      "title": "Ayatollah Ali Khamenei Had A Plan For His Own Assassination. It Was Called Code 110",
+      "published": "2027-01-01T14:13:57+00:00",
+      "author": null,
+      "description": "Iran prepared for war by mapping out aggressive, escalating retaliation for over two dozen scenarios",
+      "link": "https://www.ndtv.com/world-news/ayatollah-ali-khamenei-had-a-plan-for-his-own-assassination-it-was-called-code-110-12539145#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2027-01/q3t9dygi2_ayatollah-ali-khamenei-afp_625x300_01_January_27.jpeg",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "https://www.ndtv.com/world-news/us-cuba-conflict-cubans-would-rather-die-fighting-than-yield-to-the-us-officials-say-12539078#publisher=newsstand",
@@ -1266,6 +1308,20 @@
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo#0",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "published": "2027-01-01T01:08:55+00:00",
+      "author": null,
+      "description": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo#1",
       "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
       "published": "2027-01-01T01:08:55+00:00",
       "author": null,
@@ -13947,62 +14003,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/owners-of-about-220-new-york-vacation-homes-said-a-towns-treated-wastewater-was-feeding-harmful-algae-in-their-private-32-acre-lake-a-jury-sided-with-the-town-but-judges-have-overturned-that-and-ordered-a-new-trial/articleshow/137087683.cms",
-      "title": "New Trial Ordered in Lake Dispute: Appeals court revives pollution claims; case returns to lower court",
-      "published": "2026-12-27T17:10:58+00:00",
-      "author": "TOI World Desk",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/us/owners-of-about-220-new-york-vacation-homes-said-a-towns-treated-wastewater-was-feeding-harmful-algae-in-their-private-32-acre-lake-a-jury-sided-with-the-town-but-judges-have-overturned-that-and-ordered-a-new-trial/articleshow/137087683.cms",
-      "image": "https://static.toiimg.com/photo/msid-137087705,imgsize-213829.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/an-ohio-couple-bought-a-tennessee-house-nine-months-after-the-city-approved-a-road-through-it-they-received-490000-when-the-property-was-acquired-but-a-judge-has-now-dismissed-their-lawsuit-over-its-demolition/articleshow/137086407.cms",
-      "title": "Judge dismisses Ohio couple’s lawsuit after Tennessee city takes and demolishes their home",
-      "published": "2026-12-27T17:10:09+00:00",
-      "author": "TOI World Desk",
-      "description": "An Ohio couple lost their federal lawsuit challenging Pigeon Forge's acquisition and demolition of their Tennessee home. Judge Charles Atchley found no constitutional violations, noting they purchased the property after the route was approved. The court rejected allegations that Wear influenced the route for a nearby campground, and dismissed conspiracy and retaliation claims. The city had offered $490,000, later set as fair market value after the couple refused it.",
-      "link": "https://timesofindia.indiatimes.com/world/us/an-ohio-couple-bought-a-tennessee-house-nine-months-after-the-city-approved-a-road-through-it-they-received-490000-when-the-property-was-acquired-but-a-judge-has-now-dismissed-their-lawsuit-over-its-demolition/articleshow/137086407.cms",
-      "image": "https://static.toiimg.com/photo/msid-137086827,imgsize-1716885.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/an-arizona-woman-added-her-husband-to-the-title-of-her-home-so-she-could-refinance-it-and-avoid-a-forced-sale-after-an-earlier-divorce-he-filed-for-divorce-months-later-and-judges-have-now-upheld-his-5000-share/articleshow/137087283.cms",
-      "title": "Arizona woman adds husband to home title to avoid forced sale; court upholds his $5,000 share after divorce",
-      "published": "2026-12-27T17:00:49+00:00",
-      "author": null,
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/us/an-arizona-woman-added-her-husband-to-the-title-of-her-home-so-she-could-refinance-it-and-avoid-a-forced-sale-after-an-earlier-divorce-he-filed-for-divorce-months-later-and-judges-have-now-upheld-his-5000-share/articleshow/137087283.cms",
-      "image": "https://static.toiimg.com/photo/msid-137087355,imgsize-139502.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/sheikh-hasina-will-march-towards-india-bangladesh-border-on-monday-awami-league-to-ndtv-12518891#publisher=newsstand",
-      "title": "Sheikh Hasina Will March Towards India-Bangladesh Border On Monday: Awami League To NDTV",
-      "published": "2026-12-27T16:58:02+00:00",
-      "author": null,
-      "description": "The spokesperson claimed that Hasina has witnessed growing public support on the streets of Bangladesh",
-      "link": "https://www.ndtv.com/world-news/sheikh-hasina-will-march-towards-india-bangladesh-border-on-monday-awami-league-to-ndtv-12518891#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2018-12/9hl9bfqg_sheikh-hasina-reuters_625x300_31_December_18.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     }
   ]
 }

@@ -1,9 +1,37 @@
 {
   "category": "science",
-  "updated": "2027-01-01T15:04:39.558116+00:00",
+  "updated": "2027-01-01T15:33:39.611410+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o#0",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "published": "2027-01-01T15:17:33+00:00",
+      "author": null,
+      "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+      "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+      "published": "2027-01-01T15:16:44+00:00",
+      "author": "Cade Metz and Eli Tan",
+      "description": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
+      "link": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31SCI-WANG-MEMO-jlgf/31SCI-WANG-MEMO-jlgf-mediumSquareAt3X.jpg",
+      "feed_name": "NYT > Science",
+      "feed_title": "NYT > Science",
+      "category": "science",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "news717244883",
       "title": "Early farmers in Spain baked stone to make blades 7,400 years ago",
@@ -59,6 +87,20 @@
       "category": "science",
       "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+      "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+      "published": "2027-01-01T12:53:41+00:00",
+      "author": null,
+      "description": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation. The breakthrough could open the door to an entirely new approach to treating the disorder.",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+      "image": "https://www.sciencedaily.com/images/1920/human-brain-activity-neuron-close-up.webp",
+      "feed_name": "Latest Science News -- ScienceDaily",
+      "feed_title": "Latest Science News -- ScienceDaily",
+      "category": "science",
+      "feed_url": "https://www.sciencedaily.com/rss/all.xml",
+      "feed_icon": "https://www.sciencedaily.com/images/scidaily-logo-rss.png"
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo#0",
@@ -369,20 +411,6 @@
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
-      "id": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
-      "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
-      "published": "2027-01-01T01:39:05+00:00",
-      "author": "Cade Metz and Eli Tan",
-      "description": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
-      "link": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31SCI-WANG-MEMO-jlgf/31SCI-WANG-MEMO-jlgf-mediumSquareAt3X.jpg",
-      "feed_name": "NYT > Science",
-      "feed_title": "NYT > Science",
-      "category": "science",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
       "id": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o#0",
       "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
       "published": "2026-12-31T19:11:20+00:00",
@@ -409,20 +437,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o#0",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "published": "2026-12-31T17:53:40+00:00",
-      "author": null,
-      "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
-      "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "news717940191",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html",
-      "title": "New Species of Shrew Discovered in Colorado",
-      "published": "2026-12-17T21:29:18+00:00",
-      "author": "Emily Anthes",
-      "description": "Scientists have discovered a new species of shrew hiding in the mountain forests of Colorado.",
-      "link": "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html",
-      "image": null,
-      "feed_name": "NYT > Science",
-      "feed_title": "NYT > Science",
-      "category": "science",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     }
   ]
 }
