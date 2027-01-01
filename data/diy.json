@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2027-01-01T12:33:36.135664+00:00",
+  "updated": "2027-01-01T13:03:53.146762+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/i-regret-buying-an-ultrawide-monitor/",
+      "title": "I regret buying an ultrawide monitor",
+      "published": "2027-01-01T13:01:20+00:00",
+      "author": "Dipan Saha",
+      "description": "It’s a bittersweet experience.",
+      "link": "https://www.makeuseof.com/i-regret-buying-an-ultrawide-monitor/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2025/12/dell-ultrawide-3.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/linux-mint-27-is-ubuntu-2604-without-the-snaps-and-its-better-for-it/",
+      "title": "Linux Mint 27 is Ubuntu 26.04 without the Snaps, and it's better for it",
+      "published": "2027-01-01T13:00:19+00:00",
+      "author": "Haroon Javed",
+      "description": "Linux Mint 27 gives you Ubuntu's strengths without pushing Snap.",
+      "link": "https://www.howtogeek.com/linux-mint-27-is-ubuntu-2604-without-the-snaps-and-its-better-for-it/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/linux-mint-27-release-image-01.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/google-pixel-11-series-gets-a-price-hike-making-waiting-a-costly-mistake/",
       "title": "Google Pixel 11 series gets a price hike, making waiting a costly mistake",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/claude-code-context-window-plugin/",
-      "title": "This free plugin stops Claude Code from wasting its context window",
-      "published": "2026-12-17T16:45:16+00:00",
-      "author": "Tashreef Shareef",
-      "description": "No more context window limit.",
-      "link": "https://www.makeuseof.com/claude-code-context-window-plugin/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/claude-code-terminal-context-usage-macbook.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1435504",
-      "title": "Heroes of Might and Magic II Ported to the ZX Evolution",
-      "published": "2026-12-17T16:30:26+00:00",
-      "author": "Zoe Skyforest",
-      "description": "Heroes of Might and Magic II was released in 1996 for MS-DOS, Windows, and classic MacOS. [Andrew Lazarev] has recently been working to port the classic game to the ZX …read more",
-      "link": "https://hackaday.com/2026/12/17/heroes-of-might-and-magic-ii-ported-to-the-zx-evolution/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/hmm2-loading-e1797485420145.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }

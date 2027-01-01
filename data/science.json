@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2027-01-01T12:33:36.135664+00:00",
+  "updated": "2027-01-01T13:03:53.146762+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo#0",
+      "title": "Storm Eric brings snow and ice warnings for parts of UK",
+      "published": "2027-01-01T12:47:33+00:00",
+      "author": null,
+      "description": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+      "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ad6/live/9acf8c20-05d6-11f2-8284-810c579fb08b.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cw0778394981o#0",
       "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
@@ -45,20 +59,6 @@
       "category": "science",
       "feed_url": "http://rss.sciam.com/sciam/60secsciencepodcast",
       "feed_icon": "https://megaphone-images.spotifycdn.com/podcasts/9e578524-a403-11ee-a6cf-cbcdcc0e11fb/image/ec5ff1c72de2a19d67bc6425661674b1.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo#0",
-      "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
-      "published": "2027-01-01T10:15:18+00:00",
-      "author": null,
-      "description": "The start of 2027 has seen snowfall for some in the UK, including the west of England, the Midlands and south Wales.",
-      "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1741/live/bf419110-05c8-11f2-a0fd-d55129ceb920.jpg",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
-      "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://www.nytimes.com/2027/01/01/science/doomsday-ai.html",
