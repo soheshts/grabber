@@ -1,9 +1,23 @@
 {
   "category": "funny",
-  "updated": "2027-01-01T07:33:45.069809+00:00",
-  "count": 803,
+  "updated": "2027-01-01T08:03:29.697359+00:00",
+  "count": 802,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.penny-arcade.com/comic/2027/01/01/the-cult-of-the-spool",
+      "title": "The Cult Of The Spool",
+      "published": "2027-01-01T08:01:00+00:00",
+      "author": null,
+      "description": "New Comic: The Cult Of The Spool",
+      "link": "https://www.penny-arcade.com/comic/2027/01/01/the-cult-of-the-spool",
+      "image": "https://assets.penny-arcade.com/comics/20270101-2LUTCne9.jpg",
+      "feed_name": "Penny Arcade",
+      "feed_title": "Penny Arcade",
+      "category": "funny",
+      "feed_url": "https://www.penny-arcade.com/feed",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.penny-arcade.com&sz=64"
+    },
     {
       "id": "https://theonion.com/?p=1851712568",
       "title": "Sweating, Crying Anderson Cooper Admits New Year’s Eve Ayahuasca Was Bad Idea",
@@ -11217,34 +11231,6 @@
       "category": "funny",
       "feed_url": "http://feeds.feedburner.com/icanhascheezburger",
       "feed_icon": "https://i.chzbgr.com/s/unversioned/images/logos/IcanHas_logo_ol.png"
-    },
-    {
-      "id": "https://www.penny-arcade.com/comic/2026/12/02/the-sacred-timeline",
-      "title": "The Sacred Timeline",
-      "published": "2026-12-02T08:01:00+00:00",
-      "author": null,
-      "description": "New Comic: The Sacred Timeline",
-      "link": "https://www.penny-arcade.com/comic/2026/12/02/the-sacred-timeline",
-      "image": "https://assets.penny-arcade.com/comics/20261202-HavoKeBO.jpg",
-      "feed_name": "Penny Arcade",
-      "feed_title": "Penny Arcade",
-      "category": "funny",
-      "feed_url": "https://www.penny-arcade.com/feed",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.penny-arcade.com&sz=64"
-    },
-    {
-      "id": "https://dash.penny-arcade.com/comic/2026/12/02/the-sacred-timeline",
-      "title": "The Sacred Timeline",
-      "published": "2026-12-02T08:01:00+00:00",
-      "author": null,
-      "description": "New Comic: The Sacred Timeline",
-      "link": "https://dash.penny-arcade.com/comic/2026/12/02/the-sacred-timeline",
-      "image": null,
-      "feed_name": "Penny Arcade",
-      "feed_title": "Penny Arcade",
-      "category": "funny",
-      "feed_url": "https://www.penny-arcade.com/feed",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=dash.penny-arcade.com&sz=64"
     }
   ]
 }
