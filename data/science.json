@@ -1,6 +1,6 @@
 {
   "category": "science",
-  "updated": "2027-01-01T12:03:36.338732+00:00",
+  "updated": "2027-01-01T12:33:36.135664+00:00",
   "count": 1000,
   "summary": null,
   "items": [
@@ -17,6 +17,20 @@
       "category": "science",
       "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.scientificamerican.com/article/what-makes-a-new-year-anyway/",
+      "title": "What makes a ‘new’ year, anyway?",
+      "published": "2027-01-01T11:45:00+00:00",
+      "author": null,
+      "description": "On January 1 we celebrate the start of a new year. But is this date written in the stars, or is it just an arbitrary quirk of our calendars? The answer is complicated",
+      "link": "https://www.scientificamerican.com/article/what-makes-a-new-year-anyway/",
+      "image": "https://static.scientificamerican.com/dam/asset/93481cb5-51c9-4852-8a31-34608bbcb885/shutterstock_4214643537-WEB.jpg?m=1798126309.185&w=1200",
+      "feed_name": "Scientific American Content: Global",
+      "feed_title": "Scientific American Content: Global",
+      "category": "science",
+      "feed_url": "http://rss.sciam.com/ScientificAmerican-Global",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.scientificamerican.com&sz=64"
     },
     {
       "id": "6add4eb8-0530-11f2-8776-c35f5ec96539",
@@ -13984,20 +13998,6 @@
       "description": "Scientists have succeeded in the decades-old goal of using carbon dioxide (CO2) as a building block for plastics. Published in Science on Dec. 17, the study led by Takuzo Aida at the RIKEN Center for Emergent Matter Science (CEMS) in Japan details how a room-temperature mixture of two compounds can capture even dilute CO₂ from the air and convert it relatively quickly into plastic.",
       "link": "https://phys.org/news/2026-12-scientists-thin-air-plastic-stiffens.html",
       "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/sustainable-plastics-m.jpg",
-      "feed_name": "Phys.org - latest science and technology news stories",
-      "feed_title": "Phys.org - latest science and technology news stories",
-      "category": "science",
-      "feed_url": "https://phys.org/rss-feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "news716734834",
-      "title": "The Star of Bethlehem may not have been a real star",
-      "published": "2026-12-17T21:00:10+00:00",
-      "author": null,
-      "description": "The description of the Star of Bethlehem in the Gospel of Matthew may not be consistent with the movements of a natural celestial object, according to a study published in npj Heritage Science. The findings, based on astronomical modeling and analysis of ancient Greek texts, suggest that the biblical description may be better understood as a narrative device rather than an account of an astronomical event.",
-      "link": "https://phys.org/news/2026-12-star-bethlehem-real.html",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-star-of-bethlehem.jpg",
       "feed_name": "Phys.org - latest science and technology news stories",
       "feed_title": "Phys.org - latest science and technology news stories",
       "category": "science",
