@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2027-01-01T04:04:03.206136+00:00",
+  "updated": "2027-01-01T04:33:38.898335+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo#0",
+      "title": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
+      "published": "2027-01-01T04:01:24+00:00",
+      "author": null,
+      "description": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o#0",
       "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
@@ -269,20 +283,6 @@
       "category": "science",
       "feed_url": "http://rss.sciam.com/ScientificAmerican-Global",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.scientificamerican.com&sz=64"
-    },
-    {
-      "id": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo#0",
-      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-      "published": "2026-12-31T12:34:04+00:00",
-      "author": null,
-      "description": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
-      "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
-      "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://flowingdata.com/?p=83823",
