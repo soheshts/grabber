@@ -1,6 +1,6 @@
 {
   "category": "gaming",
-  "updated": "2027-01-01T17:34:10.389593+00:00",
+  "updated": "2027-01-01T18:03:35.130721+00:00",
   "count": 1000,
   "summary": null,
   "items": [
@@ -31,6 +31,20 @@
       "category": "gaming",
       "feed_url": "https://www.gamespot.com/feeds/mashup/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.gamespot.com&sz=64"
+    },
+    {
+      "id": "3978add5-6062-4a2d-99ae-5f616c802ef3",
+      "title": "Mattel Reveals an Epic Lineup of DC Comics Figures for 2027",
+      "published": "2027-01-01T17:00:00+00:00",
+      "author": "Jesse Schedeen",
+      "description": "Mattel has regained the rights to DC's vast multiverse of heroes and villains, and they're kicking off 2027 by revealing an epic lineup of new figures covering everything from the Absolute Universe to the DCU.",
+      "link": "https://www.ign.com/articles/mattel-reveals-an-epic-lineup-of-dc-comics-figures-for-2027",
+      "image": "https://assets-prd.ignimgs.com/2027/01/01/dc-figures-mattel-blogroll-1798811386150.jpg",
+      "feed_name": "IGN All",
+      "feed_title": "IGN Articles",
+      "category": "gaming",
+      "feed_url": "http://feeds.ign.com/ign/all",
+      "feed_icon": "https://s3.amazonaws.com/o.assets.images.ign.com/kraken/IGN-Logo-RSS.png"
     },
     {
       "id": "ffc37053-8c70-4ae9-8e50-0b2bb2971f82",
@@ -13989,20 +14003,6 @@
       "category": "gaming",
       "feed_url": "https://www.polygon.com/rss/index.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.polygon.com&sz=64"
-    },
-    {
-      "id": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-      "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
-      "published": "2026-12-19T13:02:40+00:00",
-      "author": "Vikki Blake",
-      "description": "Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance. Read more",
-      "link": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-      "image": "https://assetsio.gnwcdn.com/Halo-Firefight-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "feed_name": "Eurogamer.net",
-      "feed_title": "Eurogamer.net Latest Articles Feed",
-      "category": "gaming",
-      "feed_url": "https://www.eurogamer.net/?format=rss",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.eurogamer.net&sz=64"
     }
   ]
 }
