@@ -1,13 +1,41 @@
 {
   "category": "World News",
-  "updated": "2027-01-01T16:04:42.324518+00:00",
+  "updated": "2027-01-01T16:34:29.591949+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o#0",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "published": "2027-01-01T16:22:45+00:00",
+      "author": null,
+      "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+      "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+      "published": "2027-01-01T16:09:08+00:00",
+      "author": "Abdi Latif Dahir",
+      "description": "The Lebanese army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-Lebanon-protests-kbmc/01int-Lebanon-protests-kbmc-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
       "id": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
       "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
-      "published": "2027-01-01T15:54:24+00:00",
+      "published": "2027-01-01T16:06:53+00:00",
       "author": "Showkat Nanda and Jeremy W. Peters",
       "description": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
       "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
@@ -17,6 +45,34 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/pots-and-pans-not-weapons-cuban-president-miguel-diaz-canel-mocks-donald-trumps-military-airstrikes-12539525#publisher=newsstand",
+      "title": "'Pots And Pans Not Weapons': Cuban President Mocks Trump's Military Airstrikes",
+      "published": "2027-01-01T15:59:18+00:00",
+      "author": null,
+      "description": "The United States launched predawn airstrikes on Monday on a naval shipyard in Cuba's capital",
+      "link": "https://www.ndtv.com/world-news/pots-and-pans-not-weapons-cuban-president-miguel-diaz-canel-mocks-donald-trumps-military-airstrikes-12539525#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/uv0vd7jzu_trump-diaz-canel-afp_625x300_30_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/in-first-message-after-us-strike-raul-castro-urges-cubans-to-unite-12539544#publisher=newsstand",
+      "title": "In First Message After US Strike, Raul Castro Urges Cubans To Unite",
+      "published": "2027-01-01T15:52:06+00:00",
+      "author": null,
+      "description": "US struck Cuba on Monday.",
+      "link": "https://www.ndtv.com/world-news/in-first-message-after-us-strike-raul-castro-urges-cubans-to-unite-12539544#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2027-01/b5942qojl_raul-castro_625x300_01_January_27.jpeg",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
@@ -33,18 +89,18 @@
       "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o#0",
-      "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
-      "published": "2027-01-01T15:39:51+00:00",
+      "id": "https://www.ndtv.com/world-news/bangladesh-military-buildup-chinese-jets-turkish-helicopters-and-more-battleships-12539531#publisher=newsstand",
+      "title": "Bangladesh Military Buildup: Chinese Jets, Turkish Helicopters And More Battleships",
+      "published": "2027-01-01T15:49:27+00:00",
       "author": null,
-      "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
+      "description": "The announcement of the Chinese fighter jets was made earlier, but the deal was only sealed recently.",
+      "link": "https://www.ndtv.com/world-news/bangladesh-military-buildup-chinese-jets-turkish-helicopters-and-more-battleships-12539531#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/cq88fznvz_j10ce-multirole-combat-aircraft_625x300_25_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
       "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/uk/an-elderly-couple-in-england-built-six-houses-behind-their-violin-workshop-to-pay-for-their-retirement-the-council-says-they-are-42cm-too-tall-and-has-ordered-that-all-six-be-demolished/articleshow/137157444.cms",
@@ -81,7 +137,7 @@
       "author": null,
       "description": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
       "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d90/live/c634cef0-05f6-11f2-b462-6bbda1ac84cb.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1fd/live/ceec2ad0-05ff-11f2-9482-1fe8b740ebf2.jpg",
       "feed_name": "BBC News - World",
       "feed_title": "BBC News",
       "category": "World News",
@@ -385,7 +441,7 @@
     {
       "id": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
       "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
-      "published": "2027-01-01T12:17:10+00:00",
+      "published": "2027-01-01T12:17:11+00:00",
       "author": "Elisabetta Povoledo",
       "description": "The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”",
       "link": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
@@ -13947,62 +14003,6 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/ukraine-strikes-russian-missile-plant-using-domestic-missiles-says-zelensky-12519038#publisher=newsstand",
-      "title": "Ukraine Strikes Russian Missile Plant Using Domestic Missiles, Says Zelensky",
-      "published": "2026-12-27T18:02:28+00:00",
-      "author": null,
-      "description": "The attack targeted the Elektrodetal plant in the Bryansk region",
-      "link": "https://www.ndtv.com/world-news/ukraine-strikes-russian-missile-plant-using-domestic-missiles-says-zelensky-12519038#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2025-03/v1ld7e0g_zelensky_625x300_26_March_25.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/iran-plans-13-budget-increase-for-military-expansion-despite-economic-strains-12519032#publisher=newsstand",
-      "title": "Iran Plans 13% Budget Increase For Military Expansion Despite Economic Strains",
-      "published": "2026-12-27T18:00:39+00:00",
-      "author": null,
-      "description": "Oil revenues have historically accounted for around a third of Iran's state budget",
-      "link": "https://www.ndtv.com/world-news/iran-plans-13-budget-increase-for-military-expansion-despite-economic-strains-12519032#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-11/p2oct5b8_irgc-missile-city_625x300_11_November_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o#0",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "published": "2026-12-27T17:51:10+00:00",
-      "author": null,
-      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o#1",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "published": "2026-12-27T17:51:10+00:00",
-      "author": null,
-      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     }
   ]
 }
