@@ -1,6 +1,6 @@
 {
   "category": "personal blogs",
-  "updated": "2027-01-01T21:03:38.872203+00:00",
+  "updated": "2027-01-01T21:33:17.715192+00:00",
   "count": 409,
   "summary": null,
   "items": [
@@ -51,7 +51,7 @@
       "title": "AI",
       "published": "2027-01-01T05:00:00+00:00",
       "author": null,
-      "description": "Some thoughts on the state of Software Engineering as we head into 2027.",
+      "description": "Some thoughts on the state of software engineering as we head into 2027.",
       "link": "https://jamesiv.es/blog/ai/",
       "image": "https://jamesiv.es/_astro/meta.sY2WxwJ9_2eGBw8.jpg",
       "feed_name": "James Ives",
@@ -1907,6 +1907,20 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/chrisheilmann",
       "feed_icon": "https://www.google.com/s2/favicons?domain=christianheilmann.com&sz=64"
+    },
+    {
+      "id": "https://www.trovster.com/485",
+      "title": "A Day Trip to Lapland",
+      "published": "2026-12-21T10:30:00+00:00",
+      "author": "Trevor Morris",
+      "description": "A summary of my day trip with Monty to Lapland, Finland. We went sledging, rode on a reindeer-pulled sleigh, went on a husky ride, and I rode a snowmobile. We also had plenty of snowball fights.",
+      "link": "https://www.trovster.com/blog/2026/12/a-day-trip-to-lapland",
+      "image": "https://www.trovster.com/images/photos/notes/thumbnails/647827f0-09f0-4cdf-a7dd-7022cc5eb138.jpeg",
+      "feed_name": "code.blog",
+      "feed_title": "Trevor Morris’ latest blog posts",
+      "category": "personal blogs",
+      "feed_url": "https://codeblog.trovster.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.trovster.com&sz=64"
     },
     {
       "id": "https://ronaldsvilcins.com/2026/12/21/object-position-image-subject/",
@@ -5001,20 +5015,6 @@
       "category": "personal blogs",
       "feed_url": "https://meiert.com/en/feed/",
       "feed_icon": "https://meiert.com/media/social.png"
-    },
-    {
-      "id": "https://chriscoyier.net/?p=30012",
-      "title": "Quick Holiday Project: Mashed Potatoes",
-      "published": "2026-12-02T21:23:22+00:00",
-      "author": "Chris Coyier",
-      "description": "I was in charge of the mashed potatoes for Thanksgiving. I watched the swearing guy’s advice. I read the New York Times Cooking stuff. I called my mom. I wrote up my own notes. And then I passed what I had to CodePen AI to make a little recipe website, which it was happy to […]",
-      "link": "https://chriscoyier.net/2026/12/02/quick-holiday-project-mashed-potatoes/",
-      "image": "https://i0.wp.com/chriscoyier.net/wp-content/uploads/2026/12/IMG_0766.jpeg?resize=768%2C1024&quality=89&ssl=1",
-      "feed_name": "Chris Coyier",
-      "feed_title": "Chris Coyier",
-      "category": "personal blogs",
-      "feed_url": "https://chriscoyier.net/feed/",
-      "feed_icon": "https://i0.wp.com/chriscoyier.net/wp-content/uploads/2021/07/IsUISvAq_400x400.jpg?fit=32%2C32&quality=89&ssl=1"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",

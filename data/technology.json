@@ -1,9 +1,37 @@
 {
   "category": "technology",
-  "updated": "2027-01-01T21:03:38.872203+00:00",
+  "updated": "2027-01-01T21:33:17.715192+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.theverge.com/?p=1064085",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "published": "2027-01-01T21:08:31+00:00",
+      "author": "Sean Hollister",
+      "description": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100",
+      "feed_name": "The Verge -  All Posts",
+      "feed_title": "The Verge",
+      "category": "technology",
+      "feed_url": "https://www.theverge.com/rss/index.xml",
+      "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
+    },
+    {
+      "id": "TheNextWeb=72bbe525e9f8bd19264801460e640be8",
+      "title": "Hackers are testing an unfinished iPhone attack on real website visitors",
+      "published": "2027-01-01T21:03:32+00:00",
+      "author": "Darius Popa",
+      "description": "Hackers are building a new iPhone attack on live websites. They test unfinished code on the people who visit, then use the results to improve it. If your iPhone runs any version from iOS 27.0 to 27.2.1, update it now. Two security firms, iVerify and Report URI, shared the findings with Reuters on Thursday and […] This story continues at The Next Web",
+      "link": "https://thenextweb.com/news/d0wnp0ur-iphone-attack-ios-27-website-visitors",
+      "image": "https://media.thenextweb.com/2026/09/hands-typing-on-smartphone-keyboard-dark-background.avif",
+      "feed_name": "The Next Web",
+      "feed_title": "The Next Web",
+      "category": "technology",
+      "feed_url": "https://thenextweb.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
+    },
     {
       "id": "TheNextWeb=baf450175a4a324ca0dfe9fab0319d21",
       "title": "Macron wants France’s under-15 social media ban to start on 1 April",
@@ -13975,34 +14003,6 @@
       "category": "technology",
       "feed_url": "https://thenextweb.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "TheNextWeb=3c1d15ad7866abd960ecbf0e2cbb9432",
-      "title": "The engineer who wants to forecast fires like we forecast the weather",
-      "published": "2026-12-23T19:06:05+00:00",
-      "author": "Young Jin Cho",
-      "description": "Former Silicon Valley semiconductor engineer Young Jin Cho has spent more than a decade developing technology that analyzes environmental conditions inside buildings. Through Roze AI, his work explores whether artificial intelligence can identify patterns associated with fire risk before an emergency develops. Most people wouldn’t think twice about checking the probability of rain before leaving […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/young-jin-cho-roze-ai-fire-forecasting",
-      "image": "https://media.thenextweb.com/2026/12/concrete-ceiling-red-sprinkler-pipes-sensors.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "title": "One of the most intricate planetary missions ever stung by its own complexity",
-      "published": "2026-12-23T19:00:10+00:00",
-      "author": "Stephen Clark",
-      "description": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
-      "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Sunshield_integration-1-500x500.jpg",
-      "feed_name": "Ars Technica",
-      "feed_title": "Ars Technica",
-      "category": "technology",
-      "feed_url": "http://feeds.arstechnica.com/arstechnica/index",
-      "feed_icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png"
     }
   ]
 }
