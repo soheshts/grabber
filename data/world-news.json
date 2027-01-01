@@ -1,9 +1,79 @@
 {
   "category": "World News",
-  "updated": "2027-01-01T10:04:43.485121+00:00",
+  "updated": "2027-01-01T10:33:44.110949+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+      "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
+      "published": "2027-01-01T10:08:46+00:00",
+      "author": "Vivian Nereim",
+      "description": "Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/00int-riyadh-dispatch01-photo-pwmg/00int-riyadh-dispatch01-photo-pwmg-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o#1",
+      "title": "US working to get stranded Americans out of Cuba, Trump says",
+      "published": "2027-01-01T10:08:20+00:00",
+      "author": null,
+      "description": "Meanwhile, former president Raúl Castro has said Cuba can overcome all obstacles, in his first statement since the US strikes.",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82e9/live/707c5390-05cc-11f2-83aa-1be806eb3ef7.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw0778394981o#0",
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "published": "2027-01-01T10:06:43+00:00",
+      "author": null,
+      "description": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html",
+      "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+      "published": "2027-01-01T10:02:05+00:00",
+      "author": "Annie Correal",
+      "description": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
+      "link": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html",
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-cuba-mood-01-pqkb/01int-cuba-mood-01-pqkb-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+      "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+      "published": "2027-01-01T10:00:38+00:00",
+      "author": "Maria Varenikova",
+      "description": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
+      "link": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00int-ukraine-manicurists-02-fgkb/00int-ukraine-manicurists-02-fgkb-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
       "title": "How Israeli Settlers and Soccer ‘Ultras’ Are Stoking Violent Protests",
@@ -131,20 +201,6 @@
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cw0778394981o#0",
-      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-      "published": "2027-01-01T07:50:49+00:00",
-      "author": null,
-      "description": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
       "id": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
       "title": "‘Significant’ operation under way in WA as police hunt for allegedly armed man after person dies",
       "published": "2027-01-01T07:48:50+00:00",
@@ -160,20 +216,6 @@
     },
     {
       "id": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o#0",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "published": "2027-01-01T07:43:07+00:00",
-      "author": null,
-      "description": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o#1",
       "title": "Trump says US working to get stranded Americans out of Cuba",
       "published": "2027-01-01T07:43:07+00:00",
       "author": null,
@@ -13961,48 +14003,6 @@
       "category": "World News",
       "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/kim-jong-uns-daughter-ju-ae-skis-at-new-north-korea-resort-opening-12517901#publisher=newsstand",
-      "title": "Kim Jong Un Cheers As Daughter Skis Down Snowy Slopes At Opening Ceremony Of New Resort",
-      "published": "2026-12-27T11:49:26+00:00",
-      "author": null,
-      "description": "Kim was also seen cutting a red ribbon at the resort, with his daughter and officials",
-      "link": "https://www.ndtv.com/world-news/kim-jong-uns-daughter-ju-ae-skis-at-new-north-korea-resort-opening-12517901#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/ohwnmiuco_kim-jong-un_625x300_27_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/what-is-powassan-virus-rare-tick-borne-disease-kills-23-year-old-man-in-us-12518006#publisher=newsstand",
-      "title": "What Is Powassan Virus? Rare Tick-Borne Disease Kills 23-Year-Old Man In US",
-      "published": "2026-12-27T11:44:54+00:00",
-      "author": null,
-      "description": "Representative image.",
-      "link": "https://www.ndtv.com/world-news/what-is-powassan-virus-rare-tick-borne-disease-kills-23-year-old-man-in-us-12518006#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/g7uv5p798_tick_625x300_27_December_26.jpeg",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/dog-missing-for-nine-months-returns-home-on-christmas-eve-family-gets-emotional-12517937#publisher=newsstand",
-      "title": "Dog Missing For Nine Months Returns Home On Christmas Eve, Family Gets Emotional",
-      "published": "2026-12-27T11:32:06+00:00",
-      "author": null,
-      "description": "On Thursday, December 24, Beaux was finally reunited with his family.",
-      "link": "https://www.ndtv.com/world-news/dog-missing-for-nine-months-returns-home-on-christmas-eve-family-gets-emotional-12517937#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2026-12/73895quzi_viral-video_625x300_27_December_26.jpeg",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     }
   ]
 }

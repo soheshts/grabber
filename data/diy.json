@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2027-01-01T10:04:43.485121+00:00",
+  "updated": "2027-01-01T10:33:44.110949+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/microsoft-365-family-onedrive-storage-cut-6tb-to-2tb/",
+      "title": "Microsoft is taking away 4TB of storage from its biggest Microsoft 365 families, effectively quadrupling the price per terabyte",
+      "published": "2027-01-01T10:30:20+00:00",
+      "author": "Amir Bohlooli",
+      "description": "Microsoft is replacing individual OneDrive storage allowances with a 2TB shared pool, leaving families with significantly less storage for the same su",
+      "link": "https://www.makeuseof.com/microsoft-365-family-onedrive-storage-cut-6tb-to-2tb/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/04/online-version-of-the-microsoft-office-apps.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/use-android-phone-as-offline-flight-tracker/",
       "title": "One of the coolest things your Android phone can do on a flight requires no internet at all",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/ran-gimp-libreoffice-on-pixel-androids-linux-terminal/",
-      "title": "I ran GIMP and LibreOffice on my Pixel with Android’s built-in Linux Terminal, and it felt like a real PC",
-      "published": "2026-12-17T15:00:17+00:00",
-      "author": "Yadullah Abidi",
-      "description": "Turns out my phone can be a decent emergency laptop. Who knew?",
-      "link": "https://www.makeuseof.com/ran-gimp-libreoffice-on-pixel-androids-linux-terminal/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/04/linux-running-on-a-pixel-9a-connected-to-usb-c-hub.JPG",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
