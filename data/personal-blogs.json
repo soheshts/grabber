@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2027-01-01T18:03:35.130721+00:00",
-  "count": 408,
+  "updated": "2027-01-01T18:33:43.818292+00:00",
+  "count": 409,
   "summary": null,
   "items": [
     {
@@ -59,6 +59,20 @@
       "category": "personal blogs",
       "feed_url": "https://jamesiv.es/feeds/rss.xml",
       "feed_icon": "https://jamesiv.es/images/logo.png"
+    },
+    {
+      "id": "https://ethanmarcotte.com/wrote/this-is-instead-of-telephoning/",
+      "title": "This is instead of telephoning because I can’t look you in the voice.",
+      "published": "2027-01-01T04:00:00+00:00",
+      "author": "Ethan Marcotte",
+      "description": "Can only keep at it, and hope to heaven to get it done.",
+      "link": "https://ethanmarcotte.com/wrote/this-is-instead-of-telephoning/",
+      "image": "https://ethanmarcotte.com/media/parker-telegram-voice.jpg",
+      "feed_name": "Ethan Marcotte",
+      "feed_title": "My journal — Ethan Marcotte’s website",
+      "category": "personal blogs",
+      "feed_url": "https://ethanmarcotte.com/wrote/feed.xml",
+      "feed_icon": "https://ethanmarcotte.com/favicon.ico"
     },
     {
       "id": "https://nerdy.dev/5-css-snippets-every-front-end-developer-should-know-in-2027?utm_source=rss",

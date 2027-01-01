@@ -1,9 +1,51 @@
 {
   "category": "DIY",
-  "updated": "2027-01-01T18:03:35.130721+00:00",
+  "updated": "2027-01-01T18:33:43.818292+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/to-do-is-the-last-microsoft-app-ill-rely-on-replacing-it-with-open-source/",
+      "title": "To Do is the last Microsoft app I'll rely on, and I'm replacing it with open-source",
+      "published": "2027-01-01T18:30:20+00:00",
+      "author": "Nimrah Chaudhry",
+      "description": "My to-do list finally found an open-source home.",
+      "link": "https://www.howtogeek.com/to-do-is-the-last-microsoft-app-ill-rely-on-replacing-it-with-open-source/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/img_20261229_201335_4080x2720.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/this-open-source-gallery-app-is-what-i-wanted-google-photos-to-be/",
+      "title": "This open-source gallery app is what I wanted Google Photos to be",
+      "published": "2027-01-01T18:30:20+00:00",
+      "author": "Abhijith N Arjunan",
+      "description": "I don't see the point of living with the privacy nightmare of Google Photos when an open-source gallery app can take care of backups too.",
+      "link": "https://www.makeuseof.com/this-open-source-gallery-app-is-what-i-wanted-google-photos-to-be/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/lavender-photos-android.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1460967",
+      "title": "[Usagi Electric] Explains How SCISAT-1 Does Spectroscopy in Space",
+      "published": "2027-01-01T18:00:36+00:00",
+      "author": "Adam Fabio",
+      "description": "[Dave] over at Usagi Electric has been bitten hard by the physics bug. Specifically, spectroscopy. Even more specifically, FTIR, or Fourier transform infrared spectroscopy. He takes us from first principles …read more",
+      "link": "https://hackaday.com/2027/01/01/usagi-electric-explains-how-scisat-1-does-spectroscopy-in-space/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/cpwTqVl9fbs-HD.jpg",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/slow-wireless-charging-should-be-the-next-android-feature-to-go-extinct/",
       "title": "Slow wireless charging should be the next Android feature to go extinct",
@@ -13961,48 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/i-repurposed-my-samsung-galaxy-tab-a-into-an-offline-workhorse/",
-      "title": "I repurposed my Samsung Galaxy Tab A into an offline workhorse",
-      "published": "2026-12-17T21:30:14+00:00",
-      "author": "Kristin Hassel",
-      "description": "I turned my old tablet into a practical offline tool for work, and none of the apps cost a thing.",
-      "link": "https://www.howtogeek.com/i-repurposed-my-samsung-galaxy-tab-a-into-an-offline-workhorse/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/samsung-galaxy-repurposed-for-offline.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1435634",
-      "title": "ESP32 SDR Breaks Into LTE — Just Beware the FCC",
-      "published": "2026-12-17T21:00:32+00:00",
-      "author": "Tyler August",
-      "description": "Now that the ESP32 has given up its radio secrets and become a viable software defined radio (SDR) module, we’ve been watching with great interest the projects it enables. This …read more",
-      "link": "https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/ESP32-S3-LTE-antenna.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/windows-ntfs-alternate-data-streams-explained/",
-      "title": "There's a layer of data inside Windows files that File Explorer doesn't display",
-      "published": "2026-12-17T21:00:16+00:00",
-      "author": "Oluwademilade Afolabi",
-      "description": "I've found a wonderfully nerdy way to make a 15-byte text file eat 10MB of storage.",
-      "link": "https://www.makeuseof.com/windows-ntfs-alternate-data-streams-explained/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/sysinternals-streams-and-windows-file-properties-show-a-15-byte-text-file-with-an-additional-10mb-data-stream.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
