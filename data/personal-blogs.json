@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2026-12-31T23:33:43.169899+00:00",
-  "count": 412,
+  "updated": "2027-01-01T00:03:45.263803+00:00",
+  "count": 409,
   "summary": null,
   "items": [
     {
@@ -213,6 +213,20 @@
       "category": "personal blogs",
       "feed_url": "https://esmevane.com/rss.xml",
       "feed_icon": "https://www.google.com/s2/favicons?domain=esmevane.com&sz=64"
+    },
+    {
+      "id": "https://fberriman.com/2026/12/31/2026-trip-report/",
+      "title": "2026 trip report",
+      "published": "2026-12-31T00:00:00+00:00",
+      "author": "Frances Berriman (frances@fberriman.com)",
+      "description": "2026 was, personally, quite a good year! If you ignore the fact of living in the USA and all the trauma that comes with that; really top notch. We started the year in New Zealand. Bumped into Matt and his family in Auckland, which was delightful serendipity. Otherwise, mostly tooled around, looking at sheep and birds. Very nice. Then the year really started, with a 6 month period of stress completing my final major project for my MFA. The 6 months are structured roughly so that in the first mon…",
+      "link": "https://fberriman.com/2026/12/31/2026-trip-report/",
+      "image": null,
+      "feed_name": "fberriman.com",
+      "feed_title": "fberriman.com",
+      "category": "personal blogs",
+      "feed_url": "https://fberriman.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=fberriman.com&sz=64"
     },
     {
       "id": "https://nerdy.dev/argyle-arcade?utm_source=rss",
@@ -5001,62 +5015,6 @@
       "category": "personal blogs",
       "feed_url": "http://feeds.feedburner.com/HtmlCssJavascript",
       "feed_icon": "https://www.google.com/s2/favicons?domain=htmlcssjavascript.com&sz=64"
-    },
-    {
-      "id": "https://ericwbailey.website/published/user-preferences-exclusion-and-understanding-what-youre-deciding/",
-      "title": "User preferences, exclusion, and understanding what you’re deciding",
-      "published": "2026-12-02T00:00:00+00:00",
-      "author": "Eric Bailey (eric.w.bailey@gmail.com)",
-      "description": "This is an article about user preferences. It is also about the larger framework of decisions designers sit inside of when employing them, and the outcomes that they can create. I wrote this article because the power dynamics and downstream effects surrounding user preferences is something multiple accessibility practitioners I know are aware of. My, and their thinking about these dynamics and end results is worth being aware of. Discussing the concerns that surround how user preferences are in…",
-      "link": "https://ericwbailey.website/published/user-preferences-exclusion-and-understanding-what-youre-deciding/",
-      "image": "https://ericwbailey.website/img/posts/user-preferences-exclusion-and-understanding-what-youre-deciding/macos-preference-reduce-transparency.png",
-      "feed_name": "Eric Bailey",
-      "feed_title": "Eric Bailey",
-      "category": "personal blogs",
-      "feed_url": "https://ericwbailey.website/feed/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=ericwbailey.website&sz=64"
-    },
-    {
-      "id": "https://www.amitmerchant.com/ai-can-write-rust-why-do-we-need-laravel-rust",
-      "title": "If AI can write Rust, why do we need Laravel Rust?",
-      "published": "2026-12-02T00:00:00+00:00",
-      "author": "Amit Merchant",
-      "description": "AI can write code in almost any language, but does that make frameworks less relevant? Laravel Rust makes an interesting case for why the opposite might be true. It's not just about bringing Laravel's familiar conventions to Rust, but about giving developers and AI agents a solid foundation to build upon rather than starting from scratch every time.",
-      "link": "https://www.amitmerchant.com/ai-can-write-rust-why-do-we-need-laravel-rust/",
-      "image": "https://www.amitmerchant.com/cdn/ai-can-write-rust-why-do-we-need-laravel-rust.png",
-      "feed_name": "Amit Merchant",
-      "feed_title": "Amit Merchant",
-      "category": "personal blogs",
-      "feed_url": "https://www.amitmerchant.com/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.amitmerchant.com&sz=64"
-    },
-    {
-      "id": "https://hamatti.org/posts/im-not-your-sales-guy/",
-      "title": "I’m not your sales guy",
-      "published": "2026-12-02T00:00:00+00:00",
-      "author": "Juha-Matti Santala (juhis@hamatti.org)",
-      "description": "I love my hobbies and interests. I love talking about them with people who share those interests. There’s been a big shift in a lot of the communication that I’ve seen lately. LLM agents have increased the amount of pure spam in a way that seemingly takes time from spam filters to adapt so more of those than traditional spam gets through. Part of the shift is probably my grown audience and reach and part of it is likely the way social media has turned everything into a sales interaction. This p…",
-      "link": "https://hamatti.org/posts/im-not-your-sales-guy/",
-      "image": "https://hamatti.org/assets/img/posts/im-not-your-sales-guy/im-not-your-sales-guy-cover.png.webp",
-      "feed_name": "Juha-Matti Santala - Community Builder. Dreamer. Adventurer.",
-      "feed_title": "Juha-Matti Santala - Community Builder. Dreamer. Adventurer.",
-      "category": "personal blogs",
-      "feed_url": "https://hamatti.org/feed/feed.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hamatti.org&sz=64"
-    },
-    {
-      "id": "https://mattgemmell.scot/feeding-the-machine/",
-      "title": "Article: Feeding the Machine",
-      "published": "2026-12-02T00:00:00+00:00",
-      "author": null,
-      "description": "Each week, I publish a short story here and via email. I’ve been doing it for a while — I’m six weeks shy of it being six years, without missing a week — and there have been 308 stories to date . This is almost entirely a creative endeavour. There are epub anthologies of the stories available, but very few people buy those, because we don’t generally support individual creative work outside of our own immediate social circle as a rule, and especially not during these times of increased financia…",
-      "link": "https://mattgemmell.scot/feeding-the-machine/",
-      "image": "https://mattgemmell.scot/images/favicon-800.png",
-      "feed_name": "Matt Gemmell",
-      "feed_title": "Matt Gemmell",
-      "category": "personal blogs",
-      "feed_url": "http://mattgemmell.com/atom.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=mattgemmell.scot&sz=64"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
