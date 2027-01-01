@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2027-01-01T20:33:40.957179+00:00",
+  "updated": "2027-01-01T21:03:38.872203+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.howtogeek.com/x11-got-its-first-major-update-in-5-years-and-linux-still-needs-it/",
+      "title": "X11 is getting its first update in 5 years, and it's mostly housekeeping",
+      "published": "2027-01-01T21:00:20+00:00",
+      "author": "Zunaid Ali",
+      "description": "It's not a comeback, but your desktop may depend on it way more than you think.",
+      "link": "https://www.howtogeek.com/x11-got-its-first-major-update-in-5-years-and-linux-still-needs-it/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/10/monitor-photo-of-ubuntu-26-10-running-fastfetch-in-a-terminal-showing-linux-kernel-7-3-and-gnome-51.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
+    {
+      "id": "https://www.makeuseof.com/i-replaced-vlc-on-android-with-a-player-that-organized-my-movies-like-netflix/",
+      "title": "I replaced VLC on Android with a player that organized my movies like Netflix",
+      "published": "2027-01-01T21:00:20+00:00",
+      "author": "Abhijith N Arjunan",
+      "description": "Thanks to this open-source app, I get to watch all my locally-stored media like I'm watching Netflix, with all the fancy extras.",
+      "link": "https://www.makeuseof.com/i-replaced-vlc-on-android-with-a-player-that-organized-my-movies-like-netflix/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/flux-media-player-android.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/windows-btrfs-driver/",
       "title": "Windows can use one of Linux's best file systems with a free driver",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://hackaday.com/blog/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1435483",
-      "title": "A Versatile Keyboard Firmware Written In Rust",
-      "published": "2026-12-18T00:00:32+00:00",
-      "author": "Zoe Skyforest",
-      "description": "A keyboard isn’t too hard to build from the ground up. With that said, there is a certain degree of reinventing the wheel when it comes to things like the firmware. …read more",
-      "link": "https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/pando-e1797481707924.jpg",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/i-broke-my-home-assistant-install-to-test-its-most-important-feature/",
-      "title": "I broke my Home Assistant install to test its most important feature",
-      "published": "2026-12-18T00:00:14+00:00",
-      "author": "Adam Davidson",
-      "description": "Yo, back up now.",
-      "link": "https://www.howtogeek.com/i-broke-my-home-assistant-install-to-test-its-most-important-feature/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/close-up-on-an-iphone-showing-the-backups-page-of-the-home-assistant-companion-app-showing-successful-backups.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
