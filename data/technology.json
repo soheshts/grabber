@@ -1,9 +1,37 @@
 {
   "category": "technology",
-  "updated": "2027-01-01T16:34:29.591949+00:00",
+  "updated": "2027-01-01T17:04:21.101363+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.theverge.com/?p=1063985",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "published": "2027-01-01T16:56:47+00:00",
+      "author": "Emma Roth",
+      "description": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "feed_name": "The Verge -  All Posts",
+      "feed_title": "The Verge",
+      "category": "technology",
+      "feed_url": "https://www.theverge.com/rss/index.xml",
+      "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
+    },
+    {
+      "id": "TheNextWeb=55e1e0521d2665df76fcd4cf30296040",
+      "title": "Tesla shows Optimus robots playing football and says no one controlled them",
+      "published": "2027-01-01T16:40:05+00:00",
+      "author": "Darius Popa",
+      "description": "Tesla has shown its new Optimus Gen 3 robots for the first time, and two of them are playing football. The company posted the videos on X on Thursday. It says that nobody was controlling the robots from a distance. No one outside Tesla has checked that claim. Optimus Gen 3 Everything you see is […] This story continues at The Next Web",
+      "link": "https://thenextweb.com/news/tesla-optimus-gen-3-robots-football-video",
+      "image": "https://media.thenextweb.com/2027/01/two-tesla-optimus-robots-display-white-brick-wall.avif",
+      "feed_name": "The Next Web",
+      "feed_title": "The Next Web",
+      "category": "technology",
+      "feed_url": "https://thenextweb.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
+    },
     {
       "id": "TheNextWeb=b6bd0d81c3f46c161017d1c0b1218f89",
       "title": "Meta pays Texas $150M over Cambridge Analytica, far below New Mexico’s $25B",
@@ -13975,34 +14003,6 @@
       "category": "technology",
       "feed_url": "https://www.cnet.com/rss/news/",
       "feed_icon": "https://www.cnet.com/wp-content/uploads/sites/2/cropped-favicon-480.png?w=32"
-    },
-    {
-      "id": "TheNextWeb=c725d29d5be4ef0ba3f927f9a581e405",
-      "title": "Waymo now runs more than 7,000 robotaxis across 15 US cities",
-      "published": "2026-12-23T16:17:21+00:00",
-      "author": "Darius Popa",
-      "description": "Waymo says it now runs more than 7,000 driverless taxis in 15 US cities, up from five at the start of 2026. Its cars give nearly a million rides and drive over 7 million miles a week, and serve six airports. That is short of the 8,000 it aimed for. Tesla’s Robotaxi has about 3,000 […] This story continues at The Next Web",
-      "link": "https://thenextweb.com/news/waymo-7000-robotaxis-15-us-cities-2026-review",
-      "image": "https://media.thenextweb.com/2026/11/waymo-driver-sensor-dome-jaguar-i-pace-roof-street.avif",
-      "feed_name": "The Next Web",
-      "feed_title": "The Next Web",
-      "category": "technology",
-      "feed_url": "https://thenextweb.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
-      "title": "That AI wearable you don't like just got worse (again)",
-      "published": "2026-12-23T16:14:04+00:00",
-      "author": "Kris Holt",
-      "description": "Friend's pendant will now cost you $999 per month but hey, you get \"free\" replacements and upgrades!",
-      "link": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
-      "image": "https://www.engadget.com/img/gallery/that-ai-wearable-you-dont-like-just-got-worse-again/l-intro-1798042215.jpg",
-      "feed_name": "Engadget",
-      "feed_title": "Engadget - Technology News & Expert Reviews",
-      "category": "technology",
-      "feed_url": "https://www.engadget.com/rss.xml",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
     }
   ]
 }
