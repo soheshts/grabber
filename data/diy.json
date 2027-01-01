@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2027-01-01T09:04:35.852393+00:00",
+  "updated": "2027-01-01T09:35:24.617562+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/use-android-phone-as-offline-flight-tracker/",
+      "title": "One of the coolest things your Android phone can do on a flight requires no internet at all",
+      "published": "2027-01-01T09:03:20+00:00",
+      "author": "Pankil Shah",
+      "description": "Finally, a reason to look out the window.",
+      "link": "https://www.makeuseof.com/use-android-phone-as-offline-flight-tracker/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/flymap-app-dashboard-on-a-phone-03a9766f905c72db72b2a64214b422f4.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://hackaday.com/?p=1461740",
+      "title": "Blendy, CAD for Android",
+      "published": "2027-01-01T09:00:28+00:00",
+      "author": "Vik Olliver",
+      "description": "Running CAD on Android is one of those things that you don’t often do, and doesn’t sound entirely sane. However sometimes it’s very handy, which is where [Filip Polasik]’s free …read more",
+      "link": "https://hackaday.com/2027/01/01/blendy-cad-for-android/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/blendy_montage.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1461598",
       "title": "DIY E-Paper Clamshell Typer",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.makeuseof.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/sci-fi-mini-series-binge-tonight-dune-hitchhikers-guide/",
-      "title": "7 sci-fi mini-series you can binge in a single night",
-      "published": "2026-12-17T14:30:16+00:00",
-      "author": "Dan Selcke",
-      "description": "For when you need to feed your imagination but don't have a lot of time.",
-      "link": "https://www.makeuseof.com/sci-fi-mini-series-binge-tonight-dune-hitchhikers-guide/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/2026/12/frank-herbert-s-children-of-dune-1.jpg",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/your-ssd-nas-is-a-massive-waste-of-money/",
-      "title": "Your all-SSD NAS is a massive waste of money",
-      "published": "2026-12-17T14:30:15+00:00",
-      "author": "Monica J. White",
-      "description": "Do you really need all those SSDs?",
-      "link": "https://www.howtogeek.com/your-ssd-nas-is-a-massive-waste-of-money/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/06/terramaster-f4-425-pro-nas-internal-board-with-sk-hynix-gold-p31-nvme-ssd-installed.jpg",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
     }
   ]
 }
