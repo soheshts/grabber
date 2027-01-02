@@ -1,9 +1,23 @@
 {
   "category": "science",
-  "updated": "2027-01-02T00:34:56.504839+00:00",
+  "updated": "2027-01-02T01:04:40.398175+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo#0",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "published": "2027-01-02T00:36:58+00:00",
+      "author": null,
+      "description": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+      "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/160e/live/2adea0d0-0645-11f2-ab40-6b219c82c6e6.jpg",
+      "feed_name": "BBC News - Science & Environment",
+      "feed_title": "BBC News",
+      "category": "science",
+      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
     {
       "id": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
       "title": "How A.I. Coaxes Us to Turn Our Brains Off",
@@ -40,20 +54,6 @@
       "description": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
       "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg",
-      "feed_name": "BBC News - Science & Environment",
-      "feed_title": "BBC News",
-      "category": "science",
-      "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo#0",
-      "title": "Storm Eric brings snow and ice for parts of the UK",
-      "published": "2027-01-01T19:31:21+00:00",
-      "author": null,
-      "description": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-      "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb3b/live/1c4d96f0-061a-11f2-9cac-438565e350c9.jpg",
       "feed_name": "BBC News - Science & Environment",
       "feed_title": "BBC News",
       "category": "science",
