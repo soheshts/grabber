@@ -1,9 +1,23 @@
 {
   "category": "personal blogs",
-  "updated": "2027-01-01T23:33:35.503220+00:00",
+  "updated": "2027-01-02T00:04:41.949374+00:00",
   "count": 409,
   "summary": null,
   "items": [
+    {
+      "id": "https://thomasrigby.com/posts/camera-dump-2026-12/",
+      "title": "Camera Dump: December 2026",
+      "published": "2027-01-01T23:34:21+00:00",
+      "author": "Thomas Rigby (rss@thomasrigby.com)",
+      "description": "Random photographs from my phone's camera roll.",
+      "link": "https://thomasrigby.com/posts/camera-dump-2026-12/",
+      "image": "https://thomasrigby.com/images/8kG0qAIBRR-600.jpeg",
+      "feed_name": "Thomas Rigby",
+      "feed_title": "Thomas Rigby",
+      "category": "personal blogs",
+      "feed_url": "https://thomasrigby.com/feed.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thomasrigby.com&sz=64"
+    },
     {
       "id": "https://gfscott.com/blog/books-2026/",
       "title": "The books I read in 2026",
@@ -5001,20 +5015,6 @@
       "category": "personal blogs",
       "feed_url": "http://jeffbridgforth.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=jeffbridgforth.com&sz=64"
-    },
-    {
-      "id": "https://www.mikestreety.co.uk/blog/testing-your-site-with-steeplejack/",
-      "title": "Testing your site with Steeplejack",
-      "published": "2026-12-03T00:00:00+00:00",
-      "author": null,
-      "description": "I've always had a bit of a thing for security, SEO, performance and all the tools that promise to make your site better. Whenever a new one popped up in my feed, I'd immediately throw my website at it and try to chase the best score (I'm aware this says more about me than the tools). The trouble was, none of them ever quite did what I wanted. They were either built by bigger companies as a shop window for their suite of enterprise tooling, too narrowly focused on one area, or so vague with thei…",
-      "link": "https://www.mikestreety.co.uk/blog/testing-your-site-with-steeplejack/",
-      "image": "https://www.mikestreety.co.uk/assets/img/og/blog-testing-your-site-with-steeplejack.png",
-      "feed_name": "Mike Street's Blog",
-      "feed_title": "Mike Street's Blog",
-      "category": "personal blogs",
-      "feed_url": "https://www.mikestreety.co.uk/rss",
-      "feed_icon": "https://www.mikestreety.co.uk/assets/img/favicon-512.png"
     },
     {
       "id": "https://thatemil.com/blog/2020/09/11/css-specificity-semver/",
