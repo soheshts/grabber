@@ -1,9 +1,65 @@
 {
   "category": "World News",
-  "updated": "2027-01-02T12:04:04.372527+00:00",
+  "updated": "2027-01-02T12:33:44.771851+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do#0",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "published": "2027-01-02T12:31:31+00:00",
+      "author": null,
+      "description": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+      "title": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
+      "published": "2027-01-02T12:20:45+00:00",
+      "author": "The New York Times",
+      "description": "The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.”",
+      "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+      "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-promo-7am-ET-vfqc/02iran-blog-promo-7am-ET-vfqc-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan",
+      "title": "What to know about some of Iran’s nuclear sites.",
+      "published": "2027-01-02T12:15:47+00:00",
+      "author": "The New York Times",
+      "description": "A satellite image from Planet Labs taken in February showing construction on buildings at the Isfahan nuclear site in Iran.",
+      "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/00iran-blog-nuclear-wtk-tkbz/00iran-blog-nuclear-wtk-tkbz-mediumSquareAt3X.jpg",
+      "feed_name": "NYT",
+      "feed_title": "NYT > World News",
+      "category": "World News",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/world/canada/an-ontario-woman-borrowed-c24200-from-her-late-mothers-estate-to-fix-her-roof-after-a-windstorm-and-paid-it-all-back-a-judge-threw-out-her-brothers-150-objections-but-said-she-still-owes-interest-on-it/articleshow/137246834.cms",
+      "title": "Ontario woman repays C$24,200 estate loan but judge orders her to pay interest for roof repairs",
+      "published": "2027-01-02T12:08:46+00:00",
+      "author": "TOI World Desk",
+      "description": "An Ontario court approved Alexandra Witoslawski’s estate accounts despite more than 150 objections from her brother, who challenged expenses, legal bills, funeral costs, grave upkeep and compensation. The judge deemed her records sufficient and awarded compensation for managing the estate through prolonged litigation. She had borrowed C$24,200 for roof repairs without approval, repaid it four months later and was ordered to pay interest; her legal costs were allowed.",
+      "link": "https://timesofindia.indiatimes.com/world/canada/an-ontario-woman-borrowed-c24200-from-her-late-mothers-estate-to-fix-her-roof-after-a-windstorm-and-paid-it-all-back-a-judge-threw-out-her-brothers-150-objections-but-said-she-still-owes-interest-on-it/articleshow/137246834.cms",
+      "image": "https://static.toiimg.com/photo/msid-137248318,imgsize-1573814.cms",
+      "feed_name": "Times of India",
+      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
+      "category": "World News",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
+    },
     {
       "id": "https://www.ndtv.com/world-news/us-israel-iran-war-eisenkot-donald-trump-200-jets-hundreds-of-bombs-and-a-relentless-israeli-assault-on-iran-12541944#publisher=newsstand",
       "title": "The 200-Jet Assault That Put Iran's Missile Infrastructure In The Crosshairs",
@@ -31,20 +87,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
-      "title": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
-      "published": "2027-01-02T11:56:18+00:00",
-      "author": "The New York Times",
-      "description": "The massive U.S.-Israeli assault plunged the region back into uncertainty without a clear end game. President Trump has yet to clearly define his war aims, other than telling The New York Times that he wanted “victory.”",
-      "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
-      "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02iran-blog-promo-7am-ET-vfqc/02iran-blog-promo-7am-ET-vfqc-mediumSquareAt3X.jpg",
-      "feed_name": "NYT",
-      "feed_title": "NYT > World News",
-      "category": "World News",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     },
     {
       "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
@@ -185,20 +227,6 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do#0",
-      "title": "What we know about US and Israel's latest strikes on Iran",
-      "published": "2027-01-02T11:13:58+00:00",
-      "author": null,
-      "description": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
@@ -13975,34 +14003,6 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "108577554",
-      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-      "published": "2026-12-28T17:16:45+00:00",
-      "author": null,
-      "description": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
-      "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108566650-1796757393541-gettyimages-2304467518-boivin-illustra261113_npKRb.jpeg?v=1796757422&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/a-kansas-woman-waiting-for-a-kidney-and-pancreas-transplant-was-mistakenly-listed-as-inactive-for-67-days-despite-twice-being-told-she-was-still-active-after-her-death-at-33-judges-have-reopened-her-familys-case/articleshow/137117202.cms",
-      "title": "Kansas woman remained inactive on kidney transplant waitlist for 67 days despite hospital assurances; dies at 33",
-      "published": "2026-12-28T17:14:08+00:00",
-      "author": "TOI World Desk",
-      "description": "A hospital’s records error wrongly listed Brandi Sammons as inactive for 67 days in 2020, shutting her out of transplant offers. Staff twice assured her she remained active, though their records conflicted with UNOS. During that period, five kidney-and-pancreas transplants occurred as her health worsened. Sammons died in 2021. Her family’s lawsuit can proceed after an appeals court revived negligence and causation claims and ordered a new judge.",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-kansas-woman-waiting-for-a-kidney-and-pancreas-transplant-was-mistakenly-listed-as-inactive-for-67-days-despite-twice-being-told-she-was-still-active-after-her-death-at-33-judges-have-reopened-her-familys-case/articleshow/137117202.cms",
-      "image": "https://static.toiimg.com/photo/msid-137118020,imgsize-1206862.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }
