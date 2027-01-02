@@ -1,6 +1,6 @@
 {
   "category": "science",
-  "updated": "2027-01-02T11:34:25.451610+00:00",
+  "updated": "2027-01-02T12:04:04.372527+00:00",
   "count": 1000,
   "summary": null,
   "items": [
@@ -17,6 +17,20 @@
       "category": "science",
       "feed_url": "http://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    },
+    {
+      "id": "https://www.scientificamerican.com/article/how-to-build-habits-that-actually-last/",
+      "title": "How to build habits that actually last",
+      "published": "2027-01-02T11:00:00+00:00",
+      "author": null,
+      "description": "Psychologists weigh in on how to build good habits and eliminate bad ones in 2027",
+      "link": "https://www.scientificamerican.com/article/how-to-build-habits-that-actually-last/",
+      "image": "https://static.scientificamerican.com/dam/asset/2b8f33f1-146f-4834-a8cb-619d3cf368c4/psychology-stairs-ascending.jpg?m=1798567684.957&w=1200",
+      "feed_name": "Scientific American Content: Global",
+      "feed_title": "Scientific American Content: Global",
+      "category": "science",
+      "feed_url": "http://rss.sciam.com/ScientificAmerican-Global",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.scientificamerican.com&sz=64"
     },
     {
       "id": "6b184e4d4bf8d97f31430e63",
@@ -13989,20 +14003,6 @@
       "category": "science",
       "feed_url": "https://phys.org/rss-feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=phys.org&sz=64"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
-      "title": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
-      "published": "2026-12-17T22:52:33+00:00",
-      "author": "Cade Metz, Erin Griffith and Mike Kai Chen",
-      "description": "Will they need reams of real-world data? Or can they be trained largely in A.I. simulations? At two labs, you can watch the different ideas in action.",
-      "link": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16SCI-ROBOTIC-REVOLUTION-still-promo/16SCI-ROBOTIC-REVOLUTION-still-promo-mediumSquareAt3X.jpg",
-      "feed_name": "NYT > Science",
-      "feed_title": "NYT > Science",
-      "category": "science",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     }
   ]
 }
