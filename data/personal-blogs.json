@@ -1,7 +1,7 @@
 {
   "category": "personal blogs",
-  "updated": "2027-01-02T05:33:35.654746+00:00",
-  "count": 409,
+  "updated": "2027-01-02T06:04:44.858844+00:00",
+  "count": 411,
   "summary": null,
   "items": [
     {
@@ -19,6 +19,20 @@
       "feed_icon": "https://www.google.com/s2/favicons?domain=thomasrigby.com&sz=64"
     },
     {
+      "id": "https://carbonemike.com/hi-2027",
+      "title": "Hi 2027",
+      "published": "2027-01-01T23:19:06+00:00",
+      "author": null,
+      "description": "2026 was a wild year. Knicks won the championship, I went viral for the first time, and the intelligence revolution continues to unfold around us. Here's where my head's at going into the new year.",
+      "link": "https://carbonemike.com/hi-2027",
+      "image": null,
+      "feed_name": "carbonemike.com",
+      "feed_title": "carbonemike.com",
+      "category": "personal blogs",
+      "feed_url": "https://carbonemike.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=carbonemike.com&sz=64"
+    },
+    {
       "id": "https://paulrobertlloyd.com/2027/001/p1/",
       "title": "",
       "published": "2027-01-01T23:00:00+00:00",
@@ -31,6 +45,20 @@
       "category": "personal blogs",
       "feed_url": "https://paulrobertlloyd.com/feed.xml",
       "feed_icon": "/assets/icons/icon-192-any.png"
+    },
+    {
+      "id": "https://blog.jim-nielsen.com/2027/building-an-understanding/",
+      "title": "Building an Understanding Before Building",
+      "published": "2027-01-01T19:00:00+00:00",
+      "author": null,
+      "description": "Maggie Appleton captures what “planning” is like with an agent: When you or I start planning with an agent today, we’re in our CLI or desktop app of choice, alone, and we usually begin in some kind of plan mode […] and then proceed to answer 40 multiple-choice questions. We get tired somewhere around question eight and just start picking option A, the recommended option […] Eventually, the agent stops asking questions and gives me a huge wall of Markdown to read. Then it asks: do you approve th…",
+      "link": "https://blog.jim-nielsen.com/2027/building-an-understanding/",
+      "image": "https://blog.jim-nielsen.com/og-image.png",
+      "feed_name": "Jim Nielsen’s Blog",
+      "feed_title": "Jim Nielsen’s Blog",
+      "category": "personal blogs",
+      "feed_url": "https://blog.jim-nielsen.com/feed.xml",
+      "feed_icon": "https://blog.jim-nielsen.com/icon-512.png"
     },
     {
       "id": "https://gfscott.com/blog/books-2026/",
