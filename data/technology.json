@@ -1,9 +1,23 @@
 {
   "category": "technology",
-  "updated": "2027-01-02T01:34:03.416564+00:00",
+  "updated": "2027-01-02T02:04:00.846343+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
+      "title": "Snap's $350 million settlement includes increased protections from online predators",
+      "published": "2027-01-02T01:39:00+00:00",
+      "author": "Billy Steele",
+      "description": "NC Attorney General Jeff Jackson provided more info on the various changes Snap will make for teen users.",
+      "link": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
+      "image": "https://www.engadget.com/img/gallery/snaps-recent-350-million-settlement-includes-increased-protections-from-online-predators/l-intro-1798838986.jpg",
+      "feed_name": "Engadget",
+      "feed_title": "Engadget - Technology News & Expert Reviews",
+      "category": "technology",
+      "feed_url": "https://www.engadget.com/rss.xml",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.engadget.com&sz=64"
+    },
     {
       "id": "https://news.slashdot.org/story/26/12/31/2013223/us-enacts-first-law-regulating-prediction-market-bets?utm_source=rss1.0mainlinkanon&utm_medium=feed",
       "title": "US Enacts First Law Regulating Prediction Market Bets",
@@ -13989,20 +14003,6 @@
       "category": "technology",
       "feed_url": "https://thenextweb.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
-    },
-    {
-      "id": "https://apple.slashdot.org/story/26/12/23/1848214/apple-issues-security-update-to-stop-extremely-sophisticated-attack?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "title": "Apple Issues Security Update to Stop 'Extremely Sophisticated Attack'",
-      "published": "2026-12-23T20:00:00+00:00",
-      "author": "BeauHD",
-      "description": "Apple has released iOS 27.3.1 and iPadOS 27.3.1 to address a mobile backup vulnerability (CVE-2026-145459) that could allow arbitrary code execution and may have been exploited in an \"extremely sophisticated attack against specific targeted individuals\" running versions of iOS prior to 27.3. Apple also patched vulnerabilities that could expose users' IP addresses (despite iCloud Private Relay being enabled) and allow attackers to intercept network traffic. Tom's Guide reports: Apple credited Ma…",
-      "link": "https://apple.slashdot.org/story/26/12/23/1848214/apple-issues-security-update-to-stop-extremely-sophisticated-attack?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-      "image": "https://a.fsdn.com/sd/twitter_icon_large.png",
-      "feed_name": "Slashdot",
-      "feed_title": "Slashdot",
-      "category": "technology",
-      "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
     }
   ]
 }
