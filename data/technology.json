@@ -1,9 +1,23 @@
 {
   "category": "technology",
-  "updated": "2027-01-02T09:34:27.702357+00:00",
+  "updated": "2027-01-02T10:04:23.447482+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "TheNextWeb=038080a3cdc737e1c940939a3d82c68d",
+      "title": "Intruder gets into Blue Light Card, used by UK police, soldiers, and nurses",
+      "published": "2027-01-02T09:31:11+00:00",
+      "author": "Ana Maria Constantin",
+      "description": "Blue Light Card, the discount scheme for Britain’s police, soldiers, and health workers, says that someone got into its systems. Its website and app have been offline since New Year’s Eve. The company has not said whether the intruder reached its members’ data. It gave the reason for the shutdown a day later, in a […] This story continues at The Next Web",
+      "link": "https://thenextweb.com/news/blue-light-card-hack-website-app-offline-members-data",
+      "image": "https://media.thenextweb.com/2027/01/london-ambulance-driving-blurred-street.avif",
+      "feed_name": "The Next Web",
+      "feed_title": "The Next Web",
+      "category": "technology",
+      "feed_url": "https://thenextweb.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
+    },
     {
       "id": "TheNextWeb=21deee0ad7e36601550f3e29f2b942c4",
       "title": "Microsoft’s cheap AI bug hunter trails GPT-6 Cyber at 11% of the cost",
@@ -45,6 +59,20 @@
       "category": "technology",
       "feed_url": "http://rss.slashdot.org/Slashdot/slashdotMain",
       "feed_icon": "https://www.google.com/s2/favicons?domain=slashdot.org&sz=64"
+    },
+    {
+      "id": "https://readwrite.com/?p=716654",
+      "title": "Washington judge holds Kalshi in contempt, imposes $120,000 daily fine over broker orders",
+      "published": "2027-01-02T07:18:26+00:00",
+      "author": "ReadWrite Editor",
+      "description": "A King County judge has held Kalshi in contempt because 14 brokers kept routing Washington residents' bets to its exchange despite a court ban. The ruling shuts a workaround that let an operator block users on its own app while outside brokers kept sending their orders through its exchange. The post Washington judge holds Kalshi in contempt, imposes $120,000 daily fine over broker orders appeared first on ReadWrite .",
+      "link": "https://readwrite.com/washington-judge-holds-kalshi-in-contempt-imposes-120000-daily-fine-over-broker-orders/",
+      "image": "https://readwrite.com/wp-content/uploads/2027/01/king-county-courthouse-900x506.jpg",
+      "feed_name": "ReadWrite",
+      "feed_title": "ReadWrite",
+      "category": "technology",
+      "feed_url": "https://readwrite.com/feed/",
+      "feed_icon": "https://readwrite.com/wp-content/uploads/2024/10/cropped-readwrite-favicon-32x32.png"
     },
     {
       "id": "03a04yihRcfB6k0rkJsozCb",
@@ -13975,34 +14003,6 @@
       "category": "technology",
       "feed_url": "https://www.theverge.com/rss/index.xml",
       "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
-    },
-    {
-      "id": "https://www.theverge.com/?p=1062349",
-      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "published": "2026-12-23T21:09:22+00:00",
-      "author": "Andrew J. Hawkins",
-      "description": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously […]",
-      "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&strip=all&crop=0,0,100,100",
-      "feed_name": "The Verge -  All Posts",
-      "feed_title": "The Verge",
-      "category": "technology",
-      "feed_url": "https://www.theverge.com/rss/index.xml",
-      "feed_icon": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-rss-large_80b47e.png?w=150&h=150&crop=1"
-    },
-    {
-      "id": "yt:video:UuPoIBXOttw",
-      "title": "OnePlus 16 Review But I Respect Your Time",
-      "published": "2026-12-23T21:05:39+00:00",
-      "author": "Marques Brownlee",
-      "description": "I imported the OnePlus 16. Just to see something. Imported thanks to help from dbrand. MKBHD Merch: http://shop.MKBHD.com Playlist of MKBHD Intro music: https://goo.gl/B3AWV5 ~ http://twitter.com/MKBHD http://instagram.com/MKBHD http://facebook.com/MKBHD",
-      "link": "https://www.youtube.com/watch?v=UuPoIBXOttw",
-      "image": "https://i2.ytimg.com/vi/UuPoIBXOttw/hqdefault.jpg",
-      "feed_name": "Marques Brownlee",
-      "feed_title": "Marques Brownlee",
-      "category": "technology",
-      "feed_url": "https://www.youtube.com/feeds/videos.xml?user=marquesbrownlee",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=64"
     }
   ]
 }
