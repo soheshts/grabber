@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2027-01-02T03:04:50.864926+00:00",
+  "updated": "2027-01-02T03:33:44.711837+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1460781",
+      "title": "Passively Detecting Airplanes with Weather Radar",
+      "published": "2027-01-02T03:00:56+00:00",
+      "author": "Aaron Beckendorf",
+      "description": "The great thing about passive radar is its versatility: it can use almost any radio signal, from television broadcasts to cell stations to GPS signals, even, as in [Alex Beal]’s …read more",
+      "link": "https://hackaday.com/2027/01/01/passively-detecting-airplanes-with-weather-radar/",
+      "image": "https://hackaday.com/wp-content/uploads/2027/01/passive_radar.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/things-you-can-connect-to-a-galaxy-tabs-usb-c-port/",
       "title": "8 things you can connect to a Galaxy Tab's USB-C port",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://hackaday.com/?p=1435486",
-      "title": "Line Follower Uses Reinforcement Learning",
-      "published": "2026-12-18T12:00:28+00:00",
-      "author": "Zoe Skyforest",
-      "description": "Line followers have been a popular project since the analog electronics days, through now in the digital era microcontrollers have largely taken the job over. Recently, [PeithonKing] set about building …read more",
-      "link": "https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/",
-      "image": "https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png",
-      "feed_name": "Blog – Hackaday",
-      "feed_title": "Blog – Hackaday",
-      "category": "DIY",
-      "feed_url": "https://hackaday.com/blog/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
     }
   ]
 }

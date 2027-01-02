@@ -1,9 +1,23 @@
 {
   "category": "travel",
-  "updated": "2027-01-02T03:04:50.864926+00:00",
-  "count": 195,
+  "updated": "2027-01-02T03:33:44.711837+00:00",
+  "count": 194,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+      "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+      "published": "2027-01-02T03:13:26+00:00",
+      "author": "Johnny Diaz and Neil Reisner",
+      "description": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
+      "link": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01xp-jet-blue/01xp-jet-blue-mediumSquareAt3X.jpg",
+      "feed_name": "NYT > Travel",
+      "feed_title": "NYT > Travel",
+      "category": "travel",
+      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Travel.xml",
+      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
     {
       "id": "https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html",
       "title": "Kilauea Eruption, Running for 2 Years, Dazzles Lava Lovers",
@@ -12,20 +26,6 @@
       "description": "The eruption of Kilauea, which began on Dec. 23, 2024, isn’t threatening any communities. It periodically shoots lava into the sky, creating a breathtaking show in a national park.",
       "link": "https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html",
       "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26xp-volcano/26xp-volcano-mediumSquareAt3X.jpg",
-      "feed_name": "NYT > Travel",
-      "feed_title": "NYT > Travel",
-      "category": "travel",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Travel.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
-      "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
-      "published": "2027-01-02T01:40:57+00:00",
-      "author": "Johnny Diaz",
-      "description": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
-      "link": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
-      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01xp-jet-blue/01xp-jet-blue-mediumSquareAt3X.jpg",
       "feed_name": "NYT > Travel",
       "feed_title": "NYT > Travel",
       "category": "travel",
@@ -2719,20 +2719,6 @@
       "category": "travel",
       "feed_url": "https://www.theguardian.com/uk/travel/rss",
       "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
-    },
-    {
-      "id": "https://www.nytimes.com/2026/11/27/t-magazine/medellin-colombia-hotels-restaurants.html",
-      "title": "A Local’s Guide to Medellín, Colombia: Where to Eat, Sleep and Tango in the City",
-      "published": "2026-12-03T03:24:07+00:00",
-      "author": "Kate Maxwell",
-      "description": "A guide to Medellín, Colombia, where nature and design take center stage.",
-      "link": "https://www.nytimes.com/2026/11/27/t-magazine/medellin-colombia-hotels-restaurants.html",
-      "image": null,
-      "feed_name": "NYT > Travel",
-      "feed_title": "NYT > Travel",
-      "category": "travel",
-      "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/Travel.xml",
-      "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
     }
   ]
 }
