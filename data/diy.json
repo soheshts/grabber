@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2027-01-02T00:04:41.949374+00:00",
+  "updated": "2027-01-02T00:34:56.504839+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1461767",
+      "title": "Old School No Code Animated LED Sign",
+      "published": "2027-01-02T00:00:21+00:00",
+      "author": "Jeremy Geppert",
+      "description": "Do you like soldering piles of through hole components? Do you scoff at using modern microcontrollers for every project? Do you like LEDs? If you answered yes to any of …read more",
+      "link": "https://hackaday.com/2027/01/01/old-school-no-code-animated-led-sign/",
+      "image": "https://hackaday.com/wp-content/uploads/2026/12/NoCodeLEDSign-feature.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://www.howtogeek.com/6-windows-11-commands-that-reveal-whats-really-wrong-with-your-pc/",
       "title": "6 Windows 11 commands that reveal what's really wrong with your PC",
@@ -13984,20 +13998,6 @@
       "description": "FLAME targets podcast exports at 64–128 kbit/s, using smarter bit allocation to preserve voices in standard MP3 files.",
       "link": "https://www.makeuseof.com/someone-used-fable-neon-and-astra-to-make-mp3-sound-better/",
       "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/05/download-a-podcast-on-pocket-casts.png",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/ladybird-browser-builds-engine-from-scratch-without-relying-on-google-or-apple/",
-      "title": "For once, there's a new browser that isn't just Chrome or Firefox underneath — I tested it",
-      "published": "2026-12-18T11:30:16+00:00",
-      "author": "Abhijith N Arjunan",
-      "description": "This browser takes a stance against the Blink-WebKit monopoly, comes up with a new rendering engine, and makes some bold decisions on privacy.",
-      "link": "https://www.makeuseof.com/ladybird-browser-builds-engine-from-scratch-without-relying-on-google-or-apple/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/ladybird-browser.jpg",
       "feed_name": "MUO - Feed",
       "feed_title": "MakeUseOf",
       "category": "DIY",
