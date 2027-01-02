@@ -1,9 +1,23 @@
 {
   "category": "technology",
-  "updated": "2027-01-02T09:04:40.749479+00:00",
+  "updated": "2027-01-02T09:34:27.702357+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "TheNextWeb=21deee0ad7e36601550f3e29f2b942c4",
+      "title": "Microsoft’s cheap AI bug hunter trails GPT-6 Cyber at 11% of the cost",
+      "published": "2027-01-02T09:26:39+00:00",
+      "author": "Ana Maria Constantin",
+      "description": "Microsoft has put its own low-cost security model, MAI Cyber 2 Flash, to work finding flaws in customers’ code. In the company’s own test, the model found 85.14% of known vulnerabilities. OpenAI’s GPT-6 Cyber found 90.70%, but Microsoft’s model cost about 11% as much to run. The model now runs inside MDASH, Microsoft’s AI tool […] This story continues at The Next Web",
+      "link": "https://thenextweb.com/news/microsoft-mai-cyber-2-flash-mdash-gpt-6-cyber-cost",
+      "image": "https://media.thenextweb.com/2026/11/satya-nadella-microsoft-ignite-2026-keynote-frontier-ecosystem.avif",
+      "feed_name": "The Next Web",
+      "feed_title": "The Next Web",
+      "category": "technology",
+      "feed_url": "https://thenextweb.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=thenextweb.com&sz=64"
+    },
     {
       "id": "02MQMJyOvWUybA30un7kkRb",
       "title": "Krillion answers today: One in a Krillion questions, answers for Jan. 2, 2027",
@@ -13989,20 +14003,6 @@
       "category": "technology",
       "feed_url": "https://www.youtube.com/feeds/videos.xml?user=marquesbrownlee",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=64"
-    },
-    {
-      "id": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "published": "2026-12-23T21:00:50+00:00",
-      "author": "Eric Berger",
-      "description": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-      "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-500x500-1763068267.jpg",
-      "feed_name": "Ars Technica",
-      "feed_title": "Ars Technica",
-      "category": "technology",
-      "feed_url": "http://feeds.arstechnica.com/arstechnica/index",
-      "feed_icon": "https://cdn.arstechnica.net/wp-content/uploads/2016/10/cropped-ars-logo-512_480-60x60.png"
     }
   ]
 }

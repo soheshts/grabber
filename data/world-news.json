@@ -1,13 +1,27 @@
 {
   "category": "World News",
-  "updated": "2027-01-02T09:04:40.749479+00:00",
+  "updated": "2027-01-02T09:34:27.702357+00:00",
   "count": 1000,
   "summary": null,
   "items": [
     {
+      "id": "108579871",
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "published": "2027-01-02T09:28:20+00:00",
+      "author": null,
+      "description": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108579872-1798846681268-2027-01-01T232355Z_156052137_RC2ZJPAPC5T5_RTRMADP_3_IRAN-CRISIS-USA-ISRAEL.JPG?v=1798846884&w=1920&h=1080",
+      "feed_name": "CNBC",
+      "feed_title": "International: Top News And Analysis",
+      "category": "World News",
+      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
       "id": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes",
       "title": "Live Updates: Iran Retaliates After Widespread U.S.-Israeli Strikes",
-      "published": "2027-01-02T09:00:29+00:00",
+      "published": "2027-01-02T09:23:02+00:00",
       "author": "The New York Times",
       "description": "At least six countries across the Middle East reported incoming missile fire as Iran’s military promised a “crushing and decisive response.” President Trump said the strikes had targeted Iran’s leadership and that he wanted “victory,” not a deal.",
       "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes",
@@ -17,6 +31,62 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/us-iran-war-updates-iran-claims-minab-school-which-was-bombed-by-us-last-year-hit-again-in-new-strikes-12541590#publisher=newsstand",
+      "title": "Iran Claims Minab School Which Was Bombed By US Hit Again In New Strikes",
+      "published": "2027-01-02T09:17:13+00:00",
+      "author": null,
+      "description": "Iran foreign minister at Minab school on December 31",
+      "link": "https://www.ndtv.com/world-news/us-iran-war-updates-iran-claims-minab-school-which-was-bombed-by-us-last-year-hit-again-in-new-strikes-12541590#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2027-01/hb8yspxhf_minab1_625x300_02_January_27.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/us-embassies-in-iraqs-baghdad-saudi-arabias-riyadh-on-fire-after-iranian-drone-strikes-12541400#publisher=newsstand",
+      "title": "US Embassies In Iraq, Saudi Arabia On Fire After Iranian Drone Attacks",
+      "published": "2027-01-02T09:16:55+00:00",
+      "author": null,
+      "description": "It was not immediately clear if there were casualties.",
+      "link": "https://www.ndtv.com/world-news/us-embassies-in-iraqs-baghdad-saudi-arabias-riyadh-on-fire-after-iranian-drone-strikes-12541400#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2027-01/3sjmandcm_iran-attack-us-embassies_625x300_02_January_27.jpeg",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
+    },
+    {
+      "id": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+      "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+      "published": "2027-01-02T09:01:35+00:00",
+      "author": "Julian Borger Senior international correspondent",
+      "description": "President has made clear it will take more than repudiation from voters to curb his enthusiasm for bombing US adversaries US-Israel attacks on Iran – latest updates If there were any doubts that Donald Trump’s lame-duck status at home would make him far more mercurial and dangerous on the world stage, he has put them to rest with airstrikes on Cuba and Iran in the same week. Trump has responded to historic Republican defeats in congressional elections with an outburst of military adventurism, o…",
+      "link": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+      "image": null,
+      "feed_name": "The Guardian",
+      "feed_title": "World news | The Guardian",
+      "category": "World News",
+      "feed_url": "https://www.theguardian.com/world/rss",
+      "feed_icon": "https://assets.guim.co.uk/images/guardian-logo-rss.c45beb1bafa34b347ac333af2e6fe23f.png"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/us-iran-war-iran-tracking-president-donald-trumps-daily-movements-to-target-him-claims-us-spy-chiefs-12541517#publisher=newsstand",
+      "title": "Iran Tracking Trump's Daily Movements To Target Him, Claims US Spy Chiefs",
+      "published": "2027-01-02T08:58:01+00:00",
+      "author": null,
+      "description": "The two intelligence chiefs identified three broad areas of alleged Iranian activity",
+      "link": "https://www.ndtv.com/world-news/us-iran-war-iran-tracking-president-donald-trumps-daily-movements-to-target-him-claims-us-spy-chiefs-12541517#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2024-11/6v4uurv_donald-trump_625x300_12_November_24.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "108579890",
@@ -31,6 +101,20 @@
       "category": "World News",
       "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
+    },
+    {
+      "id": "https://www.ndtv.com/world-news/warren-buffetts-final-days-how-the-billionaire-made-peace-with-death-at-96-12541486#publisher=newsstand",
+      "title": "Warren Buffett Feared Death For Years. What Changed In His Final Days?",
+      "published": "2027-01-02T08:50:25+00:00",
+      "author": null,
+      "description": "Warren Buffett remained intellectually active well into old age.",
+      "link": "https://www.ndtv.com/world-news/warren-buffetts-final-days-how-the-billionaire-made-peace-with-death-at-96-12541486#publisher=newsstand",
+      "image": "https://c.ndtvimg.com/2026-12/vhuhqycyk_warren-buffett-afp_625x300_02_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+      "feed_name": "NDTV News - World-news",
+      "feed_title": "NDTV News Search Records Found 1000",
+      "category": "World News",
+      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "https://timesofindia.indiatimes.com/world/us/an-indian-origin-student-left-dartmouth-to-build-a-business-and-pivoted-from-music-discovery-to-ai-recruitment-ishan-guptas-san-francisco-startup-was-valued-at-850-million-in-march-2026/articleshow/137165123.cms",
@@ -73,20 +157,6 @@
       "category": "World News",
       "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
       "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://www.ndtv.com/world-news/us-embassies-in-iraqs-baghdad-saudi-arabias-riyadh-on-fire-after-iranian-drone-strikes-12541400#publisher=newsstand",
-      "title": "US Embassies In Iraq, Saudi Arabia On Fire After Iranian Drone Attacks",
-      "published": "2027-01-02T08:32:04+00:00",
-      "author": null,
-      "description": "It was not immediately clear if there were casualties.",
-      "link": "https://www.ndtv.com/world-news/us-embassies-in-iraqs-baghdad-saudi-arabias-riyadh-on-fire-after-iranian-drone-strikes-12541400#publisher=newsstand",
-      "image": "https://c.ndtvimg.com/2027-01/3sjmandcm_iran-attack-us-embassies_625x300_02_January_27.jpeg",
-      "feed_name": "NDTV News - World-news",
-      "feed_title": "NDTV News Search Records Found 1000",
-      "category": "World News",
-      "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
-      "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
     },
     {
       "id": "https://www.ndtv.com/world-news/us-israel-iran-war-live-updates-trump-confirms-fresh-strikes-on-iran-explosions-reported-across-iran-mojtaba-khamenei-12540168#publisher=newsstand",
@@ -143,20 +213,6 @@
       "category": "World News",
       "feed_url": "http://feeds.feedburner.com/ndtvnews-world-news",
       "feed_icon": "https://cdn.ndtv.com/ui/ndtvcom/static/images/ndtv-logo-new.png"
-    },
-    {
-      "id": "108579871",
-      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-      "published": "2027-01-02T08:16:55+00:00",
-      "author": null,
-      "description": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-      "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108579872-1798846681268-2027-01-01T232355Z_156052137_RC2ZJPAPC5T5_RTRMADP_3_IRAN-CRISIS-USA-ISRAEL.JPG?v=1798846884&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
     },
     {
       "id": "https://www.ndtv.com/world-news/protestor-arrested-for-throwing-paint-at-van-goghs-the-starry-night-in-new-york-12541192#publisher=newsstand",
@@ -367,6 +423,20 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cr8661pglw9go#1",
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "published": "2027-01-02T06:01:22+00:00",
+      "author": null,
+      "description": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+      "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3b6/live/8a893770-0677-11f2-bb9b-e7b0e20627d1.jpg",
+      "feed_name": "BBC News - World",
+      "feed_title": "BBC News",
+      "category": "World News",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
+      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
     },
     {
       "id": "https://www.ndtv.com/world-news/us-iran-war-us-israel-iran-indian-national-killed-in-dubai-due-to-interceptor-debris-as-us-iran-trade-strikes-12540787#publisher=newsstand",
@@ -835,7 +905,7 @@
       "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
       "published": "2027-01-02T02:24:40+00:00",
       "author": "David Smith in Washington",
-      "description": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent. But bombing two countries in a week may just be madness. Donald Trump declared on Friday that he was renewing his war on Iran in an incoherent rant on his Truth Social platform that c…",
+      "description": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant US and Israel attack Iran – latest updates They used to call it the madman theory of diplomacy: deliberately projecting irrationality to wrong-foot an opponent. But bombing two countries in a week may just be madness. Donald Trump declared on Friday that he was renewing his war on Iran in an incoherent rant on his Truth Social platform…",
       "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
       "image": null,
       "feed_name": "The Guardian",
@@ -13933,76 +14003,6 @@
       "category": "World News",
       "feed_url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "feed_icon": "https://static01.nyt.com/images/misc/NYT_logo_rss_250x40.png"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/delta-flight-narrowly-averts-midair-collision-with-private-jet-over-kansas-faa-launches-probe/articleshow/137113231.cms",
-      "title": "Delta flight narrowly averts midair collision with private jet over Kansas; FAA launches probe",
-      "published": "2026-12-28T14:21:23+00:00",
-      "author": "Aashish Vashistha",
-      "description": "",
-      "link": "https://timesofindia.indiatimes.com/world/us/delta-flight-narrowly-averts-midair-collision-with-private-jet-over-kansas-faa-launches-probe/articleshow/137113231.cms",
-      "image": "https://static.toiimg.com/photo/msid-137113552,imgsize-79981.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "108577525",
-      "title": "Trump says he will let export control bill become law without his signature",
-      "published": "2026-12-28T14:21:13+00:00",
-      "author": null,
-      "description": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
-      "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-      "image": "https://image.cnbcfm.com/api/v1/image/108577110-1798076601136-gettyimages-2302155357-cs012566_mjqqgpzh.jpeg?v=1798115483&w=1920&h=1080",
-      "feed_name": "CNBC",
-      "feed_title": "International: Top News And Analysis",
-      "category": "World News",
-      "feed_url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.cnbc.com&sz=64"
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/videos/ckr553070prvo#2",
-      "title": "Why has the US launched an attack on Cuba?",
-      "published": "2026-12-28T14:19:07+00:00",
-      "author": null,
-      "description": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
-      "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c124/live/67ca5480-02c6-11f2-b462-6bbda1ac84cb.jpg",
-      "feed_name": "BBC News - World",
-      "feed_title": "BBC News",
-      "category": "World News",
-      "feed_url": "http://feeds.bbci.co.uk/news/world/rss.xml",
-      "feed_icon": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/a-tennessee-homeowner-disputed-an-11958-roof-repair-bill-and-later-sought-230-million-in-a-counterclaim-judges-have-dismissed-his-appeal-leaving-a-ruling-that-awards-the-roofer-73000-in-legal-fees-and-costs/articleshow/137113205.cms",
-      "title": "Tennessee homeowner loses appeal over roof bill and $230 million counterclaim, roofer gets $73,000 in fees",
-      "published": "2026-12-28T14:12:36+00:00",
-      "author": "TOI World Desk",
-      "description": "The Tennessee Court of Appeals dismissed Austin and Young’s appeal, leaving the trial court’s ruling intact. Southern Roofing had sued Austin for unpaid repairs, asserting insurance proceeds covered the completed roofing work. The trial court awarded damages, interest, and $73,000 in legal fees, while rejecting Austin’s counterclaims. Without a trial transcript and with inadequate citations, appellate judges declined full review and charged both appellants the appeal costs.",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-tennessee-homeowner-disputed-an-11958-roof-repair-bill-and-later-sought-230-million-in-a-counterclaim-judges-have-dismissed-his-appeal-leaving-a-ruling-that-awards-the-roofer-73000-in-legal-fees-and-costs/articleshow/137113205.cms",
-      "image": "https://static.toiimg.com/photo/msid-137113318,imgsize-1860044.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/world/us/north-carolina-homeowners-planted-trees-along-the-front-of-their-corner-lot-that-their-hoa-says-it-never-approved-fines-of-75-a-day-reached-23475-and-it-sought-foreclosure-but-judges-have-now-dismissed-its-appeal/articleshow/137111993.cms",
-      "title": "North Carolina HOA loses appeal over $23,475 tree fines and foreclosure bid",
-      "published": "2026-12-28T14:04:10+00:00",
-      "author": "TOI World Desk",
-      "description": "North Carolina’s appeals court dismissed an association’s interlocutory appeal in a dispute over trees planted at Ebab Arfeh and Theodoros Volis’s Tryon West home. The association alleged rule violations, imposed daily fines that reached $23,475, and sued the couple. The trial court dismissed its claims without prejudice, prompting an appeal over jurisdiction. The appeals court found no basis for immediate review and left the dispute’s merits undecided.",
-      "link": "https://timesofindia.indiatimes.com/world/us/north-carolina-homeowners-planted-trees-along-the-front-of-their-corner-lot-that-their-hoa-says-it-never-approved-fines-of-75-a-day-reached-23475-and-it-sought-foreclosure-but-judges-have-now-dismissed-its-appeal/articleshow/137111993.cms",
-      "image": "https://static.toiimg.com/photo/msid-137113051,imgsize-1844736.cms",
-      "feed_name": "Times of India",
-      "feed_title": "World News, Today World News, Latest International News, World Breaking News, Trending News of World - Times of India",
-      "category": "World News",
-      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
-      "feed_icon": "https://timesofindia.indiatimes.com/photo/507610.cms"
     }
   ]
 }

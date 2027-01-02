@@ -1,9 +1,23 @@
 {
   "category": "DIY",
-  "updated": "2027-01-02T09:04:40.749479+00:00",
+  "updated": "2027-01-02T09:34:27.702357+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://hackaday.com/?p=1461864",
+      "title": "Open Source DIY Smart Candle",
+      "published": "2027-01-02T09:00:59+00:00",
+      "author": "Jeremy Geppert",
+      "description": "There is no shortage of LED candle options, but what if you want to control one via your Home Assistant? [Localized Tech] set out to solve this problem. [Localized Tech] …read more",
+      "link": "https://hackaday.com/2027/01/02/open-source-diy-smart-candle/",
+      "image": "https://hackaday.com/wp-content/uploads/2027/01/HomeAssistantLEDCandle-feature.png",
+      "feed_name": "Blog – Hackaday",
+      "feed_title": "Blog – Hackaday",
+      "category": "DIY",
+      "feed_url": "https://hackaday.com/blog/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=hackaday.com&sz=64"
+    },
     {
       "id": "https://hackaday.com/?p=1461939",
       "title": "Eight Bits, Eight CPUs, One Mini-Mainframe",
@@ -13989,20 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.makeuseof.com/task-manager-has-a-hidden-tool-that-shows-why-an-app-froze-and-it-found-the-culprit-in-seconds/",
-      "title": "Task Manager has a hidden tool that shows why an app froze, and it found the culprit in seconds",
-      "published": "2026-12-18T12:01:16+00:00",
-      "author": "Oluwaseun Bamisile",
-      "description": "Stop force-closing and start investigating.",
-      "link": "https://www.makeuseof.com/task-manager-has-a-hidden-tool-that-shows-why-an-app-froze-and-it-found-the-culprit-in-seconds/",
-      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/03/task-manager-on-windows.png",
-      "feed_name": "MUO - Feed",
-      "feed_title": "MakeUseOf",
-      "category": "DIY",
-      "feed_url": "https://www.makeuseof.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
     }
   ]
 }
