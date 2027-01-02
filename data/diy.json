@@ -1,9 +1,37 @@
 {
   "category": "DIY",
-  "updated": "2027-01-02T11:04:40.906022+00:00",
+  "updated": "2027-01-02T11:34:25.451610+00:00",
   "count": 1000,
   "summary": null,
   "items": [
+    {
+      "id": "https://www.makeuseof.com/linus-torvalds-still-maintains-a-forgotten-text-editor-just-to-use-it-himself/",
+      "title": "I tried the obscure text editor that Linus Torvalds has spent decades customizing for himself, and it's unlike anything I've used",
+      "published": "2027-01-02T11:30:20+00:00",
+      "author": "Dipan Saha",
+      "description": "Old habits die hard. Even if they can be inconvenient.",
+      "link": "https://www.makeuseof.com/linus-torvalds-still-maintains-a-forgotten-text-editor-just-to-use-it-himself/",
+      "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/12/torvalds-microemacs-57da08c9d9f41530247fc918f7253b5c.jpg",
+      "feed_name": "MUO - Feed",
+      "feed_title": "MakeUseOf",
+      "category": "DIY",
+      "feed_url": "https://www.makeuseof.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.makeuseof.com&sz=64"
+    },
+    {
+      "id": "https://www.howtogeek.com/4-android-auto-apps-you-wont-find-in-the-play-store/",
+      "title": "4 Android Auto apps you won't find in the Play Store",
+      "published": "2027-01-02T11:30:19+00:00",
+      "author": "Vishwamoorthy Ramakrishnan",
+      "description": "Get more out of Android Auto with these apps.",
+      "link": "https://www.howtogeek.com/4-android-auto-apps-you-wont-find-in-the-play-store/",
+      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/10/android-auto-launcher.jpg",
+      "feed_name": "How-To Geek",
+      "feed_title": "How-To Geek",
+      "category": "DIY",
+      "feed_url": "https://www.howtogeek.com/feed/",
+      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
+    },
     {
       "id": "https://www.makeuseof.com/fix-fitbit-air-battery-drain-by-changing-these-settings/",
       "title": "I fixed my Fitbit Air's disappointing battery life by changing these settings",
@@ -13975,34 +14003,6 @@
       "category": "DIY",
       "feed_url": "https://www.howtogeek.com/feed/",
       "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.howtogeek.com/proxmox-can-run-docker-containers-without-vm-now-its-best-change-in-years/",
-      "title": "Proxmox can run Docker containers without a VM now, and it's the best change in years",
-      "published": "2026-12-18T13:00:15+00:00",
-      "author": "Umair Khurshid",
-      "description": "One of the biggest inconveniences of running a Proxmox home server is finally becoming a thing of the past!",
-      "link": "https://www.howtogeek.com/proxmox-can-run-docker-containers-without-vm-now-its-best-change-in-years/",
-      "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/12/angled-desktop-monitor-displaying-the-proxmox-ve-9-3-1-dashboard-with-an-nginx-container-s-resource-usage-and-cpu-activity-graph.png",
-      "feed_name": "How-To Geek",
-      "feed_title": "How-To Geek",
-      "category": "DIY",
-      "feed_url": "https://www.howtogeek.com/feed/",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.howtogeek.com&sz=64"
-    },
-    {
-      "id": "https://www.apartmenttherapy.com/tiny-bathroom-refresh-ba-37707909",
-      "title": "A Teeny-Tiny Bathroom Got a Fresh Coat of Paint and Instantly Feels Larger",
-      "published": "2026-12-18T13:00:00+00:00",
-      "author": "LJ Smelker",
-      "description": "As a New York City renter, Sarah Ingle had to pick her battles when renovating her tiny bathroom. She left the frosted glass shower but added warm textures, colors, and unique wall decor. READ MORE...",
-      "link": "https://www.apartmenttherapy.com/tiny-bathroom-refresh-ba-37707909?utm_source=RSS&utm_medium=feed&utm_campaign=Category%2FChannel%3A+projects",
-      "image": "https://cdn.apartmenttherapy.info/image/upload//at/house%20tours/2026/april/sarah-l/before-after/bathroom-before-tagged-3616",
-      "feed_name": "Apartment Therapy| Saving the world, one room at a time",
-      "feed_title": "Apartment Therapy| Saving the world, one room at a time",
-      "category": "DIY",
-      "feed_url": "https://www.apartmenttherapy.com/projects.rss",
-      "feed_icon": "https://www.google.com/s2/favicons?domain=www.apartmenttherapy.com&sz=64"
     }
   ]
 }
